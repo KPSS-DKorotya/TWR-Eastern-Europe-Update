@@ -1,0 +1,2465 @@
+#	Example:
+# 
+#	example_dynamic_modifier = {
+#		icon = "GFX_idea_unknown" # optional, will show up in guis if icon is specified
+#		enable = { always = yes } #optional, the modifier won't apply if not enabled
+#		remove_trigger = { always = no } #optional, will remove the modifier if true
+#
+#		# list of modifiers
+#		fuel_cost = 321
+#		max_fuel = var_max_fuel # will be taken from a variable
+#	}
+#
+#
+#	In a script file:
+#
+#	effect = {
+#		add_dynamic_modifier = {
+#			modifier = example_dynamic_modifier
+#			scope = GER # optional, if you specify this your dynamic modifier scoped to this scope (root is the effect scope)
+#			days = 14 # optional, will be removed after this many days passes
+#		}
+#	}
+#
+#	can be added to countries, states or unit leaders
+#	will only updated daily, unless forced by force_update_dynamic_modifier effect
+
+sabotaged_resources = {
+	remove_trigger = { 
+		has_resistance = no
+	}
+	
+	icon = GFX_modifiers_sabotaged_resource
+	
+	temporary_state_resource_oil = sabotaged_oil
+	temporary_state_resource_aluminium = sabotaged_aluminium
+	temporary_state_resource_rubber = sabotaged_rubber
+	temporary_state_resource_tungsten = sabotaged_tungsten
+	temporary_state_resource_steel = sabotaged_steel
+	temporary_state_resource_chromium = sabotaged_chromium
+}
+
+autonomous_state = {
+	enable = { always = yes }
+
+	icon = GFX_modifiers_autonomus_state
+	
+	recruitable_population_factor = -0.5
+	local_building_slots_factor = -0.25
+	state_resources_factor = -0.25
+	state_production_speed_buildings_factor = -0.25
+}
+
+semi_autonomous_state = {
+	enable = { always = yes }
+
+	icon = GFX_modifiers_autonomus_state
+	
+	local_building_slots_factor = -0.25
+	state_resources_factor = -0.25
+	state_production_speed_buildings_factor = -0.25
+}
+
+
+dense_rural_infrastructure = { #State Modifier
+	enable = { always = yes }
+	remove_trigger = { infrastructure > 4 }
+
+	icon = GFX_modifiers_SOV_civilian_labor_in_defense
+	
+	local_non_core_supply_impact_factor = 0.35
+}
+
+bryansk_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { is_fascist = no }
+	}
+	icon = GFX_RONA_modifier_icon
+	
+	recruitable_population_factor = -0.5
+	local_building_slots_factor = -0.25
+	state_resources_factor = -0.25
+	state_production_speed_buildings_factor = -0.25
+}
+
+mujahideen_i = {
+	enable = { always = yes }
+
+	icon = GFX_mujahideen_modifier_icon
+	
+	recruitable_population_factor = -0.9
+	local_building_slots_factor = -0.5
+	state_resources_factor = -0.5
+	state_production_speed_buildings_factor = -0.5
+	local_supplies = -0.5
+	disable_strategic_redeployment = 1
+}
+
+mujahideen_ii = {
+	enable = { always = yes }
+
+	icon = GFX_mujahideen_modifier_icon
+	
+	recruitable_population_factor = -0.5
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+tuva_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.3
+	#329
+}
+
+novaya_zemlya_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.3
+	#961
+}
+
+yakut_assr_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.3
+	#574, 644
+}
+
+tartar_assr_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+	#249
+}
+
+nenets_assr_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.3
+	#262
+}
+
+kazakh_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+}
+
+north_ossetian_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = 0.15
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+	#970
+}
+
+komi_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.2
+	local_building_slots_factor = -0.15
+	state_production_speed_buildings_factor = -0.1
+	#397
+}
+
+udmurt_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.3
+	industrial_capacity_factory = 0.01
+	state_production_speed_buildings_factor = 0.15
+	#399
+}
+
+dagestan_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	compliance_growth_on_our_occupied_states = 0.1
+	state_production_speed_buildings_factor = -0.15
+	#232
+}
+
+kalmyk_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+	cavalry_attack_factor = 0.05
+	#237
+}
+
+chechen_ingush_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+	#233
+}
+
+byelorussian_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+	#207, 206, 204, 928
+}
+
+estonian_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+}
+
+
+latvian_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+}
+
+lithuanian_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+}
+
+ukrainian_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+	#226, 197, 203, 202
+}
+
+buryat_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.3
+	#565, 564
+}
+
+georgian_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+	#963, 231, 964
+}
+
+abkhaz_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+	#962
+}
+
+armenian_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+	#230, 965, 968
+}
+
+azerbaijan_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+	#969, 967, 229, 966
+}
+
+georgian_ssr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.2
+	local_building_slots_factor = -0.2
+	state_resources_factor = -0.2
+	state_production_speed_buildings_factor = -0.2
+	#963, 231, 964, 962
+}
+
+armenian_ssr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.2
+	local_building_slots_factor = -0.2
+	state_resources_factor = -0.2
+	state_production_speed_buildings_factor = -0.2
+	#230, 965, 968
+}
+
+azerbaijan_ssr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.2
+	state_resources_factor = -0.2
+	state_production_speed_buildings_factor = -0.2
+	#969, 967, 229, 966
+}
+
+byelorussian_ssr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.2
+	local_building_slots_factor = -0.15
+	state_resources_factor = -0.15
+	state_production_speed_buildings_factor = -0.15
+	#207, 206, 204, 928
+}
+
+ukrainian_ssr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.2
+	local_building_slots_factor = -0.15
+	state_resources_factor = -0.15
+	state_production_speed_buildings_factor = -0.15
+	#226, 197, 203, 202
+}
+
+baltic_ssr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.2
+	local_building_slots_factor = -0.2
+	state_resources_factor = -0.1
+}
+
+baltic_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.05
+}
+
+riga_ASSR_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { is_communist = no }
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.9
+	state_production_speed_dockyard_factor = 0.3
+	state_production_speed_naval_base_factor = 0.3
+	state_repair_speed_dockyard_factor = 0.3
+	state_repair_speed_naval_base_factor = 0.3
+	local_manpower = -0.3
+}
+
+jewish_assr_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { tag = SOV } }
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	local_building_slots_factor = 0.3
+	state_production_speed_buildings_factor = 0.3
+	local_manpower = 0.3
+}
+
+kazakh_ssr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.15
+	local_building_slots_factor = -0.15
+	state_resources_factor = -0.15
+	state_production_speed_buildings_factor = -0.15
+}
+
+kirghiz_ssr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.15
+	local_building_slots_factor = -0.15
+	state_resources_factor = -0.15
+	state_production_speed_buildings_factor = -0.15
+}
+
+kirghiz_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+}
+
+uzbek_ssr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.15
+	local_building_slots_factor = -0.15
+	state_resources_factor = -0.15
+	state_production_speed_buildings_factor = -0.15
+}
+
+uzbek_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+}
+
+turkmen_ssr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.15
+	local_building_slots_factor = -0.15
+	state_resources_factor = -0.15
+	state_production_speed_buildings_factor = -0.15
+}
+
+turkmen_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+}
+
+tajik_ssr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.15
+	local_building_slots_factor = -0.15
+	state_resources_factor = -0.15
+	state_production_speed_buildings_factor = -0.15
+}
+
+tajik_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+}
+
+kabardian_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+}
+
+chuvash_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+}
+
+mordovian_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+}
+
+karelian_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+}
+
+mari_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+}
+
+bashkir_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = -0.1
+	state_resources_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+}
+
+crimean_assr_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		OR = { 
+				tag = KAZ
+				tag = SOV
+				tag = NRI
+				tag = NOV
+				tag = KRA 
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.5
+	state_production_speed_industrial_complex_factor = 0.6
+	state_production_speed_buildings_factor = -0.2
+}
+
+birobidzhan_ser_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { OR = { tag = SOV tag = KAZ } } }
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.9
+	local_building_slots_factor = 0.3
+	state_production_speed_buildings_factor = 0.3
+	local_manpower = 0.5
+	disable_strategic_redeployment = 1
+}
+
+SBR_assrs = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = { tag = SBR }
+		}
+	}
+	icon = GFX_modifiers_ASSR_icon
+	
+	recruitable_population_factor = -0.1
+	local_building_slots_factor = 0.1
+}
+armenian_sar_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { has_country_flag = POSSIBLE_RUZ_TAG_FLAG } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+azerbaijani_sar_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { has_country_flag = POSSIBLE_RUZ_TAG_FLAG } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+cossack_sar_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { has_country_flag = POSSIBLE_RUZ_TAG_FLAG } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+crimean_sar_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { has_country_flag = POSSIBLE_RUZ_TAG_FLAG } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+georgian_sar_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { has_country_flag = POSSIBLE_RUZ_TAG_FLAG } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+kalmyk_sar_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { has_country_flag = POSSIBLE_RUZ_TAG_FLAG } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+kazakh_sar_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { has_country_flag = POSSIBLE_RUZ_TAG_FLAG } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+mountaineer_sar_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { has_country_flag = POSSIBLE_RUZ_TAG_FLAG } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+ossetian_sar_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { has_country_flag = POSSIBLE_RUZ_TAG_FLAG } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+komi_nr_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { tag = RFP } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+ossetian_nr_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { tag = RFP } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+abkhaz_nr_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { tag = RFP } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+buryat_nr_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { tag = RFP } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+kazakh_nr_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { tag = RFP } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+kalmyk_nr_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { tag = RFP } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+tartar_nr_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { tag = RFP } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+yakut_nr_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { tag = RFP } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+jewish_nr_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = { NOT = { tag = RFP } }
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	
+	recruitable_population_factor = -0.3
+	local_building_slots_factor = -0.3
+	state_resources_factor = -0.3
+	state_production_speed_buildings_factor = -0.3
+}
+
+arkhangelsk_seo_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		tag = KCS
+			}
+		}
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	state_production_speed_dockyard_factor = 0.3
+	state_production_speed_naval_base_factor = 0.3
+	state_repair_speed_dockyard_factor = 0.3
+	state_repair_speed_naval_base_factor = 0.3
+	#214
+}
+
+talinn_seo_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		tag = KCS
+			}
+		}
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	state_production_speed_dockyard_factor = 0.3
+	state_production_speed_naval_base_factor = 0.3
+	state_repair_speed_dockyard_factor = 0.3
+	state_repair_speed_naval_base_factor = 0.3
+	#13
+}
+
+dolgikhgrad_seo_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		tag = KCS
+			}
+		}
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	state_production_speed_dockyard_factor = 0.3
+	state_production_speed_naval_base_factor = 0.3
+	state_repair_speed_dockyard_factor = 0.3
+	state_repair_speed_naval_base_factor = 0.3
+	#137
+}
+
+magadan_seo_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		tag = KCS
+			}
+		}
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	state_production_speed_dockyard_factor = 0.3
+	state_production_speed_naval_base_factor = 0.3
+	state_repair_speed_dockyard_factor = 0.3
+	state_repair_speed_naval_base_factor = 0.3
+	#562
+}
+
+kharbarovsk_seo_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		tag = KCS
+			}
+		}
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	state_production_speed_buildings_factor = 0.15
+	#409
+}
+
+vitebsk_seo_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		tag = KCS
+			}
+		}
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	state_production_speed_buildings_factor = 0.15
+	#207
+}
+
+suvorovgrad_seo_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		tag = KCS
+			}
+		}
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	state_production_speed_buildings_factor = 0.15
+	#217
+}
+
+rostov_seo_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		tag = KCS
+			}
+		}
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	state_production_speed_buildings_factor = 0.15
+	#218
+}
+
+norilsk_seo_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		tag = KCS
+			}
+		}
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	state_resources_factor = 0.3
+	recruitable_population_factor = -0.3
+	#1021, 516
+}
+
+moscow_seo_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		tag = KCS
+			}
+		}
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	research_speed_factor = 0.02
+	#219, 1003
+}
+
+magnitogorsk_seo_flag_i = {
+	enable = { always = yes }
+	remove_trigger = { 
+		controller = {
+		NOT = {
+		tag = KCS
+			}
+		}
+	}
+	icon = GFX_modifiers_RUS_AR_icon
+	local_building_slots_factor = 0.15
+	#582
+}
+
+TUR_Nakhchivan = {
+	enable = { always = yes }
+	remove_trigger = { 
+	AZR = {
+	is_democratic = yes
+		}
+	AZR = {
+	is_subject_of = TUR
+		}
+	NOT = {
+	TUR = { controls_state = 966 }
+	}
+	has_global_flag = TURKISH_AGREEMENT_NAKHCHIVAN
+	}
+	icon = GFX_modifiers_autonomus_state
+	compliance_growth = 0.1
+	local_manpower = -0.3
+	#966
+}
+
+TUR_Nakhchivan_2 = {
+	enable = { always = yes }
+	remove_trigger = { 
+	AZR = {
+	is_democratic = yes
+		}
+	AZR = {
+	is_subject_of = TUR
+		}
+	NOT = {
+	TUR = { controls_state = 966 }
+	}
+	has_global_flag = TURKISH_AGREEMENT_NAKHCHIVAN
+	}
+	icon = GFX_modifiers_autonomus_state
+	compliance_growth = 0.1
+	local_manpower = -0.3
+	#966
+}
+
+RKA_georgia = {
+	enable = { always = yes }
+	remove_trigger = { 
+		OR = {
+			GEO = {
+				exists = yes
+			}
+			NOT = {
+				RKA = { owns_state = FROM }
+			}
+		}
+	}
+	icon = GFX_modifiers_autonomus_state
+	compliance_growth = 0.1
+	local_manpower = -0.3
+	#966
+}
+
+ENG_kuwait = {
+	enable = { always = yes }
+	remove_trigger = { 
+		OR = {
+			KUW = {
+				exists = yes
+			}
+			NOT = {
+				ENG = { owns_state = FROM }
+			}
+		}
+	}
+	icon = GFX_modifiers_autonomus_state
+	compliance_growth = 0.1
+	local_manpower = -0.3
+	#966
+}
+
+ENG_abu_dhabi = {
+	enable = { always = yes }
+	remove_trigger = { 
+		NOT = {
+			OR = {
+			ENG = { owns_state = FROM }
+			UAE = { owns_state = FROM }
+			}
+		}
+	}
+	icon = GFX_modifiers_autonomus_state
+	local_manpower = -0.3
+
+	#1233 + 658
+}
+
+ENG_dubai = {
+	enable = { always = yes }
+	remove_trigger = { 
+		NOT = {
+			OR = {
+			ENG = { owns_state = FROM }
+			UAE = { owns_state = FROM }
+			}
+		}
+	}
+	icon = GFX_modifiers_autonomus_state
+	local_manpower = -0.3
+	#1234
+}
+
+ENG_various_emirates = {
+	enable = { always = yes }
+	remove_trigger = { 
+		NOT = {
+			OR = {
+			ENG = { owns_state = FROM }
+			UAE = { owns_state = FROM }
+			}
+		}
+	}
+	icon = GFX_modifiers_autonomus_state
+	local_manpower = -0.7
+	#1235	
+}
+
+ENG_qatar = {
+	enable = { always = yes }
+	remove_trigger = { 
+		NOT = {
+			OR = {
+			ENG = { owns_state = FROM }
+			UAE = { owns_state = FROM }
+			}
+		}
+	}
+	icon = GFX_modifiers_autonomus_state
+	local_manpower = -0.3
+	compliance_growth = 0.1
+	#1010	
+}
+
+ENG_bahrain = {
+	enable = { always = yes }
+	remove_trigger = { 
+		NOT = {
+			OR = {
+			ENG = { owns_state = FROM }
+			UAE = { owns_state = FROM }
+			}
+		}
+	}
+	icon = GFX_modifiers_autonomus_state
+	local_manpower = -0.3
+	compliance_growth = 0.1
+	#1011
+}
+
+ENG_trucial_states = {
+	enable = { always = yes }
+	remove_trigger = { 
+		NOT = {
+			ENG = { owns_state = FROM }
+		}
+	}
+	icon = GFX_modifiers_autonomus_state
+	compliance_growth = 0.1
+}
+
+
+OMA_musandam = {
+	enable = { always = yes }
+	remove_trigger = { 
+		NOT = {
+			OR = {
+			OMA = { owns_state = FROM }
+			IOM = { owns_state = FROM }
+			}
+		}
+	}
+	icon = GFX_modifiers_autonomus_state
+	local_manpower = -0.9
+	local_building_slots_factor = -1.0
+}
+
+ENG_palestine = {
+	enable = { always = yes }
+	remove_trigger = { 
+		has_global_flag = ISR_PAL_war_starting
+	}
+	icon = GFX_modifiers_autonomus_state
+	local_manpower = -0.2
+	#966
+}
+
+
+CYP_cyprus_emergency = {
+	enable = { FROM = { is_controlled_by = ENG } }
+	remove_trigger = { 
+		OR = {
+			CYP = {
+				exists = yes
+			}
+			NOT = {
+				ENG = { owns_state = FROM }
+			}
+		}
+		
+		
+	}
+	icon = GFX_decision_revolt
+	compliance_growth = -0.1
+	resistance_target = 0.2
+	resistance_growth = 0.2
+}
+
+
+JOR_jewish_autonomy = {
+	enable = { FROM = { is_controlled_by = JOR } }
+	remove_trigger = { 
+		OR = {
+			ISR = {
+				exists = yes
+			}
+			NOT = {
+				JOR = { owns_state = FROM }
+			}
+		}
+		
+		
+	}
+	icon = GFX_modifiers_autonomus_state
+	compliance_growth = 0.1
+	local_manpower = -0.3
+	#966
+}
+
+
+
+FRA_brittany_autonomy = {
+	enable = { always = yes }
+	remove_trigger = { 
+	controller = {
+		NOT = {
+		tag = FRA
+		FRA = { is_fascist = yes }
+			}
+		}
+	}
+	icon = GFX_modifiers_britanny_icon
+	local_manpower = -0.5
+	disable_strategic_redeployment = 1
+	state_production_speed_industrial_complex_factor = 0.15
+	state_production_speed_arms_factory_factor = -0.15
+	#14
+}
+NOR_nordstern_autonomy = {
+	enable = { always = yes }
+	remove_trigger = { 
+	controller = {
+		NOT = {
+		tag = NOR
+		NOR = { is_fascist = yes }
+			}
+		}
+	}
+	icon = GFX_modifiers_nordstern_icon
+	surrender_limit = -0.1
+	disable_strategic_redeployment = 1
+	state_production_speed_arms_factory_factor = 0.05
+	#1036
+}
+
+FIN_murmansk_autonomy = {
+	enable = { always = yes }
+	remove_trigger = { 
+	controller = {
+		NOT = {
+		tag = FIN
+			}
+		}
+	}
+	icon = GFX_modifiers_kola_icon
+	local_manpower = -0.5
+	disable_strategic_redeployment = 1
+	state_production_speed_industrial_complex_factor = 0.15
+	state_production_speed_arms_factory_factor = -0.15
+	#213
+}
+
+PGR_state_austria = {
+	enable = { always = yes }
+	remove_trigger = { 
+	owner = {
+		NOT = {
+		tag = PGR
+			}
+		}
+	}
+	icon = GFX_modifiers_PGR_Austria_icon
+	state_production_speed_arms_factory_factor = -0.5
+	local_building_slots = 1
+    local_factories = 0.1
+}
+PGR_state_bavaria = {
+	enable = { always = yes }
+	remove_trigger = { 
+	owner = {
+		NOT = {
+		tag = PGR
+			}
+		}
+	}
+	icon = GFX_modifiers_PGR_Bavaria_icon
+	state_production_speed_arms_factory_factor = -0.5
+	local_building_slots = 1
+    local_factories = 0.1
+}
+PGR_state_baden_wurtemberg = {
+	enable = { always = yes }
+	remove_trigger = { 
+	owner = {
+		NOT = {
+		tag = PGR
+			}
+		}
+	}
+	icon = GFX_modifiers_PGR_Baden-Wurttemberg_icon
+	state_production_speed_arms_factory_factor = -0.5
+	local_building_slots = 1
+    local_factories = 0.1
+}
+PGR_state_brandenburg = {
+	enable = { always = yes }
+	remove_trigger = { 
+	owner = {
+		NOT = {
+		tag = PGR
+			}
+		}
+	}
+	icon = GFX_modifiers_PGR_Brandenburg_icon
+	state_production_speed_arms_factory_factor = -0.5
+	local_building_slots = 1
+    local_factories = 0.1
+}
+PGR_state_hannover = {
+	enable = { always = yes }
+	remove_trigger = { 
+	owner = {
+		NOT = {
+		tag = PGR
+			}
+		}
+	}
+	icon = GFX_modifiers_PGR_Hannover_icon
+	state_production_speed_arms_factory_factor = -0.5
+	local_building_slots = 1
+    local_factories = 0.1
+}
+
+PGR_state_mecklenburg = {
+	enable = { always = yes }
+	remove_trigger = { 
+	owner = {
+		NOT = {
+		tag = PGR
+			}
+		}
+	}
+	icon = GFX_modifiers_PGR_Mecklenburg_icon
+	state_production_speed_arms_factory_factor = -0.5
+	local_building_slots = 1
+    local_factories = 0.1
+}
+PGR_state_pommern = {
+	enable = { always = yes }
+	remove_trigger = { 
+	owner = {
+		NOT = {
+		tag = PGR
+			}
+		}
+	}
+	icon = GFX_modifiers_PGR_Pommern_icon
+	state_production_speed_arms_factory_factor = -0.5
+	local_building_slots = 1
+    local_factories = 0.1
+}
+PGR_state_rhineland = {
+	enable = { always = yes }
+	remove_trigger = { 
+	owner = {
+		NOT = {
+		tag = PGR
+			}
+		}
+	}
+	
+	icon = GFX_modifiers_PGR_rhineland-westfalia_icon
+	state_production_speed_arms_factory_factor = -0.5
+	local_building_slots = 1
+    local_factories = 0.1
+}
+PGR_state_saxony = {
+	enable = { always = yes }
+	remove_trigger = { 
+	owner = {
+		NOT = {
+		tag = PGR
+			}
+		}
+	}
+	icon = GFX_modifiers_PGR_Saxony_icon
+	state_production_speed_arms_factory_factor = -0.5
+	local_building_slots = 1
+    local_factories = 0.1
+}
+PGR_state_SH = {
+	enable = { always = yes }
+	remove_trigger = { 
+	owner = {
+		NOT = {
+		tag = PGR
+			}
+		}
+	}
+	icon = GFX_modifiers_PGR_Schleswig_Holstein_icon
+	state_production_speed_arms_factory_factor = -0.5
+	local_building_slots = 1
+    local_factories = 0.1
+}
+PGR_state_silesia = {
+	enable = { always = yes }
+	remove_trigger = { 
+	owner = {
+		NOT = {
+		tag = PGR
+			}
+		}
+	}
+	
+	icon = GFX_modifiers_PGR_Silesia_icon
+	state_production_speed_arms_factory_factor = -0.5
+	local_building_slots = 1
+    local_factories = 0.1
+}
+PGR_state_thuringen = {
+	enable = { always = yes }
+	remove_trigger = { 
+	owner = {
+		NOT = {
+		tag = PGR
+			}
+		}
+	}
+	icon = GFX_modifiers_PGR_Thuringen_icon
+	state_production_speed_arms_factory_factor = -0.5
+	local_building_slots = 1
+    local_factories = 0.1
+}
+PGR_state_east_prussia = {
+	enable = { always = yes }
+	remove_trigger = { 
+	owner = {
+		NOT = {
+		tag = PGR
+			}
+		}
+	}
+	icon = GFX_modifier_flag_PGR_East_Prussia_icon
+	state_production_speed_arms_factory_factor = -0.5
+	local_building_slots = 1
+    local_factories = 0.1
+}
+
+
+# On States
+state_unrest = {
+	enable = { always = yes }
+	icon = GFX_modifiers_sabotaged_resource
+	supply_consumption_factor = 0.2
+}
+
+ENG_london_road_improvements_idea = {
+	enable = { always = yes }
+	icon = GFX_modifiers_improved_roads_icon
+    local_building_slots = 1
+    local_factories = 0.1
+    state_production_speed_buildings_factor = 0.1
+}
+
+ENG_HSR = {
+	enable = { always = yes }
+	icon = GFX_modifiers_railway
+    local_building_slots = 1
+    local_factories = 0.1
+    state_production_speed_buildings_factor = 0.1
+}
+
+ENG_devolved_government = {
+	enable = { always = yes }
+	icon = GFX_modifiers_ENG_government
+    local_factories = 0.03
+    state_production_speed_buildings_factor = 0.03
+}
+
+
+ENG_regional_development_plan = {
+	enable = { always = yes }
+	icon = GFX_generic_construction
+    state_production_speed_buildings_factor = 0.05
+}
+
+ENG_mau_mau_rebellion = {
+	enable = { always = yes }
+	remove_trigger = { 
+	THIS = {
+	owner = {
+		NOT = {
+		tag = ENG
+				}
+			}
+		}
+	}
+	icon = GFX_modifiers_generic_resistance
+    local_factories = KEN_REBEL_local_factories
+    state_production_speed_buildings_factor = KEN_REBEL_production_speed_buildings_factor
+	local_resources_factor = KEN_REBEL_local_resources_factor
+	local_factory_sabotage = KEN_REBEL_local_factory_sabotage
+	resistance_growth = KEN_REBEL_required_garrison_factor #This is now resistance growth
+	resistance_target = KEN_REBEL_required_garrison_factor
+}
+
+GENERIC_colonial_resistance = {
+	enable = { always = yes }
+	remove_trigger = { 
+	THIS = {
+		has_resistance = no
+		}
+	}
+	
+	icon = GFX_modifiers_guerilla_generic
+	resistance_growth = GENERIC_resistance_growth
+	resistance_target = GENERIC_resistance_target
+	compliance_growth = GENERIC_compliance_growth
+	required_garrison_factor = GENERIC_required_garrison_factor
+}
+
+BUR_welcome_to_burma = {
+	enable = { always = yes }
+	icon = GFX_modifiers_generic_resistance
+	army_speed_factor_for_controller = -0.9
+	resistance_growth = 0.3
+	local_non_core_supply_impact_factor = 0.3
+}
+
+GENERIC_Influenza_Outbreak_idea = {
+	enable = { always = yes }
+	icon = GFX_modifiers_generic_medical
+
+	local_manpower = -0.05
+	local_supplies = -0.10
+	state_production_speed_buildings_factor = -0.10
+}
+
+GENERIC_Smallpox_Outbreak_idea = {
+	enable = { always = yes }
+	icon = GFX_modifiers_generic_medical
+
+	local_manpower = -0.15
+	local_supplies = -0.2
+	state_production_speed_buildings_factor = -0.25
+}
+
+GENERIC_localized_outbreak_idea = {
+	enable = { always = yes }
+	icon = GFX_modifiers_generic_medical
+
+	local_manpower = -0.1
+	local_supplies = -0.1
+	state_production_speed_buildings_factor = -0.15
+}
+
+GENERIC_Malaria_Outbreak_idea = {
+	enable = { always = yes }
+	icon = GFX_modifiers_generic_malaria
+
+	local_manpower = -0.10
+	local_supplies = -0.15
+	state_production_speed_buildings_factor = -0.2
+}
+
+SAF_Deporting_Model = {
+	remove_trigger = {
+	THIS = {
+	OR = {
+	NOT = { state_population < 50000 }
+	NOT = { is_controlled_by = SAF }
+			}
+		}
+	}
+	icon = GFX_modifiers_railway
+
+	state_production_speed_buildings_factor = 0.05
+	local_building_slots = 1
+	weekly_manpower = -100
+	resistance_growth = -0.25
+	resistance_activity = -0.15
+}
+
+SAF_Deporting_Model_2 = {
+	remove_trigger = {
+	THIS = {
+	OR = {
+	NOT = { state_population < 50000 }
+	NOT = { is_controlled_by = SAF }
+			}
+		}
+	}
+	icon = GFX_modifiers_railway
+
+	state_production_speed_buildings_factor = 0.05
+	local_building_slots = 2
+	weekly_manpower = -150
+	resistance_growth = -0.35
+	resistance_activity = -0.25
+}
+
+SAF_Natives_Suppressed_State = {
+	remove_trigger = {
+	THIS = {
+	NOT = { is_controlled_by = SAF }
+	has_resistance = no
+		}
+	}
+	icon = GFX_modifiers_bantu
+
+	resistance_growth = -0.9
+	resistance_activity = -0.9
+}
+
+SAF_Immigranting_Model = {
+	enable = {
+	SAF = {
+	any_owned_state = {
+	has_dynamic_modifier = { modifier = SAF_Deporting_Model }
+			}
+		}
+	}
+	remove_trigger = {
+	THIS = {
+	NOT = { is_controlled_by = SAF }
+		}
+	}
+	icon = GFX_modifiers_railway
+	
+	weekly_manpower = 250
+}
+
+SAF_South_West_Africa = {
+	remove_trigger = {
+	THIS = {
+	NOT = { is_controlled_by = SAF }
+		}
+	}
+	icon = GFX_modifiers_united_nations
+
+    state_production_speed_buildings_factor = SWA_MODIFIER_BUILDINGS #-0.25
+    local_manpower = SWA_MODIFIER_LOCAL_MANPOWER #-0.9
+    state_resources_factor = SWA_MODIFIER_LOCAL_RESOURCES #-0.5
+	compliance_growth = SWA_MODIFIER_COMPLIANCE_GROWTH #0
+}
+
+SAF_South_West_Africa_Integration = {
+	enable = { always = yes }
+	remove_trigger = {
+	THIS = {
+	NOT = { is_controlled_by = SAF }
+		}
+	}
+    icon = GFX_modifiers_united_nations
+
+    state_production_speed_buildings_factor = -0.1
+    local_manpower = -0.5
+    state_resources_factor = -0.25
+}
+
+SAF_South_West_Africa_Local_Improvements = {
+	enable = { always = yes }
+	remove_trigger = {
+	THIS = {
+	NOT = { is_controlled_by = SAF }
+		}
+	}
+	icon = GFX_modifiers_improved_roads_icon
+
+    state_production_speed_buildings_factor = 0.1
+    state_resources_factor = 0.1
+}
+
+SAF_temporary_resource_boost = {
+	enable = { always = yes }
+	icon = GFX_modifiers_improved_roads_icon
+
+	state_resources_factor = 0.05
+}
+
+SAF_bantustan_admin = {
+	enable = { always = yes }
+	icon = GFX_modifiers_bantu
+	remove_trigger = {
+	THIS = {
+	NOT = { is_controlled_by = SAF has_government = paternal_autocrat }
+		}
+	}
+
+	local_building_slots = 1
+	state_resources_factor = 0.05
+	local_manpower = 0.15
+	state_production_speed_buildings_factor = -0.15
+}
+
+SAF_bantustan_admin_2 = {
+	enable = { always = yes }
+	icon = GFX_modifiers_bantu
+	remove_trigger = {
+	THIS = {
+	NOT = { is_controlled_by = SAF has_government = paternal_autocrat }
+		}
+	}
+
+	local_building_slots = 2
+	state_resources_factor = 0.65
+	local_non_core_manpower = 0.15
+	resistance_growth = -0.5
+}
+
+SAF_Modern_Settler_State = {
+	enable = { always = yes }
+	icon = GFX_modifiers_improved_roads_icon
+	remove_trigger = {
+	THIS = {
+	NOT = { is_controlled_by = SAF is_fascist = yes }
+		}
+	}
+
+	local_building_slots = 4
+	state_resources_factor = 0.65
+	local_non_core_manpower = -0.9
+	local_manpower = 0.05
+	local_supplies = 0.05
+	resistance_growth = -0.9
+}
+
+SAF_Constitution_Temp_Buffs = {
+	enable = { always = yes }
+	icon = GFX_idea_CAM_democrat_dominance
+	political_power_factor = SAF_CONSTITUTION_PP
+	stability_factor = SAF_CONSTITUTION_STABILITY
+	army_core_attack_factor = SAF_CONSTITUTION_CORE_ATTACK
+	production_factory_max_efficiency_factor = SAF_CONSTITUTION_FACTORY
+	consumer_goods_factor = SAF_CONSTITUTION_CONSUMER_GOODS
+}
+
+#I LOVE STEALING FROM KR!!!!!!!!!!!
+party_popularity_dynamic_modifier = {
+	political_power_gain = ROOT.party_popularity@ruling_party
+	stability_factor = stability_modifier_check
+}
+
+party_popularity_dynamic_modifier_ideology_mapped = {
+	political_power_gain = party_popularity@var:political_power_ideology
+}
+
+party_popularity_dynamic_modifier_coalition = {
+	political_power_gain = coalition_pp_gain
+}
+
+GENERIC_civvies_sphere = {
+	civilian_factory_use = investment_used_civvies
+}
+
+
+naval_engineering_project_buff = {
+	industrial_capacity_dockyard = naval_engineering_buff
+}
+
+nuke_test_repair_buff = { #WHY DO I NEED FOR EVERY BUILDING SEPERATELY WHYY
+	
+	state_repair_speed_infrastructure_factor = 1000
+	state_repair_speed_industrial_complex_factor = 1000
+	state_repair_speed_arms_factory_factor = 1000 
+	state_repair_speed_air_base_factor = 1000
+	state_repair_speed_dockyard_factor = 1000
+	state_repair_speed_bunker_factor = 1000
+	state_repair_speed_coastal_bunker_factor = 1000
+	state_repair_speed_synthetic_refinery_factor = 1000
+	state_repair_speed_fuel_silo_factor = 1000
+	state_repair_speed_rocket_site_factor = 1000
+	state_repair_speed_radar_station_factor = 1000
+	state_repair_speed_anti_air_building_factor = 1000  
+	state_repair_speed_naval_base_factor = 1000
+	state_repair_speed_rail_way_factor = 1000 
+	state_repair_speed_supply_node_factor = 1000 
+	state_repair_speed_nuclear_facility_factor = 1000
+	state_repair_speed_land_facility_factor = 1000
+	state_repair_speed_air_facility_factor = 1000
+	state_repair_speed_naval_facility_factor = 1000
+}
+
+subsphere_member_modifier = {
+	icon = GFX_idea_GENERIC_Good_Handshake
+
+	custom_modifier_tooltip = dyn_modifier_subsphere_tt
+}
+
+arms_deal_modifier = {
+	military_factory_donations = MILS_USED_FOR_CONTRACTS
+	dockyard_donations = DOCKYARDS_USED_FOR_CONTRACTS
+	industrial_factory_donations = CIVS_GAINED_CONTRACT
+
+	country_resource_oil = GEN_oil_gained #-15
+	country_resource_rubber = GEN_rubber_gained #-15
+	country_resource_steel = GEN_steel_gained #-20
+	country_resource_aluminium = GEN_aluminium_gained #-20
+	country_resource_chromium = GEN_chromium_gained #-20
+	country_resource_tungsten = GEN_tungsten_gained #-20
+
+	political_power_factor = GEN_pp_power_factor_gain
+}
+
+GENERIC_arms_deal_paying = {
+	enable = { always = yes }
+	civilian_factory_use = GEN_ARMS_DEAL_CIV_USE #3 Baseline
+	political_power_factor = GEN_ARMS_DEAL_PP_POWER_FACTOR #-0.3 Baseline
+	country_resource_cost_oil = GEN_oil_payment #-15
+	country_resource_cost_rubber = GEN_rubber_payment #-15
+	country_resource_cost_steel = GEN_steel_payment #-20
+	country_resource_cost_aluminium = GEN_aluminium_payment #-20
+	country_resource_cost_chromium = GEN_chromium_payment #-20
+	country_resource_cost_tungsten = GEN_tungsten_payment #-20
+
+	military_factory_donations = MILS_GAINED_FROM_CONTRACTS
+}
+
+#How to do Timeout...
+
+GENERIC_HIDDEN_local_factories = {
+	enable = { always = yes }
+	local_factories = -0.05
+}
+
+GENERIC_HIDDEN_speed_buildings = {
+	enable = { always = yes }
+	state_production_speed_buildings_factor = -0.15
+}
+
+GENERIC_HIDDEN_speed_buildings = {
+	enable = { always = yes }
+	state_resources_factor = -0.15
+}
+
+GENERIC_HIDDEN_stability_factor = {
+	enable = { always = yes }
+	stability_factor = -0.03
+	war_support_factor = -0.03
+}

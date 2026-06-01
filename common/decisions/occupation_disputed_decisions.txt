@@ -1,0 +1,2513 @@
+occupation_decisions = {
+	#############################################
+	#Dispute Decisions Go Here
+	#############################################
+	occupation_dispute_thrace = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = BUL
+				tag = BLC
+				tag = TUR
+				original_tag = GRE
+			}
+		}
+		activation = {
+			184 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_BUL
+						has_active_mission = occupation_GRE
+					}
+				}
+			}
+			OR = {
+				country_exists = BUL
+				country_exists = BLC
+				country_exists = GRE
+			}
+			has_war = no
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					184 = {
+						is_owned_and_controlled_by = ROOT
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_BUL
+						has_active_mission = occupation_GRE
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_thrace"
+			184 = {
+				save_event_target_as = occupation_decision_target
+			}
+			country_event = twroccupation.35
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_thrace"
+			184 = {
+				save_event_target_as = occupation_decision_target
+			}
+			country_event = twroccupation.35
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_kavala = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = BUL
+				tag = BLC
+				tag = TUR
+				original_tag = GRE
+			}
+		}
+		activation = {
+			1009 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_BUL
+						has_active_mission = occupation_GRE
+					}
+				}
+			}
+			OR = {
+				country_exists = BUL
+				country_exists = BLC
+				country_exists = GRE
+			}
+			has_war = no
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					1009 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_BUL
+						has_active_mission = occupation_GRE
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_kavala"
+			1009 = {
+				save_event_target_as = occupation_decision_target
+			}
+			country_event = twroccupation.35
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_kavala"
+			1009 = {
+				save_event_target_as = occupation_decision_target
+			}
+			country_event = twroccupation.35
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_srem = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				original_tag = CRO
+				original_tag = SER
+				original_tag = HUN
+				original_tag = SBA
+			}
+		}
+		activation = {
+			819 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SER
+						has_active_mission = occupation_CRO
+					}
+				}
+			}
+			OR = {
+				country_exists = CRO
+				country_exists = SER
+				country_exists = HUN
+			}
+			has_war = no
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					819 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SER
+						has_active_mission = occupation_CRO
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_srem"
+			country_event = twroccupation.138
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_srem"
+			country_event = twroccupation.138
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_banat = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				original_tag = CRO
+				original_tag = SER
+				original_tag = HUN
+				original_tag = ROM
+				original_tag = SBA
+				original_tag = BAN
+			}
+		}
+		activation = {
+			772 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_ROM
+						has_active_mission = occupation_HUN
+						has_active_mission = occupation_SER
+					}
+				}
+			}
+			OR = {
+				country_exists = ROM
+				country_exists = SER
+				country_exists = HUN
+			}
+			has_war = no
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					772 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_ROM
+						has_active_mission = occupation_HUN
+						has_active_mission = occupation_SER
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_banat"
+			country_event = twroccupation.143
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_banat"
+			country_event = twroccupation.143
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_sandzak = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				original_tag = CRO
+				original_tag = BOS
+				original_tag = HER
+				original_tag = SER
+				original_tag = MNT
+				original_tag = ITA
+			}
+		}
+		activation = {
+			1229 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_MNT
+						has_active_mission = occupation_CRO
+						has_active_mission = occupation_BOS
+						has_active_mission = occupation_SER
+					}
+				}
+			}
+			OR = {
+				country_exists = CRO
+				country_exists = BOS
+				country_exists = SER
+				country_exists = MNT
+			}
+			has_war = no
+			NOT = {
+			has_country_flag = OCCUPY_SANDZAK_DIRECTLY
+			}
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					1229 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_MNT
+						has_active_mission = occupation_CRO
+						has_active_mission = occupation_BOS
+						has_active_mission = occupation_SER
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_sandzak"
+			country_event = twroccupation.167
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_sandzak"
+			country_event = twroccupation.167
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_kotor = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				original_tag = CRO
+				original_tag = HER
+				original_tag = SER
+				original_tag = MNT
+				original_tag = ITA
+			}
+		}
+		activation = {
+			1230 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_MNT
+						has_active_mission = occupation_CRO
+					}
+				}
+			}
+			OR = {
+				country_exists = CRO
+				country_exists = MNT
+			}
+			has_war = no
+			NOT = {
+			has_country_flag = OCCUPY_KOTOR_DIRECTLY
+			}
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					1230 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_MNT
+						has_active_mission = occupation_CRO
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_kotor"
+			country_event = twroccupation.169
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_kotor"
+			country_event = twroccupation.169
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_herzegovina = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				original_tag = CRO
+				original_tag = BOS
+				original_tag = HER
+				original_tag = SER
+			}
+		}
+		activation = {
+			983 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_BOS
+						has_active_mission = occupation_CRO
+					}
+				}
+			}
+			OR = {
+				country_exists = CRO
+				country_exists = BOS
+			}
+			has_war = no
+			NOT = { has_country_flag = OCCUPY_HERZEGOVINA_DIRECTLY }
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					983 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_BOS
+						has_active_mission = occupation_CRO
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_herzegovina"
+			country_event = twroccupation.139
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_herzegovina"
+			country_event = twroccupation.139
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_vojvodina = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				original_tag = CRO
+				original_tag = SER
+				original_tag = HUN
+				original_tag = SBA
+			}
+		}
+		activation = {
+			45 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SER
+						has_active_mission = occupation_CRO
+						has_active_mission = occupation_HUN
+					}
+				}
+			}
+			OR = {
+				country_exists = HUN
+				country_exists = CRO
+				country_exists = SER
+			}
+			has_war = no
+			NOT = {
+			has_country_flag = OCCUPY_VOJVODINA_DIRECTLY
+			}
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					45 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SER
+						has_active_mission = occupation_CRO
+						has_active_mission = occupation_HUN
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_vojvodina"
+			country_event = twroccupation.140
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_vojvodina"
+			country_event = twroccupation.140
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_istrian_peninsula = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				original_tag = SLV
+				tag = GRM
+				tag = ITA
+			}
+		}
+		activation = {
+			NOT = {
+				has_country_flag = OCCUPY_ISTRIAN_PENINSULA_DIRECTLY
+			}
+			IF = {
+				limit = {
+					original_tag = SER
+				}
+				OR = {
+					has_government = fascist
+					AND = {
+						has_government = paternal_autocrat
+						CRO = {
+							is_subject_of = SER
+						}
+					}
+				}
+			}
+			IF = {
+				limit = {
+					original_tag = CRO
+				}
+				is_communist = no
+			}
+			815 = {
+				OR = {
+					is_owned_and_controlled_by = ROOT
+					owner = {
+						is_ally_with = ROOT
+					}
+				}
+			}
+			813 = {
+				is_owned_and_controlled_by = ROOT
+			}
+			812 = {
+				OR = {
+					is_owned_and_controlled_by = ROOT
+					owner = {
+						is_ally_with = ROOT
+					}
+				}
+			}
+			814 = {
+				OR = {
+					is_owned_and_controlled_by = ROOT
+					owner = {
+						is_ally_with = ROOT
+					}
+				}
+			}
+			811 = {
+				OR = {
+					is_owned_and_controlled_by = ROOT
+					owner = {
+						is_ally_with = ROOT
+					}
+				}
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SLV
+						has_active_mission = occupation_CRO
+						has_active_mission = occupation_ITA_peace
+						has_active_mission = CRO_occupation_ITA
+						has_active_mission = SER_occupation_ITA
+						has_active_mission = TA_opccupation_ITA
+					}
+				}
+			}
+			OR = {
+				country_exists = SLV
+				country_exists = CRO
+			}
+			has_war = no
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					815 = {
+						is_owned_and_controlled_by = ROOT
+						owner = {
+							is_ally_with = ROOT
+						}
+					}
+					813 = {
+						is_owned_and_controlled_by = ROOT
+					}
+					812 = {
+						is_owned_and_controlled_by = ROOT
+						owner = {
+							is_ally_with = ROOT
+						}
+					}
+					814 = {
+						is_owned_and_controlled_by = ROOT
+						owner = {
+							is_ally_with = ROOT
+						}
+					}
+					811 = {
+						is_owned_and_controlled_by = ROOT
+						owner = {
+							is_ally_with = ROOT
+						}
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SLV
+						has_active_mission = occupation_CRO
+						has_active_mission = occupation_ITA_peace
+						has_active_mission = CRO_occupation_ITA
+						has_active_mission = SER_occupation_ITA
+						has_active_mission = TA_opccupation_ITA
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_istrian_peninsula"
+			country_event = twroccupation.141
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_istrian_peninsula"
+			country_event = twroccupation.141
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_prekmurje = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				original_tag = SLV
+				original_tag = HUN
+				original_tag = GER
+				original_tag = HSS
+				original_tag = HGR
+			}
+		}
+		activation = {
+			770 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SLV
+						has_active_mission = occupation_HUN
+					}
+				}
+			}
+			OR = {
+				country_exists = HUN
+				country_exists = SLV
+			}
+			has_war = no
+			NOT = {
+			has_country_flag = OCCUPY_PREKMURJE_DIRECTLY
+			}
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					770 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SLV
+						has_active_mission = occupation_HUN
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_prekmurje"
+			country_event = twroccupation.142
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_prekmurje"
+			country_event = twroccupation.142
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_medjimurje = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				original_tag = CRO
+				original_tag = HUN
+			}
+		}
+		activation = {
+			1231 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				has_country_flag = OCCUPY_MEDJIMURJE_DIRECTLY
+				any_country = {
+					OR = {
+						has_active_mission = occupation_CRO
+						has_active_mission = occupation_HUN
+					}
+				}
+			}
+			OR = {
+				country_exists = HUN
+				country_exists = CRO
+			}
+			has_war = no
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					1231 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_CRO
+						has_active_mission = occupation_HUN
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_medjimurje"
+			country_event = twroccupation.168
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_medjimurje"
+			country_event =  twroccupation.168
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_central_macedonia = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = BUL
+				tag = BLC
+				tag = TUR
+				original_tag = GRE
+			}
+		}
+		activation = {
+			731 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_BUL
+						has_active_mission = occupation_GRE
+					}
+				}
+			}
+			OR = {
+				country_exists = BUL
+				country_exists = BLC
+				country_exists = GRE
+			}
+			has_war = no
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					731 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_BUL
+						has_active_mission = occupation_GRE
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_central_macedonia"
+			731 = {
+				save_event_target_as = occupation_decision_target
+			}
+			country_event = twroccupation.35
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_central_macedonia"
+			731 = {
+				save_event_target_as = occupation_decision_target
+			}
+			country_event = twroccupation.35
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_kosovo = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = SER
+				tag = ALB
+				tag = KOS
+			}
+		}
+		activation = {
+			818 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SER
+						has_active_mission = occupation_ALB
+					}
+				}
+			}
+			NOT = {
+				OR = {
+					has_cosmetic_tag = SER_YUG
+					has_country_flag = YUGO_Formed
+				}
+			}
+			OR = {
+				country_exists = SER
+				country_exists = ALB
+			}
+			has_war = no
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					818 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SER
+						has_active_mission = occupation_ALB
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_kosovo"
+			country_event = twroccupation.36
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_kosovo"
+			country_event = twroccupation.36
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_northern_epirus = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = GRE
+				tag = ALB
+			}
+		}
+		activation = {
+			1238 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_GRE
+						has_active_mission = occupation_ALB
+					}
+				}
+			}
+			OR = {
+				country_exists = GRE
+				country_exists = ALB
+			}
+			has_war = no
+			NOT = {
+			has_country_flag = OCCUPY_NORTHERN_EPIRUS_DIRECTLY
+			}
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					1238 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_GRE
+						has_active_mission = occupation_ALB
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_northern_epirus"
+			country_event = twroccupation.881
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_northern_epirus"
+			country_event = twroccupation.881
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_shkoder = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = GRE
+				tag = ALB
+				tag = MNT
+			}
+		}
+		activation = {
+			1237 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_GRE
+						has_active_mission = occupation_ALB
+						has_active_mission = occupation_MNT
+						has_active_mission = occupation_SER
+					}
+				}
+			}
+			OR = {
+				country_exists = GRE
+				country_exists = ALB
+				country_exists = MNT
+				country_exists = SER
+			}
+			has_war = no
+			NOT = {
+			has_country_flag = OCCUPY_SHKODER_DIRECTLY
+			}
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					1237 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_GRE
+						has_active_mission = occupation_ALB
+						has_active_mission = occupation_MNT
+						has_active_mission = occupation_SER
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_shkoder"
+			country_event = twroccupation.882
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_shkoder"
+			country_event = twroccupation.882
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_dobrudja = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = BUL
+				tag = BLC
+				original_tag = WCH
+				original_tag = MOL
+				original_tag = ROM
+			}
+		}
+		activation = {
+			77 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			OR = {
+				ROM = {
+					exists = yes
+					NOT = {
+						has_opposing_ideology_root_owner = yes
+					}
+				}
+				BUL = {
+					exists = yes
+					NOT = {
+						has_opposing_ideology_root_owner = yes
+					}
+				}
+			}
+			OR = {
+				country_exists = ROM
+				country_exists = BUL
+			}
+			has_war = no
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					77 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_BUL
+						has_active_mission = occupation_ROM
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_dobrudja"
+			77 = {
+				save_event_target_as = occupation_decision_target
+				state_event = {
+					id = twroccupation.34
+					trigger_for = controller
+				}
+			}
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_dobrudja"
+			77 = {
+				save_event_target_as = occupation_decision_target
+				state_event = {
+					id = twroccupation.34
+					trigger_for = controller
+				}
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_north_dobrudja = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = BUL
+				tag = BLC
+				original_tag = WCH
+				original_tag = MOL
+				original_tag = ROM
+			}
+		}
+		activation = {
+			834 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_ROM
+						has_active_mission = occupation_BUL
+						has_active_mission = occupation_dispute_dobrudja
+					}
+				}
+			}
+			OR = {
+				country_exists = BUL
+				country_exists = BLC
+				country_exists = ROM
+			}
+			has_war = no
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					834 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_BUL
+						has_active_mission = occupation_ROM
+						has_active_mission = occupation_dispute_dobrudja
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_north_dobrudja"
+			834 = {
+				save_event_target_as = occupation_decision_target
+				state_event = {
+					id = twroccupation.34
+					trigger_for = controller
+				}
+			}
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_north_dobrudja"
+			834 = {
+				save_event_target_as = occupation_decision_target
+				state_event = {
+					id = twroccupation.34
+					trigger_for = controller
+				}
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_MACEDONIA = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = SER
+				tag = BUL
+				tag = BLC
+				tag = MCD
+			}
+		}
+		activation = {
+			106 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SER
+						has_active_mission = occupation_BUL
+					}
+				}
+			}
+			NOT = {
+				OR = {
+					has_cosmetic_tag = SER_YUG
+					has_country_flag = YUGO_Formed
+				}
+			}
+			OR = {
+				country_exists = BUL
+				country_exists = BLC
+				country_exists = SER
+			}
+			has_war = no
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					106 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SER
+						has_active_mission = occupation_BUL
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_MACEDONIA"
+			106 = {
+				save_event_target_as = occupation_decision_target
+				state_event = {
+					id = twroccupation.62
+					trigger_for = controller
+				}
+			}
+			set_global_flag = MACEDONIA_FATE_DETERMINED
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_MACEDONIA"
+			106 = {
+				save_event_target_as = occupation_decision_target
+				state_event = {
+					id = twroccupation.62
+					trigger_for = controller
+				}
+			}
+			set_global_flag = MACEDONIA_FATE_DETERMINED
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_pirot = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				OR = {
+					tag = SER
+					tag = BUL
+					tag = BLC
+					tag = MCD
+				}
+			}
+		}
+		activation = {
+			979 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SER
+						has_active_mission = occupation_BUL
+						has_active_mission = occupation_MACEDONIA
+					}
+				}
+			}
+			NOT = {
+				OR = {
+					has_cosmetic_tag = SER_YUG
+					has_country_flag = YUGO_Formed
+				}
+			}
+			OR = {
+				country_exists = BUL
+				country_exists = BLC
+				country_exists = SER
+			}
+			has_war = no
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					979 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SER
+						has_active_mission = occupation_BUL
+						has_active_mission = occupation_MACEDONIA
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_pirot"
+			979 = {
+				save_event_target_as = occupation_decision_target
+				state_event = {
+					id = twroccupation.62
+					trigger_for = controller
+				}
+			}
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_pirot"
+			979 = {
+				save_event_target_as = occupation_decision_target
+				state_event = {
+					id = twroccupation.62
+					trigger_for = controller
+				}
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	occupation_dispute_west_macedonia = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				OR = {
+					tag = SER
+					tag = BUL
+					tag = BLC
+					tag = MCD
+					tag = ALB
+				}
+			}
+		}
+		activation = {
+			980 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SER
+						has_active_mission = occupation_ALB
+						has_active_mission = occupation_MACEDONIA
+					}
+				}
+			}
+			NOT = {
+				OR = {
+					has_cosmetic_tag = SER_YUG
+					has_country_flag = YUGO_Formed
+				}
+			}
+			OR = {
+				country_exists = BUL
+				country_exists = BLC
+				country_exists = SER
+				country_exists = ALB
+			}
+			has_war = no
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					980 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SER
+						has_active_mission = occupation_ALB
+						has_active_mission = occupation_MACEDONIA
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_dispute_west_macedonia"
+			980 = {
+				save_event_target_as = occupation_decision_target
+				state_event = {
+					id = twroccupation.62
+					trigger_for = controller
+				}
+			}
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_dispute_west_macedonia"
+			980 = {
+				save_event_target_as = occupation_decision_target
+				state_event = {
+					id = twroccupation.62
+					trigger_for = controller
+				}
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	# Occupy Northern Transylvania
+	occupation_TRANSYLVANIA = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = HUN
+				tag = ROM
+			}
+		}
+		visible = {
+			838 = {
+				is_owned_and_controlled_by = ROOT
+			}
+		}
+		activation = {
+			838 = {
+				is_owned_and_controlled_by = ROOT
+			}
+			country_exists = HUN
+			country_exists = ROM
+			NOT = {
+				has_country_flag = twr_occupation_mil_transylvania
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_ROM
+						has_active_mission = occupation_HUN
+					}
+				}
+			}
+			OR = {
+				country_exists = HUN
+				country_exists = ROM
+			}
+			has_war = no
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					838 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+					any_country = {
+						OR = {
+							has_active_mission = occupation_ROM
+							has_active_mission = occupation_HUN
+						}
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision occupation_TRANSYLVANIA"
+			country_event = twroccupation.39
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout occupation_TRANSYLVANIA"
+			country_event = twroccupation.39
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	return_kurdistan_iran = {
+		cost = freedec?0
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				original_tag = PER
+				original_tag = KUR
+				original_tag = IRQ
+				original_tag = TUR
+			}
+		}
+		selectable_mission = yes
+		days_mission_timeout = 10
+		fire_only_once = no
+		cancel_trigger = {
+			NOT = {
+				421 = {
+					is_owned_and_controlled_by = ROOT
+					is_claim_or_core_of_ROOT = no
+				}
+				421 = {
+					is_claim_or_core_of_ROOT = yes
+				}
+			}
+		}
+		activation = {
+			has_full_control_of_state = 421
+			has_war = no
+			OR = {
+				any_country = {
+					original_tag = PER
+					exists = yes
+				}
+				country_exists = KUR
+			}
+		}
+		complete_effect = {
+			country_event = twroccupation.92
+		}
+		timeout_effect = {
+			country_event = twroccupation.92
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	return_southern_slovakia = {
+		cost = freedec?0
+		fire_only_once = no
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = CZE
+				tag = POL
+				tag = CKR
+				tag = SLO
+				tag = HUN
+			}
+		}
+		activation = {
+			has_full_control_of_state = 664
+			OR = {
+				70 = {
+					is_owned_by = CZE
+				}
+				70 = {
+					is_owned_by = POL
+				}
+				70 = {
+					is_owned_by = SLO
+				}
+			}
+			OR = {
+				HUN = {
+					exists = yes
+					NOT = {
+						has_opposing_ideology_root_owner = yes
+					}
+				}
+				SLO = {
+					exists = yes
+					NOT = {
+						has_opposing_ideology_root_owner = yes
+					}
+				}
+			}
+			NOT = {
+				664 = {
+					is_core_of = ROOT
+				}
+			}
+			NOT = {
+				664 = {
+					is_claimed_by = ROOT
+				}
+			}
+			NOT = {
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SLO
+						has_active_mission = occupation_HUN
+					}
+				}
+			}
+			has_war = no
+		}
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					664 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SLO
+						has_active_mission = occupation_HUN
+					}
+				}
+			}
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		complete_effect = {
+			country_event = twroccupation.93
+		}
+		timeout_effect = {
+			country_event = twroccupation.93
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	fate_of_carpathian_ruthenia = {
+		cost = freedec?0
+		fire_only_once = no
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = CZE
+				tag = POL
+				tag = CKR
+				tag = SLO
+				tag = HUN
+				tag = UKR
+				tag = UKW
+				tag = URP
+				tag = UIA
+				tag = RUK
+				
+				tag = SOV
+				tag = TRV
+				tag = KAZ
+				tag = NRI
+				tag = NOV
+				tag = KRA
+				tag = KCS
+				tag = IRK
+				tag = SBR
+				tag = RFP
+				tag = RUS
+				tag = RMD
+			}
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		activation = {
+			73 = {
+				is_owned_and_controlled_by = ROOT
+			}
+			OR = {
+				70 = {
+					is_owned_by = CZE
+				}
+				70 = {
+					is_owned_by = POL
+				}
+				70 = {
+					is_owned_by = SLO
+				}
+			}
+			has_war = no
+			NOT = {
+				73 = {
+					is_claim_or_core_of_ROOT = yes
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SLO
+						has_active_mission = occupation_HUN
+					}
+				}
+			}
+		}
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					73 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_SLO
+						has_active_mission = occupation_HUN
+					}
+				}
+			}
+		}
+		complete_effect = {
+			country_event = twroccupation.94
+		}
+		timeout_effect = {
+			country_event = twroccupation.94
+		}
+		ai_will_do = {
+			factor = 100
+		}
+	}
+	Other_return_nordstern = {
+		cost = freedec?0
+		fire_only_once = no
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = NOR
+				tag = GER
+				tag = HGR
+				tag = HSS
+				tag = SGR
+			}
+		}
+		available = {
+			has_full_control_of_state = 1036
+			country_exists = NOR
+			has_war = no
+			NOT = {
+				tag = SGR
+			}
+			NOR = {
+				same_government_type_as_root = yes
+			}
+		}
+		visible = {
+			has_full_control_of_state = 1036
+			country_exists = NOR
+			1036 = {
+				NOT = {
+					is_core_of = ROOT
+				}
+			}
+		}
+		complete_effect = {
+			NOR = {
+				transfer_state = 1036
+			}
+		}
+		ai_will_do = {
+			factor = 500
+		}
+	}
+	GER_Add_more_land_to_MTA = {
+		cost = freedec?0
+		fire_only_once = no
+		icon = generic_form_nation
+		allowed = {
+			OR = {
+				tag = GER
+				tag = HSS
+				tag = HGR
+			}
+		}
+		available = {
+			any_owned_state = {
+				is_on_continent = africa
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			country_exists = MTA
+		}
+		visible = {
+			any_owned_state = {
+				is_on_continent = africa
+			}
+			country_exists = MTA
+		}
+		complete_effect = {
+			every_owned_state = {
+				limit = {
+					is_on_continent = africa
+					is_owned_and_controlled_by = ROOT
+					is_claim_or_core_of_ROOT = no
+				}
+				transfer_state_to = MTA
+			}
+		}
+		ai_will_do = {
+			factor = 500
+		}
+	}
+	Other_return_pas_de_calais = {
+		cost = freedec?0
+		fire_only_once = no
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = NOR
+				tag = FFR
+				tag = FRA
+				tag = GER
+				tag = SSB
+				tag = HGR
+				tag = HSS
+				tag = SGR
+				tag = RKB
+				tag = RGO
+				tag = RUK
+				tag = ROS
+				tag = RMO
+				tag = RKN
+			}
+		}
+		available = {
+			has_full_control_of_state = 762
+			OR = {
+				country_exists = FFR
+				country_exists = FRA
+			}
+			has_war = no
+		}
+		visible = {
+			has_full_control_of_state = 762
+			OR = {
+				country_exists = FFR
+				country_exists = FRA
+			}
+		}
+		complete_effect = {
+			16 = {
+				owner = {
+					transfer_state = 762
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 500
+		}
+	}
+	TA_return_klapedia = {
+		cost = freedec?0
+		fire_only_once = no
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = DDR
+			}
+		}
+		available = {
+			has_full_control_of_state = 188
+			has_war = no
+		}
+		visible = {
+			is_in_faction_with = USA
+			has_full_control_of_state = 188
+			country_exists = LIT
+		}
+		complete_effect = {
+			LIT = {
+				transfer_state = 188
+			}
+		}
+		ai_will_do = {
+			factor = 500
+		}
+	}
+	TA_return_southern_switzerland = {
+		cost = freedec?0
+		fire_only_once = no
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = DDR
+			}
+		}
+		available = {
+			is_in_faction_with = USA
+			has_full_control_of_state = 767
+			country_exists = SWI
+			has_war = no
+		}
+		visible = {
+			is_in_faction_with = USA
+			has_full_control_of_state = 767
+			country_exists = SWI
+		}
+		complete_effect = {
+			SWI = {
+				transfer_state = 767
+			}
+		}
+		ai_will_do = {
+			factor = 500
+		}
+	}
+	TA_return_croatia_cores = {
+		cost = freedec?0
+		fire_only_once = no
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = ITA
+			}
+		}
+		available = {
+			is_in_faction_with = USA
+			ITA = {
+				is_puppet = yes
+			}
+			has_war = no
+		}
+		visible = {
+			is_in_faction_with = USA
+			ITA = {
+				is_puppet = yes
+				controls_state = 815
+				controls_state = 813
+			}
+			CRO = {
+				is_in_faction_with = USA
+			}
+		}
+		complete_effect = {
+			CRO = {
+				transfer_state = 815
+				transfer_state = 813
+			}
+		}
+		ai_will_do = {
+			factor = 500
+		}
+	}
+	TA_return_banat = {
+		cost = freedec?0
+		fire_only_once = no
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = SER
+				tag = HUN
+				tag = CRO
+				tag = BNT
+				tag = SBA
+			}
+		}
+		available = {
+			is_in_faction_with = USA
+			has_full_control_of_state = 772
+			country_exists = SER
+		}
+		visible = {
+			is_in_faction_with = USA
+			has_full_control_of_state = 772
+			country_exists = SER
+		}
+		complete_effect = {
+			SER = {
+				transfer_state = 772
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	TA_return_zara_croatia = {
+		cost = freedec?0
+		fire_only_once = no
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = SER
+				tag = HUN
+				tag = CRO
+			}
+		}
+		activation = {
+			is_in_faction_with = USA
+			has_full_control_of_state = 163
+			country_exists = CRO
+		}
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					is_in_faction_with = USA
+					has_full_control_of_state = 163
+					country_exists = CRO
+				}
+			}
+		}
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		complete_effect = {
+			CRO = {
+				transfer_state = 163
+			}
+		}
+		remove_effect = {
+			CRO = {
+				transfer_state = 163
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	TA_return_zara_yugoslavia = {
+		cost = freedec?0
+		fire_only_once = no
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = SER
+				tag = HUN
+				tag = CRO
+			}
+		}
+		activation = {
+			is_in_faction_with = USA
+			has_full_control_of_state = 163
+			SER = {
+				owns_state = 109
+			}
+			NOT = {
+				country_exists = CRO
+			}
+		}
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					is_in_faction_with = USA
+					has_full_control_of_state = 163
+					SER = {
+						owns_state = 109
+					}
+				}
+				country_exists = CRO
+			}
+		}
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		complete_effect = {
+			CRO = {
+				transfer_state = 163
+			}
+		}
+		remove_effect = {
+			CRO = {
+				transfer_state = 163
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	TA_liberate_ethiopia = {
+		cost = freedec?0
+		fire_only_once = no
+		icon = generic_form_nation
+		available = {
+			tag = ENG
+			has_full_control_of_state = 271
+			NOT = {
+				country_exists = IEA
+			}
+			NOT = {
+				country_exists = ETH
+			}
+		}
+		visible = {
+			tag = ENG
+			has_full_control_of_state = 271
+			NOT = {
+				country_exists = IEA
+			}
+			NOT = {
+				country_exists = ETH
+			}
+		}
+		complete_effect = {
+			release = ETH
+			release = SOM
+			release = DJI
+			hidden_effect = {
+				every_state = {
+					limit = {
+						is_core_of = IEA
+					}
+					remove_core_of = IEA
+				}
+				ETH = {
+					set_party_name = {
+						ideology = paternal_autocrat
+						long_name = "Solomonic Dynasty"
+						name = "Solomon"
+					}
+					create_country_leader = {
+						name = "Haile Selassie"
+						desc = "Haile_Selassie_DESC"
+						picture = "Portrait_ETH_Haile_Selassie.dds"
+						expire = "1985.1.1"
+						ideology = monarchism
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = paternal_autocrat
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	TA_liberate_ethiopia_UK = {
+		cost = freedec?0
+		fire_only_once = no
+		icon = generic_form_nation
+		available = {
+			is_in_faction_with = USA
+			has_full_control_of_state = 271
+			NOT = {
+				country_exists = IEA
+			}
+			NOT = {
+				country_exists = ETH
+			}
+		}
+		visible = {
+			is_in_faction_with = USA
+			has_full_control_of_state = 271
+			NOT = {
+				country_exists = IEA
+			}
+			NOT = {
+				country_exists = ETH
+			}
+		}
+		complete_effect = {
+			every_country = {
+				limit = {
+					is_in_faction_with = USA
+				}
+				release = ETH
+				release = SOM
+				release = DJI
+			}
+			hidden_effect = {
+				every_state = {
+					limit = {
+						is_core_of = IEA
+					}
+					remove_core_of = IEA
+				}
+				ETH = {
+					set_party_name = {
+						ideology = paternal_autocrat
+						long_name = "Solomonic Dynasty"
+						name = "Solomon"
+					}
+					create_country_leader = {
+						name = "Haile Selassie"
+						desc = "Haile_Selassie_DESC"
+						picture = "Portrait_ETH_Haile_Selassie.dds"
+						expire = "1985.1.1"
+						ideology = monarchism
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = paternal_autocrat
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	# TA - occupy Liviv
+	TA_occupation_LIVIV_1 = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = POL
+				tag = URP
+				tag = UKR
+			}
+		}
+		visible = {
+			is_in_faction_with = USA
+		}
+		activation = {
+			is_in_faction_with = USA
+			984 = {
+				is_owned_and_controlled_by = ROOT
+			}
+			country_exists = POL
+			has_war = no
+		}
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			NOT = {
+				984 = {
+					is_owned_and_controlled_by = ROOT
+					is_claim_or_core_of_ROOT = no
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision TA_occupation_LIVIV_1"
+			POL = {
+				transfer_state = 984
+			}
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout TA_occupation_LIVIV_1"
+			POL = {
+				transfer_state = 984
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	# TA - occupy Liviv
+	TA_occupation_LIVIV_2 = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = POL
+				tag = URP
+				tag = UKR
+			}
+		}
+		visible = {
+			is_in_faction_with = USA
+		}
+		activation = {
+			is_in_faction_with = USA
+			985 = {
+				is_owned_and_controlled_by = ROOT
+			}
+			country_exists = POL
+			has_war = no
+		}
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			NOT = {
+				984 = {
+					is_owned_and_controlled_by = ROOT
+					is_claim_or_core_of_ROOT = no
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision TA_occupation_LIVIV_2"
+			POL = {
+				transfer_state = 985
+			}
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout TA_occupation_LIVIV_2"
+			POL = {
+				transfer_state = 985
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	TA_return_karelia = {
+		cost = freedec?0
+		fire_only_once = no
+		icon = generic_form_nation
+		available = {
+			is_in_faction_with = USA
+			has_full_control_of_state = 216
+			country_exists = STS
+			STS = {
+				controls_state = 999
+			}
+		}
+		visible = {
+			is_in_faction_with = USA
+			has_full_control_of_state = 216
+			country_exists = STS
+			any_country = {
+				controls_state = 213
+				is_in_faction_with = USA
+			}
+			any_country = {
+				controls_state = 215
+				is_in_faction_with = USA
+			}
+		}
+		complete_effect = {
+			add_political_power = 20
+			SOV = {
+				transfer_state = 216
+				transfer_state = 215
+				transfer_state = 213
+				country_event = twroccupation.44
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+	#Dispute Odessa
+	NORMAL_occupation_Odessa = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = UKR
+				tag = UIA
+				tag = UKW
+				tag = SUK
+				tag = NUK
+				tag = CKR
+				tag = RUK
+				original_tag = ROM
+			}
+		}
+		activation = {
+			192 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			198 = {
+				is_owned_and_controlled_by = ROOT
+				is_claim_or_core_of_ROOT = no
+			}
+			NOT = {
+				AND = {
+					tag = ROS
+					GRM = {
+						has_completed_focus = GER_RK_Ost
+					}
+				}
+			}
+			NOT = {
+				tag = USR
+				any_country = {
+					OR = {
+						has_active_mission = occupation_ROM
+						has_active_mission = occupation_UKR
+						has_active_mission = RUS_occupation_UKR
+						has_active_mission = occupation_ROM
+					}
+				}
+			}
+			OR = {
+				country_exists = UKR
+				country_exists = UIA
+				country_exists = UKW
+				country_exists = SUK
+				country_exists = NUK
+				country_exists = CKR
+				country_exists = RUK
+				country_exists = ROM
+			}
+			has_war = no
+		}
+
+		selectable_mission = yes
+		days_mission_timeout = 10
+		is_good = no
+		cost = freedec?0
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				NOT = {
+					192 = {
+						is_owned_and_controlled_by = ROOT
+						is_claim_or_core_of_ROOT = no
+					}
+				}
+				any_country = {
+					OR = {
+						has_active_mission = occupation_ROM
+						has_active_mission = occupation_UKR
+						has_active_mission = RUS_occupation_UKR
+						has_active_mission = occupation_ROM
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision NORMAL_occupation_Odessa"
+			country_event = twroccupation.63
+		}
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout NORMAL_occupation_Odessa"
+			country_event = twroccupation.63
+		}
+		ai_will_do = {
+			base = 100
+		}
+	}
+}

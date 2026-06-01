@@ -1,0 +1,4683 @@
+﻿l_english:
+####################################################
+### Please list alphabetically according to TAG. ###
+####################################################
+### Andaman Islands ###
+ADM: "Andaman Islands"
+ADM_DEF: "The Andaman Islands"
+ADM_ADJ: "Andamanese"
+
+### Afghanistan ###
+AFG: "Afghanistan"
+AFG_DEF: "Afghanistan"
+AFG_ADJ: "Afghan"
+
+AFG_national_socialist: "Emirate of Afghanistan"
+AFG_national_socialist_DEF: "The Emirate of Afghanistan"
+AFG_fascist: "Emirate of Afghanistan"
+AFG_fascist_DEF: "The Emirate of Afghanistan"
+AFG_paternal_autocrat: "Kingdom of Afghanistan"
+AFG_paternal_autocrat_DEF: "The Kingdom of Afghanistan"
+
+AFG_conservative: "State of Afghanistan"
+AFG_conservative_DEF: "The State of Afghanistan"
+AFG_liberal: "State of Afghanistan"
+AFG_liberal_DEF: "The State of Afghanistan"
+AFG_social_democrat: "State of Afghanistan"
+AFG_social_democrat_DEF: "The State of Afghanistan"
+
+AFG_socialist: "Democratic Republic of Afghanistan"
+AFG_socialist_DEF: "The Democratic Republic of Afghanistan"
+AFG_bolshevik_leninist: "Democratic Republic of Afghanistan"
+AFG_bolshevik_leninist_DEF: "The Democratic Republic of Afghanistan"
+AFG_marxist_leninist: "Democratic Republic of Afghanistan"
+AFG_marxist_leninist_DEF: "The Democratic Republic of Afghanistan"
+
+### Autonomous Indigenous Republics ###
+AIR: "Autonomous Indigenous Republics"
+AIR_DEF: "the Autonomous Indigenous Republics"
+AIR_ADJ: "Indigenous Native"
+
+### Albania ###
+ALB: "Albania"
+ALB_DEF: "Albania"
+ALB_ADJ: "Albanian"
+
+ALB_national_socialist: "Kingdom of Albania"
+ALB_national_socialist_DEF: "The Kingdom of Albania"
+ALB_fascist: "Kingdom of Albania"
+ALB_fascist_DEF: "The Kingdom of Albania"
+ALB_paternal_autocrat: "Kingdom of Albania"
+ALB_paternal_autocrat_DEF: "The Kingdom of Albania"
+
+ALB_conservative: "Republic of Albania"
+ALB_conservative_DEF: "The Republic of Albania"
+ALB_liberal: "Republic of Albania"
+ALB_liberal_DEF: "The Republic of Albania"
+ALB_social_democrat: "Republic of Albania"
+ALB_social_democrat_DEF: "The Republic of Albania"
+
+ALB_socialist: "People's Socialist Republic of Albania"
+ALB_socialist_DEF: "The People's Socialist Republic of Albania"
+ALB_bolshevik_leninist: "People's Socialist Republic of Albania"
+ALB_bolshevik_leninist_DEF: "The People's Socialist Republic of Albania"
+ALB_marxist_leninist: "People's Socialist Republic of Albania"
+ALB_marxist_leninist_DEF: "The People's Socialist Republic of Albania"
+
+### Algeria ###
+ALG: "Algeria"
+ALG_DEF: "Algeria"
+ALG_ADJ: "Algerian"
+
+ALG_paternal_autocrat: "Republic of Algeria"
+ALG_paternal_autocrat_DEF: "The Republic of Algeria"
+ALG_conservative: "Republic of Algeria"
+ALG_conservative_DEF: "The Republic of Algeria"
+ALG_liberal: "Republic of Algeria"
+ALG_liberal_DEF: "The Republic of Algeria"
+ALG_social_democrat: "People's Democratic Republic of Algeria"
+ALG_social_democrat_DEF: "The People's Democratic Republic of Algeria"
+
+ALG_socialist: "People's Democratic Republic of Algeria"
+ALG_socialist_DEF: "People's Democratic Republic of Algeria"
+ALG_bolshevik_leninist: "People's Democratic Republic of Algeria"
+ALG_bolshevik_leninist_DEF: "People's Democratic Republic of Algeria"
+ALG_marxist_leninist: "Algerian Communes"
+ALG_marxist_leninist_DEF: "Algerian Communes"
+
+### MISSING TAG: ALT. IF FOUND, PLEASE MOVE HERE
+
+### African National Congress ###
+ANC: "African National Congress"
+ANC_DEF: "The African National Congress"
+ANC_ADJ: "South African"
+
+### Angola ###
+ANG: "Angola"
+ANG_DEF: "Angola"
+ANG_ADJ: "Angolan"
+
+ANG_national_socialist: "Angolan State"
+ANG_national_socialist_DEF: "The Angolan State"
+ANG_fascist: "Angolan State"
+ANG_fascist_DEF: "The Angolan State"
+ANG_paternal_autocrat: "Angola"
+ANG_paternal_autocrat_DEF: "Angola"
+
+ANG_conservative: "Republic of Angola"
+ANG_conservative_DEF: "The Republic of Angola"
+ANG_liberal: "Republic of Angola"
+ANG_liberal_DEF: "The Republic of Angola"
+ANG_social_democrat: "Republic of Angola"
+ANG_social_democrat_DEF: "The Republic of Angola"
+
+ANG_socialist: "Democratic People's Republic of Angola"
+ANG_socialist_DEF: "The Democratic People's Republic of Angola"
+ANG_bolshevik_leninist: "Democratic People's Republic of Angola"
+ANG_bolshevik_leninist_DEF: "The Democratic People's Republic of Angola"
+ANG_marxist_leninist: "Democratic People's Republic of Angola"
+ANG_marxist_leninist_DEF: "The Democratic People's Republic of Angola"
+
+### South Sudan ###
+ARD: "South Sudan"
+ARD_DEF: "South Sudan"
+ARD_ADJ: "South Sudanese"
+
+ARD_national_socialist: "South Sudanese State"
+ARD_national_socialist_DEF: "The South Sudanese State"
+ARD_fascist: "South Sudanese State"
+ARD_fascist_DEF: "The South Sudanese State"
+ARD_paternal_autocrat: "South Sudan"
+ARD_paternal_autocrat_DEF: "South Sudan"
+
+ARD_conservative: "Republic of South Sudan"
+ARD_conservative_DEF: "The Republic of South Sudan"
+ARD_liberal: "Republic of South Sudan"
+ARD_liberal_DEF: "The Republic of South Sudan"
+ARD_social_democrat: "Republic of South Sudan"
+ARD_social_democrat_DEF: "The Republic of South Sudan"
+
+ARD_socialist: "South Sudanese Socialist Republic"
+ARD_socialist_DEF: "The Socialist Republic of South Sudan"
+ARD_bolshevik_leninist: "South Sudanese Socialist Republic"
+ARD_bolshevik_leninist_DEF: "The Socialist Republic of South Sudan"
+ARD_marxist_leninist: "South Sudanese Socialist Republic"
+ARD_marxist_leninist_DEF: "The Socialist Republic of South Sudan"
+
+### Argentina ###
+ARG: "Argentine Republic"
+ARG_DEF: "The Argentine Republic"
+ARG_ADJ: "Argentinean"
+
+ARG_socialist: "Popular Argentine Republic"
+ARG_socialist_DEF: "Popular Argentine Republic"
+ARG_bolshevik_leninist: "Popular Argentine Republic"
+ARG_bolshevik_leninist_DEF: "Popular Argentine Republic"
+ARG_marxist_leninist: "Popular Argentine Republic"
+ARG_marxist_leninist_DEF: "Popular Argentine Republic"
+
+### Arakan ###
+ARK: "Arakan"
+ARK_DEF: "Arakan"
+ARK_ADJ: "Arakanese"
+
+ARK_national_socialist: "State of Arakan"
+ARK_national_socialist_DEF: "The State of Arakan"
+ARK_fascist: "State of Arakan"
+ARK_fascist_DEF: "The State of Arakan"
+ARK_paternal_autocrat: "Free State of Arakan"
+ARK_paternal_autocrat_DEF: "The Free State of Arakan"
+
+ARK_conservative: "State of Arakan"
+ARK_conservative_DEF: "The State of Arakan"
+ARK_liberal: "State of Arakan"
+ARK_liberal_DEF: "The State of Arakan"
+ARK_social_democrat: "State of Arakan"
+ARK_social_democrat_DEF: "The State of Arakan"
+
+ARK_marxist_leninist: "Socialist Republic of Arakan"
+ARK_marxist_leninist_DEF: "The Socialist Republic of Arakan"
+ARK_bolshevik_leninist: "Socialist Republic of Arakan"
+ARK_bolshevik_leninist_DEF: "The Socialist Republic of Arakan"
+ARK_socialist: "Independent Socialist Republic of Arakan"
+ARK_socialist_DEF: "The Independent Socialist Republic of Arakan"
+
+### Armenia ###
+ARM: "Republic of Armenia"
+ARM_DEF: "The Republic of Armenia"
+ARM_ADJ: "Armenian"
+
+ARM_national_socialist: "Independent State of Armenia"
+ARM_national_socialist_DEF: "The Independent State of Armenia"
+ARM_fascist: "State of Armenia"
+ARM_fascist_DEF: "The State of Armenia"
+ARM_paternal_autocrat: "State of Armenia"
+ARM_paternal_autocrat_DEF: "The State of Armenia"
+
+ARM_conservative: "Republic of Armenia"
+ARM_conservative_DEF: "The Republic of Armenia"
+ARM_liberal: "Republic of Armenia"
+ARM_liberal_DEF: "The Republic of Armenia"
+ARM_social_democrat: "Republic of Armenia"
+ARM_social_democrat_DEF: "The Republic of Armenia"
+
+ARM_socialist: "Armenian Socialist Republic"
+ARM_socialist_DEF: "The Armenian Socialist Republic"
+ARM_bolshevik_leninist: "Armenian Soviet Socialist Republic"
+ARM_bolshevik_leninist_DEF: "The Armenian Soviet Socialist Republic"
+ARM_marxist_leninist: "Armenian Soviet Socialist Republic"
+ARM_marxist_leninist_DEF: "The Armenian Soviet Socialist Republic"
+
+### Kalmykia ###
+ARR: "Kalmyk Republic"
+ARR_DEF: "The Kalmyk Republic"
+ARR_ADJ: "Kalmyk"
+
+### Assam ###
+ASS: "Free States of Assam"
+ASS_DEF: "The Free States of Assam"
+ASS_ADJ: "Assamese"
+
+### Australia ###
+AST: "Commonwealth of Australia"
+AST_DEF: "Commonwealth of Australia"
+AST_ADJ: "Australian"
+
+AST_national_socialist: "Australian State"
+AST_national_socialist_DEF: "The Australian State"
+AST_fascist: "Australian State"
+AST_fascist_DEF: "The Australian State"
+
+AST_bolshevik_leninist: "Australian People's Republic"
+AST_bolshevik_leninist_DEF: "The Australian People's Republic"
+AST_marxist_leninist: "Australian People's Republic"
+AST_marxist_leninist_DEF: "The Australian People's Republic"
+
+### Austria ###
+AUS: "Austria"
+AUS_DEF: "Austria"
+AUS_ADJ: "Austrian"
+
+AUS_national_socialist: "Republic of German-Austria"
+AUS_national_socialist_DEF: "The Republic of German-Austria"
+AUS_fascist: "Federal State of Austria"
+AUS_fascist_DEF: "The Federal State of Austria"
+AUS_paternal_autocrat: "Federal State of Austria"
+AUS_paternal_autocrat_DEF: "The Federal State of Austria"
+
+AUS_conservative: "Republic of Austria"
+AUS_conservative_DEF: "The Republic of Austria"
+AUS_liberal: "Republic of Austria"
+AUS_liberal_DEF: "The Republic of Austria"
+AUS_social_democrat: "Republic of Austria"
+AUS_social_democrat_DEF: "The Republic of Austria"
+
+AUS_socialist: "Austrian Democratic Republic"
+AUS_socialist_DEF: "The Austrian Democratic Republic"
+AUS_bolshevik_leninist: "Austrian Democratic Republic"
+AUS_bolshevik_leninist_DEF: "The Austrian Democratic Republic"
+AUS_marxist_leninist: "Austrian Democratic Republic"
+AUS_marxist_leninist_DEF: "The Austrian Democratic Republic"
+
+### Azawad ###
+AZA: "Azawad"
+AZA_DEF: "Azawad"
+AZA_ADJ: "Azawadi"
+
+AZA_national_socialist: "Azawadi State"
+AZA_national_socialist_DEF: "The Azawadi State"
+AZA_fascist: "Azawadi State"
+AZA_fascist_DEF: "The Azawadi State"
+AZA_paternal_autocrat: "Azawad"
+AZA_paternal_autocrat_DEF: "Azawad"
+
+AZA_conservative: "Republic of Azawad"
+AZA_conservative_DEF: "The Republic of Azawad"
+AZA_liberal: "Republic of Azawad"
+AZA_liberal_DEF: "The Republic of Azawad"
+AZA_social_democrat: "Republic of Azawad"
+AZA_social_democrat_DEF: "The Republic of Azawad"
+
+AZA_socialist: "Azawadi Socialist Republic"
+AZA_socialist_DEF: "The Socialist Republic of Azawad"
+AZA_bolshevik_leninist: "Azawadi Socialist Republic"
+AZA_bolshevik_leninist_DEF: "The Socialist Republic of Azawad"
+AZA_marxist_leninist: "Azawadi Socialist Republic"
+AZA_marxist_leninist_DEF: "The Socialist Republic of Azawad"
+
+### Azerbaijan ###
+AZR: "Azerbaijan"
+AZR_DEF: "Azerbaijan"
+AZR_ADJ: "Azerbaijani"
+
+AZR_national_socialist: "Independent State of Azerbaijan"
+AZR_national_socialist_DEF: "The Independent State of Azerbaijan"
+AZR_fascist: "Independent State of Azerbaijan"
+AZR_fascist_DEF: "The Independent State of Azerbaijan"
+AZR_paternal_autocrat: "Azerbaijan Democratic Republic"
+AZR_paternal_autocrat_DEF: "The Azerbaijan Democratic Republic"
+
+AZR_conservative: "Azerbaijan Democratic Republic"
+AZR_conservative_DEF: "The Azerbaijan Democratic Republic"
+AZR_liberal: "Azerbaijan Democratic Republic"
+AZR_liberal_DEF: "The Azerbaijan Democratic Republic"
+AZR_social_democrat: "Azerbaijan Democratic Republic"
+AZR_social_democrat_DEF: "The Azerbaijan Democratic Republic"
+
+AZR_socialist: "Azerbaijan Socialist Republic"
+AZR_socialist_DEF: "The Azerbaijan Socialist Republic"
+AZR_bolshevik_leninist: "Azerbaijan Socialist Republic"
+AZR_bolshevik_leninist_DEF: "The Azerbaijan Socialist Republic"
+AZR_marxist_leninist: "Azerbaijan Socialist Republic"
+AZR_marxist_leninist_DEF: "The Azerbaijan Socialist Republic"
+
+### Bahamas ###
+BAH: "Commonwealth of The Bahamas"
+BAH_DEF: "The Commonwealth of The Bahamas"
+BAH_ADJ: "Bahamian"
+
+### Bakongo/Kongo ###
+BAK: "Kongo"
+BAK_DEF: "Kongo"
+BAK_ADJ: "Kongo"
+
+BAK_paternal_autocrat: "Kongo"
+BAK_paternal_autocrat_DEF: "The Kingdom of Bakongo"
+
+BAK_bolshevik_leninist: "Kongo Republic"
+BAK_bolshevik_leninist_DEF: "The Kongo Republic"
+BAK_marxist_leninist: "Kongo Republic"
+BAK_marxist_leninist_DEF: "The Kongo Republic"
+
+### Baluchistan ###
+BAL: "Khanate of Baluchistan"
+BAL_DEF: "The Khanate of Baluchistan"
+BAL_ADJ: "Baluch"
+
+BAL_bolshevik_leninist: "Democratic Republic of Baluchistan"
+BAL_bolshevik_leninist_DEF: "The Democratic Republic of Baluchistan"
+BAL_marxist_leninist: "Democratic Republic of Baluchistan"
+BAL_marxist_leninist_DEF: "The Democratic Republic of Baluchistan"
+
+### Orissa ###
+BAN: "Orissa"
+BAN_DEF: "Orissa"
+BAN_ADJ: "Orissan"
+
+BAN_national_socialist: "Free State of Orissa"
+BAN_national_socialist_DEF: "The Free State of Orissa"
+BAN_fascist: "Free State of Orissa"
+BAN_fascist_DEF: "The Free State of Orissa"
+BAN_paternal_autocrat: "Orissan State"
+BAN_paternal_autocrat_DEF: "The Orissan State"
+
+BAN_conservative: "Republic of Orissa"
+BAN_conservative_DEF: "The Republic of Orissa"
+BAN_liberal: "Republic of Orissa"
+BAN_liberal_DEF: "The Republic of Orissa"
+BAN_social_democrat: "Republic of Orissa"
+BAN_social_democrat_DEF: "The Republic of Orissa"
+
+BAN_socialist: "Orissan Union"
+BAN_socialist_DEF: "The Orissan Union"
+BAN_bolshevik_leninist: "Orissan Union"
+BAN_bolshevik_leninist_DEF: "The Orissan Union"
+BAN_marxist_leninist: "Orissan Union"
+BAN_marxist_leninist_DEF: "The Orissan Union"
+
+### Barbary ###
+BAR: "Barbary People's Republic"
+BAR_DEF: "The Barbary People's Republic"
+BAR_ADJ: "Barbary"
+
+BAR_socialist: "Barbary People's Democratic Republic of Algeria"
+BAR_socialist_DEF: "The Barbary People's Democratic Republic of Algeria"
+BAR_bolshevik_leninist: "Barbary People's Democratic Republic of Algeria"
+BAR_bolshevik_leninist_DEF: "The Barbary People's Democratic Republic of Algeria"
+BAR_marxist_leninist: "Barbary People's Democratic Republic of Algeria"
+BAR_marxist_leninist_DEF: "The Barbary People's Democratic Republic of Algeria"
+
+### MISSING TAG: BAS. IF FOUND, PLEASE MOVE HERE
+
+### Bavaria ###
+BAY: "State of Bavaria"
+BAY_DEF: "The State of Bavaria"
+BAY_ADJ: "Bavarian"
+
+BAY_socialist: "Bavarian Soviet Republic"
+BAY_socialist_DEF: "The Bavarian Soviet Republic"
+BAY_bolshevik_leninist: "Bavarian Soviet Republic"
+BAY_bolshevik_leninist_DEF: "The Bavarian Soviet Republic"
+BAY_marxist_leninist: "Bavarian Soviet Republic"
+BAY_marxist_leninist_DEF: "The Bavarian Soviet Republic"
+
+### Red Burma ###
+BCP: "Red Burma"
+BCP_DEF: "Red Burma"
+BCP_ADJ: "Burmese"
+
+### Belgium ###
+BEL: "Kingdom of Belgium"
+BEL_DEF: "The Kingdom of Belgium"
+BEL_ADJ: "Belgian"
+
+BEL_socialist: "Communes of Belgium"
+BEL_socialist_DEF: "The Communes of Belgium"
+BEL_bolshevik_leninist: "Communes of Belgium"
+BEL_bolshevik_leninist_DEF: "The Communes of Belgium"
+BEL_marxist_leninist: "Communes of Belgium"
+BEL_marxist_leninist_DEF: "The Communes of Belgium"
+
+### Bengal ###
+BEN: "Bengal"
+BEN_DEF: "Bengal"
+BEN_ADJ: "Bengali"
+
+BEN_fascist: "Islamic Republic of Bengal"
+BEN_fascist_DEF: "The Islamic Republic of Bengal"
+BEN_paternal_autocrat: "Republic of Bengal"
+BEN_paternal_autocrat_DEF: "The Republic of Bengal"
+
+BEN_conservative: "Republic of Bengal"
+BEN_conservative_DEF: "The Republic of Bengal"
+BEN_liberal: "Republic of Bengal"
+BEN_liberal_DEF: "The Republic of Bengal"
+BEN_social_democrat: "Republic of Bengal"
+BEN_social_democrat_DEF: "The Republic of Bengal"
+
+BEN_socialist: "Republic of Bengal"
+BEN_socialist_DEF: "The Republic of Bengal"
+BEN_marxist_leninist: "Socialist Republic of Bengal"
+BEN_marxist_leninist_DEF: "The Socialist Republic of Bengal"
+BEN_bolshevik_leninist: "Socialist Republic of Bengal"
+BEN_bolshevik_leninist_DEF: "The Socialist Republic of Bengal"
+
+### MISSING TAG: BGR. IF FOUND, PLEASE MOVE HERE
+
+### Schwarzmeerdeutsche Liga ###
+BGS: "Schwarzmeerdeutsche Liga"
+BGS_DEF: "The Schwarzmeerdeutsche Liga"
+BGS_ADJ: "Schwarzmeerdeutsch"
+
+### Bahrain ###
+BHR: "State of Bahrain"
+BHR_DEF: "The State of Bahrain"
+BHR_ADJ: "Bahraini"
+
+BHR_paternal_autocrat: "Kingdom of Bahrain"
+BHR_paternal_autocrat_DEF: "The Kingdom of Bahrain"
+
+### Bhutan ###
+BHU: "Kingdom of Bhutan"
+BHU_DEF: "The Kingdom of Bhutan"
+BHU_ADJ: "Bhutanese"
+
+### Biafra ###
+BIA_ADJ: "Biafran"
+
+BIA_national_socialist: "Biafra"
+BIA_national_socialist_DEF: "Biafra"
+BIA_fascist: "Biafra"
+BIA_fascist_DEF: "Biafra"
+BIA_paternal_autocrat: "Biafra"
+BIA_paternal_autocrat_DEF: "Biafra"
+
+BIA_conservative: "Republic of Biafra"
+BIA_conservative_DEF: "The Republic of Biafra"
+BIA_liberal: "Republic of Biafra"
+BIA_liberal_DEF: "The Republic of Biafra"
+BIA_social_democrat: "Republic of Biafra"
+BIA_social_democrat_DEF: "The Republic of Biafra"
+
+BIA_socialist: "Biafran Socialist Republic"
+BIA_socialist_DEF: "The Socialist Republic of Biafra"
+BIA_bolshevik_leninist: "Biafran Socialist Republic"
+BIA_bolshevik_leninist_DEF: "The Socialist Republic of Biafra"
+BIA_marxist_leninist: "Biafran Socialist Republic"
+BIA_marxist_leninist_DEF: "The Socialist Republic of Biafra"
+
+### Baku Azerbaijani Legion ###
+BKU: "Azerbaijani State"
+BKU_DEF: "The Azerbaijani State"
+BKU_ADJ: "Azerbaijani"
+
+### Democratic People's Republic of Bulgaria ###
+BLC: "Democratic People's Republic of Bulgaria"
+BLC_DEF: "The Democratic People's Republic of Bulgaria"
+BLC_ADJ: "Bulgarian"
+
+### Novgorod ###
+BLG: "Novgorod Partisan Zone"
+BLG_DEF: "The Novgorod Partisan Zone"
+BLG_ADJ: "Novgorodian"
+
+### Belarus ###
+BLR: "Belarus"
+BLR_DEF: "Belarus"
+BLR_ADJ: "Belarusan"
+
+BLR_national_socialist: "National State of Belarus"
+BLR_national_socialist_DEF: "The National State of Belarus"
+BLR_fascist: "National State of Belarus"
+BLR_fascist_DEF: "The National State of Belarus"
+BLR_paternal_autocrat: "Belarusan People's Republic"
+BLR_paternal_autocrat_DEF: "The Belarusan People's Republic"
+
+BLR_conservative: "Belarusan People's Republic"
+BLR_conservative_DEF: "The Belarusan People's Republic"
+BLR_liberal: "Belarusan People's Republic"
+BLR_liberal_DEF: "The Belarusan People's Republic"
+BLR_social_democrat: "Belarusan People's Republic"
+BLR_social_democrat_DEF: "The Belarusan People's Republic"
+
+BLR_marxist_leninist: "Belarusan Soviet Socialist Republic"
+BLR_marxist_leninist_DEF: "The Belarusan Soviet Socialist Republic"
+BLR_bolshevik_leninist: "Belarusan Soviet Socialist Republic"
+BLR_bolshevik_leninist_DEF: "The Belarusan Soviet Socialist Republic"
+BLR_socialist: "Belarusan Soviet Socialist Republic"
+BLR_socialist_DEF: "The Belarusan Soviet Socialist Republic"
+
+### Belize ###
+BLZ: "Belize"
+BLZ_DEF: "Belize"
+BLZ_ADJ: "Belizean"
+
+### Banat ###
+BNT: "State of Banat"
+BNT_DEF: "The State of Banat"
+BNT_ADJ: "Banatian"
+
+### Bolivia ###
+BOL: "Republic of Bolivia"
+BOL_DEF: "The Republic of Bolivia"
+BOL_ADJ: "Bolivian"
+
+BOL_socialist: "Socialist Republic of Bolivia"
+BOL_socialist_DEF: "The Socialist Republic of Bolivia"
+BOL_bolshevik_leninist: "Socialist Republic of Bolivia"
+BOL_bolshevik_leninist_DEF: "The Socialist Republic of Bolivia"
+BOL_marxist_leninist: "Socialist Republic of Bolivia"
+BOL_marxist_leninist_DEF: "The Socialist Republic of Bolivia"
+
+### Bosnia ###
+BOS: "Republic of Bosnia"
+BOS_DEF: "The Republic of Bosnia"
+BOS_ADJ: "Bosnian"
+
+### Botswana ###
+BOT: "Republic of Botswana"
+BOT_DEF: "The Republic of Botswana"
+BOT_ADJ: "Batswana"
+
+### Basque Country ###
+BQC: "Basque Country"
+BQC_DEF: "The Basque Country"
+BQC_ADJ: "Basque"
+
+BQC_national_socialist: "Euskal Herria"
+BQC_national_socialist_DEF: "Euskal Herria"
+BQC_fascist: "Euskal Herria"
+BQC_fascist_DEF: "Euskal Herria"
+
+BQC_socialist: "People's Basque Country"
+BQC_socialist_DEF: "The People's Basque Country"
+BQC_bolshevik_leninist: "People's Basque Country"
+BQC_bolshevik_leninist_DEF: "The People's Basque Country"
+BQC_marxist_leninist: "People's Basque Country"
+BQC_marxist_leninist_DEF: "The People's Basque Country"
+
+### Brazil ###
+BRA: "Brazil"
+BRA_DEF: "Brazil"
+BRA_ADJ: "Brazilian"
+
+BRA_national_socialist: "Intergralist State of Brazil"
+BRA_national_socialist_DEF: "The Intergralist State of Brazil"
+BRA_fascist: "Intergralist State of Brazil"
+BRA_fascist_DEF: "The Intergralist State of Brazil"
+BRA_paternal_autocrat: "United States of Brazil"
+BRA_paternal_autocrat_DEF: "The United States of Brazil"
+
+BRA_conservative: "Republic of Brazil"
+BRA_conservative_DEF: "The Republic of Brazil"
+BRA_liberal: "Federative Republic of Brazil"
+BRA_liberal_DEF: "The Federative Republic of Brazil"
+BRA_social_democrat: "Federative Republic of Brazil"
+BRA_social_democrat_DEF: "The Federative Republic of Brazil"
+
+BRA_socialist: "Union of Brazil"
+BRA_socialist_DEF: "The Union of Brazil"
+BRA_bolshevik_leninist: "Union of Brazil"
+BRA_bolshevik_leninist_DEF: "The Union of Brazil"
+BRA_marxist_leninist: "Union of Brazil"
+BRA_marxist_leninist_DEF: "The Union of Brazil"
+
+### Burundi ###
+BRD: "Burundi"
+BRD_DEF: "Burundi"
+BRD_ADJ: "Burundian"
+
+### Shan State ###
+BRM: "Shan State"
+BRM_DEF: "The Shan State"
+BRM_ADJ: "Shan"
+
+BRM_national_socialist: "Shan Nation"
+BRM_national_socialist_DEF: "The Shan Nation"
+BRM_fascist: "Shan Nation"
+BRM_fascist_DEF: "The Shan Nation"
+BRM_paternal_autocrat: "Shan State"
+BRM_paternal_autocrat_DEF: "The Shan State"
+
+BRM_conservative: "Shan Union"
+BRM_conservative_DEF: "The Shan Union"
+BRM_liberal: "Shan Union"
+BRM_liberal_DEF: "The Shan Union"
+BRM_social_democrat: "Shan Union"
+BRM_social_democrat_DEF: "The Shan Union"
+
+BRM_socialist: "Shan Union"
+BRM_socialist_DEF: "The Shan Union"
+BRM_bolshevik_leninist: "Shan Democratic Republic"
+BRM_bolshevik_leninist_DEF: "The Shan Democratic Republic"
+BRM_marxist_leninist: "Shan Democratic Republic"
+BRM_marxist_leninist_DEF: "The Shan Democratic Republic"
+
+### Barotseland ###
+BRT: "Barotseland"
+BRT_DEF: "Barotseland"
+BRT_paternal_autocrat: "Kingdom of Barotseland"
+BRT_DEF: "The Kingdom of Barotseland"
+BRT_ADJ: "Barotse"
+
+### Buryatia ###
+BRY: "Buryat Military Okrug"
+BRY_DEF: "The Buryat Military Okrug"
+BRY_ADJ: "Buryat"
+
+### Bulgaria ###
+BUL: "Tsardom of Bulgaria"
+BUL_DEF: "The Tsardom of Bulgaria"
+BUL_ADJ: "Bulgarian"
+
+BUL_national_socialist: "State of Bulgaria"
+BUL_national_socialist_DEF: "The State of Bulgaria"
+
+BUL_socialist: "People's Republic of Bulgaria"
+BUL_socialist_DEF: "The People's Republic of Bulgaria"
+BUL_bolshevik_leninist: "People's Republic of Bulgaria"
+BUL_bolshevik_leninist_DEF: "The People's Republic of Bulgaria"
+BUL_marxist_leninist: "People's Republic of Bulgaria"
+BUL_marxist_leninist_DEF: "The People's Republic of Bulgaria"
+
+### Burma ###
+BUR: "Union of Burma"
+BUR_DEF: "The Union of Burma"
+BUR_ADJ: "Burmese"
+
+### Cambodia 2 ###
+CAF: "Cambodia"
+CAF_DEF: "Cambodia"
+CAF_ADJ: "Cambodian"
+
+### Cambodia ###
+CAM: "Kingdom of Cambodia"
+CAM_DEF: "The Kingdom of Cambodia"
+CAM_ADJ: "Cambodian"
+
+### Canada ###
+CAN: "Canada"
+CAN_DEF: "Canada"
+CAN_ADJ: "Canadian"
+
+
+CAN_REP: "Republic of Canada"
+CAN_REP_DEF: "the Republic of Canada"
+
+CAN_bolshevik_leninist: "Union of Canada"
+CAN_bolshevik_leninist_DEF: "The Union of Canada"
+CAN_marxist_leninist: "Socialist Union of Canada"
+CAN_marxist_leninist_DEF: "The Socialist Union of Canada"
+
+### Ubangian Republic ###
+CAR: "Ubangian Republic"
+CAR_DEF: "The Ubangian Republic"
+CAR_ADJ: "Ubangian"
+
+CAR_bolshevik_leninist: "Ubangian Communes"
+CAR_bolshevik_leninist_DEF: "The Ubangian Communes"
+CAR_marxist_leninist: "Ubangian Communes"
+CAR_marxist_leninist_DEF: "The Ubangian Communes"
+
+### Guadeloupe ###
+CAY_paternal_autocrat: "Guadeloupe"
+CAY_paternal_autocrat_DEF: "Guadeloupe"
+CAY: "Republic of Guadeloupe"
+CAY_DEF: "The Republic of Guadeloupe"
+CAY_ADJ: "Guadeloupean"
+
+### Kuban Cossacks ###
+CDA: "Kuban People's Republic"
+CDA_DEF: "The Kuban People's Republic"
+CDA_ADJ: "Kuban"
+
+CDA_socialist: "Kuban Soviet Republic"
+CDA_socialist_DEF: "The Kuban Soviet Republic"
+CDA_bolshevik_leninist: "Kuban Soviet Republic"
+CDA_bolshevik_leninist_DEF: "The Kuban Soviet Republic"
+CDA_marxist_leninist: "Kuban Soviet Republic"
+CDA_marxist_leninist_DEF: "The Kuban Soviet Republic"
+
+### MISSING TAG: CGX. IF FOUND, PLEASE MOVE HERE
+
+### Chad ###
+CHA: "Republic of Chad"
+CHA_DEF: "The Republic of Chad"
+CHA_ADJ: "Chadian"
+
+CHA_bolshevik_leninist: "People's Republic of Chad"
+CHA_bolshevik_leninist_DEF: "The People's Republic of Chad"
+CHA_marxist_leninist: "People's Republic of Chad"
+CHA_marxist_leninist_DEF: "The People's Republic of Chad"
+
+### MISSING TAG: CHC. IF FOUND, PLEASE MOVE HERE
+
+### China ##
+CHI: "Republic of China"
+CHI_DEF: "The Republic of China"
+CHI_ADJ: "Chinese"
+
+### Chile ###
+CHL: "Republic of Chile"
+CHL_DEF: "The Republic of Chile"
+CHL_ADJ: "Chilean"
+
+CHL_socialist: "Socialist Republic of Chile"
+CHL_socialist_DEF: "The Socialist Republic of Chile"
+CHL_bolshevik_leninist: "Socialist Republic of Chile"
+CHL_bolshevik_leninist_DEF: "The Socialist Republic of Chile"
+CHL_marxist_leninist: "Socialist Republic of Chile"
+CHL_marxist_leninist_DEF: "The Socialist Republic of Chile"
+
+### Carpatho-Ukraine ###
+CKR: "Republic of Carpatho-Ukraine"
+CKR_DEF: "The Republic of Carpatho-Ukraine"
+CKR_ADJ: "Carpatho-Ukrainian"
+
+### Peoples' Democratic Republic of Malaya ###
+CMA: "Peoples' Democratic Republic of Malaya"
+CMA_DEF: "The People's Democratic Republic of Malaya"
+CMA_ADJ: "Malayan"
+
+### Champasak ###
+CMK: "State of Champasak"
+CMK_DEF: "The State of Champasak"
+CMK_ADJ: "Champasakian"
+
+### Cameroon ###
+CMR: "Republic of Cameroon"
+CMR_DEF: "The Republic of Cameroon"
+CMR_ADJ: "Cameroonian"
+
+CMR_socialist: "People's Union of Cameroon"
+CMR_socialist_DEF: "The People's Union of Cameroon"
+CMR_bolshevik_leninist: "People's Union of Cameroon"
+CMR_bolshevik_leninist_DEF: "The People's Union of Cameroon"
+CMR_marxist_leninist: "People's Union of Cameroon"
+CMR_marxist_leninist_DEF: "The People's Union of Cameroon"
+
+### Comoros ###
+CMS_social_democrat: "Comoros"
+CMS_social_democrat_DEF: "The Comoros"
+CMS_ADJ: "Comorian"
+
+CMS_national_socialist: "Islamic State of the Comoros"
+CMS_national_socialist_DEF: "The Islamic State of the Comoros"
+CMS_fascist: "Islamic State of the Comoros"
+CMS_fascist_DEF: "The Islamic State of the Comoros"
+CMS_paternal_autocrat: "State of the Comoros"
+CMS_paternal_autocrat_DEF: "The State of the Comoros"
+
+CMS_conservative: "Republic of the Comoros"
+CMS_conservative_DEF: "The Republic of the Comoros"
+CMS_liberal: "Republic of the Comoros"
+CMS_liberal_DEF: "The Republic of the Comoros"
+CMS_social_democrat: "Republic of the Comoros"
+CMS_social_democrat_DEF: "The Republic of the Comoros"
+
+CMS_socialist: "Federal Republic of the Comoros"
+CMS_socialist_DEF: "The Federal Republic of the Comoros"
+CMS_marxist_leninist: "Federal Republic of the Comoros"
+CMS_marxist_leninist_DEF: "The Federal Republic of the Comoros"
+CMS_bolshevik_leninist: "Federal Republic of the Comoros"
+CMS_bolshevik_leninist_DEF: "The Federal Republic of the Comoros"
+
+### Chin State/Chinland ###
+CNN: "Chinland"
+CNN_DEF: "Chinland"
+CNN_ADJ: "Chin"
+
+CNN_national_socialist: "Chin State"
+CNN_national_socialist_DEF: "The Chin State"
+CNN_fascist: "Chin State"
+CNN_fascist_DEF: "The Chin State"
+CNN_paternal_autocrat: "Chin State"
+CNN_paternal_autocrat_DEF: "The Chin State"
+
+CNN_conservative: "Republic of Chinland"
+CNN_conservative_DEF: "The Republic of Chinland"
+CNN_liberal: "Republic of Chinland"
+CNN_liberal_DEF: "The Republic of Chinland"
+CNN_social_democrat: "Chin State"
+CNN_social_democrat_DEF: "The Chin State"
+
+CNN_socialist: "Chin Socialist Republic"
+CNN_socialist_DEF: "The Chin Socialist Republic"
+CNN_bolshevik_leninist: "Chin Socialist Republic"
+CNN_bolshevik_leninist_DEF: "The Chin Socialist Republic"
+CNN_marxist_leninist: "Chin Socialist Republic"
+CNN_marxist_leninist_DEF: "The Chin Socialist Republic"
+
+### Democratic Republic of the Congo/Congo-Leopoldville/Congo-Kinshasa ###
+COG: "Republic of the Congo"
+COG_DEF: "The Republic of the Congo"
+COG_ADJ: "Congolese"
+
+COG_national_socialist: "Central African Empire"
+COG_national_socialist_DEF: "The Central African Empire"
+COG_fascist: "Central African Empire"
+COG_fascist_DEF: "The Central African Empire"
+
+### Colombia ###
+COL: "Republic of Colombia"
+COL_DEF: "The Republic of Colombia"
+COL_ADJ: "Colombian"
+
+COL_socialist: "Socialist Republic of Colombia"
+COL_socialist_DEF: "The Socialist Republic of Colombia"
+COL_bolshevik_leninist: "Socialist Republic of Colombia"
+COL_bolshevik_leninist_DEF: "The Socialist Republic of Colombia"
+COL_marxist_leninist: "Socialist Republic of Colombia"
+COL_marxist_leninist_DEF: "The Socialist Republic of Colombia"
+
+### Costa Rica ###
+COS: "Republic of Costa Rica"
+COS_DEF: "The Republic of Costa Rica"
+COS_ADJ: "Costa Rican"
+
+COS_socialist: "Communes of Costa Rica"
+COS_socialist_DEF: "The Communes of Costa Rica"
+COS_bolshevik_leninist: "Socialist Republic of Costa Rica"
+COS_bolshevik_leninist_DEF: "The Socialist Republic of Costa Rica"
+COS_marxist_leninist: "Socialist Republic of Costa Rica"
+COS_marxist_leninist_DEF: "The Socialist Republic of Costa Rica"
+
+### People's Burma ###
+CPB: "People's Burma"
+CPB_DEF: "People's Burma"
+CPB_ADJ: "Burmese"
+
+### Croatian Partisan State ###
+CPS: "Croatian Partisan State"
+CPS_DEF: "The Croatian Partisan State"
+CPS_ADJ: "Croatian"
+
+CPS_paternal_autocrat: "Yugoslav Royalist Army in Croatia"
+CPS_paternal_autocrat_DEF: "The Yugoslav Royalist Army in Croatia"
+CPS_paternal_autocrat_ADJ: "Croatian"
+
+### Afrička Vojna Ekspedicija/African Military Expedition (Croatian Africa) ###
+CRA: "Afrička Vojna Ekspedicija"
+CRA_DEF: "Afrička Vojna Ekspedicija"
+CRA_ADJ: "Croatian"
+
+### Curaçao ###
+CRC: "Curacao"
+CRC_DEF: "Curaçao"
+CRC_ADJ: "Curaçaoan"
+
+### Crete ###
+CRE: "Cretan Republic"
+CRE_DEF: "The Cretan Republic"
+CRE_ADJ: "Cretan"
+
+### United States 2 ###
+CSA: "United States of America"
+CSA_DEF: "The United States of America"
+CSA_ADJ: "American"
+
+### MISSING TAG: CSX. IF FOUND, PLEASE MOVE HERE
+#Phantom Tag, legacy flags - AGA
+
+### Cuba ###
+CUB: "Republic of Cuba"
+CUB_DEF: "The Republic of Cuba"
+CUB_ADJ: "Cuban"
+
+### MISSING TAG: CXB. IF FOUND, PLEASE MOVE HERE
+#Phantom Tag, legacy flags - AGA
+
+### MISSING TAG: CYN. IF FOUND, PLEASE MOVE HERE
+#Phantom Tag, legacy flags - AGA
+
+### Cyprus ###
+CYP: "Republic of Cyprus"
+CYP_DEF: "The Republic of Cyprus"
+CYP_ADJ: "Cypriot"
+
+### Czechia ###
+CZE: "Czechia"
+CZE_DEF: "Czechia"
+CZE_ADJ: "Czech"
+
+CZE_national_socialist: "State of Czechia"
+CZE_national_socialist_DEF: "State of Czechia"
+CZE_fascist: "United Kingdom of Bohemia-Nitra"
+CZE_fascist_DEF: "The United Kingdom of Bohemia-Nitra"
+CZE_fascist_ADJ: "Bohemia-Nitran"
+CZE_paternal_autocrat: "Czech Republic"
+CZE_paternal_autocrat_DEF: "The Czech Republic"
+
+CZE_conservative: "Czech Republic"
+CZE_conservative_DEF: "The Czech Republic"
+CZE_liberal: "Czech Republic"
+CZE_liberal_DEF: "The Czech Republic"
+CZE_social_democrat: "Czech Republic"
+CZE_social_democrat_DEF: "The Czech Republic"
+
+CZE_socialist: "Czech Socialist Republic"
+CZE_socialist_DEF: "The Czech Socialist Republic"
+CZE_bolshevik_leninist: "Czech Socialist Republic"
+CZE_bolshevik_leninist_DEF: "The Czech Socialist Republic"
+CZE_marxist_leninist: "Czech Socialist Republic"
+CZE_marxist_leninist_DEF: "Czech Socialist Republic"
+
+### Dahomey/Benin ###
+DAH: "Republic of Dahomey"
+DAH_DEF: "The Republic of Dahomey"
+DAH_ADJ: "Dahomeyan"
+
+DAH_socialist: "People's Republic of Benin"
+DAH_socialist_DEF: "The People's Republic of Benin"
+DAH_bolshevik_leninist: "People's Republic of Benin"
+DAH_bolshevik_leninist_DEF: "The People's Republic of Benin"
+DAH_marxist_leninist: "People's Republic of Benin"
+DAH_marxist_leninist_DEF: "The People's Republic of Benin"
+
+### German People's Republic ###
+DDR: "German People's Republic"
+DDR_DEF: "The German People's Republic"
+DDR_ADJ: "German"
+
+### Denmark ###
+DEN: "Kingdom of Denmark"
+DEN_DEF: "The Kingdom of Denmark"
+DEN_ADJ: "Danish"
+
+DEN_national_socialist: "Danish State"
+DEN_national_socialist_DEF: "The Danish State"
+
+DEN_socialist: "Danish Civil Union"
+DEN_socialist_DEF: "The Danish Civil Union"
+DEN_bolshevik_leninist: "Danish Civil Union"
+DEN_bolshevik_leninist_DEF: "The Danish Civil Union"
+DEN_marxist_leninist: "Danish Civil Union"
+DEN_marxist_leninist_DEF: "The Danish Civil Union"
+
+### MISSING TAG: DFR. IF FOUND, PLEASE MOVE HERE
+#Phantom Tag, legacy flags - AGA, working one is DRF
+
+### Djibouti ###
+DJI: "Djibouti"
+DJI_DEF: "Djibouti"
+DJI_ADJ: "Djiboutian"
+
+DJI_socialist: "Djiboutian Socialist Republic"
+DJI_socialist_DEF: "The Socialist Republic of Djibouti"
+DJI_marxist_leninist_DEF: "The Socialist Republic of Djibouti"
+DJI_bolshevik_leninist: "Djiboutian Socialist Republic"
+DJI_bolshevik_leninist_DEF: "The Socialist Republic of Djibouti"
+DJI_social_democrat_DEF: "Djibouti"
+DJI_marxist_leninist: "Djiboutian Socialist Republic"
+
+### Dodecanese Islands ###
+DOE: "Dodecanese Islands"
+DOE_DEF: "The Dodecanese Islands"
+DOE_ADJ: "Aegean"
+
+### Dominican Republic ###
+DOM: "Dominican Republic"
+DOM_DEF: "The Dominican Republic"
+DOM_ADJ: "Dominican"
+
+### Don Cossacks ###
+DON: "Don Republic"
+DON_DEF: "The Don Republic"
+DON_ADJ: "Don"
+
+DON_socialist: "Don Soviet Socialist Republic"
+DON_socialist_DEF: "The Don Soviet Socialist Republic"
+DON_bolshevik_leninist: "Don Soviet Socialist Republic"
+DON_bolshevik_leninist_DEF: "The Don Soviet Socialist Republic"
+DON_marxist_leninist: "Don Soviet Socialist Republic"
+DON_marxist_leninist_DEF: "The Don Soviet Socialist Republic"
+
+### Dalmatian Partisan State ###
+DPS: "Dalmatian Partisan State"
+DPS_DEF: "The Dalmatian Partisan State"
+DPS_ADJ: "Dalmatian"
+
+DPS_paternal_autocrat: "Yugoslav Royalist Army in Dalmatia"
+DPS_paternal_autocrat_DEF: "The Yugoslav Royalist Army in Dalmatia"
+DPS_paternal_autocrat_ADJ: "Dalmatian"
+
+### Darfur ###
+DRF: "State of Darfur"
+DRF_DEF: "The State of Darfur"
+DRF_ADJ: "Darfuri"
+
+### West Papua ###
+DWP: "Federation of West Papua"
+DWP_DEF: "The Federation of West Papua"
+DWP_ADJ: "West Papuan"
+
+### East Afrian Federation ###
+EAF: "East African Federation"
+EAF_DEF: "The East African Federation"
+EAF_ADJ: "East African"
+
+### Ecuador ###
+ECU: "Republic of Ecuador"
+ECU_DEF: "The Republic of Ecuador"
+ECU_ADJ: "Ecuadorian"
+
+ECU_marxist_leninist: "Socialist Republic of Ecuador"
+ECU_marxist_leninist_DEF: "The Socialist Republic of Ecuador"
+ECU_bolshevik_leninist: "Socialist Republic of Ecuador"
+ECU_bolshevik_leninist_DEF: "The Socialist Republic of Ecuador"
+ECU_socialist: "Socialist Republic of Ecuador"
+ECU_socialist_DEF: "The Socialist Republic of Ecuador"
+
+### England ###
+EGL: "England"
+EGL_DEF: "England"
+EGL_ADJ: "English"
+
+EGL_national_socialist: "Union of England"
+EGL_national_socialist_DEF: "The Union of England"
+EGL_fascist: "Union of England"
+EGL_fascist_DEF: "The Union of England"
+EGL_paternal_autocrat: "Union of England"
+EGL_paternal_autocrat_DEF: "The Union of England"
+
+EGL_conservative: "Union of England"
+EGL_conservative_DEF: "The Union of England"
+EGL_liberal: "Union of England"
+EGL_liberal_DEF: "The Union of England"
+EGL_social_democrat: "Union of England"
+EGL_social_democrat_DEF: "The Union of England"
+
+EGL_socialist: "Democratic Republic of England"
+EGL_socialist_DEF: "The Democratic Republic of England"
+EGL_bolshevik_leninist: "Democratic Republic of England"
+EGL_bolshevik_leninist_DEF: "The Democratic Republic of England"
+EGL_marxist_leninist: "Democratic Republic of England"
+EGL_marxist_leninist_DEF: "The Democratic Republic of England"
+
+### Egypt ###
+EGY: "Kingdom of Egypt"
+EGY_DEF: "The Kingdom of Egypt"
+EGY_ADJ: "Egyptian"
+
+EGY_socialist: "Arab Republic of Egypt"
+EGY_socialist_DEF: "The Arab Republic of Egypt"
+EGY_marxist_leninist: "Socialist Republic of Egypt"
+EGY_marxist_leninist_DEF: "The Socialist Republic of Egypt"
+EGY_bolshevik_leninist: "Socialist Republic of Egypt"
+EGY_bolshevik_leninist_DEF: "The Socialist Republic of Egypt"
+
+### El Salvador ###
+ELS: "Republic of El Salvador"
+ELS_DEF: "The Republic of El Salvador"
+ELS_ADJ: "Salvadoran"
+
+### United Kingdom ###
+ENG: "United Kingdom"
+ENG_DEF: "The United Kingdom"
+ENG_ADJ: "British"
+
+ENG_bolshevik_leninist: "Union of Socialist Republics of Britain"
+ENG_bolshevik_leninist_DEF: "The Union of Socialist Republics of Britain"
+ENG_marxist_leninist: "Union of Socialist Republics of Britain"
+ENG_marxist_leninist_DEF: "The Union of Socialist Republics of Britain"
+
+### Equatorial Guinea ###
+EQG: "Equatorial Guinea"
+EQG_DEF: "Equatorial Guinea"
+EQG_ADJ: "Equatorial Guinean"
+
+EQG_socialist: "Equatorial Guinean Socialist Republic"
+EQG_socialist_DEF: "The Socialist Republic of Equatorial Guinea"
+EQG_bolshevik_leninist: "Equatorial Guinean Socialist Republic"
+EQG_bolshevik_leninist_DEF: "The Socialist Republic of Equatorial Guinea"
+EQG_marxist_leninist: "Equatorial Guinean Socialist Republic"
+EQG_marxist_leninist_DEF: "The Socialist Republic of Equatorial Guinea"
+
+### Eritrea ###
+ERI: "Eritrea"
+ERI_DEF: "Eritrea"
+ERI_ADJ: "Eritrean"
+
+ERI_socialist: "Eritrean Socialist Republic"
+ERI_socialist_DEF: "The Socialist Republic of Eritrea"
+ERI_bolshevik_leninist: "Eritrean Socialist Republic"
+ERI_bolshevik_leninist_DEF: "The Socialist Republic of Eritrea"
+ERI_marxist_leninist: "Eritrean Socialist Republic"
+ERI_marxist_leninist_DEF: "The Socialist Republic of Eritrea"
+
+### Estonia ###
+EST: "Republic of Estonia"
+EST_DEF: "The Republic of Estonia"
+EST_ADJ: "Estonian"
+
+EST_socialist: "Estonian Socialist Republic"
+EST_socialist_DEF: "The Estonian Socialist Republic"
+EST_bolshevik_leninist: "Socialist Republic of Estonia"
+EST_bolshevik_leninist_DEF: "The Socialist Republic of Estonia"
+EST_marxist_leninist: "Estonian Soviet Socialist Republic"
+EST_marxist_leninist_DEF: "Estonian Soviet Socialist Republic"
+
+### Ethiopia ###
+ETH: "Ethiopia"
+ETH_DEF: "Ethiopia"
+ETH_ADJ: "Ethiopian"
+
+ETH_national_socialist: "Abyssinian Empire"
+ETH_national_socialist_DEF: "The Abyssinian Empire"
+ETH_fascist: "Abyssinian Empire"
+ETH_fascist_DEF: "The Abyssinian Empire"
+ETH_paternal_autocrat: "State of Ethopia"
+ETH_paternal_autocrat_DEF: "The State of Ethopia"
+
+ETH_conservative: "Federal Democratic Republic of Ethiopia"
+ETH_conservative_DEF: "The Federal Democratic Republic of Ethiopia"
+ETH_liberal: "Federal Democratic Republic of Ethiopia"
+ETH_liberal_DEF: "The Federal Democratic Republic of Ethiopia"
+ETH_social_democrat: "Federal Democratic Republic of Ethiopia"
+ETH_social_democrat_DEF: "The Federal Democratic Republic of Ethiopia"
+
+ETH_socialist: "People's Democratic Republic of Ethiopia"
+ETH_socialist_DEF: "The People's Democratic Republic of Ethiopia"
+ETH_bolshevik_leninist: "People's Democratic Republic of Ethiopia"
+ETH_bolshevik_leninist_DEF: "The People's Democratic Republic of Ethiopia"
+ETH_marxist_leninist: "People's Democratic Republic of Ethiopia"
+ETH_marxist_leninist_DEF: "The People's Democratic Republic of Ethiopia"
+
+### East Turkestan Republic ###
+ETS: "East Turkestan Republic"
+ETS_DEF: "The East Turkestan Republic"
+ETS_ADJ: "East Turkic"
+
+### Chita ###
+FAR: "Chita"
+FAR_DEF: "Chita"
+FAR_ADJ: "Chitan"
+
+### Free France 2 ###
+FFP: "Free France"
+FFP_DEF: "Free France"
+FFP_ADJ: "French"
+
+FFP_national_socialist: "French State"
+FFP_national_socialist_DEF: "The French State"
+FFP_fascist: "French State"
+FFP_fascist_DEF: "The French State"
+FFP_paternal_autocrat: "French Government in Exile"
+FFP_paternal_autocrat_DEF: "The French Government in Exile"
+
+FFP_conservative: "Free French Republic"
+FFP_conservative_DEF: "The Free French Republic"
+FFP_liberal: "Free French Republic"
+FFP_liberal_DEF: "The Free French Republic"
+FFP_social_democrat: "French-African Confederation"
+FFP_social_democrat_DEF: "The French-African Confederation"
+
+FFP_socialist: "French-African Confederation"
+FFP_socialist_DEF: "The French-African Confederation"
+FFP_bolshevik_leninist: "French-African Confederation"
+FFP_bolshevik_leninist_DEF: "The French-African Confederation"
+FFP_marxist_leninist: "French-African Confederation"
+FFP_marxist_leninist_DEF: "The French-African Confederation"
+
+### Free France ###
+FFR: "Free France"
+FFR_DEF: "Free France"
+FFR_ADJ: "French"
+
+FFR_national_socialist: "French State"
+FFR_national_socialist_DEF: "The French State"
+FFR_fascist: "French State"
+FFR_fascist_DEF: "The French State"
+FFR_paternal_autocrat: "French Government in Exile"
+FFR_paternal_autocrat_DEF: "The French Government in Exile"
+
+FFR_conservative: "Free French Republic"
+FFR_conservative_DEF: "The Free French Republic"
+FFR_liberal: "Free French Republic"
+FFR_liberal_DEF: "The Free French Republic"
+FFR_social_democrat: "French-African Confederation"
+FFR_social_democrat_DEF: "The French-African Confederation"
+
+FFR_socialist: "French-African Confederation"
+FFR_socialist_DEF: "The French-African Confederation"
+FFR_bolshevik_leninist: "French-African Confederation"
+FFR_bolshevik_leninist_DEF: "The French-African Confederation"
+FFR_marxist_leninist: "French-African Confederation"
+FFR_marxist_leninist_DEF: "The French-African Confederation"
+
+### Fiji ###
+FIJ: "State of Fiji"
+FIJ_DEF: "State of Fiji"
+FIJ_ADJ: "Fijian"
+
+### Finland ###
+FIN: "Finland"
+FIN_DEF: "Finland"
+FIN_ADJ: "Finnish"
+
+FIN_national_socialist: "State of Finland"
+FIN_national_socialist_DEF: "The State of Finland"
+FIN_fascist: "State of Finland"
+FIN_fascist_DEF: "The State of Finland"
+FIN_paternal_autocrat: "Republic of Finland"
+FIN_paternal_autocrat_DEF: "The Republic of Finland"
+
+FIN_conservative: "Republic of Finland"
+FIN_conservative_DEF: "The Republic of Finland"
+FIN_liberal: "Republic of Finland"
+FIN_liberal_DEF: "The Republic of Finland"
+FIN_social_democrat: "Republic of Finland"
+FIN_social_democrat_DEF: "The Republic of Finland"
+
+FIN_socialist: "Democratic Republic of Finland"
+FIN_socialist_DEF: "The Democratic Republic of Finland"
+FIN_bolshevik_leninist: "Democratic Republic of Finland"
+FIN_bolshevik_leninist_DEF: "The Democratic Republic of Finland"
+FIN_marxist_leninist: "Democratic Republic of Finland"
+FIN_marxist_leninist_DEF: "The Democratic Republic of Finland"
+
+### Faroe Islands ###
+FIS: "Faroese Republic"
+FIS_DEF: "The Faroese Republic"
+FIS_ADJ: "Faroese"
+
+### France ###
+FRA: "French Republic"
+FRA_DEF: "The French Republic"
+FRA_ADJ: "French"
+
+FRA_national_socialist: "French State"
+FRA_national_socialist_DEF: "The French State"
+FRA_fascist: "French State"
+FRA_fascist_DEF: "The French State"
+FRA_paternal_autocrat: "French State"
+FRA_paternal_autocrat_DEF: "The French State"
+
+### Turkmenistan 2 ###
+FTK: "Turkmenistan"
+FTK_DEF: "Turkmenistan"
+FTK_ADJ: "Turkmen"
+
+FTK_national_socialist: "Turkestan Liberation Army"
+FTK_national_socialist_DEF: "The Turkestan Liberation Army"
+FTK_fascist: "Turkestan Liberation Army"
+FTK_fascist_DEF: "The Turkestan Liberation Army"
+FTK_paternal_autocrat: "Islamic State of Turkmenistan"
+FTK_paternal_autocrat_DEF: "The Islamic State of Turkmenistan" 
+
+FTK_conservative: "Turkmenistan Republic"
+FTK_conservative_DEF: "The Republic of Turkmenistan"
+FTK_liberal: "Turkmenistan Republic"
+FTK_liberal_DEF: "The Republic of Turkmenistan"
+FTK_social_democrat: "Turkmenistan Republic"
+FTK_social_democrat_DEF: "The Republic of Turkmenistan"
+
+FTK_socialist: "Partisan Republic of West Turkmenistan"
+FTK_socialist_DEF: "The Partisan Republic of West Turkmenistan"
+FTK_bolshevik_leninist: "Partisan Republic of West Turkmenistan"
+FTK_bolshevik_leninist_DEF: "The Partisan Republic of West Turkmenistan"
+FTK_marxist_leninist: "Partisan Republic of West Turkmenistan"
+FTK_marxist_leninist_DEF: "The Partisan Republic of West Turkmenistan"
+
+### Gabon ###
+GAB: "Gabonese Republic"
+GAB_DEF: "The Gabonese Republic"
+GAB_ADJ: "Gabonese"
+
+GAB_socialist: "People's Republic of Gabon"
+GAB_socialist_DEF: "The People's Republic of Gabon"
+GAB_bolshevik_leninist: "People's Republic of Gabon"
+GAB_bolshevik_leninist_DEF: "The People's Republic of Gabon"
+GAB_marxist_leninist: "People's Republic of Gabon"
+GAB_marxist_leninist_DEF: "The People's Republic of Gabon"
+
+### Gambia ###
+GAM: "The Gambia"
+GAM_DEF: "The Gambia"
+GAM_ADJ: "Gambian"
+
+GAM_bolshevik_leninist: "Socialist Republic of the Gambia"
+GAM_bolshevik_leninist_DEF: "The Socialist Republic of the Gambia"
+GAM_marxist_leninist: "Socialist Republic of the Gambia"
+GAM_marxist_leninist_DEF: "The Socialist Republic of the Gambia"
+
+### Guiana ###
+GDL: "Guiana"
+GDL_DEF: "Guiana"
+GDL_ADJ: "Guianan"
+
+### Georgia ###
+GEO: "Georgia"
+GEO_DEF: "Georgia"
+GEO_ADJ: "Georgian"
+
+GEO_national_socialist: "State of Georgia"
+GEO_national_socialist_DEF: "The State of Georgia"
+GEO_fascist: "State of Georgia"
+GEO_fascist_DEF: "The State of Georgia"
+GEO_paternal_autocrat: "State of Georgia"
+GEO_paternal_autocrat_DEF: "The State of Georgia"
+
+GEO_conservative: "State of Georgia"
+GEO_conservative_DEF: "The State of Georgia"
+GEO_liberal: "State of Georgia"
+GEO_liberal_DEF: "The State of Georgia"
+GEO_social_democrat: "State of Georgia"
+GEO_social_democrat_DEF: "The State of Georgia"
+
+GEO_socialist: "Georgian Socialist Republic"
+GEO_socialist_DEF: "The Georgian Socialist Republic"
+GEO_bolshevik_leninist: "Georgian Socialist Republic"
+GEO_bolshevik_leninist_DEF: "The Georgian Socialist Republic"
+GEO_marxist_leninist: "Georgian Socialist Republic"
+GEO_marxist_leninist_DEF: "The Georgian Socialist Republic"
+
+### Germany ###
+GER: "Germany"
+GER_DEF: "Germany"
+GER_ADJ: "German"
+
+GER_national_socialist: "Greater German Reich"
+GER_national_socialist_DEF: "The Greater German Reich"
+GER_fascist: "German Reich"
+GER_fascist_DEF: "The German Reich"
+GER_paternal_autocrat: "German Empire"
+GER_paternal_autocrat_DEF: "The German Empire"
+
+GER_conservative: "German People's Republic"
+GER_conservative_DEF: "The German People's Republic"
+GER_liberal: "German People's Republic"
+GER_liberal_DEF: "The German People's Republic"
+GER_social_democrat: "German People's Republic"
+GER_social_democrat_DEF: "The German People's Republic"
+
+GER_socialist: "German Federative Soviet Republic"
+GER_socialist_DEF: "The German Soviet Republic"
+GER_bolshevik_leninist: "German Federative Soviet Republic"
+GER_bolshevik_leninist_DEF: "The German Soviet Republic"
+GER_marxist_leninist: "German Federative Soviet Republic"
+GER_marxist_leninist_DEF: "The German Soviet Republic"
+
+### Generalgouvernement ###
+GGP: "Generalgouvernement"
+GGP_DEF: "The Generalgouvernement"
+GGP_ADJ: "German"
+
+### MISSING TAG: GGR. IF FOUND, PLEASE MOVE HERE
+#Phantom Tag, legacy flags, unused and pending for future usage - AGA
+
+### Ghana ###
+GHA: "Republic of Ghana"
+GHA_DEF: "The Republic of Ghana"
+GHA_ADJ: "Ghanaian"
+
+### Guinea ###
+GNA: "Republic of Guinea"
+GNA_DEF: "The Republic of Guinea"
+GNA_ADJ: "Guinean"
+
+GNA_socialist: "People's Republic of Guinea"
+GNA_socialist_DEF: "The People's Republic of Guinea"
+GNA_bolshevik_leninist: "People's Republic of Guinea"
+GNA_bolshevik_leninist_DEF: "The People's Republic of Guinea"
+GNA_marxist_leninist: "Socialist Republic of Guinea"
+GNA_marxist_leninist_DEF: "The Socialist Republic of Guinea"
+
+### Guinea-Bissau ###
+GNB: "Guinea-Bissau"
+GNB_DEF: "Guinea-Bissau"
+GNB_ADJ: "Bissau-Guinean"
+
+GNB_socialist: "Socialist Republic of Guinea-Bissau"
+GNB_socialist_DEF: "The Socialist Republic of Guinea-Bissau"
+GNB_bolshevik_leninist: "Socialist Republic of Guinea-Bissau"
+GNB_bolshevik_leninist_DEF: "The Socialist Republic of Guinea-Bissau"
+GNB_marxist_leninist: "Socialist Republic of Guinea-Bissau"
+GNB_marxist_leninist_DEF: "The Socialist Republic of Guinea-Bissau"
+
+### MISSING TAG: GPG. IF FOUND, PLEASE MOVE HERE
+#Phantom Tag, legacy flags - AGA
+
+### Greece ###
+GRE: "Greece"
+GRE_DEF: "Greece"
+GRE_ADJ: "Greek"
+
+GRE_national_socialist: "Hellenic State"
+GRE_national_socialist_DEF: "The Hellenic State"
+GRE_fascist: "Hellenic State"
+GRE_fascist_DEF: "The Hellenic State"
+GRE_paternal_autocrat: "Hellenic Republic"
+GRE_paternal_autocrat_DEF: "The Hellenic Republic"
+
+GRE_conservative: "Kingdom of Greece"
+GRE_conservative_DEF: "The Kingdom of Greece"
+GRE_liberal: "Hellenic Republic"
+GRE_liberal_DEF: "The Hellenic Republic"
+GRE_social_democrat: "Hellenic Republic"
+GRE_social_democrat_DEF: "The Hellenic Republic"
+
+GRE_socialist: "Greek Democratic Republic"
+GRE_socialist_DEF: "The Greek Democratic Republic"
+GRE_bolshevik_leninist: "Greek Democratic Republic"
+GRE_bolshevik_leninist_DEF: "The Greek Democratic Republic"
+GRE_marxist_leninist: "Greek Democratic Republic"
+GRE_marxist_leninist_DEF: "The Greek Democratic Republic"
+
+### Greenland ###
+GRL: "State of Greenland"
+GRL_DEF: "The State of Greenland"
+GRL_ADJ: "Greenlandic"
+
+### Taiwan ###
+GSU: "Taiwan"
+GSU_DEF: "Taiwan"
+GSU_ADJ: "Taiwanese"
+
+GSU_national_socialist: "Formosa"
+GSU_national_socialist_DEF: "Formosa"
+GSU_national_socialist_ADJ: "Formosan"
+GSU_fascist: "Formosa"
+GSU_fascist_DEF: "Formosa"
+GSU_fascist_ADJ: "Formosan"
+GSU_paternal_autocrat: "Republic of Formosa"
+GSU_paternal_autocrat_DEF: "The Republic of Formosa"
+GSU_paternal_autocrat_ADJ: "Formosan"
+
+GSU_conservative: "Republic of Formosa"
+GSU_conservative_DEF: "The Republic of Formosa"
+GSU_conservative_ADJ: "Formosan"
+GSU_liberal: "Republic of Taiwan"
+GSU_liberal_DEF: "The Republic of Taiwan"
+GSU_social_democrat: "Republic of Taiwan"
+GSU_social_democrat_DEF: "The Republic of Taiwan"
+
+GSU_socialist: "People's Republic of Taiwan"
+GSU_socialist_DEF: "The People's Republic of Taiwan"
+GSU_bolshevik_leninist: "People's Republic of Taiwan"
+GSU_bolshevik_leninist_DEF: "The People's Republic of Taiwan"
+GSU_marxist_leninist: "People's Republic of Taiwan"
+GSU_marxist_leninist_DEF: "The People's Republic of Taiwan"
+
+### Guatemala ###
+GUA: "Republic of Guatemala"
+GUA_DEF: "The Republic of Guatemala"
+GUA_ADJ: "Guatemalan"
+
+### China 2 ###
+GXC: "China"
+GXC_DEF: "China"
+GXC_ADJ: "Chinese"
+
+### Guyana ###
+GYA: "Republic of Guyana"
+GYA_DEF: "Guyana"
+GYA_ADJ: "Guyanese"
+
+### Haiti ###
+HAI: "Republic of Haiti"
+HAI_DEF: "The Republic of Haiti"
+HAI_ADJ: "Haitian"
+
+### Hanover ###
+HAN: "State of Hanover"
+HAN_DEF: "The State of Hanover"
+HAN_ADJ: "Hanoverian"
+
+HAN_socialist: "Soviet Republic of Hanover"
+HAN_socialist_DEF: "The Soviet Republic of Hanover"
+HAN_bolshevik_leninist: "Soviet Republic of Hanover"
+HAN_bolshevik_leninist_DEF: "The Soviet Republic of Hanover"
+HAN_marxist_leninist: "Soviet Republic of Hanover"
+HAN_marxist_leninist_DEF: "The Soviet Republic of Hanover"
+
+### Crusader Revolt/Herzegovina ###
+HER: "Crusader Revolt"
+HER_DEF: "the Crusader Revolt"
+HER_ADJ: "Croatian"
+
+### Hesse ###
+HES: "State of Hesse"
+HES_DEF: "The State of Hesse"
+HES_ADJ: "Hessian"
+
+HES_socialist: "Socialist Republic of Hesse"
+HES_socialist_DEF: "The Socialist Republic of Hesse"
+HES_bolshevik_leninist: "Socialist Republic of Hesse"
+HES_bolshevik_leninist_DEF: "The Socialist Republic of Hesse"
+HES_marxist_leninist: "Socialist Republic of Hesse"
+HES_marxist_leninist_DEF: "The Socialist Republic of Hesse"
+
+### German Military Government/Heer Germany ###
+HGR: "German Military Government"
+HGR_DEF: "The German Military Government"
+HGR_ADJ: "German"
+
+### Hmong State ###
+HMO: "Hmong State"
+HMO_DEF: "The Hmong State"
+HMO_ADJ: "Hmong"
+
+### Hokkaido ###
+HOK: "State of Hokkaido"
+HOK_DEF: "The State of Hokkaido"
+HOK_ADJ: "Hokkaidian"
+
+### Netherlands ###
+HOL: "Netherlands"
+HOL_DEF: "The Netherlands"
+HOL_ADJ: "Dutch"
+
+HOL_national_socialist: "Netherlands State"
+HOL_national_socialist_DEF: "Netherlands"
+HOL_fascist: "Kingdom of the Netherlands"
+HOL_fascist_DEF: "The Kingdom of the Netherlands"
+HOL_paternal_autocrat: "Kingdom of the Netherlands"
+HOL_paternal_autocrat_DEF: "The Kingdom of the Netherlands"
+ 
+HOL_conservative: "Kingdom of the Netherlands"
+HOL_conservative_DEF: "The Kingdom of the Netherlands"
+HOL_liberal: "Kingdom of the Netherlands"
+HOL_liberal_DEF: "The Kingdom of the Netherlands"
+HOL_social_democrat: "Kingdom of the Netherlands"
+HOL_social_democrat_DEF: "The Kingdom of the Netherlands"
+
+HOL_socialist: "Union of Netherlands and Indonesia"
+HOL_socialist_DEF: "The Union of Netherlands and Indonesia"
+HOL_bolshevik_leninist: "Joint Communal Authority of Netherlands and Indonesia"
+HOL_bolshevik_leninist_DEF: "The Joint Communal Authority of Netherlands and Indonesia"
+HOL_marxist_leninist: "Joint Communal Authority of Netherlands and Indonesia"
+HOL_marxist_leninist_DEF: "The Joint Communal Authority of Netherlands and Indonesia"
+
+### Honduras ###
+HON: "Republic of Honduras"
+HON_DEF: "The Republic of Honduras"
+HON_ADJ: "Honduran"
+
+### Schutzstaffel Ordensstaat/SS Germany ###
+HSS: "Schutzstaffel Ordensstaat"
+HSS_DEF: "The Schutzstaffel Ordensstaat"
+HSS_ADJ: "German"
+
+### Hukbalahap ###
+HUK: "People's Republic of the Philippines"
+HUK_DEF: "The People's Republic of the Philippines"
+HUK_ADJ: "Filipino"
+
+### Hungary ###
+HUN: "Hungary"
+HUN_DEF: "Hungary"
+HUN_ADJ: "Hungarian"
+
+HUN_national_socialist: "State of Hungary"
+HUN_national_socialist_DEF: "The State of Hungary"
+HUN_fascist: "Kingdom of Hungary"
+HUN_fascist_DEF: "The Kingdom of Hungary"
+HUN_paternal_autocrat: "Kingdom of Hungary"
+HUN_paternal_autocrat_DEF: "The Kingdom of Hungary"
+
+HUN_conservative: "Hungarian Republic"
+HUN_conservative_DEF: "The Hungarian Republic"
+HUN_liberal: "Hungarian Republic"
+HUN_liberal_DEF: "The Hungarian Republic"
+HUN_social_democrat: "Hungarian Republic"
+HUN_social_democrat_DEF: "The Hungarian Republic"
+
+HUN_socialist: "Hungarian Democratic People's Republic"
+HUN_socialist_DEF: "The Hungarian Democratic People's Republic"
+HUN_bolshevik_leninist: "Hungarian People's Republic"
+HUN_bolshevik_leninist_DEF: "The Hungarian People's Republic"
+HUN_marxist_leninist: "Hungarian People's Republic"
+HUN_marxist_leninist_DEF: "The Hungarian People's Republic"
+
+### Hyderabad/Telagana ###
+HYD: "Hyderabad"
+HYD_DEF: "The State of Hyderabad"
+HYD_ADJ: "Hyderabadi"
+
+HYD_socialist: "Telaganese Republic"
+HYD_socialist_DEF: "The Telaganese Democratic Republic"
+HYD_bolshevik_leninist: "Telaganese Republic"
+HYD_bolshevik_leninist_DEF: "The Telaganese Republic"
+HYD_marxist_leninist: "Telaganese Republic"
+HYD_marxist_leninist_DEF: "The Telaganese Republic"
+HYD_socialist_ADJ: "Telaganese"
+HYD_bolshevik_leninist_ADJ: "Telaganese"
+HYD_marxist_leninist_ADJ: "Telaganese"
+
+### Iceland ###
+ICE: "Iceland"
+ICE_DEF: "Iceland"
+ICE_ADJ: "Icelandic"
+
+ICE_national_socialist: "Icelandic State"
+ICE_national_socialist_DEF: "The Icelandic State"
+ICE_fascist: "Icelandic State"
+ICE_fascist_DEF: "The Icelandic State"
+
+ICE_bolshevik_leninist: "Worker's Republic of Iceland"
+ICE_bolshevik_leninist_DEF: "The Worker's Republic of Iceland"
+ICE_marxist_leninist: "Worker's Republic of Iceland"
+ICE_marxist_leninist_DEF: "The Worker's Republic of Iceland"
+
+### Iceland 2 ###
+ICL: "Second Republic of Iceland"
+ICL_DEF: "The Second Republic of Iceland"
+ICL_ADJ: "Icelandic"
+
+ICL_national_socialist: "Icelandic Authority"
+ICL_national_socialist_DEF: "The Icelandic Authority"
+ICL_fascist: "Icelandic Authority"
+ICL_fascist_DEF: "The Icelandic Authority"
+ICL_paternal_autocrat: "Icelandic Authority"
+ICL_paternal_autocrat_DEF: "The Icelandic Authority"
+
+### MISSING TAG: IDC. IF FOUND, PLEASE MOVE HERE
+#Phantom Tag, legacy flags - AGA
+
+### Idel-Ural ###
+IDE: "Idel-Ural"
+IDE_DEF: "Idel-Ural"
+IDE_ADJ: "Uralic"
+
+### Italian East Africa ###
+IEA: "Italian East Africa"
+IEA_DEF: "Italian East Africa"
+IEA_ADJ: "Italian East African"
+
+### India 2 ###
+IND: "India"
+IND_DEF: "India"
+IND_ADJ: "Indian"
+
+### Indonesia 2 ###
+INO: "Indonesia"
+INO_DEF: "Indonesian"
+INO_ADJ: "Indonesian"
+
+### Indonesia ###
+INS: "Republic of Indonesia"
+INS_DEF: "The Republic of Indonesia"
+INS_ADJ: "Indonesian"
+
+### Imamate of Oman ###
+IOM: "Imamate of Oman"
+IOM_DEF: "The Imamate of Oman"
+IOM_ADJ: "Omani"
+
+### Ireland ###
+IRE: "Ireland"
+IRE_DEF: "Ireland"
+IRE_ADJ: "Irish"
+
+IRE_national_socialist: "Irish Union State"
+IRE_national_socialist_DEF: "The Irish Union State"
+IRE_fascist: "Irish Union State"
+IRE_fascist_DEF: "The Irish Union State"
+IRE_paternal_autocrat: "Ireland"
+IRE_paternal_autocrat_DEF: "Ireland"
+
+IRE_conservative: "Ireland"
+IRE_conservative_DEF: "Ireland"
+IRE_liberal: "Ireland"
+IRE_liberal_DEF: "Ireland"
+IRE_social_democrat: "Ireland"
+IRE_social_democrat_DEF: "Ireland"
+
+IRE_socialist: "People's Republic of Ireland"
+IRE_socialist_DEF: "The People's Republic of Ireland"
+IRE_bolshevik_leninist: "People's Republic of Ireland"
+IRE_bolshevik_leninist_DEF: "The People's Republic of Ireland"
+IRE_marxist_leninist: "People's Republic of Ireland"
+IRE_marxist_leninist_DEF: "The People's Republic of Ireland"
+
+### PDR-Command Siberia (Irkutsk) ###
+IRK: "PDR-Command Siberia"
+IRK_DEF: "The PDR-Command Siberia"
+IRK_ADJ: "Russian"
+
+### Iraq ###
+IRQ: "Iraq"
+IRQ_DEF: "Iraq"
+IRQ_ADJ: "Iraqi"
+
+IRQ_national_socialist: "Arab Republic of Iraq"
+IRQ_national_socialist_DEF: "The Arab Republic of Iraq"
+IRQ_fascist: "Arab Republic of Iraq"
+IRQ_fascist_DEF: "The Arab Republic of Iraq"
+IRQ_paternal_autocrat: "Hashemite Kingdom of Iraq"
+IRQ_paternal_autocrat_DEF: "The Hashemite Kingdom of Iraq"
+
+IRQ_conservative: "Hashemite Kingdom of Iraq"
+IRQ_conservative_DEF: "The Hashemite Kingdom of Iraq"
+IRQ_liberal: "Hashemite Kingdom of Iraq"
+IRQ_liberal_DEF: "The Hashemite Kingdom of Iraq"
+IRQ_social_democrat: "Hashemite Kingdom of Iraq"
+IRQ_social_democrat_DEF: "The Hashemite Kingdom of Iraq"
+
+IRQ_socialist: "People's Republic of Iraq"
+IRQ_socialist_DEF: "The People's Republic of Iraq"
+IRQ_bolshevik_leninist: "People's Republic of Iraq"
+IRQ_bolshevik_leninist_DEF: "The People's Republic of Iraq"
+IRQ_marxist_leninist: "People's Republic of Iraq"
+IRQ_marxist_leninist_DEF: "The People's Republic of Iraq"
+
+### Istrian-Slovenian Coalition ###
+ISC: "Istrian-Slovenian Coalition"
+ISC_DEF: "The Istrian-Slovenian Coalition"
+ISC_ADJ: "Istrian-Slovenian"
+
+ISC_paternal_autocrat: "Yugoslav Royalist Army in Istria and Slovenia"
+ISC_paternal_autocrat_DEF: "The Yugoslav Royalist Army in Istria and Slovenia"
+ISC_paternal_autocrat_ADJ: "Istrian-Slovenian"
+
+### Israel ###
+ISR: "State of Israel"
+ISR_DEF: "The State of Israel"
+ISR_ADJ: "Israeli"
+
+
+### Italy ###
+ITA: "Kingdom of Italy"
+ITA_DEF: "The Kingdom of Italy"
+ITA_ADJ: "Italian"
+
+ITA_national_socialist: "Italian Social Republic"
+ITA_national_socialist_DEF: "The Italian Social Republic"
+
+ITA_socialist: "Socialist Republic of Italy"
+ITA_socialist_DEF: "The Socialist Republic of Italy"
+ITA_bolshevik_leninist: "Socialist Republic of Italy"
+ITA_bolshevik_leninist_DEF: "The Socialist Republic of Italy"
+ITA_marxist_leninist: "Socialist Republic of Italy"
+ITA_marxist_leninist_DEF: "The Socialist Republic of Italy"
+
+### Ivory Coast/Cote d'Ivoire ###
+IVO: "Republic of Cote d'Ivoire"
+IVO_DEF: "The Republic of Cote d'Ivoire"
+IVO_ADJ: "Ivorian"
+
+IVO_socialist: "Socialist Republic of Cote d'Ivoire"
+IVO_socialist_DEF: "The Socialist Republic of Cote d'Ivoire"
+IVO_bolshevik_leninist: "Socialist Republic of Cote d'Ivoire"
+IVO_bolshevik_leninist_DEF: "The Socialist Republic of Cote d'Ivoire"
+IVO_marxist_leninist: "Socialist Republic of Cote d'Ivoire"
+IVO_marxist_leninist_DEF: "The Socialist Republic of Cote d'Ivoire"
+
+### Jamaica ###
+JAM: "Jamaica"
+JAM_DEF: "Jamaica"
+JAM_ADJ: "Jamaican"
+
+### Japan ###
+JAP: "Japan"
+JAP_DEF: "The State of Japan"
+JAP_ADJ: "Japanese"
+
+JAP_national_socialist: "Empire of Japan"
+JAP_national_socialist_DEF: "The Empire of Japan"
+
+JAP_socialist: "Republic of Japan"
+JAP_socialist_DEF: "The Republic of Japan"
+JAP_bolshevik_leninist: "People's Republic of Japan"
+JAP_bolshevik_leninist_DEF: "The People's Republic of Japan"
+JAP_marxist_leninist: "Democratic People's Republic of Japan"
+JAP_marxist_leninist_DEF: "The Democratic People's Republic of Japan"
+
+### MISSING TAG: JGR. IF FOUND, PLEASE MOVE HERE
+#Phantom Tag, legacy flags, pending reusing - AGA
+
+### Confederal Districts/Jerusalem ###
+JLM: "Confederal Districts"
+JLM_DEF: "The Confederal Districts"
+JLM_ADJ: "Confederal"
+
+### Jordan ###
+JOR: "Hashemite Kingdom of Transjordan"
+JOR_DEF: "The Hashemite Kingdom of Transjordan"
+JOR_ADJ: "Jordanian"
+
+JOR_socialist: "Republic of Transjordan"
+JOR_socialist_DEF: "The Republic of Transjordan"
+JOR_bolshevik_leninist: "People's Republic of Transjordan"
+JOR_bolshevik_leninist_DEF: "The People's Republic of Transjordan"
+JOR_marxist_leninist: "People's Republic of Transjordan"
+JOR_marxist_leninist_DEF: "The People's Republic of Transjordan"
+
+### Urals Liberation Command/Kalmykia ###
+KAM: "Urals Liberation Army"
+KAM_DEF: "The Urals Liberation Army"
+KAM_ADJ: "Uralian"
+
+### Karelia ###
+KAR: "Karelia"
+KAR_DEF: "Karelia"
+KAR_ADJ: "Karelian"
+
+KAR_national_socialist: "Karelian State"
+KAR_national_socialist_DEF: "The Karelian State"
+KAR_fascist: "Karelian State"
+KAR_fascist_DEF: "The Karelian State"
+KAR_paternal_autocrat: "Karelian State"
+KAR_paternal_autocrat_DEF: "The Karelian State"
+
+KAR_conservative: "Republic of Karelia"
+KAR_conservative_DEF: "The Republic of Karelia"
+KAR_liberal: "Republic of Karelia"
+KAR_liberal_DEF: "The Republic of Karelia"
+KAR_social_democrat: "Republic of Karelia"
+KAR_social_democrat_DEF: "The Republic of Karelia"
+
+KAR_socialist: "Soviet Republic of Karelia"
+KAR_socialist_DEF: "The Soviet Republic of Karelia"
+KAR_bolshevik_leninist: "Soviet Republic of Karelia"
+KAR_bolshevik_leninist_DEF: "The Soviet Republic of Karelia"
+KAR_marxist_leninist: "Soviet Republic of Karelia"
+KAR_marxist_leninist_DEF: "The Soviet Republic of Karelia"
+
+### Kazakhstan ###
+KAZ: "Kazakhstan"
+KAZ_DEF: "Kazakhstan"
+KAZ_ADJ: "Kazakh"
+
+KAZ_paternal_autocrat: "Kazakh Military Okrug"
+KAZ_paternal_autocrat_DEF: "The Kazakh Military Okrug"
+
+KAZ_socialist: "Kazakh Military Okrug"
+KAZ_socialist_DEF: "The Kazakh Military Okrug"
+KAZ_bolshevik_leninist: "Kazakh Military Okrug"
+KAZ_bolshevik_leninist_DEF: "The Kazakh Military Okrug"
+KAZ_marxist_leninist: "Kazakh Military Okrug"
+KAZ_marxist_leninist_DEF: "The Kazakh Military Okrug"
+
+### Kachin State ###
+KCH: "Kachin State"
+KCH_DEF: "The Kachin State"
+KCH_ADJ: "Kachin"
+
+KCH_socialist: "Socialist Republic of Kachin"
+KCH_socialist_DEF: "The Socialist Republic of Kachin"
+KCH_bolshevik_leninist: "Socialist Republic of Kachin"
+KCH_bolshevik_leninist_DEF: "The Socialist Republic of Kachin"
+KCH_marxist_leninist: "Socialist Republic of Kachin"
+KCH_marxist_leninist_DEF: "The Socialist Republic of Kachin"
+
+### Krasnoyarsk Emergency Government ###
+KCS: "Krasnoyarsk Emergency Government"
+KCS_DEF: "The Krasnoyarsk Emergency Government"
+KCS_ADJ: "Krasnoyarskian"
+
+### Kenya ###
+KEN: "Republic of Kenya"
+KEN_DEF: "The Republic of Kenya"
+KEN_ADJ: "Kenyan"
+
+### Kyrgyzstan 2 ###
+KGZ: "Kyrgyzstan"
+KGZ_DEF: "Kyrgyzstan"
+KGZ_ADJ: "Kyrgyz"
+
+### Khiva ###
+KHV: "Khiva"
+KHV_DEF: "Khiva"
+KHV_ADJ: "Khivan"
+
+KHV_paternal_autocrat: "Khanate of Khiva"
+KHV_paternal_autocrat_DEF: "The Khanate of Khiva"
+
+KHV_socialist: "Khorezm People's Soviet Republic"
+KHV_socialist_DEF: "The Khorezm People's Soviet Republic"
+KHV_bolshevik_leninist: "Khorezm People's Soviet Republic"
+KHV_bolshevik_leninist_DEF: "The Khorezm People's Soviet Republic"
+KHV_marxist_leninist: "Khorezm People's Soviet Republic"
+KHV_marxist_leninist_DEF: "The Khorezm People's Soviet Republic"
+
+### North Vietnam ###
+KMV: "North Vietnam"
+KMV_DEF: "North Vietnam"
+KMV_ADJ: "Vietnamese"
+
+KMV_national_socialist: "Greater Vietnamese State"
+KMV_national_socialist_DEF: "The Greater Vietnamese State"
+KMV_fascist: "Greater Vietnamese State"
+KMV_fascist_DEF: "The Greater Vietnamese State"
+KMV_paternal_autocrat: "Vietnamese Republic"
+KMV_paternal_autocrat_DEF: "The Vietnamese Republic"
+
+KMV_conservative: "Vietnamese Republic"
+KMV_conservative_DEF: "The Vietnamese Republic"
+KMV_liberal: "Vietnamese Republic"
+KMV_liberal_DEF: "The Vietnamese Republic"
+KMV_social_democrat: "Vietnamese Republic"
+KMV_social_democrat_DEF: "The Vietnamese Republic"
+
+KMV_marxist_leninist: "People's Republic of Vietnam"
+KMV_marxist_leninist_DEF: "The People's Republic of Vietnam"
+KMV_bolshevik_leninist: "People's Republic of Vietnam"
+KMV_bolshevik_leninist_DEF: "The People's Republic of Vietnam"
+KMV_socialist: "People's Republic of Vietnam"
+KMV_socialist_DEF: "The People's Republic of Vietnam"
+
+### Circassia ###
+KMY: "Circassia"
+KMY_DEF: "Circassia"
+KMY_ADJ: "Circassian"
+
+KMY_paternal_autocrat: "State of Circassia"
+KMY_paternal_autocrat_DEF: "The State of Circassia"
+
+KMY_conservative: "Circassian Confederation"
+KMY_conservative_DEF: "The Circassian Confederation"
+KMY_liberal: "Circassian Confederation"
+KMY_liberal_DEF: "The Circassian Confederation"
+KMY_social_democrat: "Circassian Confederation"
+KMY_social_democrat_DEF: "The Circassian Confederation"
+
+KMY_socialist: "Circassian Federative Socialist Republic"
+KMY_socialist_DEF: "The Circassian Federative Socialist Republic"
+KMY_bolshevik_leninist: "Circassian Federative Socialist Republic"
+KMY_bolshevik_leninist_DEF: "The Circassian Federative Socialist Republic"
+KMY_marxist_leninist: "Circassian Federative Socialist Republic"
+KMY_marxist_leninist_DEF: "The Circassian Federative Socialist Republic"
+
+### Red Karen ###
+KNI: "Red Karen"
+KNI_DEF: "Red Karen"
+KNI_ADJ: "Karenni"
+
+KNI_national_socialist: "Red Karen"
+KNI_national_socialist_DEF: "Red Karen"
+KNI_fascist: "Red Karen"
+KNI_fascist_DEF: "Red Karen"
+KNI_paternal_autocrat: "Karenni State"
+KNI_paternal_autocrat_DEF: "Karenni State"
+
+KNI_conservative: "Karenni Republic"
+KNI_conservative_DEF: "The Karenni Republic"
+KNI_liberal: "Karenni Republic"
+KNI_liberal_DEF: "The Karenni Republic"
+KNI_social_democrat: "Karenni Republic"
+KNI_social_democrat_DEF: "The Karenni Republic"
+
+KNI_socialist: "Kayah Socialist Republic"
+KNI_socialist_DEF: "The Kayah Socialist Republic"
+KNI_bolshevik_leninist: "Kayah Socialist Republic"
+KNI_bolshevik_leninist_DEF: "The Kayah Socialist Republic"
+KNI_marxist_leninist: "Kayah Socialist Republic"
+KNI_marxist_leninist_DEF: "The Kayah Socialist Republic"
+
+### Kokang ###
+KOK: "Kokang"
+KOK_DEF: "Kokang"
+KOK_ADJ: "Kokangese"
+
+KOK_national_socialist: "Kokang Clique"
+KOK_national_socialist_DEF: "The Kokang Clique"
+KOK_fascist: "Kokang Clique"
+KOK_fascist_DEF: "The Kokang Clique"
+KOK_paternal_autocrat: "Chiefdom of Kokang"
+KOK_paternal_autocrat_DEF: "The Chiefdom of Kokang"
+
+KOK_conservative: "Kokang"
+KOK_conservative_DEF: "Kokang"
+KOK_liberal: "Kokang"
+KOK_liberal_DEF: "Kokang"
+KOK_social_democrat: "Kokang"
+KOK_social_democrat_DEF: "Kokang"
+
+KOK_socialist: "Kokang Revolutionary Base Area"
+KOK_socialist_DEF: "The Kokang Revolutionary Base Area"
+KOK_bolshevik_leninist: "Kokang Revolutionary Base Area"
+KOK_bolshevik_leninist_DEF: "The Kokang Revolutionary Base Area"
+KOK_marxist_leninist: "Kokang Revolutionary Base Area"
+KOK_marxist_leninist_DEF: "The Kokang Revolutionary Base Area"
+
+### Korea ###
+KOR: "Democratic Republic of Korea"
+KOR_DEF: "The Democratic Republic of Korea"
+KOR_ADJ: "Korean"
+
+KOR_national_socialist: "Republic of Korea"
+KOR_national_socialist_DEF: "The Republic of Korea"
+KOR_fascist: "Republic of Korea"
+KOR_fascist_DEF: "The Republic of Korea"
+KOR_paternal_autocrat: "Republic of Korea"
+KOR_paternal_autocrat_DEF: "The Republic of Korea"
+
+KOR_bolshevik_leninist: "People's Republic of Korea"
+KOR_bolshevik_leninist_DEF: "The People's Republic of Korea"
+KOR_marxist_leninist: "People's Republic of Korea"
+KOR_marxist_leninist_DEF: "The People's Republic of Korea"
+
+### Kosovo ###
+KOS: "Kosovo"
+KOS_DEF: "Kosovo"
+KOS_ADJ: "Kosovar"
+
+KOS_national_socialist: "Dardania"
+KOS_national_socialist_DEF: "The State of Dardania"
+KOS_fascist: "Dardania"
+KOS_fascist_DEF: "The State of Dardania"
+
+KOS_socialist: "Autonomous State of Kosovo"
+KOS_socialist_DEF: "The Autonomous State of Kosovo"
+KOS_marxist_leninist: "Autonomous State of Kosovo"
+KOS_marxist_leninist_DEF: "The Autonomous State of Kosovo"
+KOS_bolshevik_leninist: "Autonomous State of Kosovo"
+KOS_bolshevik_leninist_DEF: "The Autonomous State of Kosovo"
+
+### Krasnoyarsk ###
+KRA: "Krasnoyarsk"
+KRA_DEF: "Krasnoyarsk"
+KRA_ADJ: "Krasnoyarsk"
+
+KRA_socialist: "Krasnoyarsk Soviet Government"
+KRA_socialist_DEF: "The Krasnoyarsk Soviet Government"
+KRA_bolshevik_leninist: "Krasnoyarsk Soviet Socialist Republic"
+KRA_bolshevik_leninist_DEF: "The Krasnoyarsk Soviet Socialist Republic"
+KRA_marxist_leninist: "Krasnoyarsk Soviet Socialist Republic"
+KRA_marxist_leninist_DEF: "The Krasnoyarsk Soviet Socialist Republic"
+
+### Kawthoolei ###
+KRN: "Kawthoolei"
+KRN_DEF: "Kawthoolei"
+KRN_ADJ: "Karen"
+
+KRN_national_socialist: "Greater Kawthoolei"
+KRN_national_socialist_DEF: "Greater Kawthoolei"
+KRN_fascist: "Greater Kawthoolei"
+KRN_fascist_DEF: "Greater Kawthoolei"
+KRN_paternal_autocrat: "Karen State"
+KRN_paternal_autocrat_DEF: "The Karen State"
+
+KRN_conservative: "State of Kawthoolei"
+KRN_conservative_DEF: "The State of Kawthoolei"
+KRN_liberal: "State of Kawthoolei"
+KRN_liberal_DEF: "The State of Kawthoolei"
+KRN_social_democrat: "Karen State"
+KRN_social_democrat_DEF: "The Karen State"
+
+KRN_socialist: "Karen Socialist Republic"
+KRN_socialist_DEF: "The Karen Socialist Republic"
+KRN_bolshevik_leninist: "Karen Socialist Republic"
+KRN_bolshevik_leninist_DEF: "The Karen Socialist Republic"
+KRN_marxist_leninist: "Karen Socialist Republic"
+KRN_marxist_leninist_DEF: "The Karen Socialist Republic"
+
+### Kalmyk Reds ###
+KRU: "Kalmyk Red Army"
+KRU_DEF: "The Kalmyk Red Army"
+KRU_ADJ: "Red Kalmyk"
+
+### Jammu and Kashmir ###
+KSH: "Jammu and Kashmir"
+KSH_DEF: "Jammu and Kashmir" 
+KSH_ADJ: "Kashmiri"
+
+KSH_national_socialist: "Kashmiri State"
+KSH_national_socialist_DEF: "Kashmiri State"
+KSH_fascist: "Islamic Azad Kashmir"
+KSH_fascist_DEF: "Islamic Azad Kashmir"
+KSH_paternal_autocrat: "Jammu and Kashmir"
+KSH_paternal_autocrat_DEF: "Jammu and Kashmir" 
+
+KSH_conservative: "Jammu and Kashmir"
+KSH_conservative_DEF: "Jammu and Kashmir"
+KSH_liberal: "Jammu and Kashmir"
+KSH_liberal_DEF: "Jammu and Kashmir"
+KSH_social_democrat: "Jammu and Kashmir"
+KSH_social_democrat_DEF: "Jammu and Kashmir"
+
+KSH_socialist: "Republic of Jammu and Kashmir"
+KSH_socialist_DEF: "Republic of Jammu and Kashmir"
+KSH_bolshevik_leninist: "Republic of Jammu and Kashmir"
+KSH_bolshevik_leninist_DEF: "Republic of Jammu and Kashmir"
+KSH_marxist_leninist: "Republic of Jammu and Kashmir"
+KSH_marxist_leninist_DEF: "Republic of Jammu and Kashmir"
+
+### MISSING TAG: KSP. IF FOUND, PLEASE MOVE HERE
+#Phantom Tag, legacy flags - AGA
+
+### Kurdistan ###
+KUR: "Kurdistan"
+KUR_DEF: "Kurdistan"
+KUR_ADJ: "Kurdish"
+
+KUR_conservative: "Republic of Kurdistan"
+KUR_conservative_DEF: "The Republic of Kurdistan"
+KUR_liberal: "Republic of Kurdistan"
+KUR_liberal_DEF: "The Republic of Kurdistan"
+KUR_social_democrat: "Republic of Kurdistan"
+KUR_social_democrat_DEF: "The Republic of Kurdistan"
+
+KUR_socialist: "Democratic Socialist Republic of Kurdistan"
+KUR_socialist_DEF: "The Democratic Socialist Republic of Kurdistan"
+KUR_bolshevik_leninist: "Democratic Socialist Republic of Kurdistan"
+KUR_bolshevik_leninist_DEF: "The Democratic Socialist Republic of Kurdistan"
+KUR_marxist_leninist: "Democratic Socialist Republic of Kurdistan"
+KUR_marxist_leninist_DEF: "The Democratic Socialist Republic of Kurdistan"
+
+### Kuwait ###
+KUW: "Sheikhdom of Kuwait"
+KUW_DEF: "The Sheikhdom of Kuwait"
+KUW_ADJ: "Kuwaiti"
+
+
+
+### Kyrgyzstan ###
+KYR: "State of Kyrgyzstan"
+KYR_DEF: "The State of Kyrgyzstan"
+KYR_ADJ: "Kyrgyz"
+
+### Kyushu ###
+KYS: "State of Kyushu"
+KYS_DEF: "The State of Kyushu"
+KYS_ADJ: "Kyushian"
+
+### Laos ###
+LAO: "State of Laos"
+LAO_DEF: "The State of Laos"
+LAO_ADJ: "Laotian"
+
+LAO_socialist: "Lao People's Democratic Republic"
+LAO_socialist_DEF: "The Lao People's Democratic Republic"
+LAO_bolshevik_leninist: "Lao People's Democratic Republic"
+LAO_bolshevik_leninist_DEF: "The Lao People's Democratic Republic"
+LAO_marxist_leninist: "Lao People's Democratic Republic"
+LAO_marxist_leninist_DEF: "The Lao People's Democratic Republic"
+
+### Latvia ###
+LAT: "Republic of Latvia"
+LAT_DEF: "The Republic of Latvia"
+
+LAT_socialist: "Socialist Republic of Latvia"
+LAT_socialist_DEF: "The Socialist Republic of Latvia"
+LAT_bolshevik_leninist: "Socialist Republic of Latvia"
+LAT_bolshevik_leninist_DEF: "The Socialist Republic of Latvia"
+LAT_marxist_leninist: "Latvian Soviet Socialist Republic"
+LAT_marxist_leninist_DEF: "The Latvian Soviet Socialist Republic"
+
+LAT_ADJ: "Latvian"
+
+### Lazarie ###
+LAZ_: "Republic of Lazarie"
+LAZ_DEF: "The Republic of Lazarie"
+LAZ_ADJ: "Lazarian"
+
+### Libya ###
+LBA: "Libya"
+LBA_DEF: "Libya"
+LBA_ADJ: "Libyan"
+
+LBA_national_socialist: "Arab State of Libya"
+LBA_national_socialist_DEF: "The Arab State of Libya"
+LBA_fascist: "Arab State of Libya"
+LBA_fascist_DEF: "The Arab State of Libya"
+LBA_paternal_autocrat: "United Kingdoms of Libya"
+LBA_paternal_autocrat_DEF: "The United Kingdoms of Libya"
+
+LBA_conservative: "State of Libya"
+LBA_conservative_DEF: "The State of Libya"
+LBA_liberal: "State of Libya"
+LBA_liberal_DEF: "The State of Libya"
+LBA_social_democrat: "Arab Republic of Libya"
+LBA_social_democrat_DEF: "The Arab Republic of Libya"
+
+LBA_socialist: "Arab Republic of Libya"
+LBA_socialist_DEF: "The Arab Republic of Libya"
+LBA_bolshevik_leninist: "Union of Libya"
+LBA_bolshevik_leninist_DEF: "The Union of Libya"
+LBA_marxist_leninist: "Libyan Socialist Republic"
+LBA_marxist_leninist_DEF: "The Libyan Socialist Republic"
+
+### Lebanon ###
+LEB: "Lebanon"
+LEB_DEF: "Lebanon"
+LEB_ADJ: "Lebanese"
+
+LEB_national_socialist: "Lebanon Free State"
+LEB_national_socialist_DEF: "The Lebanon Free State"
+LEB_fascist: "Lebanese Republic"
+LEB_fascist_DEF: "The Lebanese Republic"
+LEB_paternal_autocrat: "Lebanese Republic"
+LEB_paternal_autocrat_DEF: "The Lebanese Republic"
+
+LEB_conservative: "Lebanese Republic"
+LEB_conservative_DEF: "The Lebanese Republic"
+LEB_liberal: "Lebanese Republic"
+LEB_liberal_DEF: "The Lebanese Republic"
+LEB_social_democrat: "Lebanese Republic"
+LEB_social_democrat_DEF: "The Lebanese Republic"
+
+LEB_socialist: "Lebanese Arab Republic"
+LEB_socialist_DEF: "The Lebanese Arab Republic"
+LEB_bolshevik_leninist: "Lebanese Socialist Republic"
+LEB_bolshevik_leninist_DEF: "The Lebanese Socialist Republic"
+LEB_marxist_leninist: "Lebanese Socialist Republic"
+LEB_marxist_leninist_DEF: "The Lebanese Socialist Republic"
+
+### Lesotho ###
+LES: "Kingdom of Basutoland"
+LES_DEF: "The Kingdom of Basutoland"
+LES_ADJ: "Basotho"
+
+LES_socialist: "Lesothoan Socialist Republic"
+LES_socialist_DEF: "The Socialist Republic of Lesotho"
+LES_bolshevik_leninist: "Lesothoan Socialist Republic"
+LES_bolshevik_leninist_DEF: "The Socialist Republic of Lesotho"
+LES_marxist_leninist: "Lesothoan Socialist Republic"
+LES_marxist_leninist_DEF: "The Socialist Republic of Lesotho"
+
+### Liberia ###
+LIB: "Republic of Liberia"
+LIB_DEF: "The Republic of Liberia"
+LIB_ADJ: "Liberian"
+
+### Lithuania ###
+LIT: "Lithuania"
+LIT_DEF: "Lithuania"
+LIT_ADJ: "Lithuanian"
+
+LIT_national_socialist: "Lithuanian Union State"
+LIT_national_socialist_DEF: "The Lithuanian Union State"
+LIT_fascist: "Lithuanian Union State"
+LIT_fascist_DEF: "The Lithuanian Union State"
+LIT_paternal_autocrat: "Republic of Lithuania"
+LIT_paternal_autocrat_DEF: "The Republic of Lithuania"
+
+LIT_conservative: "Republic of Lithuania"
+LIT_conservative_DEF: "The Republic of Lithuania"
+LIT_liberal: "Republic of Lithuania"
+LIT_liberal_DEF: "The Republic of Lithuania"
+LIT_social_democrat: "Republic of Lithuania"
+LIT_social_democrat_DEF: "The Republic of Lithuania"
+
+LIT_socialist: "Socialist Republic of Lithuania"
+LIT_socialist_DEF: "The Socialist Republic of Lithuania"
+LIT_bolshevik_leninist: "Socialist Republic of Lithuania"
+LIT_bolshevik_leninist_DEF: "The Socialist Republic of Lithuania"
+LIT_marxist_leninist: "Socialist Republic of Lithuania"
+LIT_marxist_leninist_DEF: "The Socialist Republic of Lithuania"
+
+### Sri Lanka 2 ### 
+LKA: "Sri Lanka"
+LKA_DEF: "Sri Lanka"
+LKA_ADJ: "Sri Lankan"
+
+### Kingdom of Lo/Upper Mustang ###
+LOL: "Kingdom of Lo"
+LOL_DEF: "The Kingdom of Lo"
+LOL_ADJ: "Mustang"
+
+### Luxembourg ###
+LUX: "Grand Duchy of Luxembourg"
+LUX_DEF: "The Grand Duchy of Luxembourg"
+LUX_ADJ: "Luxembourgish"
+
+LUX_socialist: "Luxembourg Commune"
+LUX_socialist_DEF: "The Luxembourg Commune"
+LUX_bolshevik_leninist: "Luxembourg Commune"
+LUX_bolshevik_leninist_DEF: "The Luxembourg Commune"
+LUX_marxist_leninist: "Luxembourg Commune"
+LUX_marxist_leninist_DEF: "The Luxembourg Commune"
+
+### Dagestan ### 
+LZG: "Dagestan Confederation"
+LZG_DEF: "The Dagestan Confederation"
+LZG_ADJ: "Dagestani"
+
+LZG_conservative: "Federal Republic of Dagestan"
+LZG_conservative_DEF: "The Federal Republic of Dagestan"
+LZG_liberal: "Federal Republic of Dagestan"
+LZG_liberal_DEF: "The Federal Republic of Dagestan"
+LZG_social_democrat: "Federal Republic of Dagestan"
+LZG_social_democrat_DEF: "The Federal Republic of Dagestan"
+
+LZG_socialist: "Dagestani Soviet Republic"
+LZG_socialist_DEF: "The Dagestani Soviet Republic"
+LZG_bolshevik_leninist: "Dagestani Soviet Republic"
+LZG_bolshevik_leninist_DEF: "The Dagestani Soviet Republic"
+LZG_marxist_leninist: "Dagestani Soviet Republic"
+LZG_marxist_leninist_DEF: "The Dagestani Soviet Republic"
+
+### Madagascar ###
+MAD: "Malagasy Republic"
+MAD_DEF: "The Malagasy Republic"
+MAD_ADJ: "Malagasy"
+
+MAD_bolshevik_leninist: "Socialist Republic of Madagascar"
+MAD_bolshevik_leninist_DEF: "The Socialist Republic of Madagascar"
+MAD_marxist_leninist: "Socialist Republic of Madagascar"
+MAD_marxist_leninist_DEF: "The Socialist Republic of Madagascar"
+
+### Malaya ###
+MAL: "Malaya"
+MAL_DEF: "Malaya"
+MAL_ADJ: "Malayan"
+
+MAL_national_socialist: "State of Malaya"
+MAL_national_socialist_DEF: "The State of Malaya"
+MAL_fascist: "State of Malaya"
+MAL_fascist_DEF: "The State of Malaya"
+MAL_paternal_autocrat: "Federation of Malaya"
+MAL_paternal_autocrat_DEF: "The Federation of Malaya"
+
+MAL_conservative: "Federation of Malaya"
+MAL_conservative_DEF: "The Federation of Malaya"
+MAL_liberal: "Federation of Malaya"
+MAL_liberal_DEF: "The Federation of Malaya"
+MAL_social_democrat: "Federation of Malaya"
+MAL_social_democrat_DEF: "The Federation of Malaya"
+
+MAL_socialist: "People's Republic of Malaya"
+MAL_socialist_DEF: "The People's Republic of Malaya"
+MAL_bolshevik_leninist: "People's Republic of Malaya"
+MAL_bolshevik_leninist_DEF: "The People's Republic of Malaya"
+MAL_marxist_leninist: "People's Republic of Malaya"
+MAL_marxist_leninist_DEF: "The People's Republic of Malaya"
+
+### Dongbei/Manchuria ###
+MAN: "Dongbei"
+MAN_DEF: "Dongbei"
+MAN_ADJ: "Dongbeian"
+
+MAN_socialist: "Democratic Republic of Northeast China"
+MAN_socialist_DEF: "The Democratic Republic of Northeast China"
+MAN_bolshevik_leninist: "Democratic Republic of Northeast China"
+MAN_bolshevik_leninist_DEF: "The Democratic Republic of Northeast China"
+MAN_marxist_leninist: "Democratic Republic of Northeast China"
+MAN_marxist_leninist_DEF: "The Democratic Republic of Northeast China"
+
+### Dravida Nadu ###
+MAR: "Dravida Nadu"
+MAR_DEF: "Dravida Nadu"
+
+MAR_bolshevik_leninist: "Socialist Republic of Dravida Nadu"
+MAR_bolshevik_leninist_DEF: "The Socialist Republic of Dravida Nadu"
+MAR_marxist_leninist: "Dravida Nadu"
+MAR_marxist_leninist_DEF: "The Socialist Republic of Dravida Nadu"
+MAR_ADJ: "Dravidian"
+
+### Macedonia ###
+MCD: "Macedonia"
+MCD_DEF: "Macedonia"
+MCD_ADJ: "Macedonian"
+
+MCD_national_socialist: "Macedonian State"
+MCD_national_socialist_DEF: "The Macedonian State"
+MCD_fascist: "Macedonian State"
+MCD_fascist_DEF: "The Macedonian State"
+MCD_paternal_autocrat: "Macedonian State"
+MCD_paternal_autocrat_DEF: "The Macedonian State"
+
+MCD_conservative: "Democratic Republic of Macedonia"
+MCD_conservative_DEF: "The Democratic Republic of Macedonia"
+MCD_liberal: "Republic of Macedonia"
+MCD_liberal_DEF: "The Democratic Republic of Macedonia"
+MCD_social_democrat: "Democratic Republic of Macedonia"
+MCD_social_democrat_DEF: "The Democratic Republic of Macedonia"
+
+MCD_socialist: "Socialist Republic of Macedonia"
+MCD_socialist_DEF: "The Socialist Republic of Macedonia"
+MCD_bolshevik_leninist: "Socialist Republic of Macedonia"
+MCD_bolshevik_leninist_DEF: "The Socialist Republic of Macedonia"
+MCD_marxist_leninist: "People's Democratic Republic of Macedonia"
+MCD_marxist_leninist_DEF: "The Socialist Republic of Macedonia"
+
+### Moldavia 2 ###
+MDA: "Moldavia"
+MDA_DEF: "Moldavia"
+MDA_ADJ: "Moldavian"
+
+### Mecklenburg ###
+MEK: "State of Mecklenburg"
+MEK_DEF: "The State of Mecklenburg"
+MEK_ADJ: "Mecklenburgian"
+
+MEK_socialist: "Mecklenburgian Soviet Republic"
+MEK_socialist_DEF: "The Mecklenburgian Soviet Republic"
+MEK_bolshevik_leninist: "Mecklenburgian Soviet Republic"
+MEK_bolshevik_leninist_DEF: "The Mecklenburgian Soviet Republic"
+MEK_marxist_leninist: "Mecklenburgian Soviet Republic"
+MEK_marxist_leninist_DEF: "The Mecklenburgian Soviet Republic"
+
+### Inner Mongolia ###
+MEN: "Inner Mongolia"
+MEN_DEF: "Inner Mongolia"
+MEN_ADJ: "Inner Mongolian"
+
+MEN_social_democrat: "Inner Mongolian People's Republic"
+MEN_social_democrat_DEF: "The Inner Mongolian People's Republic"
+MEN_bolshevik_leninist: "Inner Mongolian People's Republic"
+MEN_bolshevik_leninist_DEF: "The Inner Mongolian People's Republic"
+MEN_marxist_leninist: "Inner Mongolian People's Republic"
+MEN_marxist_leninist_DEF: "The Inner Mongolian People's Republic"
+
+### Mexico ###
+MEX: "Mexico"
+MEX_DEF: "Mexico"
+MEX_ADJ: "Mexican"
+
+MEX_national_socialist: "Synarchist State of Mexico"
+MEX_national_socialist_DEF: "Synarchist State of Mexico"
+MEX_fascist: "Synarchist State of Mexico"
+MEX_fascist_DEF: "Synarchist State of Mexico"
+MEX_paternal_autocrat: "United Mexican States"
+MEX_paternal_autocrat_DEF: "The United Mexican States"
+
+MEX_conservative: "United Mexican States"
+MEX_conservative_DEF: "The United Mexican States"
+MEX_liberal: "United Mexican States"
+MEX_liberal_DEF: "The United Mexican States"
+MEX_social_democrat: "United Mexican States"
+MEX_social_democrat_DEF: "The United Mexican States"
+
+MEX_socialist: "Socialist Republic of Mexico"
+MEX_socialist_DEF: "The Socialist Republic of Mexico"
+MEX_bolshevik_leninist: "Socialist Republic of Mexico"
+MEX_bolshevik_leninist_DEF: "The Socialist Republic of Mexico"
+MEX_marxist_leninist: "Socialist Republic of Mexico"
+MEX_marxist_leninist_DEF: "The Socialist Republic of Mexico"
+
+### Macedonia 2 ###
+MKD: "Macedonia"
+MKD_DEF: "Macedonia"
+MKD_ADJ: "Macedonian"
+
+### Maldives ###
+MLD: "Sultanate of Maldives"
+MLD_DEF: "The Sultanate of Maldives"
+MLD_ADJ: "Maldivian"
+
+### Mali ###
+MLI: "Federal Republic of Mali"
+MLI_DEF: "The Federal Republic of Mali"
+MLI_ADJ: "Malian"
+
+MLI_socialist: "People's Republic of Mali"
+MLI_socialist_DEF: "The People's Republic of Mali"
+MLI_bolshevik_leninist: "People's Republic of Mali"
+MLI_bolshevik_leninist_DEF: "The People's Republic of Mali"
+MLI_marxist_leninist: "People's Republic of Mali"
+MLI_marxist_leninist_DEF: "The People's Republic of Mali"
+
+### Malta ###
+MLT: "Republic of Malta"
+MLT_DEF: "The Republic of Malta"
+MLT_ADJ: "Maltese"
+
+### Malawi ###
+MLW: "Republic of Malawi"
+MLW_DEF: "The Republic of Malawi"
+MLW_ADJ: "Malawian"
+
+### Mon State ###
+MNN: "Mon State"
+MNN_DEF: "The Mon State"
+MNN_ADJ: "Mon"
+
+MNN_national_socialist: "State of Mon"
+MNN_national_socialist_DEF: "The State of Mon"
+MNN_fascist: "State of Mon"
+MNN_fascist_DEF: "The State of Mon"
+MNN_paternal_autocrat: "Free Mon State"
+MNN_paternal_autocrat_DEF: "The Free Mon State"
+
+MNN_conservative: "Mon State"
+MNN_conservative_DEF: "The Mon State"
+MNN_liberal: "Mon State"
+MNN_liberal_DEF: "The Mon State"
+MNN_social_democrat: "Mon State"
+MNN_social_democrat_DEF: "The Mon State"
+
+MNN_socialist: "Mon Socialist Republic"
+MNN_socialist_DEF: "The Mon Socialist Republic"
+MNN_bolshevik_leninist: "Mon Socialist Republic"
+MNN_bolshevik_leninist_DEF: "The Mon Socialist Republic"
+MNN_marxist_leninist: "Mon Socialist Republic"
+MNN_marxist_leninist_DEF: "The Mon Socialist Republic"
+
+### Montenegro ###
+MNT: "State of Montenegro"
+MNT_DEF: "The State of Montenegro"
+MNT_ADJ: "Montenegrin"
+
+MNT_socialist: "Socialist Republic of Montenegro"
+MNT_socialist_DEF: "The Socialist Republic of Montenegro"
+MNT_bolshevik_leninist: "Socialist Republic of Montenegro"
+MNT_bolshevik_leninist_DEF: "The Socialist Republic of Montenegro"
+MNT_marxist_leninist: "Socialist Republic of Montenegro"
+MNT_marxist_leninist_DEF: "The Socialist Republic of Montenegro"
+
+### Moldavia ###
+MOL: "Moldavia"
+MOL_DEF: "Moldavia"
+MOL_ADJ: "Moldavian"
+
+MOL_national_socialist: "State of Moldavia"
+MOL_national_socialist_DEF: "The State of Moldavia"
+MOL_fascist: "State of Moldavia"
+MOL_fascist_DEF: "The State of Moldavia"
+MOL_paternal_autocrat: "State of Moldavia"
+MOL_paternal_autocrat_DEF: "The State of Moldavia"
+
+MOL_conservative: "Moldavian Republic"
+MOL_conservative_DEF: "The Moldavian Republic"
+MOL_liberal: "Moldavian Republic"
+MOL_liberal_DEF: "The Moldavian Republic"
+MOL_social_democrat: "Moldavian Republic"
+MOL_social_democrat_DEF: "The Moldavian Republic"
+
+MOL_socialist: "Moldavian Socialist Republic"
+MOL_socialist_DEF: "The Moldavian Socialist Republic"
+MOL_bolshevik_leninist: "Moldavian Socialist Republic"
+MOL_bolshevik_leninist_DEF: "The Moldavian Socialist Republic"
+MOL_marxist_leninist: "Moldavian Socialist Republic"
+MOL_marxist_leninist_DEF: "The Moldavian Socialist Republic"
+
+### Mongolia ###
+MON: "Mongolia"
+MON_DEF: "Mongolia"
+MON_ADJ: "Mongolian"
+
+MON_national_socialist: "Mongol Empire"
+MON_national_socialist_DEF: "The Mongol Empire"
+MON_fascist: "Mongol Empire"
+MON_fascist_DEF: "The Mongol Empire"
+MON_paternal_autocrat: "Khanate of Mongolia"
+MON_paternal_autocrat_DEF: "The Khanate of Mongolia"
+
+MON_conservative: "Mongol State"
+MON_conservative_DEF: "The Mongol State"
+MON_liberal: "Mongol State"
+MON_liberal_DEF: "The Mongol State"
+MON_social_democrat: "Mongol State"
+MON_social_democrat_DEF: "The Mongol State"
+
+MON_socialist: "Mongolian People's Republic"
+MON_socialist_DEF: "The Mongolian People's Republic"
+MON_bolshevik_leninist: "Mongolian People's Republic"
+MON_bolshevik_leninist_DEF: "The Mongolian People's Republic"
+MON_marxist_leninist: "Mongolian People's Republic"
+MON_marxist_leninist_DEF: "The Mongolian People's Republic"
+
+### Morocco ###
+MOR: "Morocco"
+MOR_DEF: "Morocco"
+MOR_ADJ: "Moroccan"
+
+MOR_national_socialist: "SS-Ordensstaat Marokko"
+MOR_national_socialist_DEF: "SS-Ordensstaat Marokko"
+MOR_fascist: "State of Morocco"
+MOR_fascist_DEF: "The Moroccan State"
+MOR_paternal_autocrat: "Kingdom of Morocco"
+MOR_paternal_autocrat_DEF: "The Kingdom of Morocco"
+
+MOR_conservative: "Moroccan Republic"
+MOR_conservative_DEF: "The Moroccan Republic"
+MOR_liberal: "Moroccan Republic"
+MOR_liberal_DEF: "The Moroccan Republic"
+MOR_social_democrat: "Moroccan Republic"
+MOR_social_democrat_DEF: "The Moroccan Republic"
+
+MOR_socialist: "Moroccan People's Republic"
+MOR_socialist_DEF: "The Moroccan People's Republic"
+MOR_bolshevik_leninist: "Moroccan People's Republic"
+MOR_bolshevik_leninist_DEF: "The Moroccan People's Republic"
+MOR_marxist_leninist: "Moroccan People's Republic"
+MOR_marxist_leninist_DEF: "The Moroccan People's Republic"
+
+### Mpumalanga Federation ###
+MPG: "Mpumalanga Federation"
+MPG_DEF: "The Mpumalanga Federation"
+MPG_ADJ: "Mpumalangan"
+
+### Mauritania ###
+MRT: "Republic of Mauritania"
+MRT_DEF: "The Republic of Mauritania"
+MRT_ADJ: "Mauritanian"
+
+MRT_socialist: "Democratic Republic of Mauritania"
+MRT_socialist_DEF: "The Democratic Republic of Mauritania"
+MRT_bolshevik_leninist: "Democratic Republic of Mauritania"
+MRT_bolshevik_leninist_DEF: "The Democratic Republic of Mauritania"
+MRT_marxist_leninist: "Democratic Republic of Mauritania"
+MRT_marxist_leninist_DEF: "The Democratic Republic of Mauritania"
+
+### Afrikanische Militärverwaltung ###
+MTA: "Afrikanische Militärverwaltung"
+MTA_DEF: "Afrikanische Militärverwaltung"
+MTA_ADJ: "German"
+
+### Mountainous Republic of the Northern Caucasus ###
+MTR: "Mountainous Republic of the Northern Caucasus"
+MTR_DEF: "The Mountainous Republic of the Northern Caucasus"
+MTR_ADJ: "Caucasian"
+
+MTR_national_socialist: "Greater Transcaucasian Republic"
+MTR_national_socialist_DEF: "The Greater Transcaucasian Republic"
+MTR_fascist: "Greater Transcaucasian Republic"
+MTR_fascist_DEF: "The Greater Transcaucasian Republic"
+MTR_paternal_autocrat: "Mountainous Republic of the Northern Caucasus"
+MTR_paternal_autocrat_DEF: "The Mountainous Republic of the Northern Caucasus"
+
+MTR_conservative: "Mountainous Republic of the Northern Caucasus"
+MTR_conservative_DEF: "The Mountainous Republic of the Northern Caucasus"
+MTR_liberal: "Mountainous Republic of the Northern Caucasus"
+MTR_liberal_DEF: "The Mountainous Republic of the Northern Caucasus"
+MTR_social_democrat: "Mountainous Republic of the Northern Caucasus"
+MTR_social_democrat_DEF: "The Mountainous Republic of the Northern Caucasus"
+
+MTR_socialist: "Mountain Soviet Socialist Republic"
+MTR_socialist_DEF: "The Mountain Soviet Socialist Republic"
+MTR_bolshevik_leninist: "Mountain Soviet Socialist Republic"
+MTR_bolshevik_leninist_DEF: "The Mountain Soviet Socialist Republic"
+MTR_marxist_leninist: "Mountain Soviet Socialist Republic"
+MTR_marxist_leninist_DEF: "The Mountain Soviet Socialist Republic"
+
+### Mozambique ###
+MZB: "Mozambique"
+MZB_DEF: "Mozambique"
+MZB_ADJ: "Mozambican"
+
+MZB_national_socialist: "Greater Mozambique"
+MZB_national_socialist_DEF: "Greater Mozambique"
+MZB_fascist: "Greater Mozambique"
+MZB_fascist_DEF: "Greater Mozambique"
+MZB_paternal_autocrat: "Mozambique"
+MZB_paternal_autocrat_DEF: "Mozambique"
+
+MZB_conservative: "Republic of Mozambique"
+MZB_conservative_DEF: "The Republic of Mozambique"
+MZB_liberal: "Republic of Mozambique"
+MZB_liberal_DEF: "The Republic of Mozambique"
+MZB_social_democrat: "Republic of Mozambique"
+MZB_social_democrat_DEF: "The Republic of Mozambique"
+
+MZB_socialist: "People's Republic of Mozambique"
+MZB_socialist_DEF: "The People's Republic of Mozambique"
+MZB_bolshevik_leninist: "People's Republic of Mozambique"
+MZB_bolshevik_leninist_DEF: "The People's Republic of Mozambique"
+MZB_marxist_leninist: "People's Republic of Mozambique"
+MZB_marxist_leninist_DEF: "The People's Republic of Mozambique"
+
+### New Caledonia ###
+NCA: "New Caledonia"
+NCA_DEF: "New Caledonia"
+NCA_ADJ: "New Caledonian"
+
+### Nepal ###
+NEP: "Kingdom of Nepal"
+NEP_DEF: "The Kingdom of Nepal"
+NEP_ADJ: "Nepalese"
+
+### Nigeria ###
+NGA: "Federal Republic of Nigeria"
+NGA_DEF: "The Federal Republic of Nigeria"
+NGA_ADJ: "Nigerian"
+
+### Niger ###
+NGR: "Republic of the Niger"
+NGR_DEF: "The Republic of the Niger"
+NGR_ADJ: "Nigerien"
+
+NGR_socialist: "People's Republic of the Niger"
+NGR_socialist_DEF: "The People's Republic of the Niger"
+NGR_bolshevik_leninist: "People's Republic of the Niger"
+NGR_bolshevik_leninist_DEF: "The People's Republic of the Niger"
+NGR_marxist_leninist: "People's Republic of the Niger"
+NGR_marxist_leninist_DEF: "The People's Republic of the Niger"
+
+### North Honshu Federation ###
+NHF: "North Honshu Federation"
+NHF_DEF: "The North Honshu Federation"
+NHF_ADJ: "Hokubuhito"
+
+### Nicaragua ###
+NIC: "Republic of Nicaragua"
+NIC_DEF: "The Republic of Nicaragua"
+NIC_ADJ: "Nicaraguan"
+
+### Nicobar Islands ###
+NII: "Nicobar Islands"
+NII_DEF: "The Nicobar Islands"
+NII_ADJ: "Nicobarese"
+
+### Ulster/Northern Ireland ###
+NIR: "Republic of Ulster"
+NIR_DEF: "The Republic of Ulster"
+NIR_ADJ: "Ulsterian"
+
+NIR_national_socialist: "Ulster Protectorate"
+NIR_national_socialist_DEF: "The Ulster Protectorate"
+NIR_fascist: "Ulster Protectorate"
+NIR_fascist_DEF: "The Ulster Protectorate"
+NIR_paternal_autocrat: "Union of Ulster"
+NIR_paternal_autocrat_DEF: "The Union of Ulster"
+ 
+### Namibia ###
+NMB: "Namibia"
+NMB_DEF: "Namibia"
+NMB_ADJ: "Namibian"
+
+NMB_socialist: "Namibian Socialist Republic"
+NMB_socialist_DEF: "The Socialist Republic of Namibia"
+NMB_bolshevik_leninist: "Namibian Socialist Republic"
+NMB_bolshevik_leninist_DEF: "The Socialist Republic of Namibia"
+NMB_marxist_leninist: "Namibian Socialist Republic"
+NMB_marxist_leninist_DEF: "The Socialist Republic of Namibia"
+
+### Checheno-Ingush Republic/Chechnya and Ingushetia ###
+NOG: "Checheno-Ingush Republic"
+NOG_DEF: "The Checheno-Ingush Republic"
+NOG_ADJ: "Chechen"
+
+NOG_socialist: "Checheno-Ingush Socialist Republic"
+NOG_socialist_DEF: "The Checheno-Ingush Socialist Republic"
+NOG_bolshevik_leninist: "Checheno-Ingush Socialist Republic"
+NOG_bolshevik_leninist_DEF: "The Checheno-Ingush Socialist Republic"
+NOG_marxist_leninist: "Checheno-Ingush Socialist Republic"
+NOG_marxist_leninist_DEF: "The Checheno-Ingush Socialist Republic"
+
+### Norway ###
+NOR: "Norway"
+NOR_DEF: "Norway"
+NOR_ADJ: "Norwegian"
+
+NOR_national_socialist: "National Governorate of Norway"
+NOR_national_socialist_DEF: "The National Governorate of Norway"
+NOR_national_socialist_ADJ: "Nordic"
+NOR_fascist: "Norwegian State"
+NOR_fascist_DEF: "The Norwegian State"
+NOR_paternal_autocrat: "Kingdom of Norway"
+NOR_paternal_autocrat_DEF: "The Kingdom of Norway"
+
+NOR_conservative: "Kingdom of Norway"
+NOR_conservative_DEF: "The Kingdom of Norway"
+NOR_liberal: "Kingdom of Norway"
+NOR_liberal_DEF: "The Kingdom of Norway"
+NOR_social_democrat: "Kingdom of Norway"
+NOR_social_democrat_DEF: "The Kingdom of Norway"
+
+NOR_socialist: "Norwegian Socialist Republic"
+NOR_socialist_DEF: "The Socialist Republic of Norway"
+NOR_bolshevik_leninist: "Soviet State of Norway"
+NOR_bolshevik_leninist_DEF: "The Soviet State of Norway"
+NOR_marxist_leninist: "Soviet State of Norway"
+NOR_marxist_leninist_DEF: "The Soviet State of Norway"
+
+### Novosibirsk ###
+NOV: "Novosibirsk Soviet Government"
+NOV_DEF: "The Novosibirsk Soviet Government"
+NOV_ADJ: "Novosibirskian"
+
+### Yeniseysk Governorate/Norilsk ###
+NRI: "Yeniseysk Governorate"
+NRI_DEF: "The Yeniseysk Governorate"
+NRI_ADJ: "Yeniseyskian"
+
+### Transnistria ###
+NUK: "Transnistria"
+NUK_DEF: "Transnistria"
+NUK_ADJ: "Transnistrian"
+
+NUK_national_socialist: "State of Transnistria"
+NUK_national_socialist_DEF: "The State of Transnistria"
+NUK_fascist: "State of Transnistria"
+NUK_fascist_DEF: "The State of Transnistria"
+NUK_paternal_autocrat: "State of Transnistria"
+NUK_paternal_autocrat_DEF: "The State of Transnistria"
+
+NUK_conservative: "Transnistrian Federation"
+NUK_conservative_DEF: "The Transnistrian Federation"
+NUK_liberal: "Transnistrian Federation"
+NUK_liberal_DEF: "The Transnistrian Federation"
+NUK_social_democrat: "Transnistrian Federation"
+NUK_social_democrat_DEF: "The Transnistrian Federation"
+
+NUK_socialist: "Socialist Republic of Transnistria"
+NUK_socialist_DEF: "The Socialist Republic of Transnistria"
+NUK_bolshevik_leninist: "Socialist Republic of Transnistria"
+NUK_bolshevik_leninist_DEF: "The Socialist Republic of Transnistria"
+NUK_marxist_leninist: "Socialist Republic of Transnistria"
+NUK_marxist_leninist_DEF: "The Socialist Republic of Transnistria"
+
+### Hainan ###
+NXN: "Hainan"
+NXN_DEF: "Hainan"
+NXN_ADJ: "Hainanian"
+
+### New Zealand ###
+NZL: "New Zealand"
+NZL_DEF: "New Zealand"
+NZL_ADJ: "New Zealander"
+
+### Occupied Canada ###
+OCN: "Occupied Canada"
+OCN_DEF: "Occupied Canada"
+OCN_ADJ: "Canadian"
+
+OCN_national_socialist: "Free State of Canada"
+OCN_national_socialist_DEF: "The Free State of Canada"
+OCN_fascist: "Free State of Canada"
+OCN_fascist_DEF: "The Free State of Canada"
+OCN_paternal_autocrat: "Free State of Canada"
+OCN_paternal_autocrat_DEF: "The Free State of Canada"
+
+OCN_conservative: "Republic of Canada"
+OCN_conservative_DEF: "The Republic of Canada"
+OCN_liberal: "Republic of Canada"
+OCN_liberal_DEF: "The Republic of Canada"
+OCN_social_democrat: "Republic of Canada"
+OCN_social_democrat_DEF: "The Republic of Canada"
+
+OCN_socialist: "People's Republic of Canada"
+OCN_socialist_DEF: "The People's Republic of Canada"
+OCN_bolshevik_leninist: "People's Republic of Canada"
+OCN_bolshevik_leninist_DEF: "The People's Republic of Canada"
+OCN_marxist_leninist: "People's Republic of Canada"
+OCN_marxist_leninist_DEF: "The People's Republic of Canada"
+
+### Oman ###
+OMA: "Oman"
+OMA_DEF: "Oman"
+OMA_ADJ: "Omani"
+
+OMA_national_socialist: "Omani Empire"
+OMA_national_socialist_DEF: "The Omani Empire"
+OMA_fascist: "Omani Empire"
+OMA_fascist_DEF: "The Omani Empire"
+OMA_paternal_autocrat: "Sultanate of Muscat and Oman"
+OMA_paternal_autocrat_DEF: "The Sultanate of Muscat and Oman"
+
+OMA_conservative: "Republic of Oman"
+OMA_conservative_DEF: "The Republic of Oman"
+OMA_liberal: "Republic of Oman"
+OMA_liberal_DEF: "The Republic of Oman"
+OMA_social_democrat: "Republic of Oman"
+OMA_social_democrat_DEF: "The Republic of Oman"
+
+OMA_socialist: "Republic of Oman"
+OMA_socialist_DEF: "The Republic of Oman"
+OMA_bolshevik_leninist: "People's Republic of Oman"
+OMA_bolshevik_leninist_DEF: "The People's Republic of Oman"
+OMA_marxist_leninist: "People's Republic of Oman"
+OMA_marxist_leninist_DEF: "The People's Republic of Oman"
+
+### Oman 2 ###
+OMN: "Oman"
+OMN_DEF: "Oman"
+OMN_ADJ: "Omani"
+
+### French Algeria ###
+ORA: "French Algeria"
+ORA_DEF: "French Algeria"
+ORA_ADJ: "French Algerian"
+
+### Orange Free State/Oranje-Vrystaat ###
+ORJ: "Oranje-Vrystaat"
+ORJ_DEF: "The Orange Free State"
+ORJ_ADJ: "Boer"
+
+### Konev's Germany ###
+OST: "Liberated German State"
+OST_DEF: "The Liberated German State"
+OST_ADJ: "German"
+
+OST_socialist: "Liberated German Socialist Republic"
+OST_socialist_DEF: "The Liberated German Socialist Republic"
+OST_bolshevik_leninist: "Liberated German Socialist Republic"
+OST_bolshevik_leninist_DEF: "The Liberated German Socialist Republic"
+OST_marxist_leninist: "Liberated German Socialist Republic"
+OST_marxist_leninist_DEF: "The Liberated German Socialist Republic"
+
+### Pakistan ###
+PAK: "Republic of Pakistan"
+PAK_DEF: "The Republic of Pakistan"
+PAK_ADJ: "Pakistani"
+
+### Palestine ###
+PAL: "Republic of Palestine"
+PAL_DEF: "The Republic of Palestine"
+PAL_ADJ: "Palestinian"
+
+PAL_REPUBLIC_conservative: "Islamic Republic of Palestine"
+PAL_REPUBLIC_conservative_DEF: "The Islamic Republic of Palestine"
+PAL_REPUBLIC_paternal_autocrat:0 "Islamic Republic of Palestine"
+PAL_REPUBLIC_paternal_autocrat_DEF: "The Islamic Republic of Palestine"
+PAL_REPUBLIC_fascist:0 "Islamic Republic of Palestine"
+PAL_REPUBLIC_fascist_DEF: "The Islamic Republic of Palestine"
+
+
+
+PAL_bolshevik_leninist: "People's Republic of Palestine"
+PAL_bolshevik_leninist_DEF: "The People's Republic of Palestine"
+PAL_marxist_leninist: "People's Republic of Palestine"
+PAL_marxist_leninist_DEF: "The People's Republic of Palestine"
+
+### ASA ###
+
+ASA: "Arab Salvation Army"
+ASA_DEF: "The Arab Salvation Army"
+ASA_ADJ: "Palestinian"
+
+### Panama ###
+PAN: "Republic of Panama"
+PAN_DEF: "Republic of Panama"
+PAN_ADJ: "Panamanian"
+
+### Pa-O ###
+PAO: "Pa-O State"
+PAO_DEF: "The Pa-O State"
+PAO_ADJ: "Pa-O"
+
+PAO_national_socialist: "Black Karen"
+PAO_national_socialist_DEF: "Black Karen"
+PAO_fascist: "Black Karen"
+PAO_fascist_DEF: "Black Karen"
+PAO_paternal_autocrat: "Pa-O State"
+PAO_paternal_autocrat_DEF: "The Pa-O State"
+
+PAO_conservative: "Pa-O Congress"
+PAO_conservative_DEF: "The Pa-O Congress"
+PAO_liberal: "Pa-O Congress"
+PAO_liberal_DEF: "The Pa-O Congress"
+PAO_social_democrat: "Pa-O Congress"
+PAO_social_democrat_DEF: "The Pa-O Congress"
+
+PAO_marxist_leninist: "Pa-O Commune"
+PAO_marxist_leninist_DEF: "The Pa-O Commune"
+PAO_bolshevik_leninist: "Pa-O Commune"
+PAO_bolshevik_leninist_DEF: "The Pa-O Commune"
+PAO_socialist: "Pa-O Commune"
+PAO_socialist_DEF: "The Pa-O Commune"
+
+### Paraguay ###
+PAR: "Republic of Paraguay"
+PAR_DEF: "The Republic of Paraguay"
+PAR_ADJ: "Paraguayan"
+
+PAR_socialist: "People's Republic of Paraguay"
+PAR_socialist_DEF: "The People's Republic of Paraguay"
+PAR_bolshevik_leninist: "People's Republic of Paraguay"
+PAR_bolshevik_leninist_DEF: "The People's Republic of Paraguay"
+PAR_marxist_leninist: "People's Republic of Paraguay"
+PAR_marxist_leninist_DEF: "The People's Republic of Paraguay"
+
+### Pashtunistan ###
+PAS: "Pashtunistan"
+PAS_DEF: "Pashtunistan"
+PAS_ADJ: "Pashtun"
+
+### Lebowa ###
+PDI: "Republic of Lebowa"
+PDI_DEF: "The Republic of Lebowa"
+PDI_ADJ: "Pedi"
+
+PDI_socialist: "Socialist Republic of Lebowa"
+PDI_socialist_DEF: "The Socialist Republic of Lebowa"
+PDI_bolshevik_leninist: "Socialist Republic of Lebowa"
+PDI_bolshevik_leninist_DEF: "The Socialist Republic of Lebowa"
+PDI_marxist_leninist: "Socialist Republic of Lebowa"
+PDI_marxist_leninist_DEF: "The Socialist Republic of Lebowa"
+
+### Peasant Uprising ###
+PEC: "Peasant Uprising"
+PEC_DEF: "The Peasant Uprising"
+PEC_ADJ: "Russian"
+
+### Iran/Persia ###
+PER: "Imperial State of Iran"
+PER_DEF: "The Imperial State of Iran"
+PER_ADJ: "Iranian"
+
+PER_national_socialist: "Greater State of Iran"
+PER_national_socialist_DEF: "The Greater State of Iran"
+PER_fascist: "Imperial State of Iran"
+PER_fascist_DEF: "The Imperial State of Iran"
+
+PER_socialist: "Iranian Socialist Republic"
+PER_socialist_DEF: "The Iranian Socialist Republic"
+PER_bolshevik_leninist: "Iranian Socialist Soviet Republic"
+PER_bolshevik_leninist_DEF: "The Iranian Socialist Soviet Republic"
+PER_marxist_leninist: "Iranian Socialist Soviet Republic"
+PER_marxist_leninist_DEF: "The Iranian Socialist Soviet Republic"
+
+### Adolfsburg Verwaltungsrat/Leningrad/Saint Petersburg ###
+PET: "Adolfsburg Verwaltungsrat"
+PET_DEF: "The Adolfsburg Verwaltungsrat"
+PET_ADJ: "Volksdeutsch"
+
+### German Confederal Union/Prison Germany ###
+PGR: "German Confederal Union"
+PGR_DEF: "The German Confederal Union"
+PGR_ADJ: "German"
+
+### Philippines ###
+PHI: "Republic of the Philippines"
+PHI_DEF: "The Republic of the Philippines"
+PHI_ADJ: "Filipino"
+
+PHI_socialist: "United Communes of the Philippines"
+PHI_socialist_DEF: "United Communes of the Philippines"
+PHI_bolshevik_leninist: "United Communes of the Philippines"
+PHI_bolshevik_leninist_DEF: "United Communes of the Philippines"
+PHI_marxist_leninist: "United Communes of the Philippines"
+PHI_marxist_leninist_DEF: "United Communes of the Philippines"
+
+### Papua New Guinea ###
+PNG: "Papua and New Guinea"
+PNG_DEF: "Papua and New Guinea"
+PNG_ADJ: "Papuan"
+
+### Palau ###
+PAU: "Republic of Palau"
+PAU_DEF: "The Republic of Palau"
+PAU_ADJ: "Palauan"
+
+### Micronesia ###
+FSM: "Federated States of Micronesia"
+FSM_DEF: "The Federated States of Micronesia"
+FSM_ADJ: "Micronesian"
+
+### Marshall Islands ###
+MSI: "Republic of the Marshall Islands"
+MSI_DEF: "The Republic of the Marshall Islands"
+MSI_ADJ: "Marshallese"
+
+### Nauru ###
+NAU: "Republic of Nauru"
+NAU_DEF: "The Republic of Nauru"
+NAU_ADJ: "Nauruan"
+
+#Kiribati#
+KBS: "Republic of Kiribati"
+KBS_DEF: "The Republic of Kiribati"
+KBS_ADJ: "Gilbertese"
+
+#Tuvalu#
+TVL: "Tuvalu"
+TVL_DEF: "Tuvalu"
+TVL_ADJ: "Tuvaluan"
+
+#Vanuatu#
+VAN: "Republic of Vanuatu "
+VAN_DEF: "The Republic of Vanuatu"
+VAN_ADJ: "Ni-Vanuatu"
+
+#Tonga
+TON: "Kingdom of Tonga"
+TON_DEF: "The Kingdom of Tonga"
+TON_ADJ: "Tongan"
+
+#Samoa
+SAM: "Samoa"
+SAM_DEF: "Samoa"
+SAM_ADJ: "Samoan"
+
+#Wallis and Futuna
+WAF: "Wallis and Futuna"
+WAF_DEF: "Wallis and Futuna"
+WAF_ADJ: "Wallisian"
+
+#Niue
+NIU: "Niue"
+NIU_DEF: "Niue"
+NIU_ADJ: "Niuean"
+
+#Cook Islands
+COK: "Cook Islands"
+COK_DEF: "The Cook Islands"
+COK_ADJ: "Cook Islander"
+
+#Tokelau
+TOK: "Tokelau"
+TOK_DEF: "Tokelau"
+TOK_ADJ: "Tokelauan"
+
+### Poland ###
+POL: "Republic of Poland"
+POL_DEF: "The Republic of Poland"
+POL_ADJ: "Polish"
+
+POL_national_socialist: "Independent State of Poland"
+POL_national_socialist_DEF: "The Independent of Poland"
+POL_fascist: "Independent State of Poland"
+POL_fascist_DEF: "The Independent State of Poland"
+
+### Pomerania ###
+POM: "State of Pomerania"
+POM_DEF: "The State of Pomerania"
+POM_ADJ: "Pomeranian"
+
+POM_socialist: "Socialist Republic of Pomerania"
+POM_socialist_DEF: "The Socialist Republic of Pomerania"
+POM_bolshevik_leninist: "Socialist Republic of Pomerania"
+POM_bolshevik_leninist_DEF: "The Socialist Republic of Pomerania"
+POM_marxist_leninist: "Socialist Republic of Pomerania"
+POM_marxist_leninist_DEF: "The Socialist Republic of Pomerania"
+
+### Portugal ###
+POR: "Portuguese Republic"
+POR_DEF: "The Portuguese Republic"
+POR_ADJ: "Portuguese"
+
+POR_national_socialist: "Portuguese Empire"
+POR_national_socialist_DEF: "The Portuguese Empire"
+POR_fascist: "Portuguese Empire"
+POR_fascist_DEF: "The Portuguese Empire"
+
+### People's Republic of China/Chinese Communist Party (PRC/CCP) ###
+PRC: "People's Republic of China"
+PRC_DEF: "The People's Republic of China"
+PRC_ADJ: "Chinese"
+
+### Brandenburg ###
+PRE: "State of Brandenburg"
+PRE_DEF: "The State of Brandenburg"
+PRE_ADJ: "Brandenburger"
+
+PRE_marxist_leninist: "Socialist Republic of Brandenburg"
+PRE_marxist_leninist_DEF: "The Socialist Republic of Brandenburg"
+PRE_bolshevik_leninist: "Socialist Republic of Brandenburg"
+PRE_bolshevik_leninist_DEF: "The Socialist Republic of Brandenburg"
+PRE_socialist: "Socialist Republic of Brandenburg"
+PRE_socialist_DEF: "The Socialist Republic of Brandenburg"
+
+### Korea 2 ###
+PRK: "Korea"
+PRK_DEF: "Korea"
+PRK_ADJ: "Korean"
+
+### Peru ###
+PRU: "Republic of Peru"
+PRU_DEF: "The Republic of Peru"
+PRU_ADJ: "Peruvian"
+
+PRU_national_socialist: "State of Peru"
+PRU_national_socialist_DEF: "The State of Peru"
+PRU_fascist: "State of Peru"
+PRU_fascist_DEF: "The State of Peru"
+
+PRU_socialist: "Revolutionary State of Peru"
+PRU_socialist_DEF: "Revolutionary State of Peru"
+PRU_bolshevik_leninist: "Revolutionary State of Peru"
+PRU_bolshevik_leninist_DEF: "Revolutionary State of Peru"
+PRU_marxist_leninist: "Revolutionary State of Peru"
+PRU_marxist_leninist_DEF: "Revolutionary State of Peru"
+
+### Qatar ###
+QAT: "State of Qatar"
+QAT_DEF: "The State of Qatar"
+QAT_ADJ: "Qatari"
+
+### Quebec ###
+QUE: "Québec"
+QUE_DEF: "Québec"
+QUE_ADJ: "Québécois"
+
+QUE_socialist: "Québec Socialist Republic"
+QUE_socialist_DEF: "The Québec Socialist Republic"
+QUE_bolshevik_leninist: "Québec Socialist Republic"
+QUE_bolshevik_leninist_DEF: "The Québec Socialist Republic"
+QUE_marxist_leninist: "Québec Socialist Republic"
+QUE_marxist_leninist_DEF: "The Québec Socialist Republic"
+
+### Stalingrad Red Army ###
+RAC: "Stalingrad Front"
+RAC_DEF: "Stalingrad Front"
+RAC_ADJ: "Stalingrader"
+
+### India ###
+RAJ: "Republic of India"
+RAJ_DEF: "The Republic of India"
+RAJ_socialist_ADJ: "Indian"
+
+
+
+### Russian Autonomous Republic ###
+RAR: "Russian Autonomous Republic"
+RAR_DEF: "The Russian Autonomous Republic"
+RAR_ADJ: "Russisch"
+
+### Republic of the Congo/Congo-Brazzaville ###
+RCG: "Republic of Congo-Brazzaville"
+RCG_DEF: "The Republic of Congo-Brazzaville"
+RCG_ADJ: "Congolese"
+
+RCG_bolshevik_leninist: "Democratic Republic of Congo-Brazzaville"
+RCG_bolshevik_leninist_DEF: "The Democratic Republic of Congo-Brazzaville"
+RCG_marxist_leninist: "Democratic Republic of Congo-Brazzaville"
+RCG_marxist_leninist_DEF: "The Democratic Republic of Congo-Brazzaville"
+
+### MISSING TAG: REB. IF FOUND, PLEASE MOVE HERE
+#Phantom Tag, legacy flags - AGA
+
+### Breizh/Brittany ###
+RFA: "Breizh"
+RFA_DEF: "The State of Breizh"
+RFA_ADJ: "Breton"
+
+### Russian Fascist Party ### 
+RFP: "Russian Fascist Party"
+RFP_DEF: "The Russian Fascist Party"
+RFP_ADJ: "Russian"
+
+### Gotenland ###
+RGO: "Reichskommissariat Gotenland"
+RGO_DEF: "Reichskommissariat Gotenland"
+
+RGO_national_socialist: "SS-Ordensstaat Gotenland"
+RGO_national_socialist_DEF: "SS-Ordensstaat Gotenland"
+RGO_national_socialist_ADJ: "Gotisch"
+
+### Rhodesia ###
+RHD: "Rhodesia"
+RHD_DEF: "Rhodesia"
+RHD_ADJ: "Rhodesian"
+
+RHD_conservative: "Republic of Rhodesia"
+RHD_conservative_DEF: "The Republic of Rhodesia"
+RHD_liberal: "Republic of Rhodesia"
+RHD_liberal_DEF: "The Republic of Rhodesia"
+RHD_social_democrat: "Republic of Rhodesia"
+RHD_social_democrat_DEF: "The Republic of Rhodesia"
+
+RHD_socialist: "Rhodesian Democratic Republic"
+RHD_socialist_DEF: "The Rhodesian Democratic Republic"
+RHD_bolshevik_leninist: "Rhodesian Democratic Republic"
+RHD_bolshevik_leninist_DEF: "The Rhodesian Democratic Republic"
+RHD_marxist_leninist: "Rhodesian Democratic Republic"
+RHD_marxist_leninist_DEF: "The Rhodesian Democratic Republic"
+
+### Rhineland ###
+RHI: "State of Rhineland"
+RHI_DEF: "The State of Rhineland"
+RHI_ADJ: "Rhenish"
+
+RHI_socialist: "Soviet State of Rhineland"
+RHI_socialist_DEF: "The Soviet State of Rhineland"
+RHI_bolshevik_leninist: "Soviet State of Rhineland"
+RHI_bolshevik_leninist_DEF: "The Soviet State of Rhineland"
+RHI_marxist_leninist: "Soviet State of Rhineland"
+RHI_marxist_leninist_DEF: "The Soviet State of Rhineland"
+
+### Reichskommissariat Kaukasus ###
+RKA: "Reichskommissariat Kaukasus"
+RKA_DEF: "Reichskommissariat Kaukasus"
+RKA_ADJ: "German"
+
+### Reichsprotektorat Belgien ###
+RKB: "State of Belgium"
+RKB_DEF: "The State of Belgium"
+RKB_ADJ: "Belgier"
+
+RKB_national_socialist: "Reichsprotektorat Belgien"
+RKB_national_socialist_DEF: "The Reichsprotektorat of Belgium"
+
+### Far Eastern Confederation ###
+RKE: "Far Eastern Confederation"
+RKE_DEF: "The Far Eastern Confederation"
+RKE_ADJ: "Siberian"
+
+### Reichsprotektorat Niederlande ###
+RKN: "Netherlands"
+RKN_DEF: "The Netherlands"
+RKN_ADJ: "Niederländisch"
+
+RKN_national_socialist: "Reichsprotektorat Niederlande"
+RKN_national_socialist_DEF: "The Reichsprotektorat Niederlande"
+
+### Russian People's Liberation Army ###
+RMD: "Russian People's Liberation Army"
+RMD_DEF: "The Russian People's Liberation Army"
+RMD_ADJ: "Russian"
+
+### Reichskommissariat Moskowien ###
+RMO: "Reichskommissariat Moskowien"
+RMO_DEF: "Reichskommissariat Moskowien"
+RMO_ADJ: "German"
+
+### Romania ###
+ROM: "Romania"
+ROM_DEF: "Romania"
+ROM_ADJ: "Romanian"
+
+ROM_national_socialist: "National Legionary State"
+ROM_national_socialist_DEF: "The National Legionary State"
+ROM_fascist: "National Legionary State"
+ROM_fascist_DEF: "The National Legionary State"
+ROM_paternal_autocrat: "Kingdom of Romania"
+ROM_paternal_autocrat_DEF: "The Kingdom of Romania"
+
+ROM_conservative: "Kingdom of Romania"
+ROM_conservative_DEF: "The Kingdom of Romania"
+ROM_liberal: "Kingdom of Romania"
+ROM_liberal_DEF: "The Kingdom of Romania"
+ROM_social_democrat: "Kingdom of Romania"
+ROM_social_democrat_DEF: "The Kingdom of Romania"
+
+ROM_socialist: "Socialist Republic of Romania"
+ROM_socialist_DEF: "The Socialist Republic of Romania"
+ROM_bolshevik_leninist: "Socialist Republic of Romania"
+ROM_bolshevik_leninist_DEF: "The Socialist Republic of Romania"
+ROM_marxist_leninist: "Socialist Republic of Romania"
+ROM_marxist_leninist_DEF: "The Socialist Republic of Romania"
+
+### Reichskommissariat Ostland ###
+ROS: "Reichskommissariat Ostland"
+ROS_DEF: "Reichskommissariat Ostland"
+ROS_ADJ: "German"
+
+### North Arakan (Rohingya) ###
+ROY: "North Arakan"
+ROY_DEF: "North Arakan"
+ROY_ADJ: "Rohingya"
+
+ROY_national_socialist: "Islamic State of North Arakan"
+ROY_national_socialist_DEF: "The Islamic State of North Arakan"
+ROY_fascist: "Islamic State of North Arakan"
+ROY_fascist_DEF: "The Islamic State of North Arakan"
+ROY_paternal_autocrat: "Islamic State of North Arakan"
+ROY_paternal_autocrat_DEF: "The Islamic State of North Arakan"
+
+ROY_conservative: "North Arakan"
+ROY_conservative_DEF: "North Arakan"
+ROY_liberal: "North Arakan"
+ROY_liberal_DEF: "North Arakan"
+ROY_social_democrat: "North Arakan"
+ROY_social_democrat_DEF: "North Arakan"
+
+ROY_socialist: "North Arakan Socialist Republic"
+ROY_socialist_DEF: "The North Arakan Socialist Republic"
+ROY_bolshevik_leninist: "North Arakan Socialist Republic"
+ROY_bolshevik_leninist_DEF: "The North Arakan Socialist Republic"
+ROY_marxist_leninist: "North Arakan Socialist Republic"
+ROY_marxist_leninist_DEF: "The North Arakan Socialist Republic"
+
+### Association of the Freed ###
+RSB: "Association of the Freed"
+RSB_DEF: "The Association of the Freed"
+RSB_ADJ: "Freedman"
+
+### Tamil Eelam ###
+RSS: "Republic of Tamil Eelam"
+RSS_DEF: "The Republic of Tamil Eelam"
+RSS_ADJ: "Tamil"
+
+### Reichsverwaltung Nordeuropa ###
+RTU: "Reichsverwaltung Nordeuropa"
+RTU_DEF: "Reichsverwaltung Nordeuropa"
+RTU_ADJ: "Nordeuropäisch"
+
+### Reichskommissariat Ukraine ###
+RUK: "Reichskommissariat Ukraine"
+RUK_DEF: "Reichskommissariat Ukraine"
+RUK_ADJ: "German"
+
+### Reichskommissariat Sibirien ###
+RUR: "Reichskommissariat Sibirien"
+RUR_DEF: "Reichskommissariat Sibirien"
+RUR_ADJ: "German"
+
+### Russia ###
+RUS: "Russian Republic"
+RUS_DEF: "The Russian Republic"
+RUS_ADJ: "Russian"
+
+### Rwanda ###
+RWA: "Rwanda"
+RWA_DEF: "Rwanda"
+RWA_ADJ: "Rwandan"
+
+### Ryukyu ###
+RYK: "Ryukyu"
+RYK_DEF: "Ryukyu"
+RYK_ADJ: "Ryukyuan"
+
+RYK_national_socialist: "Ryukyuan State"
+RYK_national_socialist_DEF: "The Ryukyuan State"
+RYK_fascist: "Ryukyuan State"
+RYK_fascist_DEF: "The Ryukyuan State"
+RYK_paternal_autocrat: "Ryukyu Kingdom"
+RYK_paternal_autocrat_DEF: "The Ryukyu Kingdom" 
+
+RYK_conservative: "State of Ryukyu"
+RYK_conservative_DEF: "The State of Ryukyu"
+RYK_liberal: "State of Ryukyu"
+RYK_liberal_DEF: "The State of Ryukyu"
+RYK_social_democrat: "State of Ryukyu"
+RYK_social_democrat_DEF: "The State of Ryukyu"
+
+RYK_socialist: "United Republics of Ryukyu"
+RYK_socialist_DEF: "The United Republics of Ryukyu"
+RYK_bolshevik_leninist: "United Republics of Ryukyu"
+RYK_bolshevik_leninist_DEF: "The United Republics of Ryukyu"
+RYK_marxist_leninist: "United Republics of Ryukyu"
+RYK_marxist_leninist_DEF: "The United Republics of Ryukyu"
+
+### Saarland ###
+SAA: "Saarland"
+SAA_DEF: "Saarland"
+SAA_ADJ: "Saar"
+
+SAA_socialist: "Soviet State of Saarland"
+SAA_socialist_DEF: "The Soviet State of Saarland"
+SAA_bolshevik_leninist: "Soviet State of Saarland"
+SAA_bolshevik_leninist_DEF: "The Soviet State of Saarland"
+SAA_marxist_leninist: "Soviet State of Saarland"
+SAA_marxist_leninist_DEF: "The Soviet State of Saarland"
+
+### Council of Sahara ###
+SAC: "Council of Sahara"
+SAC_DEF: "The Council of Sahara"
+SAC_ADJ: "Saharan"
+
+### South Africa ###
+SAF: "Union of South Africa"
+SAF_DEF: "The Union of South Africa"
+SAF_ADJ: "South African"
+
+### Western Sahara/Sahwaria ###
+SAH: "Sahwaria"
+SAH_DEF: "Sahwaria"
+SAH_ADJ: "Sahwarian"
+
+SAH_conservative: "Republic of Sahwaria"
+SAH_conservative_DEF: "The Republic of Sahwaria"
+SAH_liberal: "Republic of Sahwaria"
+SAH_liberal_DEF: "The Republic of Sahwaria"
+SAH_social_democrat: "Republic of Sahwaria"
+SAH_social_democrat_DEF: "The Republic of Sahwaria"
+
+SAH_socialist: "Sahwarian Socialist Republic"
+SAH_socialist_DEF: "The Socialist Republic of Sahwaria"
+SAH_bolshevik_leninist: "Sahwarian Socialist Republic"
+SAH_bolshevik_leninist_DEF: "The Socialist Republic of Sahwaria"
+SAH_marxist_leninist: "Sahwarian Socialist Republic"
+SAH_marxist_leninist_DEF: "The Socialist Republic of Sahwaria"
+
+### Sarawak ###
+SAR: "Kingdom of Sarawak"
+SAR_DEF: "The Kingdom of Sarawak"
+SAR_ADJ: "Sarawakian"
+
+SAR_socialist: "Socialist Republic of Sarawak"
+SAR_socialist_DEF: "The Socialist Republic of Sarawak"
+SAR_bolshevik_leninist: "Union of Sarawak"
+SAR_bolshevik_leninist_DEF: "The Union of Sarawak"
+SAR_marxist_leninist: "Union of Sarawak"
+SAR_marxist_leninist_DEF: "The Union of Sarawak"
+
+### Saudi Arabia ###
+SAU: "Kingdom of Saudi Arabia"
+SAU_DEF: "The Kingdom of Saudi Arabia"
+SAU_ADJ: "Saudi"
+
+SAU_socialist: "Republic of Arabia"
+SAU_socialist_DEF: "The Republic of Arabia"
+SAU_socialist_ADJ: "Arabian"
+SAU_bolshevik_leninist: "Republic of Arabia"
+SAU_bolshevik_leninist_DEF: "The Republic of Arabia"
+SAU_bolshevik_leninist_ADJ: "Arabian"
+SAU_marxist_leninist: "Republic of Arabia"
+SAU_marxist_leninist: "The Republic of Arabia"
+SAU_marxist_leninist_ADJ: "Arabian"
+
+### Saxony ###
+SAX: "State of Saxony"
+SAX_DEF: "The State of Saxony"
+SAX_ADJ: "Saxon"
+
+SAX_socialist: "Soviet Republic of Saxony"
+SAX_socialist_DEF: "The Soviet Republic of Saxony"
+SAX_bolshevik_leninist: "Soviet Republic of Saxony"
+SAX_bolshevik_leninist_DEF: "The Soviet Republic of Saxony"
+SAX_marxist_leninist: "Soviet Republic of Saxony"
+SAX_marxist_leninist_DEF: "The Soviet Republic of Saxony"
+
+### SS-Ordensstaat Banat ###
+SBA: "Territory of the Military Commander in Serbia"
+SBA_DEF: "The Territory of the Military Commander in Serbia"
+SBA_ADJ: "Banatian"
+
+### Socialist Revolutionary Combat Organisation (SRCO) ###
+SBR: "Socialist Republic of Buryatia"
+SBR_DEF: "The Socialist Republic of Buryatia"
+SBR_ADJ: "Russian"
+
+### Scotland ###
+SCO: "Scotland"
+SCO_DEF: "Scotland"
+SCO_ADJ: "Scottish"
+
+SCO_national_socialist: "Union of Scotland"
+SCO_national_socialist_DEF: "The Union of Scotland"
+SCO_fascist: "Union of Scotland"
+SCO_fascist_DEF: "The Union of Scotland"
+SCO_paternal_autocrat: "Scotland"
+SCO_paternal_autocrat_DEF: "The Scottish State"
+
+SCO_conservative: "Republic of Scotland"
+SCO_conservative_DEF: "The Republic of Scotland"
+SCO_liberal: "Republic of Scotland"
+SCO_liberal_DEF: "The Republic of Scotland"
+SCO_social_democrat: "Republic of Scotland"
+SCO_social_democrat_DEF: "The Republic of Scotland"
+
+SCO_socialist: "Democratic Republic of Scotland"
+SCO_socialist_DEF: "The Democratic Republic of Scotland"
+SCO_bolshevik_leninist: "Democratic Republic of Scotland"
+SCO_bolshevik_leninist_DEF: "The Democratic Republic of Scotland"
+SCO_marxist_leninist: "Democratic Republic of Scotland"
+SCO_marxist_leninist_DEF: "The Democratic Republic of Scotland"
+
+### Senegal ###
+SEN: "Republic of Wolofia-Senegal"
+SEN_DEF: "The Republic of Wolofia-Senegal"
+SEN_ADJ: "Senegalese"
+
+SEN_socialist: "Socialist Republic of Senegal"
+SEN_socialist_DEF: "The Socialist Republic of Senegal"
+SEN_bolshevik_leninist: "Socialist Republic of Senegal"
+SEN_bolshevik_leninist_DEF: "The Socialist Republic of Senegal"
+SEN_marxist_leninist: "Socialist Republic of Senegal"
+SEN_marxist_leninist_DEF: "The Socialist Republic of Senegal"
+
+### Serbia ###
+SER: "Republic of Serbia"
+SER_DEF: "The Republic of Serbia"
+SER_ADJ: "Serbian"
+
+SER_national_socialist: "Government of National Salvation"
+SER_national_socialist_DEF: "The Government of National Salvation"
+SER_fascist: "Serbian State"
+SER_fascist_DEF: "The Serbian State"
+SER_paternal_autocrat: "Kingdom of Serbia"
+SER_paternal_autocrat_DEF: "The Kingdom of Serbia"
+
+SER_conservative: "Republic of Serbia"
+SER_conservative_DEF: "The Republic of Serbia"
+SER_liberal: "Republic of Serbia"
+SER_liberal_DEF: "The Republic of Serbia"
+SER_social_democrat: "Republic of Serbia"
+SER_social_democrat_DEF: "The Republic of Serbia"
+
+SER_socialist: "Socialist Republic of Serbia"
+SER_socialist_DEF: "The Socialist Republic of Serbia"
+SER_bolshevik_leninist: "Socialist Republic of Serbia"
+SER_bolshevik_leninist_DEF: "The Socialist Republic of Serbia"
+SER_marxist_leninist: "Socialist Republic of Serbia"
+SER_marxist_leninist_DEF: "The Socialist Republic of Serbia"
+
+### MISSING TAG: SGR. IF FOUND, PLEASE MOVE HERE
+#Phantom Tag, legacy flags, pending reuse in German Rework - AGA
+
+### Shikoku ###
+SHK: "State of Shikoku"
+SHK_DEF: "The State of Shikoku"
+SHK_ADJ: "Shikokuian"
+
+### Schleswig-Holstein ###
+SHL: "State of Schleswig-Holstein"
+SHL_DEF: "The State of Schleswig-Holstein"
+SHL_ADJ: "Schleswigian"
+
+SHL_socialist: "Soviet Republic of Schleswig-Holstein"
+SHL_socialist_DEF: "The Soviet Republic of Schleswig-Holstein"
+SHL_bolshevik_leninist: "Soviet Republic of Schleswig-Holstein"
+SHL_bolshevik_leninist_DEF: "The Soviet Republic of Schleswig-Holstein"
+SHL_marxist_leninist: "Soviet Republic of Schleswig-Holstein"
+SHL_marxist_leninist_DEF: "The Soviet Republic of Schleswig-Holstein"
+
+### Shanxi ###
+SHX: "Shanxi"
+SHX_DEF: "Shanxi"
+SHX_ADJ: "Shanxian"
+
+### Thailand ###
+SIA: "Kingdom of Thailand"
+SIA_DEF: "The Kingdom of Thailand"
+SIA_ADJ: "Thai"
+
+SIA_bolshevik_leninist: "People's Republic of Thailand"
+SIA_bolshevik_leninist_DEF: "The People's Republic of Thailand"
+SIA_marxist_leninist: "People's Republic of Thailand"
+SIA_marxist_leninist_DEF: "The People's Republic of Thailand"
+
+### Sierra Leone ###
+SIE: "Sierra Leone"
+SIE_DEF: "Sierra Leone"
+SIE_ADJ: "Sierra Leonese"
+
+### Xinjiang ###
+SIK: "Xinjiang"
+SIK_DEF: "Xinjiang"
+SIK_ADJ: "Xinjiangian"
+
+### Silesia ###
+SIL: "State of Silesia"
+SIL_DEF: "The State of Silesia"
+SIL_ADJ: "Silesian"
+
+SIL_marxist_leninist: "Socialist Republic of Silesia"
+SIL_marxist_leninist_DEF: "The Socialist Republic of Silesia"
+SIL_bolshevik_leninist: "Socialist Republic of Silesia"
+SIL_bolshevik_leninist_DEF: "The Socialist Republic of Silesia"
+SIL_socialist: "Socialist Republic of Silesia"
+SIL_socialist_DEF: "The Socialist Republic of Silesia"
+
+### Soviet Isles Administration ###
+SIS_bolshevik_leninist: "Soviet Isles Administration"
+SIS_bolshevik_leninist_DEF: "The Soviet Isles Administration"
+SIS_ADJ: "Zemlyan"
+
+### Sikkim ###
+SKM: "Kingdom of Sikkim"
+SKM_DEF: "The Kingdom of Sikkim"
+SKM_ADJ: "Sikkimese"
+
+### Solomon Islands ###
+SLM: "Solomon Islands"
+SLM_DEF: "The Solomon Islands"
+SLM_ADJ: "Solomon Islander"
+
+### Slovakia ###
+SLO: "Slovak Republic"
+SLO_DEF: "The Slovak Republic"
+SLO_ADJ: "Slovak"
+
+SLO_socialist: "Slovak Socialist Republic"
+SLO_socialist_DEF: "The Slovak Socialist Republic"
+SLO_bolshevik_leninist: "Slovak Socialist Republic"
+SLO_bolshevik_leninist_DEF: "The Slovak Socialist Republic"
+SLO_marxist_leninist: "Slovak Socialist Republic"
+SLO_marxist_leninist_DEF: "The Slovak Socialist Republic"
+
+### Slovenia ###
+SLV: "Republic of Slovenia"
+SLV_DEF: "The Republic of Slovenia"
+SLV_ADJ: "Slovenian"
+
+### Moscow Red Army ###
+SMO: "Moscow Red Army"
+SMO_DEF: "The Moscow Red Army"
+SMO_ADJ: "Moscow Soviet"
+
+### Somalia ###
+SOM: "Somalia"
+SOM_DEF: "Somalia"
+SOM_ADJ: "Somali"
+
+SOM_socialist: "Somali Socialist Republic"
+SOM_socialist_DEF: "The Somali Socialist Republic"
+SOM_bolshevik_leninist: "Somali Socialist Republic"
+SOM_bolshevik_leninist_DEF: "The Somali Socialist Republic"
+SOM_marxist_leninist: "Somali Socialist Republic"
+SOM_marxist_leninist_DEF: "The Somali Socialist Republic"
+
+### Perm Soviet Government (Soviet Union) ###
+SOV: "Union of Soviet Socialist Republics"
+SOV_DEF: "The Union of Soviet Socialist Republics"
+SOV_ADJ: "Soviet"
+
+SOV_national_socialist: "Russian People's State"
+SOV_national_socialist_ADJ: "Russian"
+SOV_national_socialist_DEF: "The Russian People's State"
+SOV_fascist_ADJ: "Russian"
+SOV_fascist: "Russian People's State"
+SOV_fascist_DEF: "The Russian People's State"
+
+SOV_conservative: "Russian Federation"
+SOV_conservative_DEF: "The Russian Federation"
+SOV_conservative_ADJ: "Russian"
+SOV_liberal: "Russian Federation"
+SOV_liberal_DEF: "The Russian Federation"
+SOV_liberal_ADJ: "Russian"
+
+### Spain ###
+SPA: "Spain"
+SPA_DEF: "Spain"
+SPA_ADJ: "Spanish"
+
+SPA_national_socialist: "Spanish State"
+SPA_national_socialist_DEF: "The Spanish State"
+SPA_fascist: "Spanish State"
+SPA_fascist_DEF: "The Spanish State"
+SPA_paternal_autocrat: "Spanish State"
+SPA_paternal_autocrat_DEF: "The Spanish State"
+
+SPA_conservative: "Republic of Spain"
+SPA_conservative_DEF: "The Republic of Spain"
+SPA_liberal: "Republic of Spain"
+SPA_liberal_DEF: "The Republic of Spain"
+SPA_social_democrat: "Republic of Spain"
+SPA_social_democrat_DEF: "The Republic of Spain"
+
+SPA_socialist: "People's Republic of Spain"
+SPA_socialist_DEF: "The People's Republic of Spain"
+SPA_bolshevik_leninist: "People's Republic of Spain"
+SPA_bolshevik_leninist_DEF: "The People's Republic of Spain"
+SPA_marxist_leninist: "People's Republic of Spain"
+SPA_marxist_leninist_DEF: "The People's Republic of Spain"
+
+### Catalonia ###
+SPR: "Catalonia"
+SPR_DEF: "Catalonia"
+SPR_ADJ: "Catalan"
+
+SPR_national_socialist: "Catalan State"
+SPR_national_socialist_DEF: "The Catalan State"
+SPR_fascist: "Catalan State"
+SPR_fascist_DEF: "The Catalan State"
+SPR_paternal_autocrat: "Kingdom of Aragon"
+SPR_paternal_autocrat_DEF: "The Kingdom of Aragon"
+
+### Social Republic of Italy ###
+SRK: "Social Republic of Italy"
+SRK_DEF: "The Social Republic of Italy"
+SRK_ADJ: "Italian"
+
+### Sri Lanka ### 
+SRL: "Sri Lanka"
+SRL_DEF: "Sri Lanka"
+SRL_ADJ: "Sri Lankan"
+
+### Burgundy ###
+SSB: "SS-Ordensstaat Burgund"
+SSB_DEF: "SS-Ordensstaat Burgund"
+SSB_ADJ: "German"
+
+### Astrachan Regionalregierung/Astrakhan ###
+STR: "Astrachan Regionalregierung"
+STR_DEF: "The Astrachan Regionalregierung"
+STR_ADJ: "Volksdeutsch"
+
+### Sudan ###
+SUD: "Republic of Sudan"
+SUD_DEF: "The Republic of Sudan"
+SUD_ADJ: "Sudanese"
+
+SUD_socialist: "Democratic Republic of Sudan"
+SUD_socialist_DEF: "The Democratic Republic of Sudan"
+SUD_marxist_leninist: "Socialist Federative Republic of Sudan"
+SUD_marxist_leninist_DEF: "The Socialist Federative Republic of Sudan"
+
+### Ukrainian Soviet Socialist Republic ###
+SUK: "Ukrainian Soviet Socialist Republic"
+SUK_DEF: "The Ukrainian Soviet Socialist Republic"
+SUK_ADJ: "Ukrainian"
+
+### Suriname ###
+SUR: "Republic of Suriname"
+SUR_DEF: "The Republic of Suriname"
+SUR_ADJ: "Surinamese"
+
+### Slovenia 2 ###
+SVN: "Republic of Slovenia"
+SVN_DEF: "The Republic of Slovenia"
+SVN_ADJ: "Slovenian"
+
+### Swaziland/eSwatini ###
+SWA: "Kingdom of Swaziland"
+SWA_DEF: "The Kingdom of Swaziland"
+SWA_ADJ: "Swazi"
+
+SWA_marxist_leninist: "Swazi Socialist Republic"
+SWA_marxist_leninist_DEF: "The Socialist Republic of Swaziland"
+SWA_bolshevik_leninist: "Swazi Socialist Republic"
+SWA_bolshevik_leninist_DEF: "The Socialist Republic of Swaziland"
+SWA_socialist: "Swazi Socialist Republic"
+SWA_socialist_DEF: "The Socialist Republic of Swaziland"
+
+### Sweden ###
+SWE: "Sweden"
+SWE_DEF: "Sweden"
+SWE_ADJ: "Swedish"
+
+SWE_national_socialist: "Swedish Rik"
+SWE_national_socialist_DEF: "The Swedish Rik"
+SWE_fascist: "Kingdom of Sweden"
+SWE_fascist_DEF: "The Kingdom of Sweden"
+SWE_paternal_autocrat: "Kingdom of Sweden"
+SWE_paternal_autocrat_DEF: "The Kingdom of Sweden"
+
+SWE_conservative: "Kingdom of Sweden"
+SWE_conservative_DEF: "The Kingdom of Sweden"
+SWE_liberal: "Kingdom of Sweden"
+SWE_liberal_DEF: "The Kingdom of Sweden"
+SWE_social_democrat: "Kingdom of Sweden"
+SWE_social_democrat_DEF: "The Kingdom of Sweden"
+
+SWE_socialist: "Republic of Sweden"
+SWE_socialist_DEF: "The Republic of Sweden"
+SWE_bolshevik_leninist: "Swedish Democratic Republic"
+SWE_bolshevik_leninist_DEF: "The Swedish Democratic Republic"
+SWE_marxist_leninist: "People's Republic of Sweden"
+SWE_marxist_leninist_DEF: "The People's Republic of Sweden"
+
+### Switzerland ###
+SWI: "Swiss Confederation"
+SWI_DEF: "The Swiss Confederation"
+SWI_ADJ: "Swiss"
+
+SWI_fascist: "Swiss State"
+SWI_fascist_DEF: "The Swiss State"
+
+SWI_socialist: "Socialist Confederation of Helvetica"
+SWI_socialist_DEF: "The Socialist Confederation of Helvetica"
+SWI_bolshevik_leninist: "United Cantons of Helvetica"
+SWI_bolshevik_leninist_DEF: "The United Cantons of Helvetica"
+SWI_marxist_leninist: "United Cantons of Helvetica"
+SWI_marxist_leninist_DEF: "The United Cantons of Helvetica"
+
+### Syria ###
+SYR: "Syria"
+SYR_DEF: "Syria"
+SYR_ADJ: "Syrian"
+
+SYR_national_socialist: "Syrian National State"
+SYR_national_socialist_DEF: "The Syrian National State"
+SYR_fascist: "Syrian Republic"
+SYR_fascist_DEF: "The Syrian Republic"
+SYR_paternal_autocrat: "Syrian Republic"
+SYR_paternal_autocrat_DEF: "The Syrian Republic"
+
+SYR_conservative: "Syrian Republic"
+SYR_conservative_DEF: "The Syrian Republic"
+SYR_liberal: "Syrian Republic"
+SYR_liberal_DEF: "The Syrian Republic"
+SYR_social_democrat: "Syrian Arab Republic"
+SYR_social_democrat_DEF: "The Syrian Arab Republic"
+
+SYR_socialist: "Syrian Arab Republic"
+SYR_socialist_DEF: "The Syrian Arab Republic"
+SYR_bolshevik_leninist: "People's Republic of Syria"
+SYR_bolshevik_leninist_DEF: "The People's Republic of Syria"
+SYR_marxist_leninist: "Syrian Arab Republic"
+SYR_marxist_leninist_DEF: "The Syrian Arab Republic"
+
+### Tahiti ###
+TAH: "Tahiti"
+TAH_DEF: "Tahiti"
+TAH_ADJ: "Tahitian"
+
+### Tajikistan ###
+TAJ: "Tajikistan"
+TAJ_DEF: "Tajikistan"
+TAJ_ADF: "Tajik"
+
+TAJ_national_socialist: "Tajik State"
+TAJ_national_socialist_DEF: "The Tajik State"
+TAJ_fascist: "Islamic Republic of Tajikistan"
+TAJ_fascist_DEF: "The Islamic Republic of Tajikistan"
+TAJ_paternal_autocrat: "Tajik National State"
+TAJ_paternal_autocrat_DEF: "The Tajik National State" 
+
+TAJ_conservative: "Tajik Republic"
+TAJ_conservative_DEF: "The Republic of Tajikistan"
+TAJ_liberal: "Tajik Republic"
+TAJ_liberal_DEF: "The Republic of Tajikistan"
+TAJ_social_democrat: "Tajik Republic"
+TAJ_social_democrat_DEF: "The Republic of Tajikistan"
+
+TAJ_socialist: "Tajik Free Republic"
+TAJ_socialist_DEF: "The Free Republic of Tajikistan"
+TAJ_bolshevik_leninist: "Socialist Republic of Tajikistan"
+TAJ_bolshevik_leninist_DEF: "The Socialist Republic of Tajikistan"
+TAJ_marxist_leninist: "People's Republic of Tajikistan"
+TAJ_marxist_leninist_DEF: "The People's Republic of Tajikistan"
+
+### Tamil Eelam ###
+TAM: "Tamil Eelam"
+TAM_DEF: "Tamil Eelam"
+TAM_ADJ: "Tamil"
+
+### Tuva ###
+TAN: "Tuvan People's Republic"
+TAN_DEF: "The Tuvan People's Republic"
+TAN_ADJ: "Tuvan"
+
+### Red Turkestan/Turkestan Soviet Socialist Republic ###
+TCC: "Turkestan Soviet Socialist Republic"
+TCC_DEF: "The Turkestan Soviet Socialist Republic"
+TCC_ADJ: "Red Turkestani"
+
+### Thuringia ###
+THU: "Free State of Thuringia"
+THU_DEF: "The Free State of Thuringia"
+THU_ADJ: "Thuringian"
+
+THU_socialist: "Socialist State of Thuringia"
+THU_socialist_DEF: "The Socialist State of Thuringia"
+THU_bolshevik_leninist: "Socialist State of Thuringia"
+THU_bolshevik_leninist_DEF: "The Socialist State of Thuringia"
+THU_marxist_leninist: "Socialist State of Thuringia"
+THU_marxist_leninist_DEF: "The Socialist State of Thuringia"
+
+### Tibet ###
+TIB: "Tibet"
+TIB_DEF: "Tibet"
+TIB_ADJ: "Tibetan"
+
+### Tajikistan 2 ###
+TJK: "Tajikistan"
+TJK_DEF: "Tajikistan"
+TJK_ADF: "Tajik"
+
+### Turkmenistan 2 ###
+TKM: "Turkmenistan"
+TKM_DEF: "Turkmenistan"
+TKM_ADJ: "Turkmen"
+
+### Thracian Liberation Army ###
+TLA: "Thracian Liberation Army"
+TLA_DEF: "The Thracian Liberation Army"
+TLA_ADJ: "Thracian"
+
+### Aralsk ###
+TMS: "Soviet Socialist Republic of Aralsk"
+TMS_DEF: "The Soviet Socialist Republic of Aralsk"
+TMS_ADJ: "Aralskian"
+
+### Togo ###
+TOG: "Togolese Republic"
+TOG_DEF: "The Togolese Republic"
+TOG_ADJ: "Togolese"
+
+TOG_socialist: "Socialist Republic of Togo"
+TOG_socialist_DEF: "The Socialist Republic of Togo"
+TOG_bolshevik_leninist: "Socialist Republic of Togo"
+TOG_bolshevik_leninist_DEF: "The Socialist Republic of Togo"
+TOG_marxist_leninist: "Socialist Republic of Togo"
+TOG_marxist_leninist_DEF: "The Socialist Republic of Togo"
+
+### Turkmenistan ###
+TRA: "Turkmenistan"
+TRA_DEF: "Turkmenistan"
+TRA_ADJ: "Turkmen"
+
+TRA_national_socialist: "Turkmenistan State"
+TRA_national_socialist_DEF: "The Turkmenistan State"
+TRA_fascist: "Independent State of Turkmenistan"
+TRA_fascist_DEF: "The Independent State of Turkmenistan"
+TRA_paternal_autocrat: "Islamic State of Turkmenistan"
+TRA_paternal_autocrat_DEF: "The Islamic State of Turkmenistan" 
+
+TRA_conservative: "Turkmenistan Republic"
+TRA_conservative_DEF: "The Republic of Turkmmenistan"
+TRA_liberal: "Turkmenistan Republic"
+TRA_liberal_DEF: "The Republic of Turkmmenistan"
+TRA_social_democrat: "Turkmen Socialist Republic"
+TRA_social_democrat_DEF: "The Turkmen Socialist Republic" 
+
+TRA_socialist: "Turkmen Socialist Republic"
+TRA_socialist_DEF: "The Turkmen Socialist Republic"
+TRA_bolshevik_leninist: "Turkmen Socialist Republic"
+TRA_bolshevik_leninist_DEF: "The Turkmen Socialist Republic"
+TRA_marxist_leninist: "Turkmen Socialist Republic"
+TRA_marxist_leninist_DEF: "The Turkmen Socialist Republic"
+
+### Trinidad and Tobago ###
+TRI: "Trinidad and Tobago"
+TRI_DEF: "Trinidad and Tobago"
+TRI_ADJ: "Trinidadian"
+
+### Turkestan ###
+TRK: "Turkestan"
+TRK_DEF: "Turkestan"
+TRK_ADJ: "Turkestani"
+
+TRK_national_socialist: "Turkestani State"
+TRK_national_socialist_DEF: "The Turkestani State"
+TRK_fascist: "Islamic State of Turkestan"
+TRK_fascist_DEF: "The Islamic State of Turkestan"
+TRK_paternal_autocrat: "Turkestan Republic"
+TRK_paternal_autocrat_DEF: "The Republic of Turkestan" 
+
+TRK_conservative: "Turkestan Republic"
+TRK_conservative_DEF: "The Republic of Turkestan"
+TRK_liberal: "Turkestan Republic"
+TRK_liberal_DEF: "The Republic of Turkestan"
+TRK_social_democrat: "Turkestan Republic"
+TRK_social_democrat_DEF: "The Republic of Turkestan"
+
+TRK_socialist: "Turkestan Soviet Republic"
+TRK_socialist_DEF: "The Turkestan Soviet Republic"
+TRK_bolshevik_leninist: "Turkestan Soviet Republic"
+TRK_bolshevik_leninist_DEF: "The Turkestan Soviet Republic"
+TRK_marxist_leninist: "Alma-Ata Red Army"
+TRK_marxist_leninist_DEF: "The Alma-Ata Red Army"
+
+### Kazan ###
+TRV: "Kazan Military Okrug"
+TRV_DEF: "The Kazan Military Okrug"
+TRV_ADJ: "Kazan"
+
+### Transylvania ###
+TRY: "State of Transylvania"
+TRY_DEF: "The State of Transylvania"
+TRY_ADJ: "Transylvanian"
+
+### Xitsonga ###
+TSO: "Republic of Xitsonga"
+TSO_DEF: "The Republic of Xitsonga"
+TSO_ADJ: "Tsonga"
+
+TSO_socialist: "Socialist Republic of Xitsonga"
+TSO_socialist_DEF: "The Socialist Republic of Xitsonga"
+TSO_bolshevik_leninist: "Socialist Republic of Xitsonga"
+TSO_bolshevik_leninist_DEF: "The Socialist Republic of Xitsonga"
+TSO_marxist_leninist: "Socialist Republic of Xitsonga"
+TSO_marxist_leninist_DEF: "The Socialist Republic of Xitsonga"
+
+### Bophuthatswana ###
+TSW: "Republic of Bophuthatswana"
+TSW_DEF: "The Republic of Bophuthatswana"
+TSW_ADJ: "Tswana"
+
+TSW_socialist: "Socialist Republic of Bophuthatswana"
+TSW_socialist_DEF: "The Socialist Republic of Bophuthatswana"
+TSW_bolshevik_leninist: "Socialist Republic of Bophuthatswana"
+TSW_bolshevik_leninist_DEF: "The Socialist Republic of Bophuthatswana"
+TSW_marxist_leninist: "Socialist Republic of Bophuthatswana"
+TSW_marxist_leninist_DEF: "The Socialist Republic of Bophuthatswana"
+
+### Tunisia ###
+TUN: "Tunisia"
+TUN_DEF: "Tunisia"
+TUN_ADJ: "Tunisian"
+
+TUN_paternal_autocrat: "Kingdom of Tunisia"
+TUN_paternal_autocrat_DEF: "The Kingdom of Tunisia"
+
+TUN_socialist: "Tunisian Socialist Republic"
+TUN_socialist_DEF: "The Socialist Republic of Tunisia"
+TUN_bolshevik_leninist: "Tunisian Socialist Republic"
+TUN_bolshevik_leninist_DEF: "The Socialist Republic of Tunisia"
+TUN_marxist_leninist: "Tunisian Socialist Republic"
+TUN_marxist_leninist_DEF: "The Socialist Republic of Tunisia"
+
+### Turkey ###
+TUR: "Republic of Turkey"
+TUR_DEF: "The Republic of Turkey"
+TUR_ADJ: "Turkish"
+
+TUR_national_socialist: "Turkey"
+TUR_national_socialist_DEF: "Turkey"
+TUR_fascist: "Turkey"
+TUR_fascist_DEF: "Turkey"
+
+TUR_socialist: "Turkish People's Union"
+TUR_socialist_DEF: "The Turkish People's Union"
+TUR_bolshevik_leninist: "Turkish People's Union"
+TUR_bolshevik_leninist_DEF: "The Turkish People's Union"
+TUR_marxist_leninist: "Turkish People's Union"
+TUR_marxist_leninist_DEF: "The Turkish People's Union"
+
+### Tanganyika ###
+TZN: "Republic of Tanganyika"
+TZN_DEF: "The Republic of Tanganyika"
+TZN_socialist_ADJ: "Tanganyikan"
+
+### Trucial States ###
+UAE: "Trucial States"
+UAE_DEF: "The Trucial States"
+UAE_ADJ: "Trucial"
+
+### Uganda ###
+UGA: "Uganda"
+UGA_DEF: "Uganda"
+UGA_ADJ: "Ugandan"
+
+### Ukrainian Insurgent Army ###
+UIA: "United Ukrainian Independent State"
+UIA_DEF: "The United Ukrainian Independent State"
+UIA_ADJ: "Ukrainian"
+
+### Ukraine/Ukrainian People's Republic ###
+UKR: "Ukrainian People's Republic"
+UKR_DEF: "The Ukrainian People's Republic"
+UKR_ADJ: "Ukrainian"
+
+### West Ukrainian People's Republic ###
+UKW: "West Ukrainian People's Republic"
+UKW_DEF: "The West Ukrainian People's Republic"
+UKW_ADJ: "West Ukrainian"
+
+### United Nations ###
+UNQ: "United Nations"
+UNQ_DEF: "The United Nations"
+UNQ_ADJ: "UN"
+
+### Uruguay ###
+URG: "Oriental Republic of Uruguay"
+URG_DEF: "The Oriental Republic of Uruguay"
+URG_ADJ: "Uruguayan"
+
+### Ukrainian Insurgent Army-West ###
+URP: "Ukrainian Insurgent Army-West"
+URP_DEF: "The Ukrainian Insurgent Army-West"
+URP_ADJ: "UPA-West"
+
+### Uruguay 2 ###
+URU: "Uruguay"
+URU_DEF: "Uruguay"
+URU_ADJ: "Uruguayan"
+
+### United States ###
+USA: "United States of America"
+USA_DEF: "United States of America"
+USA_ADJ: "American"
+
+USA_national_socialist: "American State"
+USA_national_socialist_DEF: "The American State"
+
+USA_bolshevik_leninist: "United Socialist States of America"
+USA_bolshevik_leninist_DEF: "The USSA"
+USA_marxist_leninist: "United Soviets of America"
+USA_marxist_leninist_DEF: "The United Soviets of America"
+
+### United Suvadive Republic ###
+USV: "United Suvadive Republic"
+USV_DEF: "The United Suvadive Republic"
+USV_ADJ: "Suvadivian"
+
+### Uzbekistan/Bukhara ###
+UZB: "Uzbekistan"
+UZB_DEF: "Uzbekistan"
+UZB_ADJ: "Uzbek"
+
+UZB_national_socialist: "Uzbek State"
+UZB_national_socialist_DEF: "The Uzbek State"
+UZB_fascist: "Uzbek State"
+UZB_fascist_DEF: "The Uzbek State"
+UZB_paternal_autocrat: "Commissariat of Uzbekistan"
+UZB_paternal_autocrat_DEF: "The Commissariat of Uzbekistan"
+
+UZB_conservative: "Republic of Uzbekistan"
+UZB_conservative_DEF: "The Republic of Uzbekistan"
+UZB_liberal: "Republic of Uzbekistan"
+UZB_liberal_DEF: "The Republic of Uzbekistan"
+UZB_social_democrat: "Republic of Uzbekistan"
+UZB_social_democrat_DEF: "The Republic of Uzbekistan"
+
+UZB_socialist: "Uzbekistan People's Republic"
+UZB_socialist_DEF: "The Uzbekistan People's Republic"
+UZB_bolshevik_leninist: "Uzbekistan Soviet Republic"
+UZB_bolshevik_leninist_DEF: "The Uzbekistan Soviet Republic"
+UZB_marxist_leninist: "Uzbekistan Red Army Military District"
+UZB_marxist_leninist_DEF: "The Uzbekistan Red Army Military District"
+
+### Venezuela ###
+VEN: "Republic of Venezuela"
+VEN_DEF: "The Republic of Venezuela"
+VEN_ADJ: "Venezuelan"
+
+### East Prussia ###
+VGE: "East Prussia"
+VGE_DEF: "The State of East Prussia"
+VGE_ADJ: "Prussian"
+
+VGE_socialist: "Soviet Republic of East Prussia"
+VGE_socialist_DEF: "The Soviet Republic of East Prussia"
+VGE_bolshevik_leninist: "Soviet Republic of East Prussia"
+VGE_bolshevik_leninist_DEF: "The Soviet Republic of East Prussia"
+VGE_marxist_leninist: "Soviet Republic of East Prussia"
+VGE_marxist_leninist_DEF: "The Soviet Republic of East Prussia"
+
+### French State/Vichy France ###
+VIC: "France"
+VIC_DEF: "France"
+VIC_ADJ: "French"
+
+VIC_national_socialist: "Transitional Administration of France"
+VIC_national_socialist_DEF: "The Transitional Administration of France"
+VIC_fascist: "French State"
+VIC_fascist_DEF: "The French State"
+VIC_paternal_autocrat: "French State"
+VIC_paternal_autocrat_DEF: "The French State"
+
+VIC_conservative: "French Republic"
+VIC_conservative_DEF: "The French Republic"
+VIC_liberal: "French Republic"
+VIC_liberal_DEF: "The French Republic"
+VIC_social_democrat: "French Republic"
+VIC_social_democrat_DEF: "The French Republic"
+
+VIC_socialist: "French Communes"
+VIC_socialist_DEF: "The French Communes"
+VIC_bolshevik_leninist: "People's Republic of France"
+VIC_bolshevik_leninist_DEF: "The People's Republic of France"
+VIC_marxist_leninist: "French Communes"
+VIC_marxist_leninist_DEF: "The French Communes"
+
+### South Vietnam ###
+VIN: "South Vietnam"
+VIN_DEF: "South Vietnam"
+VIN_ADJ: "Vietnamese"
+
+VIN_national_socialist: "Empire of Vietnam"
+VIN_national_socialist_DEF: "The Empire of Vietnam"
+VIN_fascist: "Empire of Vietnam"
+VIN_fascist_DEF: "The Empire of Vietnam"
+VIN_paternal_autocrat: "Kingdom of Vietnam"
+VIN_paternal_autocrat_DEF: "The Kingdom of Vietnam"
+
+VIN_conservative: "Republic of Vietnam"
+VIN_conservative_DEF: "The Republic of Vietnam"
+VIN_liberal: "Republic of Vietnam"
+VIN_liberal_DEF: "The Republic of Vietnam"
+VIN_social_democrat: "Republic of Vietnam"
+VIN_social_democrat_DEF: "The Republic of Vietnam"
+
+VIN_socialist: "Socialist Republic of Vietnam"
+VIN_socialist_DEF: "The Socialist Republic of Vietnam"
+VIN_bolshevik_leninist: "Socialist Republic of Vietnam"
+VIN_bolshevik_leninist_DEF: "The Socialist Republic of Vietnam"
+VIN_marxist_leninist: "Socialist Republic of Vietnam"
+VIN_marxist_leninist_DEF: "The Socialist Republic of Vietnam"
+
+### Venda ###
+VND: "Republic of Venda"
+VND_DEF: "The Republic of Venda"
+VND_ADJ: "VhaVenda"
+
+VND_socialist: "Socialist Republic of Venda"
+VND_socialist_DEF: "The Socialist Republic of Venda"
+VND_bolshevik_leninist: "Socialist Republic of Venda"
+VND_bolshevik_leninist_DEF: "The Socialist Republic of Venda"
+VND_marxist_leninist: "Socialist Republic of Venda"
+VND_marxist_leninist_DEF: "The Socialist Republic of Venda"
+
+### Upper Volta ###
+VOL: "Republic of Upper Volta"
+VOL_DEF: "The Republic of Upper Volta"
+VOL_ADJ: "Voltese"
+
+VOL_socialist: "Socialist Republic of Upper Volta"
+VOL_socialist_DEF: "The Socialist Republic of Upper Volta"
+VOL_bolshevik_leninist: "Socialist Republic of Upper Volta"
+VOL_bolshevik_leninist_DEF: "The Socialist Republic of Upper Volta"
+VOL_marxist_leninist: "Socialist Republic of Upper Volta"
+VOL_marxist_leninist_DEF: "The Socialist Republic of Upper Volta"
+
+### Wales ###
+WAL: "Wales"
+WAL_DEF: "Wales"
+WAL_ADJ: "Welsh"
+
+WAL_national_socialist: "Social Republic of Wales"
+WAL_national_socialist_DEF: "The Social Republic of Wales"
+WAL_fascist: "Social Republic of Wales"
+WAL_fascist_DEF: "The Social Republic of Wales"
+WAL_paternal_autocrat: "Commonwealth of Wales"
+WAL_paternal_autocrat_DEF: "The Commonwealth of Wales"
+
+WAL_conservative: "Republic of Wales"
+WAL_conservative_DEF: "The Republic of Wales"
+WAL_liberal: "Republic of Wales"
+WAL_liberal_DEF: "The Republic of Wales"
+WAL_social_democrat: "Republic of Wales"
+WAL_social_democrat_DEF: "The Republic of Wales"
+
+WAL_socialist: "Revolutionary State of Wales"
+WAL_socialist_DEF: "The Revolutionary State of Wales"
+WAL_bolshevik_leninist: "Revolutionary State of Wales"
+WAL_bolshevik_leninist_DEF: "The Revolutionary State of Wales"
+WAL_marxist_leninist: "Revolutionary State of Wales"
+WAL_marxist_leninist_DEF: "The Revolutionary State of Wales"
+
+### Wa State ###
+WAS: "Wa State"
+WAS_DEF: "The Wa State"
+WAS_ADJ: "Wa"
+
+WAS_national_socialist: "Wa Clique"
+WAS_national_socialist_DEF: "Wa Clique"
+WAS_fascist: "Wa Clique"
+WAS_fascist_DEF: "Wa Clique"
+WAS_paternal_autocrat: "Wa State"
+WAS_paternal_autocrat_DEF: "The Wa State"
+
+WAS_conservative: "Wa State"
+WAS_conservative_DEF: "The Wa State"
+WAS_liberal: "Wa State"
+WAS_liberal_DEF: "The Wa State"
+WAS_social_democrat: "Wa State"
+WAS_social_democrat_DEF: "The Wa State"
+
+WAS_socialist: "Wa Revolutionary Base Area"
+WAS_socialist_DEF: "The Wa Revolutionary Base Area"
+WAS_bolshevik_leninist: "Wa Revolutionary Base Area"
+WAS_bolshevik_leninist_DEF: "The Wa Revolutionary Base Area"
+WAS_marxist_leninist: "Wa Revolutionary Base Area"
+WAS_marxist_leninist_DEF: "The Wa Revolutionary Base Area"
+
+### Wallachia ###
+WCH: "Wallachia"
+WCH_DEF: "Wallachia"
+WCH_ADJ: "Wallachian"
+
+WCH_national_socialist: "State of Wallachia"
+WCH_national_socialist_DEF: "The State of Wallachia"
+WCH_fascist: "State of Wallachia"
+WCH_fascist_DEF: "The State of Wallachia"
+WCH_paternal_autocrat: "State of Wallachia"
+WCH_paternal_autocrat_DEF: "The State of Wallachia"
+
+WCH_conservative: "Federal Republic of Wallachia"
+WCH_conservative_DEF: "The Federal Republic of Wallachia"
+WCH_liberal: "Federal Republic of Wallachia"
+WCH_liberal_DEF: "The Federal Republic of Wallachia"
+WCH_social_democrat: "Federal Republic of Wallachia"
+WCH_social_democrat_DEF: "The Federal Republic of Wallachia"
+
+WCH_socialist: "People's Republic of Wallachia"
+WCH_socialist_DEF: "The People's Republic of Wallachia"
+WCH_bolshevik_leninist: "People's Republic of Wallachia"
+WCH_bolshevik_leninist_DEF: "The People's Republic of Wallachia"
+WCH_marxist_leninist: "People's Republic of Wallachia"
+WCH_marxist_leninist_DEF: "The People's Republic of Wallachia"
+
+### Western Sahara/Sahwaria 2 ###
+WES: "Sahwaria"
+WES_DEF: "Sahwaria"
+WES_ADJ: "Sahwarian"
+
+### Westphalia ###
+WET: "State of Westphalia"
+WET_DEF: "The State of Westphalia"
+WET_ADJ: "Westphalian"
+
+WET_socialist: "Socialist Republic of Westphalia"
+WET_socialist_DEF: "The Socialist Republic of Westphalia"
+WET_bolshevik_leninist: "Socialist Republic of Westphalia"
+WET_bolshevik_leninist_DEF: "The Socialist Republic of Westphalia"
+WET_marxist_leninist: "Socialist Republic of Westphalia"
+WET_marxist_leninist_DEF: "The Socialist Republic of Westphalia"
+
+### Spanien-Portugal ###
+WGR: "Reichskommissariat Spanien-Portugal"
+WGR_DEF: "Reichskommissariat Spanien-Portugal"
+WGR_ADJ: "Iberer"
+
+WGR_national_socialist: "Reichskommissariat Spanien-Portugal"
+WGR_national_socialist_DEF: "Reichskommissariat Spanien-Portugal"
+WGR_fascist: "Reichskommissariat Spanien-Portugal"
+WGR_fascist_DEF: "Reichskommissariat Spanien-Portugal"
+
+### MISSING TAG: WHA. IF FOUND, PLEASE MOVE HERE
+#Phantom Tag, legacy flags - AGA
+
+### South Russia ###
+WRM: "'Southern Star' Partisans"
+WRM_DEF: "'Southern Star' Partisan Command"
+WRM_ADJ: "Southern Soviet"
+
+### Erzengel Admiralitätsgebiet/Arkhangelsk ###
+WSP: "Erzengel Admiralitätsgebiet"
+WSP_DEF: "The Erzengel Admiralitätsgebiet"
+WSP_ADJ: "Volksdeutsch"
+
+### Baden-Württemberg ###
+WUR: "State of Baden-Württemberg"
+WUR_DEF: "The State of Baden-Württemberg"
+WUR_ADJ: "Württembergian"
+
+WUR_socialist: "Soviet Federative Republic of Baden and Württemberg"
+WUR_socialist_DEF: "The Soviet Federative Republic of Baden and Württemberg"
+WUR_bolshevik_leninist: "Soviet Federative Republic of Baden and Württemberg"
+WUR_bolshevik_leninist_DEF: "The Soviet Federative Republic of Baden and Württemberg"
+WUR_marxist_leninist: "Soviet Federative Republic of Baden and Württemberg"
+WUR_marxist_leninist_DEF: "The Soviet Federative Republic of Baden and Württemberg"
+
+### Xhosa ###
+XHO: "Republic of Xhosa"
+XHO_DEF: "The Republic of Xhosa"
+XHO_ADJ: "Xhosa"
+
+XHO_socialist: "Socialist Republic of Xhosa"
+XHO_socialist_DEF: "The Socialist Republic of Xhosa"
+XHO_bolshevik_leninist: "Socialist Republic of Xhosa"
+XHO_bolshevik_leninist_DEF: "The Socialist Republic of Xhosa"
+XHO_marxist_leninist: "Socialist Republic of Xhosa"
+XHO_marxist_leninist_DEF: "The Socialist Republic of Xhosa"
+
+### Qinghai ###
+XSM: "Qinghai"
+XSM_DEF: "Qinghai"
+XSM_ADJ: "Qinghaian"
+
+### AI Tag ###
+XXA: ""
+XXA_DEF: ""
+XXA_ADJ: ""
+
+### Yemen ###
+YEM: "Yemen"
+YEM_DEF: "Yemen"
+YEM_ADJ: "Yemeni"
+
+YEM_national_socialist: "Federation of South Arabia"
+YEM_national_socialist_DEF: "The Federation of South Arabia"
+YEM_fascist: "Federation of South Arabia"
+YEM_fascist_DEF: "The Federation of South Arabia"
+YEM_paternal_autocrat: "Imamate of Yemen"
+YEM_paternal_autocrat_DEF: "The Imamate of Yemen"
+
+YEM_conservative: "Federation of South Arabia"
+YEM_conservative_DEF: "The Federation of South Arabia"
+YEM_liberal: "Yemeni Arab Republic"
+YEM_liberal_DEF: "The Yemeni Arab Republic"
+YEM_social_democrat: "Yemeni Arab Republic"
+YEM_social_democrat_DEF: "The Yemeni Arab Republic"
+
+YEM_socialist: "Yemeni Arab Republic"
+YEM_socialist_DEF: "The Yemeni Arab Republic"
+YEM_bolshevik_leninist: "People's Democratic Republic of Yemen"
+YEM_bolshevik_leninist_DEF: "The People's Democratic Republic of Yemen"
+YEM_marxist_leninist: "People's Democratic Republic of Yemen"
+YEM_marxist_leninist_DEF: "The People's Democratic Republic of Yemen"
+
+### Yunnan ###
+YUN: "Yunnan"
+YUN_DEF: "Yunnan"
+YUN_ADJ: "Yunnanian"
+
+### Zaire ### 
+ZAI: "Democratic Republic of the Congo"
+ZAI_DEF: "The Democratic Republic of the Congo"
+ZAI_ADJ: "Congolese"
+
+ZAI_socialist: "Democratic People's Republic of the Congo"
+ZAI_socialist_DEF: "The Democratic People's Republic of the Congo"
+ZAI_bolshevik_leninist: "Democratic People's Republic of the Congo"
+ZAI_bolshevik_leninist_DEF: "The Democratic People's Republic of the Congo"
+ZAI_marxist_leninist: "Democratic People's Republic of the Congo"
+ZAI_marxist_leninist_DEF: "The Democratic People's Republic of the Congo"
+
+ZAI_COSMETIC: "Republic of Zaire"
+ZAI_COSMETIC_DEF: "The Republic of Zaire"
+ZAI_ADJ: "Zairian"
+
+### Zambia ###
+ZAM_socialist: "Republic of Zambia"
+ZAM_socialist_DEF: "The Republic of Zambia"
+ZAM_socialist_ADJ: "Zambian"
+
+### Zanzibar ###
+ZAN: "Zanzibar"
+ZAN_DEF: "Zanzibar"
+ZAN_ADJ: "Zanzibari"
+
+### Ossetia ###
+ZHU: "State of Ossetia"
+ZHU_DEF: "The State of Ossetia"
+ZHU_ADJ: "Ossetian"
+
+ZHU_national_socialist: "Ossetian State"
+ZHU_national_socialist_DEF: "The Ossetian State"
+ZHU_fascist: "Ossetian State"
+ZHU_fascist_DEF: "The Ossetian State"
+
+ZHU_conservative: "Republic of Ossetia"
+ZHU_conservative_DEF: "The Republic of Ossetia"
+ZHU_liberal: "Republic of Ossetia"
+ZHU_liberal_DEF: "The Republic of Ossetia"
+ZHU_social_democrat: "Republic of Ossetia"
+
+ZHU_social_democrat_DEF: "The Republic of Ossetia"
+ZHU_socialist: "Ossetian Soviet Socialist Republic"
+ZHU_socialist_DEF: "The Ossetian Soviet Socialist Republic"
+ZHU_bolshevik_leninist: "Ossetian Soviet Socialist Republic"
+ZHU_bolshevik_leninist_DEF: "The Ossetian Soviet Socialist Republic"
+ZHU_marxist_leninist: "Ossetian Soviet Socialist Republic"
+ZHU_marxist_leninist_DEF: "The Ossetian Soviet Socialist Republic"
+
+### Zimbabwe ###
+ZIM: "Zimbabwe"
+ZIM_DEF: "Zimbabwe"
+ZIM_ADJ: "Zimbabwean"
+
+ZIM_national_socialist: "Zimbabwe"
+ZIM_national_socialist_DEF: "Zimbabwe"
+ZIM_fascist: "Zimbabwe"
+ZIM_fascist_DEF: "Zimbabwe"
+ZIM_paternal_autocrat: "Zimbabwe"
+ZIM_paternal_autocrat_DEF: "Zimbabwe"
+
+ZIM_conservative: "Republic of Zimbabwe"
+ZIM_conservative_DEF: "The Republic of Zimbabwe"
+ZIM_liberal: "Republic of Zimbabwe"
+ZIM_liberal_DEF: "The Republic of Zimbabwe"
+ZIM_social_democrat: "Republic of Zimbabwe"
+ZIM_social_democrat_DEF: "The Republic of Zimbabwe"
+
+ZIM_socialist: "Zimbabwean Democratic Republic"
+ZIM_socialist_DEF: "The Zimbabwean Democratic Republic"
+ZIM_bolshevik_leninist: "Zimbabwean Democratic Republic"
+ZIM_bolshevik_leninist_DEF: "The Zimbabwean Democratic Republic"
+ZIM_marxist_leninist: "Zimbabwean Democratic Republic"
+ZIM_marxist_leninist_DEF: "The Zimbabwean Democratic Republic"
+
+### kwaZulu ###
+ZUL: "kwaZulu"
+ZUL_DEF: "kwaZulu"
+ZUL_ADJ: "Zulu"
+
+ZUL_paternal_autocrat: "Kingdom of kwaZulu"
+ZUL_paternal_autocrat_DEF: "The Kingdom of kwaZulu"
+
+ZUL_liberal: "Republic of kwaZulu"
+ZUL_liberal_DEF: "The Republic of kwaZulu"
+ZUL_social_democrat: "Republic of kwaZulu"
+ZUL_social_democrat_DEF: "The Republic of kwaZulu"
+
+ZUL_socialist: "Socialist Republic of kwaZulu"
+ZUL_socialist_DEF: "The Socialist Republic of kwaZulu"
+ZUL_bolshevik_leninist: "Socialist Republic of kwaZulu"
+ZUL_bolshevik_leninist_DEF: "The Socialist Republic of kwaZulu"
+ZUL_marxist_leninist: "Socialist Republic of kwaZulu"
+ZUL_marxist_leninist_DEF: "The Socialist Republic of kwaZulu"
+
+### Kivu ###
+KVU: "State of Kivu"
+KVU_DEF: "The State of Kivu"
+KVU_ADJ: "Kivuan"
+
+KVU_socialist: "Socialist Republic of Kivu"
+KVU_socialist_DEF: "The Socialist Republic of Kivu"
+KVU_bolshevik_leninist: "Socialist Republic of Kivu"
+KVU_bolshevik_leninist_DEF: "The Socialist Republic of Kivu"
+KVU_marxist_leninist: "Socialist Republic of Kivu"
+KVU_marxist_leninist_DEF: "The Socialist Republic of Kivu"
+
+
+### Katanga ###
+KAT: "State of Katanga"
+KAT_DEF: "The State of Katanga"
+KAT_ADJ: "Katangan"
+
+KAT_socialist: "Socialist Republic of Katanga"
+KAT_socialist_DEF: "The Socialist Republic of Katanga"
+KAT_bolshevik_leninist: "Socialist Republic of Katanga"
+KAT_bolshevik_leninist_DEF: "The Socialist Republic of Katanga"
+KAT_marxist_leninist: "Socialist Republic of Katanga"
+KAT_marxist_leninist_DEF: "The Socialist Republic of Katanga"
+## Kasai ##
+
+KAI: "State of Kasai"
+KAI_DEF: "The State of Kasai"
+KAI_ADJ: "Kasaian"
+
+KAI_socialist: "Socialist Republic of Kasai"
+KAI_socialist_DEF: "The Socialist Republic of Kasai"
+KAI_bolshevik_leninist: "Socialist Republic of Kasai"
+KAI_bolshevik_leninist_DEF: "The Socialist Republic of Kasai"
+KAI_marxist_leninist: "Socialist Republic of Kasai"
+KAI_marxist_leninist_DEF: "The Socialist Republic of Kasai"
+
+## Upper Congo ##
+
+UCG: "State of Upper Congo"
+UCG_DEF: "The State of Upper Congo"
+UCG_ADJ: "Upper Congolese"
+
+## Barbados ##
+BAS: "Barbados"
+BAS_DEF: "Barbados"
+BAS_ADJ: "Barbadian"
+
+## Grenada
+GRA: "Grenada"
+GRA_DEF: "Grenada"
+GRA_ADJ: "Grenadian"
+
+## Saint Vincent
+
+SVG: "Saint Vincent and the Grenadines"
+SVG_DEF: "Saint Vincent and the Grenadines"
+SVG_ADJ: "Vincentian"
+
+## Saint Lucia
+
+SLC: "Saint Lucia"
+SLC_DEF: "Saint Lucia"
+SLC_ADJ: "Saint Lucian"
+
+## Martinique
+
+MAQ: "Republic of Martinique"
+MAQ_DEF: "The Republic of Martinique"
+MAQ_ADJ: "Martinican"
+
+## Dominica
+
+DMC: "Dominica"
+DMC_DEF: "Dominica"
+DMC_ADJ: "Dominican"
+
+## Antigua
+
+ANB: "Antigua and Barbuda"
+ANB_DEF: "Antigua and Barbuda"
+ANB_ADJ: "Antiguan"
+
+## Saint Kitts
+
+SKN: "Saint Kitts and Nevis"
+SKN_DEF: "Saint Kitts and Nevis"
+SKN_ADJ: "Kittitian"
+
+## St Maarten and Saba
+
+SMS: "Sint Maarten-Saba"
+SMS_DEF: "Sint Maarten and Saba"
+SMS_ADJ: "Maartener"
+
+## Abkhazia
+ABK: "Abkhazia"
+ABK_DEF: "Abkhazia"
+ABK_ADJ: "Abkhazian"
+
+ABK_marxist_leninist: "Abkhazian Soviet Socialist Republic"
+ABK_marxist_leninist_DEF: "The Abkhazian Soviet Socialist Republic"
+ABK_bolshevik_leninist: "Abkhazian Soviet Socialist Republic"
+ABK_bolshevik_leninist_DEF: "The Abkhazian Soviet Socialist Republic"
+
+### Template ###
+101: "101"
+101_DEF: "The 101"
+101_ADJ: "101"
+
+101_national_socialist: "202"
+101_national_socialist_DEF: "The 202"
+101_fascist: "202"
+101_fascist_DEF: "The 202"
+101_paternal_autocrat: "303"
+101_paternal_autocrat_DEF: "The 303"
+
+101_conservative: "404"
+101_conservative_DEF: "The 404"
+101_liberal: "404"
+101_liberal_DEF: "The 404"
+101_social_democrat: "404"
+101_social_democrat_DEF: "The 404"
+
+101_socialist: "505"
+101_socialist_DEF: "The 505"
+101_bolshevik_leninist: "505"
+101_bolshevik_leninist_DEF: "The 505"
+101_marxist_leninist: "505"
+101_marxist_leninist_DEF: "The 505"

@@ -1,0 +1,2353 @@
+defined_text = {
+	name = GetFactionIcon
+	text = {
+		trigger = {
+		OR = {
+		is_in_faction = yes
+		has_country_flag = IS_IN_PHANTOM_FACTION
+			}
+		}
+		localization_key = "GFX_faction_man"
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				NOT = { has_country_flag = IS_IN_PHANTOM_FACTION }
+				OR = {
+				has_country_flag = FLAG_GERMAN_ALIGNED
+				has_country_flag = FLAG_ITALIAN_ALIGNED
+				has_country_flag = FLAG_TA_ALIGNED
+				has_country_flag = FLAG_CHINA_ALIGNED
+				has_country_flag = FLAG_INDIAN_ALIGNED
+				has_country_flag = FLAG_SOVIET_ALIGNED
+				has_country_flag = FLAG_RUSSIAN_ALIGNED
+				}
+			}
+		}
+		localization_key = "GFX_sphereling_man"
+	}
+}
+
+defined_text = {
+	name = GetDiploSubsphereIcon
+	text = {
+		trigger = {
+			OR = {
+				has_idea = ENG_subsphere_member_modifier
+				TAG = BR3
+				is_subject_of = BR3
+			}
+		}
+		localization_key = subsphere_flag_ENG
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = FRA_subsphere_member_modifier
+				TAG = FA3
+				is_subject_of = FA3
+			}
+		}
+		localization_key = subsphere_flag_FRA
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = FFR_subsphere_member_modifier
+				TAG = FR3
+				is_subject_of = FR3
+			}
+		}
+		localization_key = subsphere_flag_FFR
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = JAP_subsphere_member_modifier
+				TAG = JP3
+				is_subject_of = JP3
+			}
+		}
+		localization_key = subsphere_flag_JAP
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = VIN_subsphere_member_modifier
+				TAG = VI3
+				is_subject_of = VI3
+			}
+		}
+		localization_key = subsphere_flag_VIN
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = ARG_subsphere_member_modifier
+				TAG = AG3
+				is_subject_of = AG3
+			}
+		}
+		localization_key = subsphere_flag_ARG
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = BRA_subsphere_member_modifier
+				TAG = BZ3
+				is_subject_of = BZ3
+			}
+		}
+		localization_key = subsphere_flag_BRA
+	}
+
+	text = {
+		trigger = {
+			OR = {
+				has_idea = EGY_subsphere_member_modifier
+				TAG = EG3
+				is_subject_of = EG3
+			}
+		}
+		localization_key = subsphere_flag_EGY
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = MEX_subsphere_member_modifier
+				TAG = MX3
+				is_subject_of = MX3
+			}
+		}
+		localization_key = subsphere_flag_MEX
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = SAU_subsphere_member_modifier
+				TAG = SD3
+				is_subject_of = SD3
+			}
+		}
+		localization_key = subsphere_flag_SAU
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = SAF_subsphere_member_modifier
+				TAG = SA3
+				is_subject_of = SA3
+			}
+		}
+		localization_key = subsphere_flag_SAF
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = IRQ_subsphere_member_modifier
+				TAG = IR3
+				is_subject_of = IR3
+			}
+		}
+		localization_key = subsphere_flag_IRQ
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = SIA_subsphere_member_modifier
+				TAG = SI3
+				is_subject_of = SI3
+			}
+		}
+		localization_key = subsphere_flag_SIA
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = INS_subsphere_member_modifier
+				TAG = IN3
+				is_subject_of = IN3
+			}
+		}
+		localization_key = subsphere_flag_INS
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = TUR_subsphere_member_modifier
+				TAG = TK3
+				is_subject_of = TK3
+			}
+		}
+		localization_key = subsphere_flag_TUR
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = DDR_subsphere_member_modifier
+				TAG = DR3
+				is_subject_of = DR3
+			}
+		}
+		localization_key = subsphere_flag_DDR
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = POL_subsphere_member_modifier
+				TAG = PL3
+				is_subject_of = PL3
+			}
+		}
+		localization_key = subsphere_flag_POL
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = YUG_subsphere_member_modifier
+				AND = {
+					tag = YUG
+					has_idea = GENERIC_subsphere_leader
+				}
+			}
+		}
+		localization_key = subsphere_flag_YUG
+	}
+}
+
+defined_text = {
+	name = GetSubsphereDesc
+	
+	text = {
+		trigger = {
+			has_idea = GENERIC_subsphere_leader
+		}
+		localization_key = is_subsphere_leader_state
+	}
+
+	text = {
+		trigger = {
+			OR = {
+				has_idea = ENG_subsphere_member_modifier
+				is_subject_of = BR3
+			}
+	 	}
+		localization_key = is_ENG_influenced_state_2
+	}
+	
+	text = {
+		trigger = {
+			OR = {
+				has_idea = FRA_subsphere_member_modifier
+				is_subject_of = FA3
+			}
+	 	}
+		localization_key = is_FRA_influenced_state_2
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = FFR_subsphere_member_modifier
+				is_subject_of = FR3
+			}
+	 	}
+		localization_key = is_FFR_influenced_state_2
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = JAP_subsphere_member_modifier
+				is_subject_of = JAP
+			}
+	 	}
+		localization_key = is_JAP_influenced_state_2
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = VIN_subsphere_member_modifier
+				is_subject_of = VI3
+			}
+	 	}
+		localization_key = is_VIN_influenced_state_2
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = ARG_subsphere_member_modifier
+				is_subject_of = AG3
+			}
+	 	}
+		localization_key = is_ARG_influenced_state_2
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = BRA_subsphere_member_modifier
+				is_subject_of = BZ3
+			}
+	 	}
+		localization_key = is_BRA_influenced_state_2
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = EGY_subsphere_member_modifier
+				is_subject_of = EG3
+			}
+	 	}
+		localization_key = is_EGY_influenced_state_2
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = MEX_subsphere_member_modifier
+				is_subject_of = MX3
+			}
+	 	}
+		localization_key = is_MEX_influenced_state_2
+	}
+
+	text = {
+		trigger = {
+			OR = {
+				has_idea = SAU_subsphere_member_modifier
+				is_subject_of = SD3
+			}
+	 	}
+		localization_key = is_SAU_influenced_state_2
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = SAF_subsphere_member_modifier
+				is_subject_of = SA3
+			}
+	 	}
+		localization_key = is_SAF_influenced_state_2
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = SIA_subsphere_member_modifier
+				is_subject_of = SI3
+			}
+	 	}
+		localization_key = is_SIA_influenced_state_2
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = INS_subsphere_member_modifier
+				is_subject_of = IN3
+			}
+	 	}
+		localization_key = is_INS_influenced_state_2
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = TUR_subsphere_member_modifier
+				is_subject_of = TK3
+			}
+	 	}
+		localization_key = is_TUR_influenced_state_2
+	}
+
+	text = {
+		trigger = {
+			OR = {
+				has_idea = DDR_subsphere_member_modifier
+				is_subject_of = DR3
+			}
+	 	}
+		localization_key = is_DDR_influenced_state_2
+	}
+
+	text = {
+		trigger = {
+			OR = {
+				has_idea = POL_subsphere_member_modifier
+				is_subject_of = PL3
+			}
+	 	}
+		localization_key = is_POL_influenced_state_2
+	}
+
+	text = {
+		trigger = {
+			has_idea = YUG_subsphere_member_modifier
+	 	}
+		localization_key = is_YUG_influenced_state_2
+	}
+}
+
+defined_text = {
+	name = GetFactionDesc
+	text = {
+		trigger = {
+			is_in_faction = no
+			NOT = {
+			OR = {
+            has_country_flag = FLAG_GERMAN_ALIGNED
+            has_country_flag = FLAG_ITALIAN_ALIGNED
+            has_country_flag = FLAG_TA_ALIGNED
+            has_country_flag = FLAG_CHINA_ALIGNED
+            has_country_flag = FLAG_INDIAN_ALIGNED
+            has_country_flag = FLAG_SOVIET_ALIGNED
+            has_country_flag = FLAG_RUSSIAN_ALIGNED
+			tag = CHI
+			tag = RAJ
+			has_country_flag = FLAG_SOVIET_LEADER
+			has_country_flag = FLAG_RUSSIAN_LEADER
+            	}
+			}
+		}
+		localization_key = NOT_IN_ANY_FACTIONS
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = FFR
+				has_country_flag = WAS_IN_FACTION_OF_FFR
+				}
+				FFR = {
+				is_faction_leader = yes
+				has_completed_focus = FFR_New_International
+				}
+			}
+		}
+		localization_key = FFR_SSTO_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = SER
+				has_country_flag = WAS_IN_FACTION_OF_SER
+				}
+				SER = {
+				is_faction_leader = yes
+                has_global_flag = YUGO_PARTISAN_FACTION
+				}
+			}
+		}
+		localization_key = YUGO_PARTISAN_FACTION_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = CRO
+				has_country_flag = WAS_IN_FACTION_OF_CRO
+				}
+				CRO = {
+				is_faction_leader = yes
+                has_country_flag = CRO_Balkan_United_Front_Faction_Flag
+				}
+			}
+		}
+		localization_key = CRO_BALKAN_SOCIALIST_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = CRO
+				has_country_flag = WAS_IN_FACTION_OF_CRO
+				}
+				CRO = {
+				is_faction_leader = yes
+				has_country_flag = CRO_aimone_faction_flag
+				}
+			}
+		}
+		localization_key = CRO_AIMONE_FACTION_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = CRO
+				has_country_flag = WAS_IN_FACTION_OF_CRO
+				}
+				CRO = {
+				is_faction_leader = yes
+				has_country_flag = CRO_natsoc_faction_flag
+				}
+			}
+		}
+		localization_key = CRO_NATSOC_FACTION_DESC
+	}
+	text = {
+		trigger = {
+			OR = {
+				AND = {
+					OR = {
+					is_in_faction_with = SPA
+					has_country_flag = WAS_IN_FACTION_OF_SPA
+					}
+					SPA = {
+					is_faction_leader = yes
+					}
+				}
+				AND = {
+					OR = {
+					is_in_faction_with = POR
+					has_country_flag = WAS_IN_FACTION_OF_POR
+					}
+					POR = {
+					is_faction_leader = yes
+					}
+				}
+			}
+		}
+		localization_key = IBERIAN_PACT_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = TRV
+				has_country_flag = WAS_IN_FACTION_OF_TRV
+				}
+				TRV = {
+				is_faction_leader = yes
+				}
+			}
+		}
+		localization_key = TRV_WORLD_SOCIALIST_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = KMY
+				has_country_flag = WAS_IN_FACTION_OF_KMY
+				}
+				KMY = {
+				is_faction_leader = yes
+				has_country_flag = SOUTHERN_ALLIANCE_MTR
+				}
+			}
+		}
+		localization_key = MTR_SOUTHERN_ALLIANCE_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = GRE
+				has_country_flag = WAS_IN_FACTION_OF_GRE
+				}
+				GRE = {
+				is_faction_leader = yes
+				has_country_flag = ORDNUNGSPAKT_GRE
+				}
+			}
+		}
+		localization_key = GRE_ORPACT_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = CHI
+				has_country_flag = WAS_IN_FACTION_OF_CHI
+				}
+				CHI = {
+				is_faction_leader = yes
+				has_country_flag = NANJING_PACT_CHI
+				}
+			}
+		}
+		localization_key = CHI_NANJING_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = CHI
+				has_country_flag = WAS_IN_FACTION_OF_CHI
+				}
+				CHI = {
+				is_faction_leader = yes
+				has_country_flag = NATO_CHI_LOL
+				}
+			}
+		}
+		localization_key = NATO_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = UKR
+				has_country_flag = WAS_IN_FACTION_OF_UKR
+				}
+				UKR = {
+				is_faction_leader = yes
+				has_country_flag = UKR_NATIONAL_CONGRESS_FORMED
+				}
+			}
+		}
+		localization_key = UKR_NATIONAL_CONGRESS_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = AST
+				has_country_flag = WAS_IN_FACTION_OF_AST
+				}
+				AST = { has_country_flag = ASSUMED_TA_LEADERSHIP }
+			}
+		}
+		localization_key = TA_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = VIN
+				has_country_flag = WAS_IN_FACTION_OF_VIN
+				}
+				VIN = { is_faction_leader = yes }
+			}
+		}
+		localization_key = VIN_FACTION_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = USA
+				has_country_flag = WAS_IN_FACTION_OF_USA
+				}
+				USA = { is_faction_leader = yes }
+			}
+		}
+		localization_key = TA_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = ITA
+				has_country_flag = WAS_IN_FACTION_OF_ITA
+				}
+				ITA = { is_faction_leader = yes }
+			}
+		}
+		localization_key = MED_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = GER
+				has_country_flag = WAS_IN_FACTION_OF_GER
+				}
+				GER = {
+					is_faction_leader = yes
+					NOT = { has_country_flag = RIBBENTROP_FACTION }
+					NOT = { has_country_flag = GCW_GERMAN_UNITED_FRONT }
+				}
+			}
+		}
+		localization_key = NEW_ORDER_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = HSS
+				has_country_flag = WAS_IN_FACTION_OF_HSS
+				}
+				HSS = {
+					is_faction_leader = yes
+					NOT = { has_country_flag = GCW_GERMAN_UNITED_FRONT }
+				}
+			}
+		}
+		localization_key = NEW_ORDER_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = HGR
+				has_country_flag = WAS_IN_FACTION_OF_HGR
+				}
+				HGR = {
+					is_faction_leader = yes
+					NOT = { has_country_flag = GCW_GERMAN_UNITED_FRONT has_country_flag = Mitteleuropa_formed }
+				}
+			}
+		}
+		localization_key = HGR_NEW_ORDER_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = HGR
+				has_country_flag = WAS_IN_FACTION_OF_HGR
+				}
+				HGR = {
+					is_faction_leader = yes
+					has_country_flag = Mitteleuropa_formed
+				}
+			}
+		}
+		localization_key = MITTELEUROPA_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = GER
+				has_country_flag = WAS_IN_FACTION_OF_GER
+				}
+				GER = {
+					is_faction_leader = yes
+					has_country_flag = RIBBENTROP_FACTION
+				}
+			}
+		}
+		localization_key = EUROPEAN_CONFEDERATION
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = RUK
+				has_country_flag = WAS_IN_FACTION_OF_RUK
+				}
+				RUK = {
+					is_faction_leader = yes
+					has_country_flag = KOMMISSARFRONT_LEADER
+				}
+			}
+		}
+		localization_key = KOMMISSARFRONT_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = WRM
+				has_country_flag = WAS_IN_FACTION_OF_WRM
+				}
+				WRM = {
+					is_faction_leader = yes
+					has_country_flag = ANTI_GERMAN_FRONT_LEADER
+				}
+			}
+		}
+		localization_key = ANTI_GERMAN_FRONT_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = POL
+				has_country_flag = WAS_IN_FACTION_OF_POL
+				}
+				POL = {
+					is_faction_leader = yes
+					has_country_flag = SOUTHERN_FRONT_LEADER
+				}
+			}
+		}
+		localization_key = SOUTH_REVOLT_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = SOV
+				has_country_flag = WAS_IN_FACTION_OF_SOV
+				}
+				SOV = {
+					is_faction_leader = yes
+					has_country_flag = COMECON_FORMED
+				}
+			}
+		}
+		localization_key = COMECON_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = SER
+				has_country_flag = WAS_IN_FACTION_OF_SER
+				}
+				SER = {
+					is_faction_leader = yes
+					has_country_flag = BELGRADE_PACT_EPIC
+				}
+			}
+		}
+		localization_key = BELGRADE_PACT_2_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = ALB
+				has_country_flag = WAS_IN_FACTION_OF_ALB
+				}
+				ALB = {
+					is_faction_leader = yes
+					has_country_flag = TIRANA_PACT
+				}
+			}
+		}
+		localization_key = TIRANA_PACT_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = RAJ
+				has_country_flag = WAS_IN_FACTION_OF_RAJ
+				}
+				RAJ = {
+					is_faction_leader = yes
+				}
+			}
+		}
+		localization_key = ICMA_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = RUZ
+				has_country_flag = WAS_IN_FACTION_OF_RUZ
+				tag = RUZ
+				}
+				RUZ = {
+					is_faction_leader = yes
+					has_country_flag = RUS_UNITED_FRONT
+				}
+			}
+		}
+		localization_key = RUS_UNITED_FRONT_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = RUS
+				has_country_flag = WAS_IN_FACTION_OF_RUS
+				}
+				RUS = {
+					is_faction_leader = yes
+					has_country_flag = RUS_Moscow_Pact_decisions_flag
+				}
+			}
+		}
+		localization_key = RUS_MOSCOW_PACT_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = NOV
+				has_country_flag = WAS_IN_FACTION_OF_NOV
+				}
+				NOV = {
+					is_faction_leader = yes
+					has_country_flag = LIBERATION_MOVEMENT_NOV
+				}
+			}
+		}
+		localization_key = RUSSIAN_LIBERATION_MOVEMENT_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = STS
+				AND = {
+				STS = {
+				is_faction_leader = yes
+				has_country_flag = WAS_IN_FACTION_@ROOT
+						}
+					}
+				}
+				STS = {
+					is_faction_leader = yes
+					has_country_flag = NEW_COMINTERN_FLAG
+				}
+			}
+		}
+		localization_key = NEW_COMINTERN_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = MEX
+				has_country_flag = WAS_IN_FACTION_OF_MEX
+				}
+				MEX = {
+					is_faction_leader = yes
+					has_country_flag = MEX_DEM_COA
+				}
+			}
+		}
+		localization_key = MEX_DEM_COA_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = GER
+				has_country_flag = WAS_IN_FACTION_OF_GER
+				}
+				GER = {
+					is_faction_leader = yes
+					has_country_flag = GCW_GERMAN_UNITED_FRONT
+				}
+			}
+		}
+		localization_key = GER_GCW_UNITED_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = HGR
+				has_country_flag = WAS_IN_FACTION_OF_HGR
+				}
+				HGR = {
+					is_faction_leader = yes
+					has_country_flag = GCW_GERMAN_UNITED_FRONT
+				}
+			}
+		}
+		localization_key = GER_GCW_UNITED_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = ROM
+				has_country_flag = WAS_IN_FACTION_OF_ROM
+				}
+				ROM = {
+					is_faction_leader = yes
+					has_country_flag = ROM_BUCH_PACT
+				}
+			}
+		}
+		localization_key = BUCHAREST_PACT_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = SER
+				has_country_flag = WAS_IN_FACTION_OF_SER
+				}
+				SER = {
+					is_faction_leader = yes
+					has_country_flag = SER_Belgrade_Pact
+				}
+			}
+		}
+		localization_key = BELGRADE_PACT_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = RUS
+				has_country_flag = WAS_IN_FACTION_OF_RUS
+				}
+				RUS = {
+					is_faction_leader = yes
+					has_country_flag = RUS_european_unity_flag
+				}
+			}
+		}
+		localization_key = EUROPEAN_UNION_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = CPB
+				has_country_flag = WAS_IN_FACTION_OF_CPB
+				}
+				CPB = {
+					is_faction_leader = yes
+				}
+			}
+		}
+		localization_key = CPB_RED_FACTION_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = BUR
+				has_country_flag = WAS_IN_FACTION_OF_BUR
+				}
+				BUR = {
+					is_faction_leader = yes
+					OR = {
+					has_government = paternal_autocrat
+					is_fascist = yes
+					}
+				}
+			}
+		}
+		localization_key = BURMESE_GOVERNMENT_FACTION_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = NUG
+				AND = {
+				NUG = {
+				is_faction_leader = yes
+				has_country_flag = WAS_IN_FACTION_@ROOT
+						}
+					}
+				}
+				NUG = {
+					is_faction_leader = yes
+				}
+			}
+		}
+		localization_key = PEOPLES_DEMOCRATIC_ARMY_FACTION_DESC
+	}
+
+	text = {
+		trigger = {
+			OR = {
+			AND = {
+				is_in_faction = yes
+				faction_leader = {
+				has_country_flag = NORDIC_SECURITY_TREATY_LEADER
+					}
+				}
+			AND = {
+				any_other_country = {
+				is_faction_leader = yes
+				has_country_flag = NORDIC_SECURITY_TREATY_LEADER
+				has_country_flag = WAS_IN_FACTION_@ROOT
+					}
+				}
+			}
+		}
+		localization_key = NORDIC_SECURITY_TREATY_DESC
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = RFP
+				has_country_flag = WAS_IN_FACTION_OF_RFP
+				}
+				RFP = {
+					is_faction_leader = yes
+					has_government = national_socialist
+				}
+			}
+		}
+		localization_key = WHITE_INTERNATIONAL_FACTION_DESC
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = SAF
+				has_country_flag = WAS_IN_FACTION_OF_SAF
+				is_in_faction_with = ANC
+				has_country_flag = WAS_IN_FACTION_OF_ANC
+				}
+				OR = {
+					SAF = {
+					is_faction_leader = yes
+					has_completed_focus = SAF_Promote_the_Revolution
+					}
+					ANC = {
+					is_faction_leader = yes
+					has_completed_focus = SAF_Promote_the_Revolution
+					}
+				}
+			}
+		}
+		localization_key = AFRICANIST_FRONT_DESC
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = SAF
+				has_country_flag = WAS_IN_FACTION_OF_SAF
+				is_in_faction_with = ANC
+				has_country_flag = WAS_IN_FACTION_OF_ANC
+				}
+				OR = {
+				SAF = {
+					is_faction_leader = yes
+					has_completed_focus = SAF_Denounce_Revisionism
+					}
+				ANC = {
+					is_faction_leader = yes
+					has_completed_focus = SAF_Denounce_Revisionism
+					}
+				}
+			}
+		}
+		localization_key = SACP_FACTION_DESC
+	}
+
+	
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = EGY
+				has_country_flag = WAS_IN_FACTION_OF_EGY
+				}
+				EGY = {
+					is_faction_leader = yes
+					has_completed_focus = EGY_united_arab_states
+				}
+			}
+		}
+		localization_key = UAS_FACTION_DESC
+	}
+	
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = EGY
+				has_country_flag = WAS_IN_FACTION_OF_EGY
+				}
+				EGY = {
+					is_faction_leader = yes
+					NOT = { has_completed_focus = EGY_united_arab_states }
+				}
+			}
+		}
+		localization_key = CAIRO_PACT_FACTION_DESC
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = IRQ
+				has_country_flag = WAS_IN_FACTION_OF_IRQ
+				}
+				IRQ = {
+					is_faction_leader = yes
+					has_completed_focus = IRQ_arab_socialist_union
+					has_completed_focus = IRQ_lead_the_way
+				}
+			}
+		}
+		localization_key = IRQ_FACTION_DESC_socialist
+	}
+
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = IRQ
+				has_country_flag = WAS_IN_FACTION_OF_IRQ
+				}
+				IRQ = {
+					is_faction_leader = yes
+					has_completed_focus = IRQ_Golden_Square
+					has_completed_focus = IRQ_lead_the_way
+				}
+			}
+		}
+		localization_key = IRQ_FACTION_DESC_fascist
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = BLR
+				has_country_flag = WAS_IN_FACTION_OF_BLR
+				}
+				BLR = {
+				is_faction_leader = yes
+                has_country_flag = BLR_MINSK_FRONT
+				}
+			}
+		}
+		localization_key = MINSK_SOVIET_FACTION_DESC
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = BLR
+				has_country_flag = WAS_IN_FACTION_OF_BLR
+				}
+				BLR = {
+				is_faction_leader = yes
+                has_global_flag = OST_CIVIL_WAR
+				}
+			}
+		}
+		localization_key = ANTI_OSTLAND_COALITION_DESC
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = LIT
+				has_country_flag = WAS_IN_FACTION_OF_LIT
+				}
+				LIT = {
+				is_faction_leader = yes
+                has_country_flag = BALTIC_UNITED_FRONT
+				}
+			}
+		}
+		localization_key = BALTIC_FRONT_DESC
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = DON
+				has_country_flag = WAS_IN_FACTION_OF_DON
+				}
+				DON = {
+				is_faction_leader = yes
+				}
+			}
+		}
+		localization_key = DON_FACTION_DESC
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = RAC
+				has_country_flag = WAS_IN_FACTION_OF_RAC
+				}
+				RAC = {
+				is_faction_leader = yes
+				}
+			}
+		}
+		localization_key = RAC_FACTION_DESC
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_GERMAN_ALIGNED
+				NOT = { has_country_flag = IS_IN_PHANTOM_FACTION }
+			}
+		}
+		localization_key = GERMAN_SPHERE_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_ITALIAN_ALIGNED
+				NOT = { has_country_flag = IS_IN_PHANTOM_FACTION }
+			}
+		}
+		localization_key = ITALIAN_SPHERE_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_TA_ALIGNED
+				NOT = { has_country_flag = IS_IN_PHANTOM_FACTION }
+			}
+		}
+		localization_key = TORONTO_ACCORD_SPHERE_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_TA_ALIGNED
+				has_idea = COM_commonwealth_of_nations
+				NOT = { has_country_flag = IS_IN_PHANTOM_FACTION }
+			}
+		}
+		localization_key = COMMONWEALTH_SPHERE_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_CHINA_ALIGNED
+				NOT = { has_country_flag = IS_IN_PHANTOM_FACTION }
+			}
+		}
+		localization_key = ROC_SPHERE_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				tag = CHI
+			}
+		}
+		localization_key = ROC_SPHERE_LEADER_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_INDIAN_ALIGNED
+				NOT = { has_country_flag = IS_IN_PHANTOM_FACTION }
+			}
+		}
+		localization_key = INDIAN_SPHERE_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				tag = RAJ
+			}
+		}
+		localization_key = INDIAN_SPHERE_LEADER_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_SOVIET_ALIGNED
+				NOT = { has_country_flag = IS_IN_PHANTOM_FACTION }
+			}
+		}
+		localization_key = SOVIET_SPHERE_DESC
+	}
+	
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_SOVIET_LEADER
+			}
+		}
+		localization_key = SOVIET_SPHERE_LEADER_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_RUSSIAN_ALIGNED
+				NOT = { has_country_flag = IS_IN_PHANTOM_FACTION }
+			}
+		}
+		localization_key = RUSSIAN_SPHERE_DESC
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_RUSSIAN_LEADER
+			}
+		}
+		localization_key = RUSSIAN_SPHERE_LEADER_DESC
+	}
+}
+
+defined_text = {
+	name = GetDiploFactionIcon
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_GERMAN_ALIGNED
+				NOT = { has_country_flag = IS_IN_PHANTOM_FACTION }
+			}
+		}
+		localization_key = "GFX_german_sphereling"
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_ITALIAN_ALIGNED
+				NOT = { has_country_flag = IS_IN_PHANTOM_FACTION }
+			}
+		}
+		localization_key = "GFX_italian_sphereling"
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_TA_ALIGNED
+				NOT = { has_country_flag = IS_IN_PHANTOM_FACTION }
+			}
+		}
+		localization_key = "GFX_ta_sphereling"
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_TA_ALIGNED
+				has_idea = COM_commonwealth_of_nations
+				NOT = { has_country_flag = IS_IN_PHANTOM_FACTION }
+			}
+		}
+		localization_key = "GFX_commonwealth_sphereling"
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_CHINA_ALIGNED
+				NOT = { has_country_flag = IS_IN_PHANTOM_FACTION }
+			}
+		}
+		localization_key = "GFX_china_sphereling"
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				tag = CHI
+			}
+		}
+		localization_key = "GFX_china_sphereling"
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_INDIAN_ALIGNED
+				NOT = { has_country_flag = IS_IN_PHANTOM_FACTION }
+			}
+		}
+		localization_key = "GFX_indian_sphereling"
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				tag = RAJ
+			}
+		}
+		localization_key = "GFX_indian_sphereling"
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_SOVIET_ALIGNED
+				NOT = { has_country_flag = IS_IN_PHANTOM_FACTION }
+			}
+		}
+		localization_key = "GFX_soviet_sphereling"
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_SOVIET_LEADER
+			}
+		}
+		localization_key = "GFX_soviet_sphereling"
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_RUSSIAN_ALIGNED
+				NOT = { has_country_flag = IS_IN_PHANTOM_FACTION }
+			}
+		}
+		localization_key = "GFX_russia_sphereling"
+	}
+	text = {
+		trigger = {
+			AND = {
+				is_in_faction = no
+				has_country_flag = FLAG_RUSSIAN_LEADER
+			}
+		}
+		localization_key = "GFX_russia_sphereling"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = FFR
+				has_country_flag = WAS_IN_FACTION_OF_FFR
+				}
+				FFR = {
+				is_faction_leader = yes
+				has_completed_focus = FFR_New_International
+				}
+			}
+		}
+		localization_key = "GFX_SOCIALIST_FACTION"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = SER
+				has_country_flag = WAS_IN_FACTION_OF_SER
+				}
+				SER = {
+				is_faction_leader = yes
+                has_global_flag = YUGO_PARTISAN_FACTION
+				}
+			}
+		}
+		localization_key = "GFX_The_Belgrade_Pact"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = CRO
+				has_country_flag = WAS_IN_FACTION_OF_CRO
+				}
+				CRO = {
+					is_faction_leader = yes
+                    has_country_flag = CRO_aimone_faction_flag
+				}
+			}
+		}
+		localization_key = "GFX_MED_diploicon"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = CRO
+				has_country_flag = WAS_IN_FACTION_OF_CRO
+				}
+				CRO = {
+					is_faction_leader = yes
+                	has_country_flag = CRO_natsoc_faction_flag
+				}
+			}
+		}
+		localization_key = "GFX_CRO_natsoc_faction_diploicon"
+	}
+	text = {
+		trigger = {		
+			OR = {
+				is_in_faction_with = CRO
+				has_country_flag = WAS_IN_FACTION_OF_CRO
+				}
+			CRO = {
+			is_faction_leader = yes
+            has_country_flag = CRO_Balkan_United_Front_Faction_Flag
+			}
+		}
+		localization_key = "GFX_CRO_Balkan_Socialist_Pact"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = TRV
+				has_country_flag = WAS_IN_FACTION_OF_TRV
+				}
+				TRV = {
+				is_faction_leader = yes
+				}
+			}
+		}
+		localization_key = "GFX_TRV_Socialist_Alliance"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = KMY
+				has_country_flag = WAS_IN_FACTION_OF_KMY
+				}
+				KMY = {
+				is_faction_leader = yes
+				has_country_flag = SOUTHERN_ALLIANCE_MTR
+				}
+			}
+		}
+		localization_key = "GFX_SOUTHERN_ALLIANCE_MTR"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = GRE
+				has_country_flag = WAS_IN_FACTION_OF_GRE
+				}
+				GRE = {
+				is_faction_leader = yes
+				has_country_flag = ORDNUNGSPAKT_GRE
+				}
+			}
+		}
+		localization_key = "GFX_funny_black_sun"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = CHI
+				has_country_flag = WAS_IN_FACTION_OF_CHI
+				}
+				CHI = {
+				is_faction_leader = yes
+				has_country_flag = NANJING_PACT_CHI
+				}
+			}
+		}
+		localization_key = "GFX_KMT_NANJING_FACTION"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = CHI
+				has_country_flag = WAS_IN_FACTION_OF_CHI
+				}
+				CHI = {
+				is_faction_leader = yes
+				has_country_flag = NATO_CHI_LOL
+				}
+			}
+		}
+		localization_key = "GFX_KMT_NANJING_FACTION"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = AST
+				has_country_flag = WAS_IN_FACTION_OF_AST
+				}
+				AST = { has_country_flag = ASSUMED_TA_LEADERSHIP }
+			}
+		}
+		localization_key = "GFX_TA_diploicon"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = VIN
+				has_country_flag = WAS_IN_FACTION_OF_VIN
+				}
+				VIN = { is_faction_leader = yes }
+			}
+		}
+		localization_key = "GFX_VIN_FACTION_diploicon"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = USA
+				has_country_flag = WAS_IN_FACTION_OF_USA
+				}
+				USA = { is_faction_leader = yes }
+			}
+		}
+		localization_key = "GFX_TA_diploicon"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = ITA
+				has_country_flag = WAS_IN_FACTION_OF_ITA
+				}
+				ITA = { is_faction_leader = yes }
+			}
+		}
+		localization_key = "GFX_MED_diploicon"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = GER
+				has_country_flag = WAS_IN_FACTION_OF_GER
+				}
+				GER = {
+					is_faction_leader = yes
+					NOT = { has_country_flag = RIBBENTROP_FACTION }
+				}
+			}
+		}
+		localization_key = "GFX_NEW_ORDER_diploicon"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = HSS
+				has_country_flag = WAS_IN_FACTION_OF_HSS
+				}
+				HSS = {
+					is_faction_leader = yes
+				}
+			}
+		}
+		localization_key = "GFX_NEW_ORDER_diploicon"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = HGR
+				has_country_flag = WAS_IN_FACTION_OF_HGR
+				}
+				HGR = {
+					is_faction_leader = yes
+					NOT = { has_country_flag = GCW_GERMAN_UNITED_FRONT has_country_flag = Mitteleuropa_formed }
+				}
+			}
+		}
+		localization_key = "GFX_HGR_NEW_ORDER"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = HGR
+				has_country_flag = WAS_IN_FACTION_OF_HGR
+				}
+				HGR = {
+					is_faction_leader = yes
+					has_country_flag = Mitteleuropa_formed
+				}
+			}
+		}
+		localization_key = "GFX_REFORMED_GERMAN_FACTION"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = GER
+				has_country_flag = WAS_IN_FACTION_OF_GER
+				}
+				GER = {
+					is_faction_leader = yes
+					has_country_flag = RIBBENTROP_FACTION
+				}
+			}
+		}
+		localization_key = "GFX_RIBBENTROP_FACTION"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = RUK
+				has_country_flag = WAS_IN_FACTION_OF_RUK
+				}
+				RUK = {
+					is_faction_leader = yes
+					has_country_flag = KOMMISSARFRONT_LEADER
+				}
+			}
+		}
+		localization_key = "GFX_KOMMISSARFRONT"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = WRM
+				has_country_flag = WAS_IN_FACTION_OF_WRM
+				}
+				WRM = {
+					is_faction_leader = yes
+					has_country_flag = ANTI_GERMAN_FRONT_LEADER
+				}
+			}
+		}
+		localization_key = "GFX_ANTI_GERMAN_FRONT"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = POL
+				has_country_flag = WAS_IN_FACTION_OF_POL
+				}
+				POL = {
+					is_faction_leader = yes
+					has_country_flag = SOUTHERN_FRONT_LEADER
+				}
+			}
+		}
+		localization_key = "GFX_SOUTHREVOLT"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = SOV
+				has_country_flag = WAS_IN_FACTION_OF_SOV
+				}
+				SOV = {
+					is_faction_leader = yes
+					has_country_flag = COMECON_FORMED
+				}
+			}
+		}
+		localization_key = "GFX_COMECON"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = SER
+				has_country_flag = WAS_IN_FACTION_OF_SER
+				}
+				SER = {
+					is_faction_leader = yes
+					has_country_flag = BELGRADE_PACT_EPIC
+				}
+			}
+		}
+		localization_key = "GFX_The_Belgrade_Pact"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = ALB
+				has_country_flag = WAS_IN_FACTION_OF_ALB
+				}
+				ALB = {
+					is_faction_leader = yes
+					has_country_flag = TIRANA_PACT
+				}
+			}
+		}
+		localization_key = "GFX_The_Tirana_Pact"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = RAJ
+				has_country_flag = WAS_IN_FACTION_OF_RAJ
+				}
+				RAJ = {
+					is_faction_leader = yes
+				}
+			}
+		}
+		localization_key = "GFX_Indian_Unity_League"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = RUZ
+				has_country_flag = WAS_IN_FACTION_OF_RUZ
+				tag = RUZ
+				}
+				RUZ = {
+					is_faction_leader = yes
+					has_country_flag = RUS_UNITED_FRONT
+				}
+			}
+		}
+		localization_key = "GFX_RUSSIAN_UNITED_FRONT"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = RUS
+				has_country_flag = WAS_IN_FACTION_OF_RUS
+				}
+				RUS = {
+					is_faction_leader = yes
+					has_country_flag = RUS_Moscow_Pact_decisions_flag
+				}
+			}
+		}
+		localization_key = "GFX_ANTI_GERMAN_FRONT"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = NOV
+				has_country_flag = WAS_IN_FACTION_OF_NOV
+				}
+				NOV = {
+					is_faction_leader = yes
+					has_country_flag = LIBERATION_MOVEMENT_NOV
+				}
+			}
+		}
+		localization_key = "GFX_RUS_LIBERATION_FRONT"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = STS
+				AND = {
+				STS = {
+				is_faction_leader = yes
+				has_country_flag = WAS_IN_FACTION_@ROOT
+						}
+					}
+				}
+				STS = {
+					is_faction_leader = yes
+					has_country_flag = NEW_COMINTERN_FLAG
+				}
+			}
+		}
+		localization_key = "GFX_COMINTERN"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = MEX
+				has_country_flag = WAS_IN_FACTION_OF_MEX
+				}
+				MEX = {
+					is_faction_leader = yes
+					has_country_flag = MEX_DEM_COA
+				}
+			}
+		}
+		localization_key = "GFX_Democratic_Coalition"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = GER
+				has_country_flag = WAS_IN_FACTION_OF_GER
+				}
+				GER = {
+					is_faction_leader = yes
+					has_country_flag = GCW_GERMAN_UNITED_FRONT
+				}
+			}
+		}
+		localization_key = "GFX_GERMAN_UNITED_FRONT"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = HGR
+				has_country_flag = WAS_IN_FACTION_OF_HGR
+				}
+				HGR = {
+					is_faction_leader = yes
+					has_country_flag = GCW_GERMAN_UNITED_FRONT
+				}
+			}
+		}
+		localization_key = "GFX_GERMAN_UNITED_FRONT"
+	}
+
+	text = {
+		trigger = {
+			OR = {
+				AND = {
+					OR = {
+					is_in_faction_with = SPA
+					has_country_flag = WAS_IN_FACTION_OF_SPA
+					}
+					SPA = {
+					is_faction_leader = yes
+					}
+				}
+				AND = {
+					OR = {
+					is_in_faction_with = POR
+					has_country_flag = WAS_IN_FACTION_OF_POR
+					}
+					POR = {
+					is_faction_leader = yes
+					}
+				}
+			}
+		}
+		localization_key = "GFX_Iberian_Pact"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = ROM
+				has_country_flag = WAS_IN_FACTION_OF_ROM
+				}
+				ROM = {
+					is_faction_leader = yes
+					has_country_flag = ROM_BUCH_PACT
+				}
+			}
+		}
+		localization_key = "GFX_ROM_burcharest_pact"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = SER
+				has_country_flag = WAS_IN_FACTION_OF_SER
+				}
+				SER = {
+					is_faction_leader = yes
+					has_country_flag = SER_Belgrade_Pact
+				}
+			}
+		}
+		localization_key = "GFX_SER_belgrade_Pact"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = RUS
+				has_country_flag = WAS_IN_FACTION_OF_RUS
+				}
+				RUS = {
+					is_faction_leader = yes
+					has_country_flag = RUS_european_unity_flag
+				}
+			}
+		}
+		localization_key = "GFX_White_Russian_Front"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = CPB
+				has_country_flag = WAS_IN_FACTION_OF_CPB
+				}
+				CPB = {
+					is_faction_leader = yes
+				}
+			}
+		}
+		localization_key = "GFX_SOCIALIST_FACTION"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = BUR
+				has_country_flag = WAS_IN_FACTION_OF_BUR
+				}
+				BUR = {
+					is_faction_leader = yes
+					OR = {
+					has_government = paternal_autocrat
+					is_fascist = yes
+					}
+				}
+			}
+		}
+		localization_key = "GFX_BURMESE_NATIONAL_GOVERNMENT"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = NUG
+				AND = {
+				NUG = {
+				is_faction_leader = yes
+				has_country_flag = WAS_IN_FACTION_@ROOT
+						}
+					}
+				}
+				NUG = {
+					is_faction_leader = yes
+				}
+			}
+		}
+		localization_key = "GFX_FEDERALIST_FACTION"
+	}
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = UKR
+				has_country_flag = WAS_IN_FACTION_OF_UKR
+				}
+				UKR = {
+				is_faction_leader = yes
+				has_country_flag = UKR_NATIONAL_CONGRESS_FORMED
+				}
+			}
+		}
+		localization_key = "GFX_UNC_FACTION"
+	}
+	text = {
+		trigger = {
+			OR = {
+			AND = {
+				is_in_faction = yes
+				faction_leader = {
+				has_country_flag = NORDIC_SECURITY_TREATY_LEADER
+					}
+				}
+			AND = {
+				any_other_country = {
+				is_faction_leader = yes
+				has_country_flag = NORDIC_SECURITY_TREATY_LEADER
+				has_country_flag = WAS_IN_FACTION_@ROOT
+					}
+				}
+			}
+		}
+		localization_key = "GFX_Nordic_Security"
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = RFP
+				has_country_flag = WAS_IN_FACTION_OF_RFP
+				}
+				RFP = {
+					is_faction_leader = yes
+					has_government = national_socialist
+				}
+			}
+		}
+		localization_key = "GFX_white_international_diploicon"
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = SAF
+				has_country_flag = WAS_IN_FACTION_OF_SAF
+				is_in_faction_with = ANC
+				has_country_flag = WAS_IN_FACTION_OF_ANC
+				}
+				OR = {
+				SAF = {
+					is_faction_leader = yes
+					has_completed_focus = SAF_Promote_the_Revolution
+					}
+				ANC = {
+					is_faction_leader = yes
+					has_completed_focus = SAF_Promote_the_Revolution
+					}
+				}
+			}
+		}
+		localization_key = "GFX_Africanist_Coalition"
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = SAF
+				has_country_flag = WAS_IN_FACTION_OF_SAF
+				is_in_faction_with = ANC
+				has_country_flag = WAS_IN_FACTION_OF_ANC
+				}
+				OR = {
+				SAF = {
+					is_faction_leader = yes
+					has_completed_focus = SAF_Denounce_Revisionism
+					}
+				ANC = {
+					is_faction_leader = yes
+					has_completed_focus = SAF_Denounce_Revisionism
+					}
+				}
+			}
+		}
+		localization_key = "GFX_SACP_Faction"
+	}
+
+	
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = EGY
+				has_country_flag = WAS_IN_FACTION_OF_EGY
+				}
+				EGY = {
+					is_faction_leader = yes
+					has_completed_focus = EGY_united_arab_states
+				}
+			}
+		}
+		localization_key = "GFX_UAS_FACTION"
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = EGY
+				has_country_flag = WAS_IN_FACTION_OF_EGY
+				}
+				EGY = {
+					is_faction_leader = yes
+					NOT = { has_completed_focus = EGY_united_arab_states }
+				}
+			}
+		}
+		localization_key = "GFX_CAIRO_PACT_FACTION"
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = IRQ
+				has_country_flag = WAS_IN_FACTION_OF_IRQ
+				}
+				IRQ = {
+					is_faction_leader = yes
+					has_completed_focus = IRQ_lead_the_way
+				}
+			}
+		}
+		localization_key = "GFX_IRQ_FACTION"
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = BLR
+				has_country_flag = WAS_IN_FACTION_OF_BLR
+				}
+				BLR = {
+				is_faction_leader = yes
+                has_country_flag = BLR_MINSK_FRONT
+				}
+			}
+		}
+		localization_key = "GFX_minsk_faction_icon"
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = BLR
+				has_country_flag = WAS_IN_FACTION_OF_BLR
+				}
+				BLR = {
+				is_faction_leader = yes
+                has_global_flag = OST_CIVIL_WAR
+				}
+			}
+		}
+		localization_key = "GFX_Anti_Nazi_Front"
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = DON
+				has_country_flag = WAS_IN_FACTION_OF_DON
+				}
+				DON = {
+				is_faction_leader = yes
+				}
+			}
+		}
+		localization_key = "GFX_Southern_Nationalists_Faction"
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = RAC
+				has_country_flag = WAS_IN_FACTION_OF_RAC
+				}
+				RAC = {
+				is_faction_leader = yes
+				}
+			}
+		}
+		localization_key = "GFX_RKA_Soviet_Faction"
+	}
+
+	text = {
+		trigger = {
+			AND = {
+				OR = {
+				is_in_faction_with = LIT
+				has_country_flag = WAS_IN_FACTION_OF_LIT
+				}
+				LIT = {
+				is_faction_leader = yes
+                has_country_flag = BALTIC_UNITED_FRONT
+				}
+			}
+		}
+		localization_key = "GFX_baltic_faction"
+	}
+	text = {
+		trigger = {
+			is_in_faction = no
+			NOT = {
+			OR = {
+            has_country_flag = FLAG_GERMAN_ALIGNED
+            has_country_flag = FLAG_ITALIAN_ALIGNED
+            has_country_flag = FLAG_TA_ALIGNED
+            has_country_flag = FLAG_CHINA_ALIGNED
+            has_country_flag = FLAG_INDIAN_ALIGNED
+            has_country_flag = FLAG_SOVIET_ALIGNED
+            has_country_flag = FLAG_RUSSIAN_ALIGNED
+            	}
+			}
+		}
+		localization_key = "GFX_not_in_faction_icon"
+	}
+}

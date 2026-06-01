@@ -1,0 +1,896 @@
+bookmarks = {
+	bookmark = {
+		name = "GATHERING_STORM_NAME"
+		desc = "GATHERING_STORM_DESC"
+		date = 1952.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "GER"
+		default = yes
+
+		"USA"={
+			history = "USA_GATHERING_STORM_DESC"
+			ideology = social_democrat
+			ideas = {
+				USA_Roosevelts_Dream
+				USA_industrial_powerhouse
+				USA_segregation
+			}
+			focuses = {
+				USA_Superpower_Politics
+				USA_The_United_Sates_Armed_Forces
+				USA_Reconstruction_of_Europe
+			}
+		}
+		"ENG"={
+			history = "ENG_GATHERING_STORM_DESC"
+			ideology = social_democrat
+			ideas = {
+				#ENG_stain_of_dunkirk
+				ENG_National_Defence_State_3
+				ENG_economic_downturn
+				ENG_imperial_instability
+			}
+			focuses = {
+				ENG_passing_king
+				ENG_general_election
+				ENG_national_defence_review
+				#ENG_recovery_begins
+			}
+		}
+		#This is where Canada would be
+		"GER"={
+			history = "GER_GATHERING_STORM_DESC"
+			ideology = national_socialist
+			ideas = {
+				GER_overgrown_officer_corps
+				GER_economic_stagnation
+				GER_nazi_recruitment_system
+			}
+			focuses = {
+				GER_Status_Of_the_Reich
+				GER_The_Unthinkable
+				GER_Fate_Of_Germany
+			}
+		}
+		"ITA"={
+			history = "ITA_GATHERING_STORM_DESC"
+			ideology = fascist
+			ideas = {
+				ITA_italian_falling_economy
+				italy_lions_led_by_donkeys
+				italy_vittoria_macellata
+			}
+			focuses = {
+				ITA_Viva_Il_Duce
+				ITA_Begin_the_Recovery
+				ITA_The_Roman_Dream
+			}
+		}
+		"CHI"={
+			history = "CHI_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				communist_crackdown
+				CHI_growing_democratic_opposition
+				CHI_incomplete_land_reforms
+			}
+			focuses = {
+				CHI_President_Chiang
+				CHI_Prepare_the_Seventh_KMT_National_Congress
+				CHI_Anti_Communist_Aid_Vietnam
+			}
+		}
+		"SOV"={
+			history = "SOV_GATHERING_STORM_DESC"
+			ideology = bolshevik_leninist
+			ideas = {
+				SOV_in_shambles
+				SOV_red_army
+				SOV_leadership_distrust
+			}
+			focuses = {
+				SOV_Revise_the_New_Economic_Plan
+				SOV_19th_Congress
+				SOV_The_Second_Phase_of_NEP
+			}
+		}
+		"RAJ"={
+			history = "RAJ_GATHERING_STORM_DESC"
+			ideology = bolshevik_leninist
+			ideas = {
+				RAJ_Leader_of_the_Unfree_World_idea
+				RAJ_An_Unequal_Nation_idea
+			}
+			focuses = {
+				RAJ_Main_A_New_Economy
+				RAJ_Main_The_Green_Revolution
+				RAJ_Main_The_New_Satyagraha
+			}
+		}
+
+		#2 PER ROW MINORS
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				KAZ_Vlasov_Fiefdom
+				KAZ_Socialist_Disillusionment
+			}
+			focuses = {
+				KAZ_punishment_comeback
+				KAZ_deadline_approaches
+				KAZ_vlasov_triumphant
+			}
+		}
+		"TRV"={
+			minor = yes
+			history = "TRV_GATHERING_STORM_DESC"
+			ideology = marxist_leninist
+			ideas = {
+				TRV_VSOU_haunting
+				TRV_Deadline
+				TRV_Tartar_haunting
+			}
+			focuses = {
+				KZA_The_Ultravisionaries_Retain_Dominance
+				KZA_The_Time_Has_NOT_Yet_Come
+				KZA_The_Ultravanguardists_Gain_Dominance
+			}
+		}
+		"NOV"={
+			minor = yes
+			history = "NOV_GATHERING_STORM_DESC"
+			ideology = marxist_leninist
+			ideas = {
+				NOV_The_Dying_Premier
+				NOV_The_Shadow_Dvoyka
+				NOV_A_Divided_Red_Army
+			}
+			focuses = {
+				NOV_The_Novosibirsk_Politburo_Convenes
+				NOV_Chairman_Khrushchevs_Thaw
+				NOV_Chairman_Voznesenskys_Continuance
+			}
+		}
+		"KRA"={
+			minor = yes
+			history = "KRA_GATHERING_STORM_DESC"
+			ideology = socialist
+			ideas = {
+				KRA_Marshalls_Red_Army
+				KRA_Red_Army_Political_Factionalism
+				KRA_The_Tuvan_Insurgency
+			}
+			focuses = {
+				KRA_Russian_Truest_Son_Alone_in_the_Cold
+				KRA_Beginning_The_Great_Unification_War
+				KRA_Reclaiming_The_Resources_Of_Norilsk
+			}
+		}
+		"NRI"={
+			minor = yes
+			history = "NRI_GATHERING_STORM_DESC"
+			ideology = socialist
+			ideas = {
+				NRI_The_Autonomous_Countryside
+				NRI_Brotherhood_in_Desperate_Times
+				NRI_A_Young_Democracy
+			}
+			focuses = {
+				NRI_The_Norilsk_Parliament
+				NRI_A_Liberal_Victory
+				NRI_An_Alternative_Victory
+			}
+		}
+
+		#FILLER
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		#FILLER
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		#FILLER
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+
+		"RUS"={
+			minor = yes
+			history = "RUS_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				RUS_Memories_of_Kerensky_idea
+				RUS_Siberian_War_idea
+				RUS_American_Military_Advisors_idea
+			}
+			focuses = {
+				RUS_Intro_Our_Flags_at_Half_Mast
+				RUS_Intro_The_Dumas_Grand_Reopening
+				RUS_Intro1_A_Russian_Cincinnatus
+			}
+		}
+		"BRY"={
+			minor = yes
+			history = "BRY_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				BRY_Aftermath_Anti_Fascist_Pacification_Campaign
+				BRY_Dissident_Terrorism
+			}
+			focuses = {
+				BRY_An_Uneasy_Calm
+				BRY_Operation_Netsvetov
+				BRY_Operation_Vladimir
+			}
+		}
+
+		#FILLER
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		#FILLER
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+
+		
+		"CAN"={
+			minor = yes
+			history = "CAN_GATHERING_STORM_DESC"
+			ideology = liberal
+			ideas = {
+				CAN_toronto_accord_host
+				COM_commonwealth_of_nations
+			}
+			focuses = {
+				CAN_LC_1953_Liberal
+				CAN_Start_Starting_Focus
+				CAN_LC_1953_Tory
+			}
+		}
+
+		"SAF"={
+			minor = yes
+			history = "SAF_GATHERING_STORM_DESC"
+			ideology = conservative
+			ideas = {
+				SAF_Racial_Discrimination_idea
+				SAF_Afrikaner_Nationalism_idea
+			}
+			focuses = {
+				SAF_The_1953_Elections
+				SAF_United_Hofmeyrs_United_Party
+				SAF_National_Malans_National_Party
+			}
+		}
+
+
+		"FFR"={
+			minor = yes
+			history = "FFR_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				FFR_Brazzaville_Conference_Aftermath
+				FFR_revolutionary_spirit
+				FFR_french_limbo
+			}
+			focuses = {
+				FFR_A_Decade_and_Counting
+				FFR_Second_Phase_of_the_Eboue_Strategy
+				FFR_Vive_la_France
+			}
+		}
+
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+
+		#FILLER
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+
+		#FILLER
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+
+
+		"POR"={
+			minor = yes
+			history = "POR_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				POR_no_opposition
+				POR_status_of_africa
+				POR_hotbed_of_spies
+			}
+			focuses = {
+				POR_God_Homeland_Family
+				POR_Colonial_Status_Report_1952
+				POR_The_Liberal_President
+			}
+		}
+
+		
+
+		"SPA"={
+			minor = yes
+			history = "SPA_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				SPA_Memories_of_the_Civil_War
+				SPA_economic_stagnation
+				SPA_old_shirt_falangists
+			}
+			focuses = {
+				SPA_Moroccan_independence_war_lost
+				SPA_acknowledge_economic_stagnation
+				SPA_Moroccan_independence_war_victory
+			}
+		}
+
+		
+
+
+
+		#FILLER
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+
+		"RMO"={
+			minor = yes
+			history = "RMO_GATHERING_STORM_DESC"
+			ideology = national_socialist
+			ideas = {
+				GER_RK_repression
+				RMO_heavy_partisan_activity	
+				RMO_uneasy_collaboration
+			}
+			focuses = {
+				RMO_collabs
+				RMO_new_plan
+				RMO_ss	
+			}
+		}
+		
+		"NOR"={
+			minor = yes
+			history = "NOR_GATHERING_STORM_DESC_2"
+			ideology = fascist
+			ideas = {
+			NOR_quisling_nazi_puppet
+			NOR_illegitimate_government
+			NOR_the_london_exiles	
+			}
+			focuses = {
+			NOR_Return_of_the_Exiles
+			NOR_Question_of_the_Quisling_Regime
+			NOR_War_Propaganda	
+			}
+		}
+		
+		"FRA"={
+			minor = yes
+			history = "FRA_GATHERING_STORM_DESC"
+			ideology = fascist
+			ideas = {
+				FRA_the_armistice
+				FRA_incompetent_government
+				FRA_humiliation_in_west_africa
+			}
+			focuses = {
+				FRA_state_of_affair_NEW
+				FRA_dealing_with_the_labourers_NEW
+				FRA_rumors_of_resistance_NEW
+			}
+		}
+		
+		"SLO"={
+			minor = yes
+			history = "SLO_GATHERING_STORM_DESC"
+			ideology = fascist
+			ideas = {
+			SLO_Remnants_of_Czechoslovakia
+			SLO_German_Influence
+			SLO_Debt_To_The_Germans	
+			}
+			focuses = {
+			SLO_Germany_In_Chaos
+			SLO_Chairman_Of_Government_Tuka
+			SLO_A_Crisis_Averted	
+			}
+		}
+		
+
+
+		#FILLER
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+
+		#FILLER
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+
+		"ROM"={
+			minor = yes
+			history = "ROM_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				ROM_wolf_of_balkans
+				ROM_political_uncertainties
+				ROM_iron_guard_light
+			}
+			focuses = {
+				ROM_St_Turmoil_in_Romania
+				ROM_St_Great_Game_of_Romania
+				ROM_Fp_Avenge_Transylvania
+			}
+		}
+		"HUN"={
+			minor = yes
+			history = "HUN_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				HUN_the_prospect_times
+				HUN_German_Influence
+				HUN_Refugee_Crisis
+			}
+			focuses = {
+				HUN_Steady_As_She_Goes
+				HUN_Soldier_of_Horthy
+				HUN_Change_In_Direction
+			}
+		}
+		"CRO"={
+			minor = yes
+			history = "CRO_GATHERING_STORM_DESC"
+			ideology = national_socialist
+			ideas = {
+				CRO_dream_of_a_greater_croatia
+				CRO_Divided_Home_Guard_idea
+				CRO_The_Demarcation_Line_idea
+			}
+			focuses = {
+				CRO_End_The_Demarcation_Line
+				CRO_Start_Purge_the_HSS
+				CRO_Start_Looking_Towards_Hungary
+			}
+		}
+		"SER"={
+			minor = yes
+			history = "SER_GATHERING_STORM_DESC"
+			ideology = national_socialist
+			ideas = {
+				YUG_yugoslav_partisans
+				SER_chetnik_issue
+				SER_german_detachment
+			}
+			focuses = {
+				SER_Matters_of_the_State
+				SER_Matters_of_the_Economy
+				SER_Matters_of_Terrorism
+			}
+		}
+		"GRE"={
+			minor = yes
+			history = "GRE_GATHERING_STORM_DESC"
+			ideology = fascist
+			ideas = {
+				GRE_Despised_Government
+				GRE_A_Ruined_Economy
+				GRE_Organisation_X
+			}
+			focuses = {
+				GRE_The_Unionist_Initiative
+				GRE_A_Nation_Run_by_Sharpened_Bayonets
+				GRE_A_Nation_Run_by_Shoe_Shiners
+			}
+		}
+		"BUL"={
+			minor = yes
+			history = "BUL_GATHERING_STORM_DESC"
+			ideology = fascist
+			ideas = {
+				BUL_balkan_prussia
+				BUL_greek_unrest
+				BUL_hated_regent
+			}
+			focuses = {
+				BUL_Expand_Executive_Power
+				BUL_Formalie_the_Greyshirts
+				BUL_The_Monarchists_Rally
+			}
+		}
+
+		#FILLER
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		#FILLER
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+
+		"ISR"={
+			minor = yes
+			history = "ISR_GATHERING_STORM_DESC"
+			ideology = socialist
+			ideas = {
+				ISR_the_missing_millions
+				ISR_none_is_too_many
+				ISR_back_against_the_wall
+			}
+			focuses = {
+				ISR_al_tira_yisrael
+				ISR_the_matters_at_hand
+				ISR_od_yihye_tov
+			}
+		}
+
+		"PAL"={
+			minor = yes
+			history = "PAL_GATHERING_STORM_DESC"
+			ideology = liberal
+			ideas = {
+				PAL_the_fragile_coalition
+				PAL_arab_salvation_army
+				PAL_clan_politics
+			}
+			focuses = {
+				PAL_the_thinnest_of_tightropes
+				PAL_the_holiest_month
+				PAL_jamal_plot
+			}
+		}
+
+		"LEB"={
+			minor = yes
+			history = "LEB_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				LEB_question_of_the_national_pact
+				LEB_french_benefactors
+				LEB_islamic_suppresion
+			}
+			focuses = {
+				LEB_To_Put_Out_An_Inferno
+				LEB_Reconvene_The_National_Pact
+				LEB_Upon_A_Wilted_Cedar
+			}
+		}
+
+		"SYR"={
+			minor = yes
+			history = "SYR_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				SYR_damascene_elites
+				SYR_corrupted_army
+				LEB_ssnp_threat
+			}
+			focuses = {
+				SYR_a_fools_errand
+				SYR_father_atassi
+				SYR_zaim_coup
+				
+			}
+		}
+
+		"EGY" = {
+			minor = yes
+			history = "EGY_GATHERING_STORM_DESC"
+			ideology = liberal
+			ideas = {
+				EGY_matter_of_the_canal
+				EGY_1950_constitution
+				EGY_widespread_corruption
+			}
+			focuses = {
+				EGY_legacy_of_1950
+				EGY_the_holy_war
+				EGY_cairo_in_flames
+			}
+		}
+		"IRQ" = {
+			minor = yes
+			history = "IRQ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				IRQ_Unpopular_Monarchy
+				IRQ_british_oil
+				IRQ_sunni_shia_division
+			}
+			focuses = {
+				IRQ_new_year_old_rivalries
+				IRQ_Kingdom
+				IRQ_Revolution
+			}
+		}
+
+		"YEM"={
+			minor = yes
+			history = "YEM_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				YEM_race_to_the_present
+				YEM_dreams_of_unification
+				YEM_italian_support
+			}
+			focuses = {
+				YEM_traditionalist_ways
+				YEM_moderniser_plans
+				YEM_20_years_not_forgotten
+			}
+		}
+
+		#FILLER
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		#FILLER
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+
+		"KAZ"={
+			minor = yes
+			history = "KAZ_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+
+		"PAK"={
+			minor = yes
+			history = "PAK_GATHERING_STORM_DESC"
+			ideology = liberal
+			ideas = {
+				PAK_A_Disparate_Nation_idea
+				PAK_Fighting_for_Freedom_idea
+			}
+			focuses = {
+				PAK_Soc_The_Pakistani_Socialist_Path
+				PAK_Main_Womens_Rights_are_Human_Rights
+				PAK_Islam_An_Islamic_Revolution
+			}
+		}
+
+		"JAP"={
+			minor = yes
+			history = "JAP_GATHERING_STORM_DESC"
+			ideology = conservative
+			ideas = {
+				JAP_imposed_military_restriction
+				JAP_occupation_authority
+				JAP_new_japanese_capitalism_3
+			}
+			focuses = {
+				JAP_the_nishio_cabinet
+				JAP_the_yoshida_cabinet
+				JAP_the_hatoyama_cabinet
+			}
+		}
+		"KOR"={
+			minor = yes
+			history = "KOR_GATHERING_STORM_DESC"
+			ideology = social_democrat
+			ideas = {
+				KOR_Shakiest_of_Coalitions
+				KOR_Crippling_Poverty
+				KOR_Promising_Land_Reform
+			}
+			focuses = {
+				KOR_Prime_Minister_Lyuh
+				KOR_Parliament_Descends
+				KOR_And_Out_Comes_The_Truth
+			}
+		}
+
+		"PHI"={
+			minor = yes
+			history = "PHI_GATHERING_STORM_DESC"
+			ideology = liberal
+			ideas = {
+			}
+			focuses = {
+				PHI_Quirinos_Third_Year
+				PHI_The_1952_SONA
+				PHI_The_Huk_Insurrection
+			}
+		}
+
+		"HUK"={
+			minor = yes
+			history = "HUK_GATHERING_STORM_DESC"
+			ideology = bolshevik_leninist
+			ideas = {
+				HUK_Land_for_the_Landless
+				HUK_Hukbalahap
+				HUK_Rifts_in_the_Committee
+			}
+			focuses = {
+				HUK_eleven_years_of_resistance
+				HUK_call_the_emergency_conference
+				HUK_All_or_nothing
+			}
+		}
+		
+		"MAL"={
+			minor = yes
+			history = "MAL_GATHERING_STORM_DESC"
+			ideology = paternal_autocrat
+			ideas = {
+				MAL_Racial_Tensions
+				MAL_Communist_Threat_1
+				MAL_Sultanates
+			}
+			focuses = {
+				MAL_The_Hunt_for_Chin_Peng
+				MAL_Begin_Independence_Talks
+				MAL_Handle_the_Emergency
+			}
+		}
+		effect = {
+			randomize_weather = 22345 # <- Obligatory in every bookmark !
+			#123 = { rain_light = yes }
+		}
+	}
+
+	# Do not delete, it can help the game display the bookmark interface.
+	bookmark = {
+		name = ""
+		desc = ""
+		date = 1952.1.2.12
+		picture = "GFX_select_date_1936"
+		default_country = "GER"
+		"GER"={
+			history = ""
+			ideology = national_socialist
+			ideas = {}
+			focuses = {}
+		}
+	}
+}

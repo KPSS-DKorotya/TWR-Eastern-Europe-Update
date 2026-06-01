@@ -1,0 +1,851 @@
+﻿add_namespace = twrturkey
+add_namespace = twrturkeynews
+add_namespace = twrgeorgia
+add_namespace = twrazerbaijan
+#Republic Day
+country_event = {
+	id = twrturkey.1
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: event twrturkey.1"
+	}
+	title = twrturkey.1.t
+	desc = twrturkey.1.d
+	picture = GFX_report_event_turkey_republic_day
+	is_triggered_only = yes
+	option = {
+		name = twrturkey.1.a
+		add_political_power = 10
+		hidden_effect = {
+			country_event = {
+				id = twrturkey.1
+				days = 365
+			}
+		}
+		trigger = {
+			OR = {
+				has_government = socialist
+				has_government = social_democrat
+				has_government = liberal
+				has_government = conservative
+				has_government = paternal_autocrat
+			}
+		}
+	}
+	option = {
+		name = twrturkey.1.b
+		add_political_power = -10
+		hidden_effect = {
+			country_event = {
+				id = twrturkey.1
+				days = 365
+			}
+		}
+		trigger = {
+			OR = {
+				has_government = national_socialist
+				has_government = fascist
+				has_government = bolshevik_leninist
+				has_government = marxist_leninist
+			}
+		}
+	}
+}
+
+country_event = {
+	id = twrturkey.2	#1954 Elections
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: event twrturkey.2"
+	}
+	title = twrturkey.2.t
+	picture = GFX_report_event_election_vote
+	desc = twrturkey.2.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = twrturkey.2.a		#CHP
+		trigger = {
+			always = no
+		}
+		set_politics = {
+			ruling_party = paternal_autocrat
+		}
+		add_popularity = {
+			ideology = paternal_autocrat
+			popularity = 0.1
+		}
+		add_popularity = {
+			ideology = social_democrat
+			popularity = 0.1
+		}
+		end_coalition = yes
+		set_temp_variable = {
+			coalition_partner_var = token:social_democrat
+		}
+		add_to_coalition = yes
+		set_variable = {
+			coalition_stability = 0.7
+		}
+		hidden_effect = {
+			country_event = {
+				id = twrturkey.3
+				days = 1461
+			}
+		}
+		ai_chance = {
+			base = 2
+			modifier = {
+				factor = 0
+				NOT = {
+					has_global_flag = TUR_musavat_lost
+				}
+			}
+		}
+		set_country_flag = TUR_elections_held
+		news_event = {
+			id = twrturkeynews.1
+			hours = 6
+		}
+		#NEWS EVENT
+	}
+	option = {
+		name = twrturkey.2.b		#DP
+		set_politics = {
+			ruling_party = conservative
+		}
+		add_popularity = {
+			ideology = conservative
+			popularity = 0.1
+		}
+		add_popularity = {
+			ideology = liberal
+			popularity = 0.05
+		}
+		end_coalition = yes
+		set_temp_variable = {
+			coalition_partner_var = token:liberal
+		}
+		add_to_coalition = yes
+		hidden_effect = {
+			country_event = {
+				id = twrturkey.3
+				days = 1461
+			}
+		}
+		set_country_flag = TUR_elections_held
+		news_event = {
+			id = twrturkeynews.2
+			hours = 6
+		}
+		#NEWS EVENT
+	}
+}
+
+country_event = {
+	id = twrturkey.3	#1957 Elections 
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: event twrturkey.3"
+	}
+	title = twrturkey.3.t
+	picture = GFX_report_event_election_vote
+	desc = twrturkey.3.d
+	is_triggered_only = yes
+	trigger = {
+		tag = TUR
+		NOT = {
+			has_country_flag = TUR_coup_happened
+		}
+	}
+	fire_only_once = yes
+	option = {
+		name = twrturkey.3.a		#CHP
+		if = {
+			limit = {
+				has_government = conservative
+			}
+			end_coalition = yes
+			set_politics = {
+				ruling_party = paternal_autocrat
+			}
+			add_popularity = {
+				ideology = paternal_autocrat
+				popularity = 0.2
+			}
+			add_popularity = {
+				ideology = social_democrat
+				popularity = 0.1
+			}
+			end_coalition = yes
+			set_temp_variable = {
+				coalition_partner_var = token:social_democrat
+			}
+			add_to_coalition = yes
+			set_variable = {
+				coalition_stability = 0.7
+			}
+		}
+		else = {
+			add_popularity = {
+				ideology = paternal_autocrat
+				popularity = 0.1
+			}
+			add_popularity = {
+				ideology = social_democrat
+				popularity = 0.05
+			}
+		}
+		news_event = {
+			id = twrturkeynews.3
+			hours = 6
+		}
+		#NEWS EVENT
+	}
+	option = {
+		name = twrturkey.3.b		#DP
+		if = {
+			limit = {
+				has_government = paternal_autocrat
+			}
+			end_coalition = yes
+			set_politics = {
+				ruling_party = conservative
+			}
+			add_popularity = {
+				ideology = conservative
+				popularity = 0.2
+			}
+			add_popularity = {
+				ideology = liberal
+				popularity = 0.1
+			}
+			end_coalition = yes
+			set_temp_variable = {
+				coalition_partner_var = token:liberal
+			}
+			add_to_coalition = yes
+			set_variable = {
+				coalition_stability = 0.7
+			}
+		}
+		else = {
+			add_popularity = {
+				ideology = conservative
+				popularity = 0.1
+			}
+			add_popularity = {
+				ideology = liberal
+				popularity = 0.05
+			}
+		}
+		news_event = {
+			id = twrturkeynews.4
+			hours = 6
+		}
+		#NEWS EVENT
+	}
+}
+
+country_event = {
+	id = twrturkey.4	#COUP
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: event twrturkey.4"
+	}
+	title = twrturkey.4.t
+	picture = GFX_report_event_TUR_flag
+	desc = twrturkey.4.d
+	is_triggered_only = yes
+	fire_only_once = no
+	trigger = {
+		NOT = {
+			has_government = paternal_autocrat
+		}
+	}
+	option = {
+		#Coup succeeds
+		name = twrturkey.4.a
+		
+		end_coalition = yes
+		set_politics = {
+			ruling_party = paternal_autocrat
+		}
+		add_popularity = {
+			ideology = paternal_autocrat
+			popularity = 0.15
+		}
+		create_country_leader = {
+			name = "Cemal Madanoğlu"
+			desc = "MADANOGLU_DESC"
+			picture = "Cemal_Madanoglu.dds"
+			expire = "1965.1.1"
+			ideology = military_dictatorshipz
+		}
+		set_party_name = {
+			ideology = paternal_autocrat
+			long_name = TUR_paternal_autocrat_junta_long
+			name = TUR_paternal_autocrat_junta
+		}
+		set_country_flag = TUR_coup_happened
+		news_event = {
+			id = twrturkeynews.5
+			hours = 6
+		}
+		#NEWS EVENT
+	}
+}
+
+country_event = {
+	id = twrturkey.5	#USA - turkey wants protection
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: event twrturkey.5"
+	}
+	title = twrturkey.5.t
+	picture = GFX_report_event_azer_ssr
+	desc = twrturkey.5.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
+	option = {
+		name = twrturkey.5.a
+		TUR = {
+			country_event = {
+				id = twrturkey.6
+				hours = 6
+			}
+		}
+		custom_effect_tooltip = if_they_accept
+		effect_tooltip = {
+			TUR = {
+				change_to_ta_alignment = yes
+			}
+		}
+		diplomatic_relation = {
+			country = TUR
+			relation = guarantee
+		}
+		
+	}
+	option = {
+		name = twrturkey.5.b
+		ai_chance = {
+			base = 0
+		}
+		TUR = {
+			country_event = {
+				id = twrturkey.7
+				hours = 6
+			}
+		}
+	}
+}
+
+country_event = {
+	id = twrturkey.6	#Turkey - USA wants reforms
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: event twrturkey.5"
+	}
+	title = twrturkey.6.t
+	picture = GFX_report_event_TUR_flag
+	desc = twrturkey.6.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
+	option = {
+		name = twrturkey.6.a
+		add_popularity = {
+			ideology = conservative
+			popularity = 0.1
+		}
+		add_popularity = {
+			ideology = liberal
+			popularity = 0.05
+		}
+		add_stability = 0.1
+		swap_ideas = {
+			remove_idea = authoritarian_system
+			add_idea = facade_democracy
+		}
+		change_to_ta_alignment = yes
+		set_country_flag = ALLOWED_TO_JOIN_UN
+		unlock_decision_tooltip = GENERIC_apply_to_join_un
+		set_party_name = {
+			ideology = liberal
+			long_name = "Demokrat Parti/Liberal (Democratic Party - Liberal)"
+			name = "DP(L)"
+		}
+		set_party_name = {
+			ideology = conservative
+			long_name = "Demokrat Parti - Muhafazakar (Democratic Party - Conservative)"
+			name = "DP(M)"
+		}
+		country_event = {
+			id = twrturkey.2
+			days = 150
+			random_days = 60
+			random_hours = 24
+		}
+		
+		USA = {
+			country_event = {
+				id = twrturkey.8
+				hours = 6
+			}
+		}
+
+	}
+	
+}
+
+country_event = {
+	id = twrturkey.7	#USA - turkey wants protection
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: event twrturkey.5"
+	}
+	title = twrturkey.7.t
+	picture = GFX_report_event_azer_ssr
+	desc = twrturkey.7.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
+	option = {
+		name = twrturkey.7.a
+		
+		
+		
+	}
+	
+}
+
+country_event = {
+	id = twrturkey.8	#USA - turkey accepts
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: event twrturkey.5"
+	}
+	title = twrturkey.8.t
+	picture = GFX_report_event_azer_ssr
+	desc = twrturkey.8.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
+	option = {
+		name = twrturkey.8.a
+		effect_tooltip = {
+			TUR = {
+				change_to_ta_alignment = yes
+			}
+		}
+		
+		
+	}
+	
+}
+
+
+news_event = { #CHP victory 1954
+	id = twrturkeynews.1
+	immediate = {log = "[GetDateText]: [Root.GetName]: event twrturkeynews.1"}
+	title = twrturkeynews.1.t
+	desc = twrturkeynews.1.d
+	picture = GFX_news_event_TUR_CHP
+	is_triggered_only = yes
+	major = yes
+	show_major = {
+		OR = {
+			has_country_flag = NEWS_EVENTS_PERMANENT_MIDDLE_EAST_FLAG
+			has_country_flag = NEWS_EVENTS_MIDDLE_EAST_FLAG
+			has_country_flag = NEWS_EVENTS_PERMANENT_EUROPE_FLAG
+			has_country_flag = NEWS_EVENTS_EUROPE_FLAG
+		}
+	}
+	option = {
+		name = twrturkeynews.1.a
+		
+	}
+}
+
+
+news_event = { #DP victory 1954
+	id = twrturkeynews.2
+	immediate = {log = "[GetDateText]: [Root.GetName]: event twrturkeynews.2"}
+	title = twrturkeynews.2.t
+	desc = twrturkeynews.2.d
+	picture = GFX_news_event_TUR_DP
+	is_triggered_only = yes
+	major = yes
+	show_major = {
+		OR = {
+			has_country_flag = NEWS_EVENTS_PERMANENT_MIDDLE_EAST_FLAG
+			has_country_flag = NEWS_EVENTS_MIDDLE_EAST_FLAG
+			has_country_flag = NEWS_EVENTS_PERMANENT_EUROPE_FLAG
+			has_country_flag = NEWS_EVENTS_EUROPE_FLAG
+		}
+	}
+	option = {
+		name = twrturkeynews.2.a
+		
+	}
+}
+
+
+news_event = { #CHP victory 1957
+	id = twrturkeynews.3
+	immediate = {log = "[GetDateText]: [Root.GetName]: event twrturkeynews.3"}
+	title = twrturkeynews.3.t
+	desc = twrturkeynews.3.d
+	picture = GFX_news_event_TUR_CHP
+	is_triggered_only = yes
+	major = yes
+	show_major = {
+		OR = {
+			has_country_flag = NEWS_EVENTS_PERMANENT_MIDDLE_EAST_FLAG
+			has_country_flag = NEWS_EVENTS_MIDDLE_EAST_FLAG
+			has_country_flag = NEWS_EVENTS_PERMANENT_EUROPE_FLAG
+			has_country_flag = NEWS_EVENTS_EUROPE_FLAG
+		}
+	}
+	option = {
+		name = twrturkeynews.3.a
+		
+	}
+}
+
+
+news_event = { #DP victory 1957
+	id = twrturkeynews.4
+	immediate = {log = "[GetDateText]: [Root.GetName]: event twrturkeynews.4"}
+	title = twrturkeynews.4.t
+	desc = twrturkeynews.4.d
+	picture = GFX_news_event_TUR_DP
+	is_triggered_only = yes
+	major = yes
+	show_major = {
+		OR = {
+			has_country_flag = NEWS_EVENTS_PERMANENT_MIDDLE_EAST_FLAG
+			has_country_flag = NEWS_EVENTS_MIDDLE_EAST_FLAG
+			has_country_flag = NEWS_EVENTS_PERMANENT_EUROPE_FLAG
+			has_country_flag = NEWS_EVENTS_EUROPE_FLAG
+		}
+	}
+	option = {
+		name = twrturkeynews.4.a
+		
+	}
+}
+
+
+news_event = { #Coup
+	id = twrturkeynews.5
+	immediate = {log = "[GetDateText]: [Root.GetName]: event twrturkeynews.5"}
+	title = twrturkeynews.5.t
+	desc = twrturkeynews.5.d
+	picture = GFX_news_event_TUR_coup
+	is_triggered_only = yes
+	major = yes
+	show_major = {
+		OR = {
+			has_country_flag = NEWS_EVENTS_PERMANENT_MIDDLE_EAST_FLAG
+			has_country_flag = NEWS_EVENTS_MIDDLE_EAST_FLAG
+			has_country_flag = NEWS_EVENTS_PERMANENT_EUROPE_FLAG
+			has_country_flag = NEWS_EVENTS_EUROPE_FLAG
+		}
+	}
+	option = {
+		name = twrturkeynews.5.a
+		
+	}
+}
+
+country_event = { #Restoration of the Monarchy in Georgia
+	id = twrgeorgia.1
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: event twrgeorgia.1"
+	}
+	title = twrgeorgia.1.t
+	desc = twrgeorgia.1.d
+	picture = GFX_report_event_GENERIC_demonstration
+	fire_only_once = yes
+	trigger = {
+		tag = GEO 
+		has_war = no
+		OR = { 
+			is_fascist = yes
+			has_government = paternal_autocrat
+		}
+		RKA = {
+			exists = no
+		}
+	}
+	option = {
+		name = twrgeorgia.1.a
+		
+		set_cosmetic_tag = GEO_kingdom
+		set_country_flag = has_symbolic_figurehead
+		add_ideas = king_irakli
+		remove_ideas = GEO_restorationist_sentiments
+		hidden_effect = {
+			country_event = {
+				id = twrgeorgia.3
+				days = 1200
+				random_days = 300
+			}
+		}
+	}
+	
+}
+
+# country_event = {
+# 	id = twrgeorgia.2	#King George IX dies
+# 	immediate = {
+# 		log = "[GetDateText]: [Root.GetName]: event twrgeorgia.2"
+# 	}
+# 	title = twrgeorgia.2.t
+# 	picture = GFX_report_event_generic_funeral
+# 	desc = twrgeorgia.2.d
+# 	trigger = {
+# 		tag = GEO 
+# 		has_idea = king_george_bagration
+# 		date > 1957.9.27
+# 	}
+# 	fire_only_once = yes
+# 	option = {
+# 		name = twrgeorgia.2.a		
+		
+# 		change_hos = yes
+# 		swap_ideas = {
+# 			remove_idea = king_george_bagration
+# 			add_idea = king_irakli
+# 		}
+# 	}
+# }
+
+country_event = { #Revolution
+	id = twrgeorgia.3
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: event twrgeorgia.3"
+	}
+	title = twrgeorgia.3.t
+	desc = twrgeorgia.3.d
+	picture = GFX_report_event_GENERIC_demonstration
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		NOT = {
+			has_country_flag = GEO_returned_to_germany
+			any_neighbor_country = {
+				is_ally_with = GRM
+			}
+		}
+		
+	}
+	option = {
+		name = twrgeorgia.3.a
+		add_popularity = {
+			ideology = paternal_autocrat
+			popularity = 0.2
+		}
+		create_country_leader = {
+			name = "Shalva Loladze"
+			picture = "Shalva_Loladze.dds"
+			ideology = transitional_regime
+		}
+		set_politics = {
+			ruling_party = paternal_autocrat
+			elections_allowed = no
+			name = GEO_pataut_legion
+			long_name = GEO_pataut_legion_long
+		}
+		news_event = {
+			id = twrgeorgia.5
+			hours = 6
+		}
+		clr_german_alignment = yes
+		remove_ideas = GEO_german_protectorate
+		remove_ideas = GEO_political_quagmire
+		hidden_effect = {
+			country_event = {
+				id = twrgeorgia.4
+				days = 150
+				random_days = 60
+			}
+		}
+	}
+	
+}
+
+country_event = { #Civilian Government
+	id = twrgeorgia.4
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: event twrgeorgia.4"
+	}
+	title = twrgeorgia.4.t
+	desc = twrgeorgia.4.d
+	picture = GFX_report_event_GENERIC_demonstration
+	is_triggered_only = yes
+	
+	option = {
+		name = twrgeorgia.4.a
+		add_popularity = {
+			ideology = paternal_autocrat
+			popularity = 0.3
+		}
+		set_politics = {
+			ruling_party = paternal_autocrat
+			elections_allowed = no
+			long_name = "Kartvel Traditsionalistta Kavshiri (Union of Georgian Traditionalists)"
+			name = "KTK"
+		}
+		create_country_leader = {
+			name = "Grigol Robakidze"
+			desc = ""
+			picture = "Grigol_Robakidze.dds"
+			expire = "1953.3.1"
+			ideology = reactionary_nationalism
+		}
+	}
+	option = {
+		name = twrgeorgia.4.b
+		add_popularity = {
+			ideology = liberal
+			popularity = 0.1
+		}
+		set_politics = {
+			ruling_party = liberal
+			elections_allowed = no
+		}
+		hidden_effect = {
+			create_country_leader = {
+				name = "Grigol Robakidze"
+				desc = ""
+				picture = "Grigol_Robakidze.dds"
+				expire = "1953.3.1"
+				ideology = reactionary_nationalism
+			}
+			set_party_name = {
+				ideology = paternal_autocrat
+				long_name = "Kartvel Traditsionalistta Kavshiri (Union of Georgian Traditionalists)"
+				name = "KTK"
+			}
+		}
+	}
+	option = {
+		name = twrgeorgia.4.c
+		add_popularity = {
+			ideology = social_democrat
+			popularity = 0.3
+		}
+		set_politics = {
+			ruling_party = social_democrat
+			elections_allowed = no
+		}
+		hidden_effect = {
+			create_country_leader = {
+				name = "Grigol Robakidze"
+				desc = ""
+				picture = "Grigol_Robakidze.dds"
+				expire = "1953.3.1"
+				ideology = reactionary_nationalism
+			}
+			set_party_name = {
+				ideology = paternal_autocrat
+				long_name = "Kartvel Traditsionalistta Kavshiri (Union of Georgian Traditionalists)"
+				name = "KTK"
+			}
+		}
+	}
+}
+
+news_event = { #Civilian Government
+	id = twrgeorgia.5
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: event twrgeorgia.4"
+	}
+	title = twrgeorgia.5.t
+	desc = {
+		trigger = {
+			GRM = {
+				OR = {
+					exists = no
+					is_fascist = no
+				}
+			}
+		}
+		text = twrgeorgia.5.d.a
+	}
+	desc = {
+		trigger = {
+			GRM = {
+				exists = yes
+				is_fascist = yes
+			}
+		}
+		text = twrgeorgia.5.d.b
+	}
+	picture = GFX_news_event_GEO_legion_coup
+	is_triggered_only = yes
+	major = yes
+	show_major = {
+		OR = {
+			has_country_flag = NEWS_EVENTS_PERMANENT_MIDDLE_EAST_FLAG
+			has_country_flag = NEWS_EVENTS_MIDDLE_EAST_FLAG
+			has_country_flag = NEWS_EVENTS_PERMANENT_EUROPE_FLAG
+			has_country_flag = NEWS_EVENTS_EUROPE_FLAG
+			has_country_flag = NEWS_EVENTS_PERMANENT_FORMER_SOVIET_UNION_FLAG
+			has_country_flag = NEWS_EVENTS_FORMER_SOVIET_UNION_FLAG
+		}
+	}
+	option = {
+		name = twrgeorgia.5.a
+		
+	}
+	
+}
+
+country_event = { #Death of Mohammad Amin Rasulzade
+	id = twrazerbaijan.1
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: event twrazerbaijan.1"
+	}
+	title = twrazerbaijan.1.t
+	desc = twrazerbaijan.1.d
+	picture = GFX_report_event_generic_funeral
+	fire_only_once = yes
+	trigger = {
+		tag = AZR 
+		date > 1955.3.6
+	}
+	option = {
+		name = twrazerbaijan.1.a
+		
+		kill_ideology_leader = paternal_autocrat
+		create_country_leader = {
+			name = "Mirza Bala Mammadzadeh"
+			picture = "Mirze_Bala_Mammadzade.dds"
+			ideology = authoritarian_democracy
+		}
+	}
+	
+}
+
+country_event = { #Death of Mohammad Amin Rasulzade
+	id = twrazerbaijan.2
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: event twrazerbaijan.1"
+	}
+	title = twrazerbaijan.2.t
+	desc = twrazerbaijan.2.d
+	picture = GFX_report_event_generic_funeral
+	fire_only_once = yes
+	trigger = {
+		tag = AZR 
+		date > 1959.3.8
+	}
+	option = {
+		name = twrazerbaijan.2.a
+		
+		kill_ideology_leader = paternal_autocrat
+		create_country_leader = {
+			name = "Kerim Oder"
+			picture = "Kerim_Oder.dds"
+			ideology = authoritarian_democracy
+		}
+	}
+	
+}

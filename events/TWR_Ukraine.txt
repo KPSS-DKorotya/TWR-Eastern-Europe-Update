@@ -1,0 +1,962 @@
+﻿add_namespace = ukraine_congress
+add_namespace = ukraine
+
+country_event = {
+	id = ukraine_congress.1 # Beginning of the Ukrainian National Congress
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ukraine_congress.1"}
+	title = ukraine_congress.1.t
+	desc = ukraine_congress.1.d
+	
+	picture = GFX_report_event_ukraine_government
+	is_triggered_only = yes
+	
+	option = {
+		name = ukraine_congress.1.a
+		set_variable = { UKR_UPA_UNC_var = 0 }
+		set_variable = { UKR_UNRA_UNC_var = 0 }
+		set_variable = { UKR_KPU_UNC_var = 0 }
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.2
+				days = 3
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ukraine_congress.2 # Ukrainian National Congress - The Future of the Economy
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ukraine_congress.2"}
+	title = ukraine_congress.2.t
+	desc = ukraine_congress.2.d
+	
+	picture = GFX_report_event_ukraine_grain_quota
+	is_triggered_only = yes
+	
+	option = { # Free market
+		name = ukraine_congress.2.a
+		custom_effect_tooltip = UKR_add_UNRA_var_tt
+		add_to_variable = { UKR_UNRA_UNC_var = 1 }
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.3
+				days = 3
+			}
+		}
+	}
+	option = { # Corporatism
+		name = ukraine_congress.2.b
+		custom_effect_tooltip = UKR_add_UPA_var_tt
+		add_to_variable = { UKR_UPA_UNC_var = 1 }
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.3
+				days = 3
+			}
+		}
+	}
+	option = { # Planned economy
+		name = ukraine_congress.2.c
+		custom_effect_tooltip = UKR_add_KPU_var_tt
+		add_to_variable = { UKR_KPU_UNC_var = 1 }
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.3
+				days = 3
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ukraine_congress.3 # Ukrainian National Congress - Freedom of the Press
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ukraine_congress.3"}
+	title = ukraine_congress.3.t
+	desc = ukraine_congress.3.d
+	
+	picture = GFX_report_event_generic_western_riot
+	is_triggered_only = yes
+	
+	option = { # Free press
+		name = ukraine_congress.3.a
+		custom_effect_tooltip = UKR_add_UNRA_var_tt
+		add_to_variable = { UKR_UNRA_UNC_var = 1 }
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.4
+				days = 3
+			}
+		}
+	}
+	option = { # Curtailed press
+		name = ukraine_congress.3.b
+		custom_effect_tooltip = UKR_add_UPA_var_tt
+		add_to_variable = { UKR_UPA_UNC_var = 1 }
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.4
+				days = 3
+			}
+		}
+	}
+	option = { # State press
+		name = ukraine_congress.3.c
+		custom_effect_tooltip = UKR_add_KPU_var_tt
+		add_to_variable = { UKR_KPU_UNC_var = 1 }
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.4
+				days = 3
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ukraine_congress.4 # Ukrainian National Congress - Unification of the Armies
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ukraine_congress.4"}
+	title = ukraine_congress.4.t
+	desc = ukraine_congress.4.d
+	
+	picture = GFX_report_event_ukr_civil_war
+	is_triggered_only = yes
+	
+	option = { # Maintain partisan structure
+		name = ukraine_congress.4.a
+		custom_effect_tooltip = UKR_add_KPU_var_tt
+		add_to_variable = { UKR_KPU_UNC_var = 1 }
+		UKR = {
+			set_country_flag = UKR_Partisan_army_flag
+		}
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.5
+				days = 3
+			}
+		}
+	}
+	option = { # Army and partisans co-exist
+		name = ukraine_congress.4.b
+		custom_effect_tooltip = UKR_add_UPA_var_tt
+		add_to_variable = { UKR_UPA_UNC_var = 1 }
+		UKR = {
+			set_country_flag = UKR_Partisans_and_Army_flag
+		}
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.5
+				days = 3
+			}
+		}
+	}
+	option = { # One army from partisans
+		name = ukraine_congress.4.c
+		custom_effect_tooltip = UKR_add_UNRA_var_tt
+		add_to_variable = { UKR_UNRA_UNC_var = 1 }
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.5
+				days = 3
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ukraine_congress.5 # Ukrainian National Congress - The Chief of Staff
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ukraine_congress.5"}
+	title = ukraine_congress.5.t
+	desc = ukraine_congress.5.d
+	
+	picture = GFX_report_event_ukraine_insurgents
+	is_triggered_only = yes
+	
+	option = { # Taras Bulba-Borovets
+		name = ukraine_congress.5.a
+		custom_effect_tooltip = UKR_add_UNRA_var_tt
+		add_to_variable = { UKR_UNRA_UNC_var = 1 }
+		UKR = {
+			set_country_flag = UKR_CoS_Taras_Bulba-Borovets_flag
+		}
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.6
+				days = 3
+			}
+		}
+	}
+	option = { # Semen Rudniev
+		name = ukraine_congress.5.b
+		custom_effect_tooltip = UKR_add_KPU_var_tt
+		add_to_variable = { UKR_KPU_UNC_var = 1 }
+		UKR = {
+			set_country_flag = UKR_CoS_Semen_Rudniev_flag
+		}
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.6
+				days = 3
+			}
+		}
+	}
+	option = { # Roman Shukhevych
+		name = ukraine_congress.5.c
+		custom_effect_tooltip = UKR_add_UPA_var_tt
+		add_to_variable = { UKR_UPA_UNC_var = 1 }
+		UKR = {
+			set_country_flag = UKR_CoS_Roman_Shukhevych_flag
+		}
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.6
+				days = 3
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ukraine_congress.6 # Ukrainian National Congress - Fate of the Minorities
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ukraine_congress.6"}
+	title = ukraine_congress.6.t
+	desc = ukraine_congress.6.d
+	
+	picture = GFX_report_event_german_settlers
+	is_triggered_only = yes
+	
+	option = { # Establish government relations with minorities
+		name = ukraine_congress.6.a
+		custom_effect_tooltip = UKR_add_KPU_var_tt
+		add_to_variable = { UKR_KPU_UNC_var = 1 }
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.7
+				days = 3
+			}
+		}
+	}
+	option = { # Ignore them
+		name = ukraine_congress.6.b
+		custom_effect_tooltip = UKR_add_UNRA_var_tt
+		add_to_variable = { UKR_UNRA_UNC_var = 1 }
+		custom_effect_tooltip = UKR_future_pogroms_tt
+		UKR = {
+			set_country_flag = UKR_Pogroms_flag
+		}
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.7
+				days = 3
+			}
+		}
+	}
+	option = { # Minorities have no place in Ukraine
+		name = ukraine_congress.6.c
+		custom_effect_tooltip = UKR_add_UPA_var_tt
+		add_to_variable = { UKR_UPA_UNC_var = 1 }
+		custom_effect_tooltip = UKR_future_pogroms_tt
+		UKR = {
+			set_country_flag = UKR_Government_Pogroms_flag
+		}
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.7
+				days = 3
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ukraine_congress.7 # Ukrainian National Congress - Putting the "U" in "U.N."?
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ukraine_congress.7"}
+	title = ukraine_congress.7.t
+	desc = ukraine_congress.7.d
+	
+	picture = GFX_report_event_un_meeting
+	is_triggered_only = yes
+	
+	option = { # Yes
+		name = ukraine_congress.7.a
+		custom_effect_tooltip = UKR_add_UNRA_var_tt
+		add_to_variable = { UKR_UNRA_UNC_var = 1 }
+		custom_effect_tooltip = UKR_add_UPA_var_tt
+		add_to_variable = { UKR_UPA_UNC_var = 1 }
+		UKR = {
+			set_country_flag = UKR_can_join_UN_flag
+		}
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.8
+				days = 3
+			}
+		}
+	}
+	option = { # No
+		name = ukraine_congress.7.b
+		custom_effect_tooltip = UKR_add_KPU_var_tt
+		add_to_variable = { UKR_KPU_UNC_var = 1 }
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.8
+				days = 3
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ukraine_congress.8 # Ukrainian National Congress - Something to Believe In
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ukraine_congress.8"}
+	title = ukraine_congress.8.t
+	desc = ukraine_congress.8.d
+	
+	picture = GFX_report_event_russian_church
+	is_triggered_only = yes
+	
+	option = { # Internal border separating Orthodox and Greek Catholic Christians
+		name = ukraine_congress.8.a
+		custom_effect_tooltip = UKR_add_UPA_var_tt
+		add_to_variable = { UKR_UPA_UNC_var = 1 }
+		UKR = {
+			set_country_flag = UKR_Internal_Religious_Border_flag
+		}
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.9
+				days = 3
+			}
+		}
+	}
+	option = { # Secularism
+		name = ukraine_congress.8.b
+		custom_effect_tooltip = UKR_add_UNRA_var_tt
+		add_to_variable = { UKR_UNRA_UNC_var = 1 }
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.9
+				days = 3
+			}
+		}
+	}
+	option = { # French-style secularism
+		name = ukraine_congress.8.c
+		custom_effect_tooltip = UKR_add_KPU_var_tt
+		add_to_variable = { UKR_KPU_UNC_var = 1 }
+		UKR = {
+			set_country_flag = UKR_French_Secularism_flag
+		}
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.9
+				days = 3
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ukraine_congress.9 # Ukrainian National Congress - A Tale of Two Cities
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ukraine_congress.9"}
+	title = ukraine_congress.9.t
+	desc = ukraine_congress.9.d
+	
+	picture = GFX_report_event_russians_signing_constitution
+	is_triggered_only = yes
+	
+	option = { # Russia is no better than the Germans
+		name = ukraine_congress.9.a
+		custom_effect_tooltip = UKR_add_UPA_var_tt
+		add_to_variable = { UKR_UPA_UNC_var = 1 }
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.10
+				days = 3
+			}
+		}
+	}
+	option = { # Treat them with suspicion
+		name = ukraine_congress.9.b
+		custom_effect_tooltip = UKR_add_UNRA_var_tt
+		add_to_variable = { UKR_UNRA_UNC_var = 1 }
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.10
+				days = 3
+			}
+		}
+	}
+	option = { # Equal Russo-Ukrainian partnership
+		name = ukraine_congress.9.c
+		custom_effect_tooltip = UKR_add_KPU_var_tt
+		add_to_variable = { UKR_KPU_UNC_var = 1 }
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.10
+				days = 3
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ukraine_congress.10 # Ukrainian National Congress - The Capital of Ukraine
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ukraine_congress.10"}
+	title = ukraine_congress.10.t
+	desc = ukraine_congress.10.d
+	
+	picture = GFX_report_event_kiev
+	is_triggered_only = yes
+	
+	option = { # Proskuriv
+		name = ukraine_congress.10.a
+		custom_effect_tooltip = UKR_add_UPA_var_tt
+		add_to_variable = { UKR_UPA_UNC_var = 1 }
+		UKR = {
+			set_country_flag = UKR_Proskuriv_capital_flag
+		}
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.11
+				days = 3
+			}
+		}
+	}
+	option = { # Kyiv
+		name = ukraine_congress.10.b
+		custom_effect_tooltip = UKR_add_UNRA_var_tt
+		add_to_variable = { UKR_UNRA_UNC_var = 1 }
+		UKR = {
+			set_country_flag = UKR_Kyiv_capital_flag
+		}
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.11
+				days = 3
+			}
+		}
+	}
+	option = { # Kharkiv
+		name = ukraine_congress.10.c
+		custom_effect_tooltip = UKR_add_KPU_var_tt
+		add_to_variable = { UKR_KPU_UNC_var = 1 }
+		UKR = {
+			set_country_flag = UKR_Kharkiv_capital_flag
+		}
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.11
+				days = 3
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ukraine_congress.11 # Ukrainian National Congress - If There is War Tomorrow
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ukraine_congress.11"}
+	title = ukraine_congress.11.t
+	desc = ukraine_congress.11.d
+	
+	picture = GFX_report_event_ukraine_insurgents
+	is_triggered_only = yes
+	
+	option = { # Partial conscription for men
+		name = ukraine_congress.11.a
+		custom_effect_tooltip = UKR_add_UNRA_var_tt
+		add_to_variable = { UKR_UNRA_UNC_var = 1 }
+		UKR = {
+			set_country_flag = UKR_partial_conscription_flag
+		}
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.12
+				days = 3
+			}
+		}
+	}
+	option = { # Total conscription for men
+		name = ukraine_congress.11.b
+		custom_effect_tooltip = UKR_add_UPA_var_tt
+		add_to_variable = { UKR_UPA_UNC_var = 1 }
+		UKR = {
+			set_country_flag = UKR_total_conscription_flag
+		}
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.12
+				days = 3
+			}
+		}
+	}
+	option = { # Total conscription for men and women
+		name = ukraine_congress.11.c
+		custom_effect_tooltip = UKR_add_KPU_var_tt
+		add_to_variable = { UKR_KPU_UNC_var = 1 }
+		UKR = {
+			set_country_flag = UKR_total_equal_conscription_flag
+		}
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.12
+				days = 3
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ukraine_congress.12 # Ukrainian National Congress - The End of the Congress
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ukraine_congress.12"}
+	title = ukraine_congress.12.t
+	desc = ukraine_congress.12.d
+	
+	picture = GFX_report_event_ukraine_government
+	is_triggered_only = yes
+	
+	option = { # Good ending
+		name = ukraine_congress.12.a
+		trigger = {
+			AND = {
+				check_variable = { UKR_KPU_UNC_var < 7 }
+				check_variable = { UKR_UNRA_UNC_var < 7 }
+				check_variable = { UKR_UPA_UNC_var < 7 }
+			}
+		}
+		custom_effect_tooltip = UKR_UNC_success_tt
+		UKR = {
+			change_tag_from = ROOT
+			hidden_effect = {
+				dismantle_faction = yes
+				clr_country_flag = UKR_NATIONAL_CONGRESS_FORMED
+				### ARMY FLAG CHECK ###
+				IF = {
+					limit = {
+						has_country_flag = UKR_Partisan_army_flag
+					}
+					clr_country_flag = UKR_Partisan_army_flag
+					add_ideas = UKR_Partisan_Army_idea
+					annex_country = {
+						target = UIA
+						transfer_troops = yes
+					}
+					annex_country = {
+						target = SUK
+						transfer_troops = yes
+					}
+				}
+				IF = {
+					limit = {
+						has_country_flag = UKR_Partisans_and_Army_flag
+					}
+					clr_country_flag = UKR_Partisans_and_Army_flag
+					annex_country = {
+						target = UIA
+						transfer_troops = yes
+					}
+					annex_country = {
+						target = SUK
+						transfer_troops = yes
+					}
+				}
+				IF = {
+					limit = {
+						NOT = {
+							has_country_flag = UKR_Partisan_army_flag
+							has_country_flag = UKR_Partisans_and_Army_flag
+						}
+					}
+					annex_country = {
+						target = UIA
+						transfer_troops = no
+					}
+					annex_country = {
+						target = SUK
+						transfer_troops = no
+					}
+				}
+				### CHIEF OF STAFF FLAG CHECK ###
+				IF = {
+					limit = {
+						has_country_flag = UKR_CoS_Taras_Bulba-Borovets_flag
+					}
+					clr_country_flag = UKR_CoS_Taras_Bulba-Borovets_flag
+					add_ideas = UKR_CoS_Taras-Bulba_Borovets
+				}
+				IF = {
+					limit = {
+						has_country_flag = UKR_CoS_Semen_Rudniev_flag
+					}
+					clr_country_flag = UKR_CoS_Semen_Rudniev_flag
+					add_ideas = UKR_CoS_Semen_Rudniev
+				}
+				IF = {
+					limit = {
+						has_country_flag = UKR_CoS_Roman_Shukhevych_flag
+					}
+					clr_country_flag = UKR_CoS_Roman_Shukhevych_flag
+					add_ideas = UKR_CoS_Roman_Shukhevych
+				}
+				### POGROMS FLAG CHECK ###
+				IF = {
+					limit = {
+						has_country_flag = UKR_Pogroms_flag
+					}
+					clr_country_flag = UKR_Pogroms_flag
+					# add events for pogroms
+				}
+				IF = {
+					limit = {
+						has_country_flag = UKR_Government_Pogroms_flag
+					}
+					# add events for pogroms
+				}
+				### RELIGION FLAG CHECK ###
+				IF = {
+					limit = {
+						has_country_flag = UKR_Internal_Religious_Border_flag
+					}
+					clr_country_flag = UKR_Internal_Religious_Border_flag
+					# add flavour events regarding tensions in the future
+				}
+				IF = {
+					limit = {
+						has_country_flag = UKR_French_secularism_flag
+					}
+					clr_country_flag = UKR_French_secularism_flag
+					# add flavour events regarding tensions in the future
+				}
+				### CAPITAL FLAG CHECK ###
+				IF = {
+					limit = {
+						has_country_flag = UKR_Proskuriv_capital_flag
+					}
+					clr_country_flag = UKR_Proskuriv_capital_flag
+					set_capital = { state = 199 } 
+				}
+				IF = {
+					limit = {
+						has_country_flag = UKR_Kyiv_capital_flag
+					}
+					clr_country_flag = UKR_Kyiv_capital_flag
+					set_capital = { state = 202 } 
+				}
+				IF = {
+					limit = {
+						has_country_flag = UKR_Kharkiv_capital_flag
+					}
+					clr_country_flag = UKR_Kharkiv_capital_flag
+					set_capital = { state = 221 } 
+				}
+				### CONSCRIPTION FLAG CHECK ###
+				IF = {
+					limit = {
+						has_country_flag = UKR_total_equal_conscription_flag
+					}
+					clr_country_flag = UKR_total_equal_conscription_flag
+					add_ideas = UKR_Total_Equal_Conscription_idea
+				}
+				IF = {
+					limit = {
+						has_country_flag = UKR_total_conscription_flag
+					}
+					clr_country_flag = UKR_total_conscription_flag
+					add_ideas = UKR_Total_Conscription_idea
+				}
+				IF = {
+					limit = {
+						has_country_flag = UKR_partial_conscription_flag
+					}
+					clr_country_flag = UKR_partial_conscription_flag
+					add_ideas = UKR_Partial_Conscription_idea
+				}
+				### GOVERNMENT CREATION ###
+				IF = {
+					limit = {
+						check_variable = { UKR_KPU_UNC_var > 4 }
+						check_variable = { UKR_KPU_UNC_var > UKR_UNRA_UNC_var }
+						check_variable = { UKR_KPU_UNC_var > UKR_UPA_UNC_var }
+					}
+					set_politics = {
+						ruling_party = marxist_leninist
+						last_election = "1952.1.1"
+						election_frequency = 48
+						elections_allowed = no
+					}
+					clear_all_hos = yes
+					set_popularities = {
+						national_socialist = 0
+						fascist = 10
+						paternal_autocrat = 15
+						conservative = 0
+						liberal = 0
+						social_democrat = 0
+						socialist = 0
+						bolshevik_leninist = 20
+						marxist_leninist = 55
+					}
+					set_cosmetic_tag = UKR_USCR
+				}
+				IF = {
+					limit = {
+						check_variable = { UKR_UNRA_UNC_var > 4 }
+						check_variable = { UKR_UNRA_UNC_var > UKR_KPU_UNC_var }
+						check_variable = { UKR_UNRA_UNC_var > UKR_UPA_UNC_var }
+					}
+					set_politics = {
+						ruling_party = paternal_autocrat
+						last_election = "1952.1.1"
+						election_frequency = 48
+						elections_allowed = no
+					}
+					clear_all_hos = yes
+					set_popularities = {
+						national_socialist = 0
+						fascist = 10
+						paternal_autocrat = 45
+						conservative = 15
+						liberal = 10
+						social_democrat = 20
+						socialist = 0
+						bolshevik_leninist = 0
+						marxist_leninist = 5
+					}
+					create_country_leader = {
+						name = "Taras Bulba-Borovets"
+						desc = "Taras_Bulba-Borovets_DESC"
+						picture = "Taras_Bulba-Borovets.dds"
+						expire = "1968.1.1"
+						ideology = transitional_regime
+						traits = {
+						}
+					}
+					set_party_name = {
+						ideology = paternal_autocrat
+						long_name = UKR_UNRP_party_long
+						name = UKR_UNRP_party
+					}
+					set_cosmetic_tag = UKR_FREEDOM
+				}
+				IF = {
+					limit = {
+						check_variable = { UKR_UPA_UNC_var > 4 }
+						check_variable = { UKR_UPA_UNC_var > UKR_KPU_UNC_var }
+						check_variable = { UKR_UPA_UNC_var > UKR_UNRA_UNC_var }
+					}
+					set_politics = {
+						ruling_party = fascist
+						last_election = "1952.1.1"
+						election_frequency = 48
+						elections_allowed = no
+					}
+					clear_all_hos = yes
+					remove_ideas = authoritarian_system
+					add_ideas = fanatical_dictatorship
+					set_popularities = {
+						national_socialist = 0
+						fascist = 45
+						paternal_autocrat = 35
+						conservative = 5
+						liberal = 0
+						social_democrat = 0
+						socialist = 0
+						bolshevik_leninist = 5
+						marxist_leninist = 10
+					}
+					set_cosmetic_tag = UKR_BANDERITE
+				}
+				IF = {
+					limit = {
+						NOT = {
+							OR = {
+								AND = {
+									check_variable = { UKR_KPU_UNC_var > 4 }
+									check_variable = { UKR_KPU_UNC_var > UKR_UNRA_UNC_var }
+									check_variable = { UKR_KPU_UNC_var > UKR_UPA_UNC_var }
+								}
+								AND = {
+									check_variable = { UKR_UNRA_UNC_var > 4 }
+									check_variable = { UKR_UNRA_UNC_var > UKR_KPU_UNC_var }
+									check_variable = { UKR_UNRA_UNC_var > UKR_UPA_UNC_var }
+								}
+								AND = {
+									check_variable = { UKR_UPA_UNC_var > 4 }
+									check_variable = { UKR_UPA_UNC_var > UKR_KPU_UNC_var }
+									check_variable = { UKR_UPA_UNC_var > UKR_UNRA_UNC_var }
+								}
+							}
+						}
+					}
+					set_politics = {
+						ruling_party = conservative
+						last_election = "1952.1.1"
+						election_frequency = 48
+						elections_allowed = no
+					}
+					clear_all_hos = yes
+					remove_ideas = authoritarian_system
+					add_ideas = facade_democracy
+					set_popularities = {
+						national_socialist = 0
+						fascist = 20
+						paternal_autocrat = 20
+						conservative = 40
+						liberal = 0
+						social_democrat = 0
+						socialist = 0
+						bolshevik_leninist = 0
+						marxist_leninist = 20
+					}
+					create_country_leader = {
+						name = "Stepan Vytvytskyi"
+						desc = "STEPAN_VYTVYTSKYI_DESC"
+						picture = "Stepan_Vytvytskyi.dds"
+						expire = "1968.1.1"
+						ideology = national_conservatism
+						traits = {}
+					}
+					set_cosmetic_tag = UKR_TEMP
+				}
+			}
+		}
+	}
+	option = { # Civil war will soon begin
+		name = ukraine_congress.12.b
+		trigger = {
+			OR = {
+				check_variable = { UKR_KPU_UNC_var > 6 }
+				check_variable = { UKR_UNRA_UNC_var > 6 }
+				check_variable = { UKR_UPA_UNC_var > 6 }
+			}
+		}
+		custom_effect_tooltip = UKR_UNC_failure_tt
+		hidden_effect = {
+			country_event = {
+				id = ukraine_congress.13
+				days = 5
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ukraine_congress.13 # The Ukrainian Civil War
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ukraine_congress.13"}
+	title = ukraine_congress.13.t
+	desc = ukraine_congress.13.d
+	
+	picture = GFX_report_event_ukr_civil_war
+	is_triggered_only = yes
+	
+	option = {
+		name = ukraine_congress.13.a
+		UKR = {
+			dismantle_faction = yes
+			clr_country_flag = UKR_NATIONAL_CONGRESS_FORMED
+			declare_war_on = {
+				target = UIA
+				type = civil_war
+			}
+			declare_war_on = {
+				target = SUK
+				type = civil_war
+			}
+		}
+		UIA = {
+			declare_war_on = {
+				target = SUK
+				type = civil_war
+			}
+		}
+		news_event = {
+			id = twrnews.200
+		}
+	}
+}
+
+country_event = {
+	id = ukraine.1 # Ukraine offers help
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ukraine.1"}
+	title = ukraine.1.t
+	desc = ukraine.1.d
+	
+	picture = GFX_report_event_ukr_civil_war
+	is_triggered_only = yes
+	
+	option = {
+		name = ukraine.1.a #become puppet
+		ai_chance = {
+			factor = 10
+		}
+		puppet = URP
+
+	}
+	option = {
+		name = ukraine.1.b #no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+country_event = {
+	id = ukraine.2 # The Execution of Stepan Bandera
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ukraine.2"}
+	title = ukraine.2.t
+	desc = ukraine.2.d
+	
+	picture = GFX_report_event_bandera
+	is_triggered_only = yes
+	
+	option = {
+		name = ukraine.2.a
+		trigger = {
+			tag = UKR
+		}
+		kill_ideology_leader = fascist
+		add_war_support = 0.20
+	}
+	option = {
+		name = ukraine.2.b
+		trigger = {
+			tag = UIA
+			tag = SUK
+		}
+		custom_effect_tooltip = UKR_Bandera_dies_tt
+		add_war_support = 0.10
+	}
+}
+
+country_event = {
+	id = ukraine.3 # The Return of the King
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ukraine.3"}
+	title = ukraine.3.t
+	desc = ukraine.3.d
+	
+	picture = GFX_report_event_bandera
+	is_triggered_only = yes
+	
+	option = {
+		name = ukraine.3.a
+		trigger = {
+			has_idea = providnyk_Yaroslav_Stetsko
+		}
+		add_war_support = 0.25
+		custom_effect_tooltip = UKR_Bandera_become_HoS_tt
+		hidden_effect = {
+			swap_ideas = {
+				remove_idea = providnyk_Yaroslav_Stetsko
+				add_idea = providnyk_Stepan_Bandera
+			}
+		}
+	}
+	option = {
+		name = ukraine.3.b
+		trigger = {
+			NOT = {
+				has_idea = providnyk_Yaroslav_Stetsko
+			}
+		}
+		add_war_support = 0.05
+	}
+}

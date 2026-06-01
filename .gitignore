@@ -1,0 +1,7 @@
+*.zip
+*.tmp
+*.log
+*.bak
+*.old
+/.metadata/
+

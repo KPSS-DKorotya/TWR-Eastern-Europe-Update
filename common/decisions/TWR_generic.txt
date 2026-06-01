@@ -1,0 +1,4650 @@
+form_ukraine_category = {
+	form_ukraine = {
+		icon = generic_form_nation
+		allowed = {
+			OR = {
+				TAG = UKR
+				TAG = SUK
+				TAG = UKW
+				TAG = UIA
+				TAG = CKR
+			}
+		}
+		available = {
+			is_subject = no
+			has_war = no
+			custom_trigger_tooltip = {
+				tooltip = UKRAINE_STATES
+				controls_state = 193				#
+				controls_state = 194				#
+				controls_state = 197				#
+				controls_state = 199				#
+				controls_state = 201				#
+				controls_state = 202				#
+				controls_state = 203				#
+				controls_state = 225				#
+				controls_state = 221				#
+				controls_state = 228				#
+				controls_state = 227				#
+				controls_state = 226				#
+				controls_state = 240				#
+				controls_state = 241				#
+				controls_state = 259				#
+				controls_state = 93				#
+				controls_state = 94				#
+				controls_state = 986				#
+				controls_state = 987				#
+				controls_state = 988				#
+				controls_state = 989				#
+				controls_state = 990				#
+				controls_state = 991				#
+				controls_state = 992				#
+			}
+		}
+		visible = {
+			OR = {
+				TAG = UKR
+				TAG = SUK
+				TAG = UKW
+				TAG = UIA
+			}
+			NOT = {
+				has_global_flag = form_ukraine_thing
+			}
+		}
+		cost = freedec?0
+		fire_only_once = yes
+		complete_effect = {
+			if = {
+				limit = {
+					tag = SUK
+				}
+				set_cosmetic_tag = UKR_FORMED
+				hidden_effect = {
+					set_capital = {
+						state = 202
+					}
+					news_event = {
+						id = twrnews.193
+						hours = 6
+					}
+					set_global_flag = form_ukraine_thing
+					every_state = {
+						remove_core_of = RUK
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					OR = {
+						tag = UKR
+						tag = UKW
+						tag = UIA
+					}
+				}
+				hidden_effect = {
+					set_capital = {
+						state = 202
+					}
+					if = {
+						limit = {
+							NOT = {
+								has_cosmetic_tag = UKR_USCR
+								has_cosmetic_tag = UKR_FREEDOM
+								has_cosmetic_tag = UKR_BANDERITE
+								has_cosmetic_tag = UKR_TEMP
+							}
+						}
+						set_cosmetic_tag = UKR_FREEDOM
+					}
+					#news_event = { id = twrnews.193 hours = 6 }
+					set_global_flag = form_ukraine_thing
+					every_state = {
+						remove_core_of = RUK
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 200
+		}
+	}
+}
+
+diplomatic_decisions = {
+	GRM_contact_start_influencing = {
+		visible = {
+			has_country_flag = FLAG_GERMAN_LEADER
+			has_global_flag = hitler_is_dead
+			OR = {
+				has_focus_tree = heer_germany
+				has_focus_tree = speer_goebbels_germany
+				has_focus_tree = speer_goebbels_germany_crisis
+				has_focus_tree = goering_germany
+				has_focus_tree = council_germany
+				has_focus_tree = bormanns_germany
+				has_focus_tree = himmler_germany
+			}
+			tag = GRM
+		}
+		target_trigger = {
+			FROM = {
+				is_communist = no
+				is_democratic = no
+				has_war_with_major = no
+				is_major = no
+				is_subject = no
+				NOT = {
+					has_war_with = ROOT
+				}
+				NOT = {
+					OR = {
+						tag = UKR
+						tag = UIA
+						tag = SUK
+						tag = CKR
+						tag = FFR
+						has_country_flag = russian_language
+					}
+				}
+				NOT = {
+					is_subject_of = ROOT
+					has_war_with = ROOT
+				}
+				capital_scope = {
+					OR = {
+						is_on_continent = europe
+						is_on_continent = middle_east
+					}
+				}
+				NOT = {
+					has_country_flag = FLAG_GERMAN_BATTLEGROUND
+					has_country_flag = FLAG_GERMAN_ALIGNED
+				}
+			}
+		}
+		icon = generic_form_nation
+		cost = 25
+		fire_only_once = yes
+		complete_effect = {
+			FROM = {
+				custom_effect_tooltip = WE_CAN_INFLUENCE_THIS_NATION
+				set_country_flag = FLAG_GERMAN_BATTLEGROUND
+			}
+		}
+	}
+	SOV_return_capital_to_moscow = {
+		icon = generic_nationalism
+		available = {
+			owns_state = 219
+		}
+		highlight_states = {
+			state = 219
+		}
+		allowed = {
+			OR = {
+				tag = SOV
+				tag = TRV
+				tag = KRA
+				tag = NOV
+				tag = IRK
+				tag = KAZ
+				tag = NRI
+				tag = SBR
+				tag = RFP
+				tag = RUS
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 100
+		}
+		cost = 50
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision SOV_return_capital_to_moscow"
+			set_capital = {
+				state = 219
+			}
+			add_stability = 0.1
+			#set_country_flag = RUSSIA_UNIFIER
+		}
+	}
+	GER_Re_release_belgium_holland = {
+		icon = generic_nationalism
+		available = {
+			OR = {
+				controls_state = 7
+				controls_state = 6
+			}
+		}
+		visible = {
+			OR = {
+				controls_state = 7
+				controls_state = 6
+			}
+			NOT = {
+				has_global_flag = benelux_annexed
+			}
+			NOT = {
+				OR = {
+					has_war_with = GER
+					has_war_with = HGR
+					has_war_with = HSS
+				}
+			}
+			NOT = {
+				OR = {
+					#has_country_leader = { name = "Hans Speidel"  ruling_only = yes }
+					has_country_leader = {
+						name = "Hans Oster"
+						ruling_only = yes
+					}
+					has_country_leader = {
+						name = "Heinrich Himmler"
+						ruling_only = yes
+					}
+				}
+			}
+		}
+		allowed = {
+			OR = {
+				tag = GER
+				tag = HGR
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 100
+		}
+		cost = 10
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision SOV_return_capital_to_moscow"
+			release_puppet = RKB
+			release_puppet = RKN
+			RKB = {
+				transfer_state = 762
+			}
+			if = {
+				limit = {
+					tag = HGR
+				}
+				RKN = {
+					drop_cosmetic_tag = yes
+				}
+			}
+		}
+	}
+	FRA_Return_Algeria = {
+		icon = generic_nationalism
+		available = {
+			has_country_flag = FCW_TIMER_WON_GAMER
+		}
+		visible = {
+			has_country_flag = FCW_TIMER_WON_GAMER
+		}
+		allowed = {
+			tag = FRA
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 100
+		}
+		days_remove = 100
+		cost = 50
+		remove_effect = {
+			effect_tooltip = {
+				annex_country = {
+					target = ORA
+					transfer_troops = yes
+				}
+			}
+			hidden_effect = {
+				country_event = {
+					id = twrffrafrica.21
+					hours = 6
+				}
+			}
+			add_stability = -0.1
+		}
+	}
+	Someone_Join_SSTO = {
+		icon = generic_political_discourse
+		allowed = {
+			OR = {
+				tag = GNA
+				tag = SIE
+				tag = LIB
+				tag = GHA
+				tag = NGR
+				tag = SUK
+				tag = DDR
+				tag = MRT
+				tag = IVO
+				tag = SEN
+				tag = VOL
+				tag = GDL
+				tag = MLI
+				tag = GRE
+				tag = HUN
+				tag = ANG
+				tag = ALB
+				tag = YUG
+			}
+		}
+		available = {
+			has_war = no
+			is_subject = no
+		}
+		visible = {
+			has_war = no
+			is_subject = no
+			is_in_faction = no
+			AND = {
+				OR = {
+					has_government = marxist_leninist
+					has_government = bolshevik_leninist
+					has_government = socialist
+					has_country_leader_ideology = pragmatic_socialism
+					has_country_leader_ideology = bulganinism
+				}
+				FFR = {
+					has_completed_focus = FFR_New_International
+				}
+			}
+		}
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 10
+		}
+		complete_effect = {
+			FFR = {
+				country_event = twrNewFrance.39
+			}
+		}
+	}
+	Form_The_Socialist_International = {
+		icon = generic_form_nation
+		allowed = {
+		}
+		available = {
+			has_war = no
+		}
+		visible = {
+			is_major = yes
+			is_subject = no
+			OR = {
+				has_government = marxist_leninist
+				has_government = bolshevik_leninist
+				has_government = socialist
+				has_country_leader_ideology = pragmatic_socialism
+				has_country_leader_ideology = bulganinism
+			}
+			NOT = {
+				has_global_flag = socialist_internationale_attempted
+				NOT = {
+					has_country_leader = {
+						name = "Vasily Stalin"
+						ruling_only = yes
+					}
+					has_country_leader = {
+						name = "Mikhail Suslov"
+						ruling_only = yes
+					}
+				}
+			}
+			date > 1959.12.31
+		}
+		cost = 50
+		days_remove = 30
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 999
+		}
+		complete_effect = {
+			set_global_flag = socialist_internationale_attempted
+			set_country_flag = supported_socialist_international
+			add_to_variable = {
+				Second_International_support = 1
+			}
+			every_other_country = {
+				limit = {
+					OR = {
+						is_communist = yes
+						has_country_leader_ideology = pragmatic_socialism
+						has_country_leader_ideology = bulganinism
+					}
+					NOT = {
+						AND = {
+							tag = ISR
+							has_government = socialist
+						}
+					}
+				}
+				country_event = {
+					id = SocialistInternational.1
+					days = 5
+				}
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = socialist_international_fail_or_suceed_tt
+			IF = {
+				limit = {
+					check_variable = {
+						Second_International_support > 9
+					}
+				}
+				every_other_country = {
+					limit = {
+						has_country_flag = supported_socialist_international
+						OR = {
+							is_communist = yes
+							has_country_leader_ideology = pragmatic_socialism
+							has_country_leader_ideology = bulganinism
+						}
+					}
+					add_ideas = member_of_the_socialist_international_idea
+				}
+				news_event = SocialistInternationalnews.1
+				set_country_flag = supported_socialist_international
+				add_ideas = member_of_the_socialist_international_idea
+				set_global_flag = socialist_internationale_formed
+			}
+			else = {
+				news_event = SocialistInternationalnews.2
+			}
+		}
+	}
+	Join_The_Socialist_International = {
+		icon = generic_form_nation
+		allowed = {
+		}
+		available = {
+			has_war = no
+		}
+		visible = {
+			NOT = {
+				has_idea = member_of_the_socialist_international_idea
+			}
+			has_global_flag = socialist_internationale_formed
+			OR = {
+				has_government = marxist_leninist
+				has_government = bolshevik_leninist
+				has_government = socialist
+				has_country_leader_ideology = pragmatic_socialism
+				has_country_leader_ideology = bulganinism
+			}
+			NOT = {
+				has_country_leader = {
+					name = "Vasily Stalin"
+					ruling_only = yes
+				}
+				has_country_leader = {
+					name = "Mikhail Suslov"
+					ruling_only = yes
+				}
+			}
+		}
+		cost = 50
+		days_remove = 30
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 999
+		}
+		complete_effect = {
+			set_country_flag = supported_socialist_international
+			add_ideas = member_of_the_socialist_international_idea
+		}
+	}
+	GER_Annex_benelux = {
+		icon = generic_nationalism
+		available = {
+			OR = {
+				TAG = GER
+				TAG = HGR
+				TAG = HSS
+			}
+		}
+		visible = {
+			has_war = no
+			OR = {
+				TAG = GER
+				TAG = HGR
+				TAG = HSS
+			}
+			OR = {
+				has_country_leader = {
+					name = "Heinrich Himmler"
+					ruling_only = yes
+				}
+				has_country_leader = {
+					name = "Arthur Seyss-Inquart"
+					ruling_only = yes
+				}
+				has_country_leader = {
+					name = "Reinhard Heydrich"
+					ruling_only = yes
+				}
+				has_country_leader = {
+					name = "Hans Lammers"
+					ruling_only = yes
+				}
+				has_country_leader = {
+					name = "Artur Axmann"
+					ruling_only = yes
+				}
+			}
+			OR = {
+				AND = {
+					RKB = {
+						is_subject_of = ROOT
+					}
+					RKN = {
+						is_subject_of = ROOT
+					}
+				}
+				AND = {
+					controls_state = 6
+					controls_state = 7
+				}
+			}
+		}
+		allowed = {
+			OR = {
+				TAG = GER
+				TAG = HGR
+				TAG = HSS
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 100
+		}
+		cost = 100
+		complete_effect = {
+			annex_country = {
+				target = RKB
+			}
+			annex_country = {
+				target = RKN
+			}
+		}
+	}
+	UKR_help_lwow = {
+		icon = generic_nationalism
+		available = {
+			OR = {
+				TAG = UKR
+				TAG = SUK
+				TAG = UKW
+				TAG = UIA
+				TAG = CKR
+			}
+		}
+		visible = {
+			OR = {
+				TAG = UKR
+				TAG = SUK
+				TAG = UKW
+				TAG = UIA
+				TAG = CKR
+			}
+			#is_fascist = yes 
+			URP = {
+				has_war_with = POL
+			}
+			has_war = no
+		}
+		allowed = {
+			OR = {
+				TAG = UKR
+				TAG = SUK
+				TAG = UKW
+				TAG = UIA
+				TAG = CKR
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 100
+		}
+		cost = 10
+		complete_effect = {
+			declare_war_on = {
+				target = POL
+				type = annex_everything
+			}
+			URP = {
+				country_event = ukraine.1
+			}
+		}
+	}
+	UKR_attack_krim = {
+		icon = generic_nationalism
+		available = {
+			OR = {
+				TAG = UKR
+				TAG = SUK
+				TAG = UKW
+				TAG = UIA
+			}
+			UKR = {
+				num_divisions > 49
+			}
+		}
+		visible = {
+			OR = {
+				TAG = UKR
+				TAG = SUK
+				TAG = UKW
+				TAG = UIA
+			}
+			has_war = no
+			OR = {
+				has_cosmetic_tag = UKR_USCR
+				has_cosmetic_tag = UKR_FREEDOM
+				has_cosmetic_tag = UKR_BANDERITE
+				has_cosmetic_tag = UKR_TEMP
+			}
+		}
+		allowed = {
+			OR = {
+				TAG = UKR
+				TAG = SUK
+				TAG = UKW
+				TAG = UIA
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 100
+		}
+		cost = 50
+		complete_effect = {
+			declare_war_on = {
+				target = RGO
+				type = annex_everything
+			}
+			news_event = twrnews.225
+		}
+	}
+	UKR_join_UN_RK_Coalition = {
+		icon = generic_nationalism
+		available = {
+			tag = UKR
+			OR = {
+				HGR = {
+					has_war_with = RGO
+				}
+				USA = {
+					has_war_with = RGO
+				}
+				ENG = {
+					has_war_with = RGO
+				}
+				HGR = {
+					has_war_with = RKA
+				}
+				USA = {
+					has_war_with = RKA
+				}
+				ENG = {
+					has_war_with = RKA
+				}
+				HGR = {
+					has_war_with = ROS
+				}
+				USA = {
+					has_war_with = ROS
+				}
+				ENG = {
+					has_war_with = ROS
+				}
+				HGR = {
+					has_war_with = RMO
+				}
+				USA = {
+					has_war_with = RMO
+				}
+				ENG = {
+					has_war_with = RMO
+				}
+			}
+		}
+		visible = {
+			tag = UKR
+			has_war = no
+			OR = {
+				has_cosmetic_tag = UKR_FREEDOM
+				has_cosmetic_tag = UKR_TEMP
+			}
+			OR = {
+				HGR = {
+					has_war_with = RGO
+				}
+				USA = {
+					has_war_with = RGO
+				}
+				ENG = {
+					has_war_with = RGO
+				}
+				HGR = {
+					has_war_with = RKA
+				}
+				USA = {
+					has_war_with = RKA
+				}
+				ENG = {
+					has_war_with = RKA
+				}
+				HGR = {
+					has_war_with = ROS
+				}
+				USA = {
+					has_war_with = ROS
+				}
+				ENG = {
+					has_war_with = ROS
+				}
+				HGR = {
+					has_war_with = RMO
+				}
+				USA = {
+					has_war_with = RMO
+				}
+				ENG = {
+					has_war_with = RMO
+				}
+			}
+		}
+		allowed = {
+			tag = UKR
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 100
+		}
+		cost = 50
+		complete_effect = {
+			declare_war_on = {
+				target = RGO
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = ROS
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = RKA
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = RMO
+				type = annex_everything
+			}
+			HGR = {
+				add_ai_strategy = {
+					type = force_defend_ally_borders
+					id = UKR
+					value = 1000
+				}
+			}
+			give_military_access = CAN
+			give_military_access = USA
+			give_military_access = ENG
+			give_military_access = HGR
+			USA = {
+				country_event = {
+					id = twrheer.28
+					days = 1
+				}
+			}
+			CAN = {
+				country_event = {
+					id = twrheer.28
+					days = 1
+				}
+			}
+			ENG = {
+				country_event = {
+					id = twrheer.28
+					days = 1
+				}
+			}
+			HGR = {
+				country_event = {
+					id = twrheer.28
+					days = 1
+				}
+			}
+		}
+	}
+	join_coalition_against_RKs = {
+		icon = generic_nationalism
+		available = {
+			has_global_flag = HGR_Crusade_against_RKs_passed_in_UN
+		}
+		visible = {
+			has_global_flag = HGR_Crusade_against_RKs_passed_in_UN
+			is_democratic = yes
+			is_in_faction_with = USA
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 100
+		}
+		cost = 10
+		complete_effect = {
+			#set_country_flag = ready_to_fight_rks
+			ROOT = {
+				declare_war_on = {
+					target = RKA
+					type = annex_everything
+				}
+			}
+			ROOT = {
+				declare_war_on = {
+					target = ROS
+					type = annex_everything
+				}
+			}
+			ROOT = {
+				declare_war_on = {
+					target = RUK
+					type = annex_everything
+				}
+			}
+			ROOT = {
+				declare_war_on = {
+					target = RMO
+					type = annex_everything
+				}
+			}
+			ROOT = {
+				declare_war_on = {
+					target = RGO
+					type = annex_everything
+				}
+			}
+			add_ai_strategy = {
+				type = force_defend_ally_borders
+				id = UKR
+				value = 100
+			}
+			HGR = {
+				give_military_access = ROOT
+				country_event = twrheer.30
+			}
+			add_to_array = {
+				global.RK_Crusade_Participants = THIS
+			}
+		}
+	}
+	##################################
+	EUR_join_euro_economic_community = {
+		icon = generic_nationalism
+		available = {
+			is_democratic = yes
+			#is_on_continent = europe
+			has_war = no
+			#is_puppet = no
+			NOT = {
+				has_global_flag = ONGOING_ETC_APPLICATION_GLOBAL
+				has_country_flag = rejected_ETC
+				has_dynamic_modifier = {
+					modifier = GER_ETC
+				}
+			}
+			has_country_flag = pro_euro
+		}
+		visible = {
+			is_democratic = yes
+			has_global_flag = ETC_ALREADY_FORMED
+			NOT = {
+				OR = {
+					has_country_flag = rejected_ETC
+					has_country_flag = ETC_Member
+					has_country_flag = ETC_President
+				}
+			}
+		}
+		allowed = {
+			OR = {
+				tag = DDR
+				tag = HGR
+				tag = HOL
+				tag = CZE
+				tag = BEL
+				tag = DEN
+				tag = NOR
+				tag = SWE
+				tag = FIN
+				tag = IRE
+				tag = RKN
+				tag = AUS
+				tag = HUN
+				tag = POL
+				tag = CRO
+				tag = LUX
+				tag = SER
+				tag = BUL
+				tag = ROM
+				tag = SLO
+				tag = SLV
+				tag = ITA
+				tag = SPA
+				tag = POR
+				tag = PGR
+				tag = GRE
+				tag = D02
+				tag = BLR
+				tag = UKR
+				tag = LIT
+				tag = ALB
+				tag = LAT
+				tag = EST
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 100
+		}
+		cost = 100
+		complete_effect = {
+			every_country = {
+				limit = {
+					has_dynamic_modifier = {
+						modifier = GER_ETC
+					}
+				}
+				country_event = twrETC.1
+			}
+			clear_variable = ETC_Applicant_yays
+			FFR = {
+				set_country_flag = ONGOING_ETC_APPLICATION
+			}
+			DDR = {
+				set_country_flag = ONGOING_ETC_APPLICATION
+			}
+			set_global_flag = ONGOING_ETC_APPLICATION_GLOBAL
+		}
+	}
+	encourage_europeanism = {
+		icon = generic_nationalism
+		available = {
+			is_democratic = yes
+			has_war = no
+			NOT = {
+				has_country_flag = pro_euro
+			}
+		}
+		visible = {
+			is_democratic = yes
+			has_global_flag = ETC_ALREADY_FORMED
+			NOT = {
+				has_country_flag = pro_euro
+			}
+		}
+		allowed = {
+			OR = {
+				tag = DDR
+				tag = HGR
+				tag = HOL
+				tag = BEL
+				tag = DEN
+				tag = NOR
+				tag = SWE
+				tag = FIN
+				tag = IRE
+				tag = RKN
+				tag = CZE
+				tag = AUS
+				tag = HUN
+				tag = POL
+				tag = CRO
+				tag = LUX
+				tag = SER
+				tag = BUL
+				tag = ROM
+				tag = SLO
+				tag = SLV
+				tag = ITA
+				tag = SPA
+				tag = POR
+				tag = PGR
+				tag = GRE
+				tag = D02
+				tag = BLR
+				tag = UKR
+				tag = LIT
+				tag = ALB
+				tag = LAT
+				tag = EST
+			}
+		}
+		fire_only_once = no
+		ai_will_do = {
+			factor = 70
+		}
+		cost = 50
+		days_re_enable = 10
+		days_remove = 100
+		remove_effect = {
+			if = {
+				limit = {
+					has_country_flag = anti_euro
+				}
+				clr_country_flag = anti_euro
+				set_country_flag = neutral_euro
+			}
+			else_if = {
+				limit = {
+					has_country_flag = neutral_euro
+				}
+				clr_country_flag = neutral_euro
+				set_country_flag = pro_euro
+			}
+		}
+	}
+	EUR_enter_ESC = {
+		icon = generic_nationalism
+		available = {
+			NOT = {
+				OR = {
+					has_government = fascist
+					has_government = national_socialist
+				}
+			}
+			has_war = no
+		}
+		visible = {
+			has_global_flag = ESC_First_Host
+			NOT = {
+				OR = {
+					has_government = fascist
+					has_government = national_socialist
+				}
+				has_country_flag = ESC_Participant
+			}
+		}
+		allowed = {
+			OR = {
+				tag = SWE
+				tag = SWI
+				tag = FIN
+				tag = IRE
+				tag = AUS
+				tag = HUN
+				tag = POL
+				tag = LUX
+				tag = SER
+				tag = BUL
+				tag = ENG
+				tag = ROM
+				tag = SLO
+				tag = SLV
+				tag = ITA
+				tag = SPA
+				tag = CZE
+				tag = POR
+				tag = GRE
+				tag = BLR
+				tag = UKR
+				tag = LIT
+				tag = ALB
+				tag = LAT
+				tag = EST
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 100
+		}
+		cost = 10
+		complete_effect = {
+			add_to_array = {
+				global.ESC_Participants = THIS
+			}
+			set_country_flag = ESC_Participant
+			every_country = {
+				limit = {
+					has_country_flag = ESC_Participant
+				}
+				country_event = {
+					id = twrETC.16
+					days = 2
+				}
+			}
+		}
+	}
+	EUR_join_UN_Generic = {
+		icon = generic_UN
+		available = {
+			NOT = {
+				OR = {
+					has_government = fascist
+					has_government = national_socialist
+				}
+			}
+			OR = {
+				is_subject = no
+				AND = {
+					is_subject = yes
+					overlord = {
+						is_in_the_un = yes
+					}
+				}
+			}
+			has_war = no
+			OR = {
+				AND = {
+					country_exists = DDR
+					DDR = {
+						has_war = no
+					}
+				}
+				country_exists = PGR
+				HGR = {
+					is_democratic = yes
+				}
+			}
+		}
+		visible = {
+			capital_scope = {
+				is_on_continent = europe
+			}
+			NOT = {
+				OR = {
+					has_government = fascist
+					has_government = national_socialist
+					has_country_flag = TAG_NOT_ALLOWED_TO_JOIN_UN
+					has_country_flag = NEWS_EVENTS_PERMANENT_FORMER_SOVIET_UNION_FLAG
+					AND = {
+						original_tag = CRO
+						is_democratic = yes
+						is_subject = no
+					}
+				}
+			}
+			OR = {
+				AND = {
+					country_exists = DDR
+					DDR = {
+						has_war = no
+					}
+				}
+				country_exists = PGR
+				HGR = {
+					is_democratic = yes
+				}
+			}
+			is_in_the_un = no
+		}
+		allowed = {
+			NOT = {
+				tag = PGR
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 100
+		}
+		cost = 20
+		complete_effect = {
+			set_country_flag = ALLOWED_TO_JOIN_UN
+			unlock_decision_tooltip = GENERIC_apply_to_join_un
+		}
+	}
+	TOR_return_DDR_land = {
+		icon = generic_form_nation
+		allowed = {
+			OR = {
+				TAG = USA
+				TAG = ENG
+				TAG = CAN
+				TAG = FFR
+				TAG = HOL
+			}
+		}
+		available = {
+			OR = {
+				TAG = USA
+				TAG = ENG
+				TAG = CAN
+				TAG = FFR
+				TAG = HOL
+			}
+			controls_state = 855
+			controls_state = 58
+			controls_state = 808
+			controls_state = 809
+			controls_state = 53
+		}
+		visible = {
+			OR = {
+				TAG = USA
+				TAG = ENG
+				TAG = CAN
+				TAG = FFR
+				TAG = HOL
+			}
+			has_global_flag = TOR_help_DDR
+			OR = {
+				has_war_with = GER
+				has_war_with = HGR
+				has_war_with = HSS
+			}
+		}
+		complete_effect = {
+			DDR = {
+				transfer_state = 808
+			}
+		}
+		cost = 0
+		fire_only_once = no
+		ai_will_do = {
+			factor = 500
+		}
+	}
+	FFR_International_legions = {
+		icon = generic_nationalism
+		allowed = {
+			tag = FFR
+		}
+		target_trigger = {
+			FROM = {
+				OR = {
+					has_government = socialist
+					has_government = marxist_leninist
+					has_government = bolshevik_leninist
+				}
+				has_war = yes
+				NOT = {
+					tag = ROOT
+				}
+			}
+		}
+		available = {
+			has_war = no
+			OR = {
+				any_neighbor_country = {
+					tag = FROM
+				}
+				any_other_country = {
+					is_subject_of = ROOT
+					any_neighbor_country = {
+						tag = FROM
+					}
+				}
+			}
+		}
+		visible = {
+			has_country_flag = WESTERN_RUSSIA_UNIFICATION
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 80
+		}
+		cost = 10
+		days_remove = 5
+		remove_effect = {
+			add_ai_strategy = {
+				type = send_volunteers_desire
+				id = FROM
+				value = 999
+			}
+			add_relation_modifier = {
+				target = FROM
+				modifier = volunteer_limit_plus_three
+			}
+		}
+	}
+	NOR_return_of_the_king = {
+		icon = generic_form_nation
+		allowed = {
+			TAG = NOR
+		}
+		available = {
+			tag = NOR
+			has_cosmetic_tag = NOR_TA
+		}
+		visible = {
+			TAG = NOR
+			has_cosmetic_tag = NOR_TA
+		}
+		days_remove = 56
+		complete_effect = {
+		}
+		remove_effect = {
+			drop_cosmetic_tag = yes
+			complete_national_focus = NOR_Under_Occupation
+			NOR = {
+				set_cosmetic_tag = NOR_DEMOCRACY
+			}
+		}
+		cost = 10
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	UKR_surrender_to_POL = {
+		icon = generic_form_nation
+		allowed = {
+			TAG = UKR
+		}
+		available = {
+			tag = UKR
+			surrender_progress > 0.3
+		}
+		visible = {
+			TAG = UKR
+			has_war_with = POL
+		}
+		days_remove = 14
+		complete_effect = {
+		}
+		remove_effect = {
+			POL = {
+				white_peace_with_ROOT = yes
+				transfer_state = 93
+				transfer_state = 992
+				transfer_state = 94
+			}
+		}
+		cost = 30
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	##################################
+	return_of_czech_exile_government = {
+		icon = generic_form_nation
+		allowed = {
+			TAG = CZE
+		}
+		available = {
+			is_subject = no
+			has_war = no
+			NOT = {
+				has_country_flag = CZE_SUCCESSFUL_REBELLION_INSECURITY
+			}
+		}
+		visible = {
+			TAG = CZE
+		}
+		complete_effect = {
+			set_country_flag = EXILES_RETURNED
+			drop_cosmetic_tag = yes
+			set_politics = {
+				ruling_party = liberal
+			}
+			add_popularity = {
+				ideology = liberal
+				popularity = 0.3
+			}
+			news_event = zapadoslavia.10
+			hidden_effect = {
+				load_oob = "CZE_EXILES"
+			}
+		}
+		cost = 10
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	return_of_swiss_exile_government = {
+		icon = generic_form_nation
+		allowed = {
+			TAG = SWI
+		}
+		available = {
+			has_war = no
+		}
+		visible = {
+			TAG = SWI
+			is_subject = no
+		}
+		complete_effect = {
+			news_event = twr_switzerland.1
+			drop_cosmetic_tag = yes
+			set_politics = {
+				ruling_party = conservative
+				elections_allowed = yes
+			}
+			add_popularity = {
+				ideology = paternal_autocrat
+				popularity = -0.8
+			}
+			add_popularity = {
+				ideology = liberal
+				popularity = 0.2
+			}
+			add_popularity = {
+				ideology = conservative
+				popularity = 0.3
+			}
+			add_popularity = {
+				ideology = social_democrat
+				popularity = 0.2
+			}
+			set_country_flag = SWISS_GOVERNMENT_RESTORED
+			add_ideas = established_democracy
+			if = {
+				limit = {
+					NOT = {
+						has_idea = SWI_swiss_neutrality
+					}
+				}
+				add_ideas = SWI_swiss_neutrality
+			}
+		}
+		cost = 10
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	liechtenstein_question = {
+		icon = generic_form_nation
+		allowed = {
+			TAG = SWI
+		}
+		available = {
+			has_war = no
+			has_country_flag = SWISS_GOVERNMENT_RESTORED
+		}
+		visible = {
+			TAG = SWI
+			is_subject = no
+		}
+		complete_effect = {
+			country_event = twr_switzerland.2
+		}
+		cost = freedec?0
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	form_Czechoslovakia_diplo = {
+		icon = generic_form_nation
+		allowed = {
+			TAG = CZE
+		}
+		available = {
+			is_subject = no
+			has_war = no
+			SLO = {
+				is_subject = no
+				exists = yes
+			}
+			has_country_flag = EXILES_RETURNED
+			owns_state = 75
+			owns_state = 69
+			owns_state = 9
+			owns_state = 74
+		}
+		visible = {
+			TAG = CZE
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					SLO = {
+						is_fascist = no
+						is_subject = no
+					}
+				}
+				SLO = {
+					country_event = zapadoslavia.5
+				}
+			}
+			if = {
+				limit = {
+					SLO = {
+						is_fascist = yes
+						is_subject = no
+					}
+				}
+				declare_war_on = {
+					target = SLO
+					type = annex_everything
+				}
+				set_country_flag = HAD_WAR_WITH_SLOVAKIA
+				news_event = zapadoslavia.9
+			}
+		}
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	form_czechoslovakia_by_force = {
+		icon = generic_form_nation
+		allowed = {
+			TAG = CZE
+		}
+		available = {
+			is_subject = no
+			has_war = no
+			SLO = {
+				exists = no
+			}
+			owns_state = 70
+			owns_state = 71
+			owns_state = 75
+			owns_state = 69
+			owns_state = 9
+			owns_state = 74
+		}
+		visible = {
+			TAG = CZE
+			OR = {
+				has_country_flag = HAD_WAR_WITH_SLOVAKIA
+				owns_state = 70
+			}
+		}
+		complete_effect = {
+			clr_country_flag = HAD_WAR_WITH_SLOVAKIA
+			set_cosmetic_tag = CZE_SLO
+			news_event = zapadoslavia.8
+		}
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	czechoslovakia_CRK = {
+		icon = generic_form_nation
+		allowed = {
+			tag = CZE
+		}
+		visible = {
+			country_exists = CKR
+			CKR = {
+				is_subject = no
+			}
+		}
+		available = {
+			is_subject = no
+			has_war = no
+			has_cosmetic_tag = CZE_SLO
+		}
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 200
+		}
+		complete_effect = {
+			CKR = {
+				country_event = {
+					id = zapadoslavia.11
+					days = 3
+				}
+			}
+		}
+	}
+	slovakia_won_against_czechia = {
+		icon = generic_form_nation
+		allowed = {
+			TAG = SLO
+		}
+		available = {
+			is_subject = no
+			has_war = no
+			CZE = {
+				exists = no
+			}
+			owns_state = 9
+		}
+		visible = {
+			TAG = SLO
+			owns_state = 9
+		}
+		complete_effect = {
+			every_owned_state = {
+				limit = {
+					is_core_of = SLO
+				}
+				remove_core_of = CZE
+			}
+			release = CZE
+			transfer_state = 72			#Moravia
+			transfer_state = 75			#Moravia Main
+			#need funny news event
+			if = {
+				limit = {
+					owns_state = 66
+				}
+				CZE = {
+					transfer_state = 66
+				}
+			}
+		}
+		cost = freedec?0
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	swiss_resistance = {
+		icon = generic_artillery
+		allowed = {
+			TAG = SWI
+		}
+		available = {
+			has_war = yes
+			NOT = {
+				has_idea = SWI_national_resistance
+			}
+		}
+		visible = {
+			TAG = SWI
+		}
+		complete_effect = {
+			add_ideas = SWI_national_resistance
+		}
+		cost = 10
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 200
+		}
+	}
+}
+
+weapon_sales = {
+	#Specific Targeted
+	GEN_hide_stockpile_decisions = {
+		visible = {
+			NOT = {
+				has_country_flag = HIDING_STOCKPILE_DECISION
+			}
+		}
+		cost = 0
+		icon = magnifying_glass
+		fire_only_once = no
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 100
+				has_war_with_major = yes
+			}
+		}
+		complete_effect = {
+			set_country_flag = HIDING_STOCKPILE_DECISION
+		}
+	}
+	GEN_show_stockpile_decisions = {
+		visible = {
+			has_country_flag = HIDING_STOCKPILE_DECISION
+		}
+		cost = 0
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 25
+				has_war = no
+			}
+		}
+		fire_only_once = no
+		icon = magnifying_glass
+		complete_effect = {
+			clr_country_flag = HIDING_STOCKPILE_DECISION
+		}
+	}
+	#Buy arms - infantry equipment (guns, AT, support)
+	#Buy arms - Artillery Equipment (Artillery, SPAG, Rocket, Mobile Rocket)
+	#Buy arms - AA (AA Guns, SPAA, MANPAD)
+	#Buy arms - Tanks (MBT, Medium, Light, Heavy)
+	#Buy arms - Vehicles (APC, IFV, motorized equipment, mechanised)
+	#Buy misc - (Trains, Convoys)
+	#Buy AIR - Light Planes (CAS, CV CAS, Fighter, CV Fighter)
+	#Buy AIR - Heavy Planes (TAC, Strat, Interceptor, Transport)
+	#Buy AIR - Helicopter (Helicopter, Transport Helicopter, Attack Helicopter, ASW Helicopter)
+	#SPHERE ONES
+
+	#Payment Method Decision - Political Power or Industry
+	#Loan Arms Factory
+	#The Loan is persistent and lasts forever until one side cancels
+	#License
+
+	#Preferably, just turn the above to - AI diplo actions
+	#+ Contract for licenses, but are there remove license commands?
+	#It is impossible to remove licenses
+
+	#AI Request License
+	#AI to AI - hidden events
+	#AI to player - popup like normal
+
+	#NEED TO FIX THE BELOW
+	GEN_arms_factory_rent = {
+		allowed = {
+			always = no
+		}
+		available = {
+			set_temp_variable = {
+			GEN_ARMS_DEAL_TOOLTIP = 3
+			}
+			valid_trigger_arms_dealing_with_FROM = yes
+			FROM = {
+				custom_trigger_tooltip = {
+				tooltip = LESS_THAN_TEN_ON_CONTRACTS
+				check_variable = { MILS_USED_FOR_CONTRACTS < 11 }
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = NOT_ALREADY_RENTING_FROM_OR_REJECTED_FROM
+				NOT = { has_country_flag = rejected_arms_deal_from_@FROM }
+				NOT = { has_country_flag = ongoing_arms_deal_with_@FROM }
+			}
+		}
+		visible = {
+		}
+		cost = 50
+		icon = ger_military_buildup
+		days_re_enable = 100
+		fire_only_once = no
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GEN_arms_factory_rent"
+			FROM = {
+				save_event_target_as = SELLER
+			}
+			country_event = twrarmsdeal.1
+			set_country_flag = ONGOING_ARMS_DEAL_TALKS
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				add = 25
+				num_of_military_factories < 5
+			}
+			modifier = {
+				add = 25
+				has_war = yes
+			}
+		}
+	}
+	
+	GEN_expand_the_deal = {
+		allowed = {
+			always = no
+		}
+		available = {
+			set_temp_variable = {
+			GEN_ARMS_DEAL_TOOLTIP = 3
+			}
+			valid_trigger_arms_dealing_with_FROM = yes
+			FROM = {
+				num_of_military_factories > 15
+			}
+			custom_trigger_tooltip = {
+			tooltip = arms_deal_contract_90_days
+			has_country_flag = {
+				flag = ongoing_arms_deal_with_@FROM
+				days > 90
+				
+				}
+			}
+		}
+		visible = {
+		}
+		cost = 50
+		icon = ger_military_buildup
+		days_re_enable = 90
+		fire_only_once = no
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GEN_arms_factory_rent"
+			FROM = {
+				save_event_target_as = SELLER
+			}
+			set_variable = { DOUBLE_DIP_DEAL = 1 }
+			country_event = twrarmsdeal.1
+			set_country_flag = ONGOING_ARMS_DEAL_TALKS
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				add = 25
+				num_of_military_factories < 5
+			}
+			modifier = {
+				add = 25
+				has_war = yes
+			}
+		}
+	}
+
+	GEN_client_terminate_contract = {
+		allowed = {
+			always = no
+		}
+
+		cost = 0
+		icon = ger_military_buildup
+
+		available = {
+			OR = {
+			has_war_with = FROM	
+			any_enemy_country = {
+			is_ally_with = FROM
+			}
+			has_opinion = {
+				target = FROM
+				value < 30
+			}
+			}
+			custom_trigger_tooltip = {
+			tooltip = arms_deal_contract_90_days
+			has_country_flag = {
+				flag = ongoing_arms_deal_with_@FROM
+				days > 90
+				
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GEN_client_terminate_contract"
+			ending_payment_FROM_is_contractor = yes
+			FROM = {
+			country_event = twrarmsdeal.7
+			}
+		}
+	}
+	GEN_contractor_terminate_contract = {
+		allowed = {
+			always = no
+		}
+
+		cost = 0
+		icon = ger_military_buildup
+
+		available = {
+			OR = {
+			any_enemy_country = {
+			is_ally_with = FROM
+			}
+			has_opinion = {
+				target = FROM
+				value < 30
+			}
+			}
+			custom_trigger_tooltip = {
+			tooltip = arms_deal_contract_90_days
+			has_country_flag = {
+				flag = factory_rented_to_@FROM
+				days > 90
+				
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GEN_client_terminate_contract"
+			ending_payment_FROM_is_client = yes
+			FROM = {
+			country_event = twrarmsdeal.7
+			}
+		}
+	}
+	GEN_auto_termination_client_pov = {
+		icon = ger_military_buildup
+		activation = {
+			any_other_country = {
+			has_country_flag = factory_rented_to_@ROOT
+			OR = {
+			has_opinion = {
+				target = ROOT
+				value < -10
+			}
+			has_war_with = ROOT
+			any_enemy_country = {
+			is_ally_with = ROOT
+					}
+				}
+			}
+		}
+		available = {
+        	always = no
+		}
+		cancel_trigger = {
+			always = no
+		}
+		days_mission_timeout = 5
+		timeout_effect = {
+        every_other_country = {
+		limit = {
+		has_country_flag = factory_rented_to_@ROOT
+		OR = {
+		has_opinion = {
+			target = ROOT
+			value < 0
+		}
+		has_war_with = ROOT
+		any_enemy_country = {
+		is_ally_with = ROOT
+					}
+				}
+			}
+		country_event = twrarmsdeal.8
+			}
+   	 	}
+	}
+
+	GEN_purchase_civilian_equipment = {
+		allowed = {
+			always = no
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 5
+			NOT = {
+				has_country_flag = ONGOING_ARMS_DEAL_TALKS
+			}
+			FROM = {
+				NOT = {
+					has_country_flag = HIDING_STOCKPILE_DECISION
+				}
+				NOT = {
+					has_country_flag = CURRENTLY_CONSIDERING_PROPOSAL
+				}
+				OR = {
+					has_equipment = {
+						train_equipment > -100
+					}
+					has_equipment = {
+						convoy_1 > -100
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = DOES_NOT_EXCEED_LIMIT_ONCE_TAKEN
+				set_temp_variable = {
+					CHECK_EXCEEDING = GEN_ARMS_DEAL_CIV_USE
+				}
+				add_to_temp_variable = {
+					CHECK_EXCEEDING = 2
+				}
+				check_variable = {
+					var = CHECK_EXCEEDING
+					value = LIMIT_GEN_ARMS_DEAL_CIV_USE
+					compare = less_than_or_equals
+				}
+			}
+		}
+		visible = {
+		}
+		cost = 50
+		icon = ger_military_buildup
+		days_re_enable = 100
+		fire_only_once = no
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GEN_purchase_civilian_equipment"
+			FROM = {
+				save_event_target_as = SELLER
+			}
+			country_event = twrdecevents.26
+			set_country_flag = ONGOING_ARMS_DEAL_TALKS
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				add = 25
+				OR = {
+					has_equipment = {
+						train_equipment < 0
+					}
+					has_equipment = {
+						convoy_1 < 0
+					}
+				}
+			}
+		}
+	}
+	GEN_purchase_infantry_equipment = {
+		allowed = {
+			always = no
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 5
+			NOT = {
+				has_country_flag = ONGOING_ARMS_DEAL_TALKS
+			}
+			FROM = {
+				NOT = {
+					has_country_flag = HIDING_STOCKPILE_DECISION
+				}
+				NOT = {
+					has_country_flag = CURRENTLY_CONSIDERING_PROPOSAL
+				}
+				OR = {
+					has_equipment = {
+						infantry_equipment > -200
+					}
+					has_equipment = {
+						anti_tank_equipment > -200
+					}
+					has_equipment = {
+						support_equipment > -200
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = DOES_NOT_EXCEED_LIMIT_ONCE_TAKEN
+				set_temp_variable = {
+					CHECK_EXCEEDING = GEN_ARMS_DEAL_CIV_USE
+				}
+				add_to_temp_variable = {
+					CHECK_EXCEEDING = 2
+				}
+				check_variable = {
+					var = CHECK_EXCEEDING
+					value = LIMIT_GEN_ARMS_DEAL_CIV_USE
+					compare = less_than_or_equals
+				}
+			}
+		}
+		visible = {
+		}
+		cost = 50
+		icon = generic_prepare_civil_war
+		days_re_enable = 100
+		fire_only_once = no
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GEN_purchase_infantry_equipment"
+			FROM = {
+				save_event_target_as = SELLER
+			}
+			country_event = twrdecevents.17
+			set_country_flag = ONGOING_ARMS_DEAL_TALKS
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				add = 25
+				OR = {
+					has_equipment = {
+						infantry_equipment < -100
+					}
+					has_equipment = {
+						anti_tank_equipment < -100
+					}
+					has_equipment = {
+						support_equipment < -100
+					}
+				}
+			}
+		}
+	}
+	GEN_purchase_arty = {
+		allowed = {
+			always = no
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 5
+			NOT = {
+				has_country_flag = ONGOING_ARMS_DEAL_TALKS
+			}
+			FROM = {
+				NOT = {
+					has_country_flag = HIDING_STOCKPILE_DECISION
+				}
+				NOT = {
+					has_country_flag = CURRENTLY_CONSIDERING_PROPOSAL
+				}
+				OR = {
+					has_tech = gw_artillery
+					has_tech = SPART_1950
+					has_tech = rocket_artillery_research
+					has_tech = motorized_rocket_unit
+				}
+				OR = {
+					has_equipment = {
+						artillery_equipment > -200
+					}
+					has_equipment = {
+						MBT_artillery_equipment > -100
+					}
+					has_equipment = {
+						rocket_artillery_equipment > -60
+					}
+					has_equipment = {
+						motorized_rocket_equipment > -60
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = DOES_NOT_EXCEED_LIMIT_ONCE_TAKEN
+				set_temp_variable = {
+					CHECK_EXCEEDING = GEN_ARMS_DEAL_CIV_USE
+				}
+				add_to_temp_variable = {
+					CHECK_EXCEEDING = 2
+				}
+				check_variable = {
+					var = CHECK_EXCEEDING
+					value = LIMIT_GEN_ARMS_DEAL_CIV_USE
+					compare = less_than_or_equals
+				}
+			}
+		}
+		visible = {
+		}
+		cost = 50
+		icon = generic_artillery
+		days_re_enable = 100
+		fire_only_once = no
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GEN_purchase_arty"
+			FROM = {
+				save_event_target_as = SELLER
+			}
+			country_event = twrdecevents.21
+			set_country_flag = ONGOING_ARMS_DEAL_TALKS
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				add = 25
+				OR = {
+					AND = {
+						has_equipment = {
+							artillery_equipment < -100
+						}
+						OR = {
+							has_template_containing_unit = artillery_brigade
+							has_template_containing_unit = mot_artillery_brigade
+							has_template_containing_unit = artillery
+							has_template_containing_unit = support_mot_artillery
+						}
+					}
+					AND = {
+						has_equipment = {
+							rocket_artillery_equipment < -100
+						}
+						has_template_containing_unit = rocket_artillery
+					}
+					AND = {
+						has_equipment = {
+							MBT_artillery_equipment < -100
+						}
+						OR = {
+							has_template_containing_unit = support_spag
+							has_template_containing_unit = MBT_sp_artillery_brigade
+						}
+					}
+					AND = {
+						has_equipment = {
+							motorized_rocket_equipment < -100
+						}
+						OR = {
+							has_template_containing_unit = motorized_rocket_brigade
+						}
+					}
+				}
+			}
+		}
+	}
+	GEN_purchase_aa = {
+		allowed = {
+			always = no
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 5
+			NOT = {
+				has_country_flag = ONGOING_ARMS_DEAL_TALKS
+			}
+			FROM = {
+				NOT = {
+					has_country_flag = HIDING_STOCKPILE_DECISION
+				}
+				NOT = {
+					has_country_flag = CURRENTLY_CONSIDERING_PROPOSAL
+				}
+				OR = {
+					has_tech = antiair5
+					has_tech = antiair_manpad_1970
+					has_tech = SPAA_1950
+				}
+				OR = {
+					has_equipment = {
+						anti_air_equipment > -200
+					}
+					has_equipment = {
+						MBT_aa_equipment > -100
+					}
+					has_equipment = {
+						manpad_anti_air_equipment > -60
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = DOES_NOT_EXCEED_LIMIT_ONCE_TAKEN
+				set_temp_variable = {
+					CHECK_EXCEEDING = GEN_ARMS_DEAL_CIV_USE
+				}
+				add_to_temp_variable = {
+					CHECK_EXCEEDING = 2
+				}
+				check_variable = {
+					var = CHECK_EXCEEDING
+					value = LIMIT_GEN_ARMS_DEAL_CIV_USE
+					compare = less_than_or_equals
+				}
+			}
+		}
+		visible = {
+		}
+		cost = 50
+		icon = ger_military_buildup
+		days_re_enable = 100
+		fire_only_once = no
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GEN_purchase_aa"
+			FROM = {
+				save_event_target_as = SELLER
+			}
+			country_event = twrdecevents.22
+			set_country_flag = ONGOING_ARMS_DEAL_TALKS
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				add = 25
+				OR = {
+					AND = {
+						has_equipment = {
+							anti_air_equipment < -100
+						}
+						OR = {
+							has_template_containing_unit = anti_air
+							has_template_containing_unit = mot_anti_air_brigade
+						}
+					}
+					AND = {
+						has_equipment = {
+							MBT_aa_equipment < -100
+						}
+						has_template_containing_unit = MBT_sp_anti_air_brigade
+					}
+					AND = {
+						has_equipment = {
+							manpad_anti_air_equipment < -100
+						}
+						OR = {
+							has_template_containing_unit = anti_air_brigade
+							has_template_containing_unit = manpad_anti_air
+						}
+					}
+				}
+			}
+		}
+	}
+	GEN_purchase_tanks = {
+		allowed = {
+			always = no
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 5
+			NOT = {
+				has_country_flag = ONGOING_ARMS_DEAL_TALKS
+			}
+			FROM = {
+				NOT = {
+					has_country_flag = HIDING_STOCKPILE_DECISION
+				}
+				NOT = {
+					has_country_flag = CURRENTLY_CONSIDERING_PROPOSAL
+				}
+				OR = {
+				has_tech = medium_tank_basic
+				has_tech = light_tank_basic
+				has_tech = heavy_tank_1945
+				has_tech = MBT_1950
+				}
+				OR = {
+					has_equipment = {
+						MBT_equipment > -100
+					}
+					has_equipment = {
+						light_tank_equipment > -100
+					}
+					has_equipment = {
+						medium_tank_equipment > -100
+					}
+					has_equipment = {
+						heavy_tank_equipment > -60
+					}
+				}
+			}
+			#MBT sell 30, Light Tank sell 55, Medium Tank sell 45, Heavy Tank sell 20
+			custom_trigger_tooltip = {
+				tooltip = DOES_NOT_EXCEED_LIMIT_ONCE_TAKEN
+				set_temp_variable = {
+					CHECK_EXCEEDING = GEN_ARMS_DEAL_CIV_USE
+				}
+				add_to_temp_variable = {
+					CHECK_EXCEEDING = 2
+				}
+				check_variable = {
+					var = CHECK_EXCEEDING
+					value = LIMIT_GEN_ARMS_DEAL_CIV_USE
+					compare = less_than_or_equals
+				}
+			}
+		}
+		visible = {
+		}
+		cost = 50
+		icon = generic_tank
+		days_re_enable = 100
+		fire_only_once = no
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GEN_purchase_tanks"
+			FROM = {
+				save_event_target_as = SELLER
+			}
+			country_event = twrdecevents.23
+			set_country_flag = ONGOING_ARMS_DEAL_TALKS
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				add = 25
+				OR = {
+					AND = {
+						has_equipment = {
+							MBT_equipment < -100
+						}
+						has_template_containing_unit = MBT
+					}
+					AND = {
+						has_equipment = {
+							light_tank_equipment < -100
+						}
+						OR = {
+							has_template_containing_unit = light_armor
+							has_template_containing_unit = light_tank_recon
+						}
+					}
+					AND = {
+						has_equipment = {
+							medium_tank_equipment < -100
+						}
+						has_template_containing_unit = medium_armor
+					}
+					AND = {
+						has_equipment = {
+							heavy_tank_equipment < -100
+						}
+						has_template_containing_unit = heavy_armor
+					}
+				}
+			}
+		}
+	}
+	GEN_purchase_cars = {
+		allowed = {
+			always = no
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 5
+			NOT = {
+				has_country_flag = ONGOING_ARMS_DEAL_TALKS
+			}
+			FROM = {
+				NOT = {
+					has_country_flag = HIDING_STOCKPILE_DECISION
+				}
+				NOT = {
+					has_country_flag = CURRENTLY_CONSIDERING_PROPOSAL
+				}
+				OR = {
+				has_tech = mechanised_infantry3
+				has_tech = APC_1950
+				has_tech = IFV_1950
+				has_tech = motorised_infantry
+				}
+				OR = {
+					has_equipment = {
+						motorized_equipment > -100
+					}
+					has_equipment = {
+						mechanized_equipment > -100
+					}
+					has_equipment = {
+						APC_equipment > -100
+					}
+					has_equipment = {
+						IFV_equipment > -100
+					}
+				}
+			}
+			#IFV sell 35, APC sell 40, Motorized sell 65, Mechanized sell 50
+			custom_trigger_tooltip = {
+				tooltip = DOES_NOT_EXCEED_LIMIT_ONCE_TAKEN
+				set_temp_variable = {
+					CHECK_EXCEEDING = GEN_ARMS_DEAL_CIV_USE
+				}
+				add_to_temp_variable = {
+					CHECK_EXCEEDING = 2
+				}
+				check_variable = {
+					var = CHECK_EXCEEDING
+					value = LIMIT_GEN_ARMS_DEAL_CIV_USE
+					compare = less_than_or_equals
+				}
+			}
+		}
+		visible = {
+
+		}
+		cost = 50
+		icon = generic_wheel
+		days_re_enable = 100
+		fire_only_once = no
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GEN_purchase_tanks"
+			FROM = {
+				save_event_target_as = SELLER
+			}
+			country_event = twrdecevents.24
+			set_country_flag = ONGOING_ARMS_DEAL_TALKS
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				add = 25
+				OR = {
+					AND = {
+						has_equipment = {
+							motorized_equipment < -100
+						}
+						OR = {
+							has_template_containing_unit = motorized
+							has_template_containing_unit = mot_artillery_brigade
+							has_template_containing_unit = mot_anti_air_brigade
+							has_template_containing_unit = mot_anti_tank_brigade
+							has_template_containing_unit = support_mot_artillery
+							has_template_containing_unit = field_hospital
+							has_template_containing_unit = logistics_company
+							has_template_containing_unit = mot_recon
+							has_template_containing_unit = signal_company
+							has_template_containing_unit = SS_motorized
+						}
+					}
+					AND = {
+						has_equipment = {
+							mechanized_equipment < -100
+						}
+						has_template_containing_unit = mechanized
+					}
+					AND = {
+						has_equipment = {
+							APC_equipment < -100
+						}
+						OR = {
+							has_template_containing_unit = APC
+							has_template_containing_unit = SS_APC
+						}
+					}
+					AND = {
+						has_equipment = {
+							IFV_equipment < -100
+						}
+						has_template_containing_unit = IFV
+					}
+				}
+			}
+		}
+	}
+	GEN_purchase_light_air = {
+		allowed = {
+			always = no
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 7
+			NOT = {
+				has_country_flag = ONGOING_ARMS_DEAL_TALKS
+			}
+			FROM = {
+				NOT = {
+					has_country_flag = HIDING_STOCKPILE_DECISION
+				}
+				NOT = {
+					has_country_flag = CURRENTLY_CONSIDERING_PROPOSAL
+				}
+				OR = {
+					has_tech = early_fighter
+					has_tech = cv_early_fighter
+					has_tech = CAS_1945
+					has_tech = cv_1945_CAS
+				}				
+				OR = {
+					has_equipment = {
+						CAS_equipment > -100
+					}
+					has_equipment = {
+						cv_CAS_equipment > -100
+					}
+					has_equipment = {
+						fighter_equipment > -100
+					}
+					has_equipment = {
+						cv_fighter_equipment > -100
+					}
+				}
+			}
+			#SELL FOR 4 CIVVIES
+			custom_trigger_tooltip = {
+				tooltip = DOES_NOT_EXCEED_LIMIT_ONCE_TAKEN_4
+				set_temp_variable = {
+					CHECK_EXCEEDING = GEN_ARMS_DEAL_CIV_USE
+				}
+				add_to_temp_variable = {
+					CHECK_EXCEEDING = 4
+				}
+				check_variable = {
+					var = CHECK_EXCEEDING
+					value = LIMIT_GEN_ARMS_DEAL_CIV_USE
+					compare = less_than_or_equals
+				}
+			}
+		}
+		visible = {
+		}
+		cost = 50
+		icon = generic_air
+		days_re_enable = 100
+		fire_only_once = no
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GEN_purchase_tanks"
+			FROM = {
+				save_event_target_as = SELLER
+			}
+			country_event = twrdecevents.25
+			set_country_flag = ONGOING_ARMS_DEAL_TALKS
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				add = 25
+				OR = {
+					AND = {
+						has_equipment = {
+							CAS_equipment < 0
+						}
+					}
+					AND = {
+						OR = {
+							has_equipment = {
+								cv_CAS_equipment < 0
+							}
+							has_navy_size = {
+								size > 0
+								type = carrier
+								archetype = ship_hull_carrier
+							}
+						}
+					}
+					AND = {
+						has_equipment = {
+							fighter_equipment < 0
+						}
+					}
+					AND = {
+						OR = {
+							has_equipment = {
+								cv_fighter_equipment < 0
+							}
+							has_navy_size = {
+								size > 0
+								type = carrier
+								archetype = ship_hull_carrier
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	GEN_purchase_heavy_air = {
+		allowed = {
+			always = no
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 7
+			NOT = {
+				has_country_flag = ONGOING_ARMS_DEAL_TALKS
+			}
+			FROM = {
+				NOT = {
+					has_country_flag = HIDING_STOCKPILE_DECISION
+				}
+				NOT = {
+					has_country_flag = CURRENTLY_CONSIDERING_PROPOSAL
+				}
+				OR = {
+				has_tech = interceptor_1945
+				has_tech = tac_bomber1
+				has_tech = strategic_bomber1
+				has_tech = transport_air1
+				}
+				OR = {
+					has_equipment = {
+						interceptor_equipment > -60
+					}
+					has_equipment = {
+						tac_bomber_equipment > -60
+					}
+					has_equipment = {
+						strat_bomber_equipment > -60
+					}
+					has_equipment = {
+						transport_plane_equipment > -60
+					}
+				}
+			}
+			#Interceptor - 35, Tac 25, Transport 25, Strat 15
+			#SELL FOR 4 CIVVIES
+			custom_trigger_tooltip = {
+				tooltip = DOES_NOT_EXCEED_LIMIT_ONCE_TAKEN_4
+				set_temp_variable = {
+					CHECK_EXCEEDING = GEN_ARMS_DEAL_CIV_USE
+				}
+				add_to_temp_variable = {
+					CHECK_EXCEEDING = 4
+				}
+				check_variable = {
+					var = CHECK_EXCEEDING
+					value = LIMIT_GEN_ARMS_DEAL_CIV_USE
+					compare = less_than_or_equals
+				}
+			}
+		}
+		visible = {
+		}
+		cost = 50
+		icon = generic_air
+		days_re_enable = 100
+		fire_only_once = no
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GEN_purchase_heavy_air"
+			FROM = {
+				save_event_target_as = SELLER
+			}
+			country_event = twrdecevents.27
+			set_country_flag = ONGOING_ARMS_DEAL_TALKS
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				add = 25
+				OR = {
+					AND = {
+						has_equipment = {
+							interceptor_equipment < 0
+						}
+					}
+					AND = {
+						has_equipment = {
+							tac_bomber_equipment < 0
+						}
+					}
+					AND = {
+						has_equipment = {
+							strat_bomber_equipment < 0
+						}
+					}
+					AND = {
+						has_equipment = {
+							transport_plane_equipment < 0
+						}
+					}
+				}
+			}
+		}
+	}
+	#TODO - I WANT TO IMPROVE THIS LATER - AGATHA
+}
+
+sphere_leader_decisions = {
+	#INSTEAD, MAKE IT OPEN TO ARMS DEAL AND CLOSED TO ARMS DEAL
+	GEN_oil_exploiting = {
+		available = {
+			has_war = no
+			num_of_civilian_factories_available_for_projects > 5
+			NOT = {
+				FROM = {
+					has_state_flag = already_being_exploited
+				}
+			}
+		}
+		visible = {
+		}
+		cost = 90
+		icon = oil
+		days_remove = 60
+		modifier = {
+			civilian_factory_use = 5
+		}
+		fire_only_once = no
+		on_map_mode = map_only
+		state_target = yes
+		#targets = { }
+		target_trigger = {
+			is_in_my_sphere_state_owner_target_trigger = yes
+			FROM = {
+				owner = {
+					is_major = no
+					has_opinion = {
+						target = ROOT
+						value > 50
+					}
+					num_of_factories < 15
+					NOT = { tag = ENG }
+				}
+				is_fully_controlled_by = FROM.owner
+				has_resources_amount = {
+					resource = oil
+					amount > 9
+					delivered = no
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GEN_oil_exploiting"
+			FROM = {
+				owner = {
+					give_resource_rights = {
+						receiver = ROOT
+						state = FROM
+						resources = {
+							oil
+						}
+					}
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = medium_decrease
+					}
+				}
+			}
+		}
+		remove_effect = {
+			ROOT = {
+				remove_resource_rights = FROM
+			}
+		}
+		ai_will_do = {
+			factor = 30
+		}
+	}
+	GEN_generic_resources_exploiting = {
+		available = {
+			has_war = no
+			num_of_civilian_factories_available_for_projects > 5
+			NOT = {
+				FROM = {
+					has_state_flag = already_being_exploited
+				}
+			}
+		}
+		visible = {
+		}
+		cost = 90
+		icon = handing_bills
+		days_remove = 60
+		modifier = {
+			civilian_factory_use = 5
+		}
+		fire_only_once = no
+		on_map_mode = map_only
+		state_target = yes
+		#targets = { }
+		target_trigger = {
+			is_in_my_sphere_state_owner_target_trigger = yes
+			FROM = {
+				owner = {
+					is_major = no
+					num_of_factories < 15
+					has_opinion = {
+						target = ROOT
+						value > 50
+					}
+					NOT = { tag = ENG }
+				}
+				is_fully_controlled_by = FROM.owner
+				OR = {
+				has_resources_amount = {
+					resource = aluminium
+					amount > 14
+					delivered = no
+				}
+				has_resources_amount = {
+					resource = steel
+					amount > 14
+					delivered = no
+				}
+				has_resources_amount = {
+					resource = rubber
+					amount > 14
+					delivered = no
+				}
+				has_resources_amount = {
+					resource = tungsten
+					amount > 14
+					delivered = no
+					}
+				has_resources_amount = {
+					resource = chromium
+					amount > 14
+					delivered = no
+					}
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GEN_generic_resources_exploiting"
+			FROM = {
+				owner = {
+					give_resource_rights = {
+						receiver = ROOT
+						state = FROM
+						resources = {
+							aluminium
+							steel
+							rubber
+							tungsten
+							chromium
+						}
+					}
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = medium_decrease
+					}
+				}
+			}
+		}
+		remove_effect = {
+			ROOT = {
+				remove_resource_rights = FROM
+			}
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+			factor = 20
+			ROOT = {
+			has_resources_in_country  = {
+				resource = aluminium
+				amount < 0
+					}
+				}
+			FROM = {
+			aluminium > 1
+				}
+			}
+
+			modifier = {
+			factor = 20
+			ROOT = {
+			has_resources_in_country = {
+				resource = steel
+				amount < 0
+					}
+				}
+			FROM = {
+			steel > 1
+				}
+			}
+
+			modifier = {
+			factor = 20
+			ROOT = {
+			has_resources_in_country = {
+				resource = rubber
+				amount < 0
+					}
+				}
+			FROM = {
+			rubber > 1
+				}
+			}
+
+			modifier = {
+			factor = 20
+			ROOT = {
+			has_resources_in_country = {
+				resource = tungsten
+				amount < 0
+					}
+				}
+			FROM = {
+			tungsten > 1
+				}
+			}
+
+			modifier = {
+			factor = 20
+			ROOT = {
+			has_resources_in_country = {
+				resource = chromium
+				amount < 0
+					}
+				}
+			FROM = {
+			chromium > 1
+				}
+			}
+		}
+	}
+	GEN_oil_development = {
+		available = {
+			has_war = no
+			num_of_civilian_factories_available_for_projects > 10
+			NOT = {
+				FROM = {
+					has_state_flag = already_being_exploited
+				}
+			}
+		}
+		visible = {
+		}
+		cost = 60
+		icon = oil
+		days_remove = 60
+		modifier = {
+			civilian_factory_use = 10
+		}
+		fire_only_once = no
+		on_map_mode = map_and_decisions_view
+		state_target = yes
+		#targets = { }
+		target_trigger = {
+			is_in_my_sphere_state_owner_target_trigger = yes
+			FROM = {
+				owner = {
+					NOT = {
+						is_subject_of = ROOT
+					}
+					is_major = no
+					has_opinion = {
+						target = ROOT
+						value > 50
+					}
+				}
+				is_fully_controlled_by = FROM.owner
+				has_resources_amount = {
+					resource = oil
+					amount > 9
+					delivered = no
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GEN_oil_development"
+		}
+		remove_effect = {
+			add_resource = {
+				type = oil
+				amount = 3
+				state = FROM
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+}
+
+sphereling_decisions = {
+}
+
+CHI_RAJ_Influence_Battle = {
+	CHI_influence_country = {
+		icon = eng_propaganda_campaigns
+		targets_dynamic = yes
+		visible = {
+			CHI = {
+				is_faction_leader = yes
+			}
+			tag = CHI
+		}
+		target_trigger = {
+			FROM = {
+				AND = {
+					OR = {
+						tag = INS
+						tag = CAM
+						tag = PHI
+						tag = SIA
+						tag = SRL
+						tag = NEP
+					}
+					NOT = {
+						OR = {
+							has_country_flag = FLAG_CHINA_ALIGNED
+							has_country_flag = FLAG_INDIAN_ALIGNED
+						}
+					}
+					is_subject = no
+					has_war = no
+					is_communist = no
+				}
+			}
+		}
+		available = {
+			CHI = {
+				is_faction_leader = yes
+			}
+			RAJ = {
+				is_faction_leader = yes
+			}
+			FROM = {
+				OR = {
+					is_democratic = yes
+					has_government = paternal_autocrat
+				}
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		cost = 35
+		days_re_enable = 50
+		fire_only_once = no
+		icon = generic_operation
+		complete_effect = {
+			FROM = {
+				if = {
+					limit = {
+						has_country_flag = CHI_Influence_2
+					}
+					change_to_china_alignment = yes
+				}
+				else_if = {
+					limit = {
+						has_country_flag = CHI_Influence_1
+					}
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = small_increase
+					}
+					set_country_flag = CHI_Influence_2
+				}
+				else = {
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = small_increase
+					}
+					set_country_flag = CHI_Influence_1
+				}
+			}
+		}
+	}
+	RAJ_influence_country = {
+		icon = eng_propaganda_campaigns
+		targets_dynamic = yes
+		visible = {
+			CHI = {
+				is_faction_leader = yes
+			}
+			RAJ = {
+				is_faction_leader = yes
+			}
+			tag = RAJ
+		}
+		target_trigger = {
+			FROM = {
+				is_subject = no
+				has_war = no
+				NOT = {
+					OR = {
+						has_country_flag = FLAG_CHINA_ALIGNED
+						has_country_flag = FLAG_INDIAN_ALIGNED
+					}
+				}
+				OR = {
+					tag = INS
+					tag = CAM
+					tag = PHI
+					tag = SIA
+					tag = SRL
+					tag = HUK
+					tag = VIN
+					tag = NEP
+					tag = ANC
+					tag = XHO
+				}
+				NOT = {
+					has_cosmetic_tag = NEP_CONGRESS_COS
+				}
+			}
+		}
+		available = {
+			CHI = {
+				is_faction_leader = yes
+			}
+			RAJ = {
+				is_faction_leader = yes
+			}
+			FROM = {
+				OR = {
+					TAG = INS
+					is_communist = yes
+					has_government = social_democrat
+				}
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		cost = 35
+		days_re_enable = 50
+		fire_only_once = no
+		icon = generic_operation
+		complete_effect = {
+			FROM = {
+				if = {
+					limit = {
+						has_country_flag = RAJ_Influence_2
+					}
+					change_to_indian_alignment = yes
+				}
+				else_if = {
+					limit = {
+						has_country_flag = RAJ_Influence_1
+					}
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = small_increase
+					}
+					set_country_flag = RAJ_Influence_2
+				}
+				else = {
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = small_increase
+					}
+					set_country_flag = RAJ_Influence_1
+				}
+			}
+		}
+	}
+}
+
+operations = {
+	#WIN ANGOLA DECISION
+	GENERIC_take_gwadar = {
+		visible = {
+			owns_state = 444
+			NOT = {
+				owns_state = 1079
+			}
+		}
+		available = {
+			has_war = no
+			1079 = {
+				owner = {
+					has_war = yes
+					NOT = {
+						has_war_with = ROOT
+					}
+				}
+			}
+			divisions_in_state = {
+				size > 0
+				state = 444
+			}
+		}
+		ai_will_do = {
+			base = 1000
+		}
+		cost = 25
+		fire_only_once = yes
+		icon = generic_operation
+		complete_effect = {
+			1079 = {
+				owner = {
+					country_event = twr_oman.6
+				}
+			}
+			transfer_state = 1079
+		}
+	}
+}
+
+diplomatic_decisions = {
+	GENERIC_apply_to_join_commonwealth = {
+		icon = eng_imperial_federation
+		#TODO IN THE FUTURE
+		visible = {
+			has_country_flag = UNLOCK_JOIN_COMMONWEALTH_DECISION
+			NOT = { has_idea = COM_commonwealth_of_nations }
+		}
+		cost = 45
+		fire_only_once = no
+		days_re_enable = 600
+		available = { country_exists = ENG has_war = no }
+
+		complete_effect = {
+			ENG = { country_event = { id = twrcommonwealth.2 days = 3 } }
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	CHI_sanmin_trade_together = {
+		targets_dynamic = yes
+		visible = {
+			has_idea = CHI_sanmin_international
+		}
+		target_trigger = {
+			FROM = {
+				has_idea = CHI_sanmin_international
+				NOT = {
+					has_opinion_modifier = foreign_company_deals
+				}
+			}
+		}
+		available = {
+			NOT = {
+				has_war_with = FROM
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cost = 25
+		fire_only_once = no
+		icon = book
+		complete_effect = {
+			add_opinion_modifier = {
+				target = FROM
+				modifier = foreign_company_deals
+			}
+			reverse_add_opinion_modifier = {
+				target = FROM
+				modifier = foreign_company_deals
+			}
+		}
+	}
+	reinvite_spec_left_member = {
+		targets_dynamic = yes
+		visible = {
+			is_faction_leader = yes
+			has_country_flag = WAS_IN_FACTION_@FROM
+		}
+		target_trigger = {
+			FROM = {
+				has_country_flag = WAS_IN_FACTION_OF_@ROOT
+				is_in_faction = no
+			}
+		}
+		available = {
+			has_civil_war = no
+			FROM = {
+				has_civil_war = no
+			}
+			if = {
+				limit = {
+					FROM = {
+						tag = YEM
+					}
+				}
+				NOT = {
+					country_exists = YAR
+					country_exists = SAB
+					country_exists = NLF
+				}
+			}
+			if = {
+				limit = {
+					FROM = {
+						original_tag = YEm
+					}
+				}
+				has_war = no
+			}
+		}
+		ai_will_do = {
+			base = 1000
+		}
+		cost = 0
+		fire_only_once = no
+		icon = generic_operation
+		complete_effect = {
+			add_to_faction = FROM
+		}
+	}
+	repuppet_spec_left_member = {
+		targets_dynamic = yes
+		visible = {
+			is_faction_leader = yes
+			has_country_flag = WAS_PUPPET_@FROM
+		}
+		target_trigger = {
+			FROM = {
+				has_country_flag = WAS_PUPPET_OF_@ROOT
+				NOT = {
+					is_subject_of = ROOT
+				}
+			}
+		}
+		available = {
+			has_civil_war = no
+			FROM = {
+				has_civil_war = no
+			}
+		}
+		ai_will_do = {
+			base = 1000
+		}
+		cost = 0
+		fire_only_once = no
+		icon = generic_operation
+		complete_effect = {
+			clr_country_flag = WAS_PUPPET_@FROM
+			puppet = FROM
+			FROM = {
+				clr_country_flag = WAS_PUPPET_OF_@ROOT
+			}
+		}
+	}
+	#FOR US AND INDIA - SUPPORT CONSTITUTIONALISTS
+	RAJ_USA_support_iran_revolutionaries = {
+		targets_dynamic = yes
+		visible = {
+			OR = {
+				tag = RAJ
+				#tag = USA
+				#tag = ENG
+				tag = CHI
+			}
+			has_global_flag = TWR_iranian_civil_war
+		}
+		target_trigger = {
+			FROM = {
+				has_war_with = PER
+				tag = IRA
+			}
+		}
+		available = {
+			has_war = no
+			OR = {
+				NOT = {
+					tag = CHI
+				}
+				CHI = {
+					has_completed_focus = CHI_European_Diplomacy
+				}
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		cost = 30
+		fire_only_once = yes
+		icon = generic_operation
+		complete_effect = {
+			if = {
+				limit = {
+					tag = RAJ
+				}
+				FROM = {
+					set_country_flag = FLAG_INDIAN_BATTLEGROUND
+				}
+			}
+			if = {
+				limit = {
+					tag = USA
+				}
+				FROM = {
+					set_country_flag = FLAG_TA_BATTLEGROUND
+				}
+			}
+			add_ai_strategy = {
+				type = support
+				id = FROM
+				value = 500
+			}
+			add_ai_strategy = {
+				type = send_volunteers_desire
+				id = FROM
+				value = 500
+			}
+			add_relation_modifier = {
+				target = FROM
+				modifier = volunteer_limit_plus_one
+			}
+		}
+	}
+	GER_support_FTK = {
+		allowed = {
+			OR = {
+				original_tag = GER
+				original_tag = HGR
+				original_tag = HSS
+			}
+		}
+		targets = {
+			FTK
+		}
+		visible = {
+			tag = GRM
+			FTK = {
+				is_fascist = yes
+				exists = yes
+				OR = {
+					has_war_with = TRA
+					has_war_with = UZB
+					has_war_with = TCC
+				}
+			}
+		}
+		
+		available = {
+			has_war = no
+			
+		}
+		ai_will_do = {
+			base = 100
+		}
+		cost = 30
+		fire_only_once = yes
+		icon = generic_operation
+		complete_effect = {
+			add_ai_strategy = {
+				type = support
+				id = FTK
+				value = 500
+			}
+			add_ai_strategy = {
+				type = send_volunteers_desire
+				id = FTK
+				value = 500
+			}
+			add_relation_modifier = {
+				target = FTK
+				modifier = volunteer_limit_plus_one
+			}
+			FTK = {
+				custom_effect_tooltip = WE_CAN_MEDDLE_IN_POLITICS
+				set_country_flag = FLAG_GERMAN_BATTLEGROUND
+			}
+		}
+	}
+	
+	RAJ_support_TRA = {
+		allowed = {
+			original_tag = RAJ
+		}
+		targets = {
+			TRA
+		}
+		visible = {
+			TRA = {
+				is_communist = yes
+				exists = yes
+				OR = {
+					has_war_with = FTK
+					has_war_with = UZB
+					has_war_with = TCC
+				}
+			}
+		}
+		
+		available = {
+			has_war = no
+			
+		}
+		ai_will_do = {
+			base = 100
+		}
+		cost = 30
+		fire_only_once = yes
+		icon = generic_operation
+		complete_effect = {
+			add_ai_strategy = {
+				type = support
+				id = TRA
+				value = 500
+			}
+			add_ai_strategy = {
+				type = send_volunteers_desire
+				id = TRA
+				value = 500
+			}
+			add_relation_modifier = {
+				target = TRA
+				modifier = volunteer_limit_plus_one
+			}
+			TRA = {
+				custom_effect_tooltip = WE_CAN_MEDDLE_IN_POLITICS
+				set_country_flag = FLAG_INDIAN_BATTLEGROUND
+			}
+		}
+	}
+
+	CHI_support_UZB = {
+		allowed = {
+			original_tag = CHI
+		}
+		targets = {
+			UZB
+		}
+		visible = {
+			UZB = {
+				OR = {
+					has_government = paternal_autocrat
+					is_democratic = yes
+				}
+				exists = yes
+				OR = {
+					has_war_with = FTK
+					has_war_with = TRA
+					has_war_with = TCC
+				}
+			}
+		}
+		
+		available = {
+			has_war = no
+			
+		}
+		ai_will_do = {
+			base = 100
+		}
+		cost = 30
+		fire_only_once = yes
+		icon = generic_operation
+		complete_effect = {
+			add_ai_strategy = {
+				type = support
+				id = UZB
+				value = 500
+			}
+			add_ai_strategy = {
+				type = send_volunteers_desire
+				id = UZB
+				value = 500
+			}
+			add_relation_modifier = {
+				target = UZB
+				modifier = volunteer_limit_plus_one
+			}
+			UZB = {
+				custom_effect_tooltip = WE_CAN_MEDDLE_IN_POLITICS
+				set_country_flag = FLAG_CHINA_BATTLEGROUND
+			}
+		}
+	}
+}
+
+political_actions = {
+	IRA_Mosaddegh_takes_control = {
+		activation = {
+			has_war = yes
+			original_tag = PER
+			is_fascist = no
+			has_global_flag = TWR_iranian_civil_war
+			has_country_flag = FLAG_INDIAN_BATTLEGROUND
+			has_country_flag = FLAG_TA_BATTLEGROUND
+		}
+		available = {
+			always = no
+		}
+		cancel_trigger = {
+			OR = {
+				has_country_flag = FLAG_TA_ALIGNED
+				has_country_flag = FLAG_INDIAN_ALIGNED
+			}
+		}
+		icon = generic_civil_support
+		is_good = yes
+		days_mission_timeout = 100
+		selectable_mission = no
+		complete_effect = {
+		}
+		timeout_effect = {
+			country_event = twriran.5
+			every_other_country = {
+				limit = {
+					has_volunteers_amount_from = {
+						tag = IRA
+						count > 0
+					}
+				}
+				country_event = {
+					id = twriran.5
+					hours = 10
+				}
+			}
+		}
+	}
+}
+
+GENERIC_military = {
+	
+    # 1. Infantry Track
+	army_infantry_mastery_training = {
+		icon = generic_military
+		allowed = {
+            always = yes
+        }
+
+		days_remove = 60
+		
+		visible = {
+			has_subdoctrine_in_track = infantry
+			NOT = { has_completed_track = infantry }
+		}
+
+		available = {
+			has_army_experience > 99
+			NOT = { has_completed_track = infantry }
+		}
+        
+		custom_cost_trigger = {
+			has_army_experience > 99
+		}
+		custom_cost_text = decision_cost_army_xp_100
+
+		ai_will_do = {
+			base = 1
+			modifier = {
+				AND = {
+					has_subdoctrine_in_track = infantry
+					has_subdoctrine_in_track = combat_support
+					has_subdoctrine_in_track = armor
+					has_subdoctrine_in_track = operations
+				}
+				add = 2
+			}
+			modifier = {
+				has_army_experience > 249
+				add = 100
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			modifier = {
+				threat > 0.5
+				factor = 1.5
+			}
+			modifier = {
+				is_democratic = yes
+				threat > 0.3
+				factor = 1.5
+			}
+			modifier = {
+				has_government = paternal_autocrat
+				threat > 0.25
+				factor = 2
+			}
+			modifier = {
+				is_communist = yes
+				threat > 0.2
+				factor = 2
+			}
+			modifier = {
+				is_fascist = yes
+				threat > 0.15
+				factor = 2
+			}
+		}
+
+		complete_effect = {
+			add_mastery = {
+				amount = 50
+				track = infantry
+			}
+
+			hidden_effect = {
+            	army_experience = -100
+			}
+        }
+	}
+
+	# 2. Combat Support Track
+	army_combat_support_mastery_training = {
+		icon = generic_army_support
+		allowed = {
+            always = yes
+        }
+
+		days_remove = 60
+
+		visible = {
+			has_subdoctrine_in_track = combat_support
+			NOT = { has_completed_track = combat_support }
+		}
+
+		available = {
+			has_army_experience > 99
+			NOT = { has_completed_track = combat_support }
+		}
+
+		custom_cost_trigger = {
+			has_army_experience > 99
+		}
+		custom_cost_text = decision_cost_army_xp_100
+
+		ai_will_do = {
+			base = 1
+			modifier = {
+				AND = {
+					has_subdoctrine_in_track = infantry
+					has_subdoctrine_in_track = combat_support
+					has_subdoctrine_in_track = armor
+					has_subdoctrine_in_track = operations
+				}
+				add = 2
+			}
+			modifier = {
+				has_army_experience > 249
+				add = 100
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			modifier = {
+				threat > 0.5
+				factor = 1.5
+			}
+			modifier = {
+				is_democratic = yes
+				threat > 0.3
+				factor = 1.5
+			}
+			modifier = {
+				has_government = paternal_autocrat
+				threat > 0.25
+				factor = 2
+			}
+			modifier = {
+				is_communist = yes
+				threat > 0.2
+				factor = 2
+			}
+			modifier = {
+				is_fascist = yes
+				threat > 0.15
+				factor = 2
+			}
+		}
+
+		complete_effect = {
+			add_mastery = {
+				amount = 50
+				track = combat_support
+			}
+		
+			hidden_effect = {
+            	army_experience = -100
+			}
+        }
+	}
+
+	# 3. Armor Track
+	army_armor_mastery_training = {
+		icon = generic_tank
+		allowed = {
+            always = yes
+        }
+
+		days_remove = 60
+
+		visible = {
+			has_subdoctrine_in_track = armor
+			NOT = { has_completed_track = armor }
+		}
+
+		available = {
+			has_army_experience > 99
+			NOT = { has_completed_track = armor }
+		}
+
+		custom_cost_trigger = {
+			has_army_experience > 99
+		}
+		custom_cost_text = decision_cost_army_xp_100
+
+		ai_will_do = {
+			base = 1
+			modifier = {
+				AND = {
+					has_subdoctrine_in_track = infantry
+					has_subdoctrine_in_track = combat_support
+					has_subdoctrine_in_track = armor
+					has_subdoctrine_in_track = operations
+				}
+				add = 2
+			}
+			modifier = {
+				has_army_experience > 249
+				add = 100
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			modifier = {
+				threat > 0.5
+				factor = 1.5
+			}
+			modifier = {
+				is_democratic = yes
+				threat > 0.3
+				factor = 1.5
+			}
+			modifier = {
+				has_government = paternal_autocrat
+				threat > 0.25
+				factor = 2
+			}
+			modifier = {
+				is_communist = yes
+				threat > 0.2
+				factor = 2
+			}
+			modifier = {
+				is_fascist = yes
+				threat > 0.15
+				factor = 2
+			}
+		}
+
+		complete_effect = {
+			add_mastery = {
+				amount = 50
+				track = armor
+			}
+		
+			hidden_effect = {
+            	army_experience = -100
+			}
+        }
+	}
+
+	# 4. Operations Track
+	army_operations_mastery_training = {
+		icon = generic_operation
+		allowed = {
+            always = yes
+        }
+
+		days_remove = 60
+
+		visible = {
+			has_subdoctrine_in_track = operations
+			NOT = { has_completed_track = operations }
+		}
+
+		available = {
+			has_army_experience > 99
+			NOT = { has_completed_track = operations }
+		}
+
+		custom_cost_trigger = {
+			has_army_experience > 99
+		}
+		custom_cost_text = decision_cost_army_xp_100
+
+		ai_will_do = {
+			base = 1
+			modifier = {
+				AND = {
+					has_subdoctrine_in_track = infantry
+					has_subdoctrine_in_track = combat_support
+					has_subdoctrine_in_track = armor
+					has_subdoctrine_in_track = operations
+				}
+				add = 2
+			}
+			modifier = {
+				has_army_experience > 249
+				add = 100
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			modifier = {
+				threat > 0.5
+				factor = 1.5
+			}
+			modifier = {
+				is_democratic = yes
+				threat > 0.3
+				factor = 1.5
+			}
+			modifier = {
+				has_government = paternal_autocrat
+				threat > 0.25
+				factor = 2
+			}
+			modifier = {
+				is_communist = yes
+				threat > 0.2
+				factor = 2
+			}
+			modifier = {
+				is_fascist = yes
+				threat > 0.15
+				factor = 2
+			}
+		}
+
+		complete_effect = {
+			add_mastery = {
+				amount = 50
+				track = operations
+			}
+		
+			hidden_effect = {
+            	army_experience = -100
+			}
+        }
+	}
+
+#########################################################################
+# Air Mastery Decisions
+#########################################################################
+
+	# 1. Fighter Aircraft Track
+	air_fighter_mastery_training = {
+		icon = generic_air
+		allowed = {
+            always = yes
+        }
+
+		days_remove = 60
+
+		visible = {
+			has_subdoctrine_in_track = fighter_aircraft
+			NOT = { has_completed_track = fighter_aircraft }
+		}
+
+		available = {
+			has_air_experience > 99
+			NOT = { has_completed_track = fighter_aircraft }
+		}
+
+		custom_cost_trigger = {
+			has_air_experience > 99
+		}
+		custom_cost_text = decision_cost_air_xp_100
+
+		ai_will_do = {
+			base = 1
+			modifier = {
+				AND = {
+					has_subdoctrine_in_track = fighter_aircraft
+					has_subdoctrine_in_track = strike_aircraft
+					has_subdoctrine_in_track = medium_aircraft
+					has_subdoctrine_in_track = heavy_aircraft
+				}
+				add = 2
+			}
+			modifier = {
+				has_air_experience > 249
+				add = 100
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			modifier = {
+				threat > 0.5
+				factor = 1.5
+			}
+			modifier = {
+				is_democratic = yes
+				threat > 0.3
+				factor = 1.5
+			}
+			modifier = {
+				has_government = paternal_autocrat
+				threat > 0.25
+				factor = 2
+			}
+			modifier = {
+				is_communist = yes
+				threat > 0.2
+				factor = 2
+			}
+			modifier = {
+				is_fascist = yes
+				threat > 0.15
+				factor = 2
+			}
+		}
+
+		complete_effect = {
+			add_mastery = {
+				amount = 50
+				track = fighter_aircraft
+			}
+		
+			hidden_effect = {
+            	air_experience = -100
+			}
+        }
+	}
+
+	# 2. Strike Aircraft Track
+	air_strike_mastery_training = {
+		icon = generic_air
+		allowed = {
+            always = yes
+        }
+
+		days_remove = 60
+
+		visible = {
+			has_subdoctrine_in_track = strike_aircraft
+			NOT = { has_completed_track = strike_aircraft }
+		}
+
+		available = {
+			has_air_experience > 99
+			NOT = { has_completed_track = strike_aircraft }
+		}
+
+		custom_cost_trigger = {
+			has_air_experience > 99
+		}
+		custom_cost_text = decision_cost_air_xp_100
+
+		ai_will_do = {
+			base = 1
+			modifier = {
+				AND = {
+					has_subdoctrine_in_track = fighter_aircraft
+					has_subdoctrine_in_track = strike_aircraft
+					has_subdoctrine_in_track = medium_aircraft
+					has_subdoctrine_in_track = heavy_aircraft
+				}
+				add = 2
+			}
+			modifier = {
+				has_air_experience > 249
+				add = 100
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			modifier = {
+				threat > 0.5
+				factor = 1.5
+			}
+			modifier = {
+				is_democratic = yes
+				threat > 0.3
+				factor = 1.5
+			}
+			modifier = {
+				has_government = paternal_autocrat
+				threat > 0.25
+				factor = 2
+			}
+			modifier = {
+				is_communist = yes
+				threat > 0.2
+				factor = 2
+			}
+			modifier = {
+				is_fascist = yes
+				threat > 0.15
+				factor = 2
+			}
+		}
+
+		complete_effect = {
+			add_mastery = {
+				amount = 50
+				track = strike_aircraft
+			}
+		
+			hidden_effect = {
+            	air_experience = -100
+			}
+        }
+	}
+
+	# 3. Medium Aircraft Track
+	air_medium_mastery_training = {
+		icon = generic_air
+		allowed = {
+            always = yes
+        }
+
+		days_remove = 60
+
+		visible = {
+			has_subdoctrine_in_track = medium_aircraft
+			NOT = { has_completed_track = medium_aircraft }
+		}
+
+		available = {
+			has_air_experience > 99
+			NOT = { has_completed_track = medium_aircraft }
+		}
+
+		custom_cost_trigger = {
+			has_air_experience > 99
+		}
+		custom_cost_text = decision_cost_air_xp_100
+
+		ai_will_do = {
+			base = 1
+			modifier = {
+				AND = {
+					has_subdoctrine_in_track = fighter_aircraft
+					has_subdoctrine_in_track = strike_aircraft
+					has_subdoctrine_in_track = medium_aircraft
+					has_subdoctrine_in_track = heavy_aircraft
+				}
+				add = 2
+			}
+			modifier = {
+				has_air_experience > 249
+				add = 100
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			modifier = {
+				threat > 0.5
+				factor = 1.5
+			}
+			modifier = {
+				is_democratic = yes
+				threat > 0.3
+				factor = 1.5
+			}
+			modifier = {
+				has_government = paternal_autocrat
+				threat > 0.25
+				factor = 2
+			}
+			modifier = {
+				is_communist = yes
+				threat > 0.2
+				factor = 2
+			}
+			modifier = {
+				is_fascist = yes
+				threat > 0.15
+				factor = 2
+			}
+		}
+
+		complete_effect = {
+			add_mastery = {
+				amount = 50
+				track = medium_aircraft
+			}
+		
+			hidden_effect = {
+            	air_experience = -100
+			}
+        }
+	}
+
+	# 4. Heavy Aircraft Track
+	air_heavy_mastery_training = {
+		icon = generic_air
+		allowed = {
+            always = yes
+        }
+
+		days_remove = 60
+
+		visible = {
+			has_subdoctrine_in_track = heavy_aircraft
+			NOT = { has_completed_track = heavy_aircraft }
+		}
+
+		available = {
+			has_air_experience > 99
+			NOT = { has_completed_track = heavy_aircraft }
+		}
+
+		custom_cost_trigger = {
+			has_air_experience > 99
+		}
+		custom_cost_text = decision_cost_air_xp_100
+
+		ai_will_do = {
+			base = 1
+			modifier = {
+				AND = {
+					has_subdoctrine_in_track = fighter_aircraft
+					has_subdoctrine_in_track = strike_aircraft
+					has_subdoctrine_in_track = medium_aircraft
+					has_subdoctrine_in_track = heavy_aircraft
+				}
+				add = 2
+			}
+			modifier = {
+				has_air_experience > 249
+				add = 100
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			modifier = {
+				threat > 0.5
+				factor = 1.5
+			}
+			modifier = {
+				is_democratic = yes
+				threat > 0.3
+				factor = 1.5
+			}
+			modifier = {
+				has_government = paternal_autocrat
+				threat > 0.25
+				factor = 2
+			}
+			modifier = {
+				is_communist = yes
+				threat > 0.2
+				factor = 2
+			}
+			modifier = {
+				is_fascist = yes
+				threat > 0.15
+				factor = 2
+			}
+		}
+
+		complete_effect = {
+			add_mastery = {
+				amount = 50
+				track = heavy_aircraft
+			}
+		
+			hidden_effect = {
+            	air_experience = -100
+			}
+        }
+	}
+
+	# 1. Submarine Track
+	navy_submarine_mastery_training = {
+		icon = generic_naval
+		allowed = {
+            always = yes
+        }
+
+		days_remove = 60
+
+		visible = {
+			has_subdoctrine_in_track = submarines
+			NOT = { has_completed_track = submarines }
+		}
+
+		available = {
+			has_navy_experience > 99
+			NOT = { has_completed_track = submarines }
+		}
+
+		custom_cost_trigger = {
+			has_navy_experience > 99
+		}
+		custom_cost_text = decision_cost_navy_xp_100
+
+		ai_will_do = {
+			base = 1
+			modifier = {
+				AND = {
+					has_subdoctrine_in_track = submarines
+					has_subdoctrine_in_track = screens
+					has_subdoctrine_in_track = carriers
+					has_subdoctrine_in_track = capital_ships
+				}
+				add = 2
+			}
+			modifier = {
+				has_navy_experience > 249
+				add = 100
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			modifier = {
+				threat > 0.5
+				factor = 1.5
+			}
+			modifier = {
+				is_democratic = yes
+				threat > 0.3
+				factor = 1.5
+			}
+			modifier = {
+				has_government = paternal_autocrat
+				threat > 0.25
+				factor = 2
+			}
+			modifier = {
+				is_communist = yes
+				threat > 0.2
+				factor = 2
+			}
+			modifier = {
+				is_fascist = yes
+				threat > 0.15
+				factor = 2
+			}
+		}
+
+		complete_effect = {
+			add_mastery = {
+				amount = 50
+				track = submarines
+			}
+		
+			hidden_effect = {
+            	navy_experience = -100
+			}
+        }
+	}
+
+	# 2. Screen Track
+	navy_screen_mastery_training = {
+		icon = generic_naval
+		allowed = {
+            always = yes
+        }
+
+		days_remove = 60
+
+		visible = {
+			has_subdoctrine_in_track = screens
+			NOT = { has_completed_track = screens }
+		}
+
+		available = {
+			has_navy_experience > 99
+			NOT = { has_completed_track = screens }
+		}
+
+		custom_cost_trigger = {
+			has_navy_experience > 99
+		}
+		custom_cost_text = decision_cost_navy_xp_100
+
+		ai_will_do = {
+			base = 1
+			modifier = {
+				AND = {
+					has_subdoctrine_in_track = submarines
+					has_subdoctrine_in_track = screens
+					has_subdoctrine_in_track = carriers
+					has_subdoctrine_in_track = capital_ships
+				}
+				add = 2
+			}
+			modifier = {
+				has_navy_experience > 249
+				add = 100
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			modifier = {
+				threat > 0.5
+				factor = 1.5
+			}
+			modifier = {
+				is_democratic = yes
+				threat > 0.3
+				factor = 1.5
+			}
+			modifier = {
+				has_government = paternal_autocrat
+				threat > 0.25
+				factor = 2
+			}
+			modifier = {
+				is_communist = yes
+				threat > 0.2
+				factor = 2
+			}
+			modifier = {
+				is_fascist = yes
+				threat > 0.15
+				factor = 2
+			}
+		}
+
+		complete_effect = {
+			add_mastery = {
+				amount = 50
+				track = screens
+			}
+		
+			hidden_effect = {
+            	navy_experience = -100
+			}
+        }
+	}
+
+	# 3. Carrier Track
+	navy_carrier_mastery_training = {
+		icon = generic_naval
+		allowed = {
+            always = yes
+        }
+
+		days_remove = 60
+
+		visible = {
+			has_subdoctrine_in_track = carriers
+			NOT = { has_completed_track = carriers }
+		}
+
+		available = {
+			has_navy_experience > 99
+			NOT = { has_completed_track = carriers }
+		}
+
+		custom_cost_trigger = {
+			has_navy_experience > 99
+		}
+		custom_cost_text = decision_cost_navy_xp_100
+
+		ai_will_do = {
+			base = 1
+			modifier = {
+				AND = {
+					has_subdoctrine_in_track = submarines
+					has_subdoctrine_in_track = screens
+					has_subdoctrine_in_track = carriers
+					has_subdoctrine_in_track = capital_ships
+				}
+				add = 2
+			}
+			modifier = {
+				has_navy_experience > 249
+				add = 100
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			modifier = {
+				threat > 0.5
+				factor = 1.5
+			}
+			modifier = {
+				is_democratic = yes
+				threat > 0.3
+				factor = 1.5
+			}
+			modifier = {
+				has_government = paternal_autocrat
+				threat > 0.25
+				factor = 2
+			}
+			modifier = {
+				is_communist = yes
+				threat > 0.2
+				factor = 2
+			}
+			modifier = {
+				is_fascist = yes
+				threat > 0.15
+				factor = 2
+			}
+		}
+
+		complete_effect = {
+			add_mastery = {
+				amount = 50
+				track = carriers
+			}
+		
+			hidden_effect = {
+            	navy_experience = -100
+			}
+        }
+	}
+
+	# 4. Capital Track
+	navy_capital_mastery_training = {
+		icon = generic_naval
+		allowed = {
+            always = yes
+        }
+
+		days_remove = 60
+
+		visible = {
+			has_subdoctrine_in_track = capital_ships
+			NOT = { has_completed_track = capital_ships }
+		}
+
+		available = {
+			has_navy_experience > 99
+			NOT = { has_completed_track = capital_ships }
+		}
+
+		custom_cost_trigger = {
+			has_navy_experience > 99
+		}
+		custom_cost_text = decision_cost_navy_xp_100
+
+		ai_will_do = {
+			base = 1
+			modifier = {
+				AND = {
+					has_subdoctrine_in_track = submarines
+					has_subdoctrine_in_track = screens
+					has_subdoctrine_in_track = carriers
+					has_subdoctrine_in_track = capital_ships
+				}
+				add = 2
+			}
+			modifier = {
+				has_navy_experience > 249
+				add = 100
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+			modifier = {
+				threat > 0.5
+				factor = 1.5
+			}
+			modifier = {
+				is_democratic = yes
+				threat > 0.3
+				factor = 1.5
+			}
+			modifier = {
+				has_government = paternal_autocrat
+				threat > 0.25
+				factor = 2
+			}
+			modifier = {
+				is_communist = yes
+				threat > 0.2
+				factor = 2
+			}
+			modifier = {
+				is_fascist = yes
+				threat > 0.15
+				factor = 2
+			}
+		}
+
+		complete_effect = {
+			add_mastery = {
+				amount = 50
+				track = capital_ships
+			}
+		
+			hidden_effect = {
+            	navy_experience = -100
+			}
+        }
+	}
+}
+
+political_actions = {
+	BALTIC_restore_constitutional_rule = {
+		icon = generic_naval
+		allowed = {
+            OR = {
+			tag = LAT
+			tag = EST
+			tag = LIT
+			}
+        }
+
+		days_remove = 30
+
+		visible = {
+			is_fascist = no
+			is_subject = no
+		}
+
+		cost = 0
+
+		ai_will_do = {
+			base = 100
+		}
+
+		remove_effect = {
+		add_ideas = facade_democracy
+		country_event = twrostflav.8
+		#Presidential Election
+		}
+	}
+}

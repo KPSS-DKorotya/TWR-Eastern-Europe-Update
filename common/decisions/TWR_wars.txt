@@ -1,0 +1,2961 @@
+economy_decisions = {
+	produce_homemade_weapons = {
+		available = {
+		OR = {
+		count_triggers = {
+    	amount = 3
+		AND = {
+		capital_scope = { is_on_continent = africa }
+		NOT = { tag = SAF }
+		NOT = { tag = BEL }
+		}
+		is_major = no
+		num_of_military_factories < 5
+		surrender_progress > 0.4
+		has_capitulated = yes
+		num_of_controlled_factories < 10
+		}
+		has_country_flag = UNLOCKED_HOMEMADE_WEAPONS_ALWAYS
+			}
+		NOT = {
+		has_equipment = {
+			infantry_equipment > 1000
+				}
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		cost = 30
+		fire_only_once = no
+		icon = generic_prepare_civil_war
+		days_remove = 25
+		complete_effect = {
+		if = {
+			limit = { NOT = { has_tech = improv_weapons } }
+			set_technology = {
+				improv_weapons = 1
+				}
+			}
+		}
+		remove_effect = {
+			random_list = {
+			25 = {
+			add_equipment_to_stockpile = {
+			type = infantry_equipment_worst
+			amount = 200
+				}
+			}
+			25 = {
+			add_equipment_to_stockpile = {
+			type = infantry_equipment_worst
+			amount = 300
+				}
+			}
+			25 = {
+			add_equipment_to_stockpile = {
+			type = infantry_equipment_worst
+			amount = 500
+				}
+			}
+			25 = {
+			add_equipment_to_stockpile = {
+			type = infantry_equipment_worst
+			amount = 900
+					}
+				}
+			}
+   		}
+	}
+}
+
+mercenary_decisions = {
+	form_rhodesian_company = {
+		icon = generic_prepare_civil_war
+		available = {
+		has_country_flag = RHD_EXILES_ASSETS
+		}
+		visible = {
+		has_country_flag = MERC_SAF_UNLOCKED
+		NOT = { country_exists = RHD }
+		}
+		ai_will_do = {
+			base = 10
+		}
+		cost = 45
+		fire_only_once = yes
+		complete_effect = {
+			set_country_flag = Peter_Walls_base
+			RHD = {
+			RHD_Peter_Walls = { set_character_flag = FOR_HIRE_MERC set_nationality = ROOT add_unit_leader_trait = mercenary }
+			}
+   		}
+	}
+	hire_Mike_Hoare = {
+		icon = generic_prepare_civil_war
+		target_root_trigger = {
+		is_communist = no
+		NOT = { has_country_flag = Mike_Hoare_base }
+		}
+		targets_dynamic = yes
+		target_trigger = {
+			FROM = {
+				has_country_flag = Mike_Hoare_base
+			}
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+			factor = 10
+			capital_scope = { is_on_continent = africa }
+			}
+			modifier = {
+			factor = 10
+			check_variable = { army_leaders < 3 }
+			}
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 2
+			FROM = {
+			any_unit_leader = {
+				is_character = SAF_Mike_Hoare
+				has_character_flag = FOR_HIRE_MERC
+			}
+			NOT = { has_war_with = ROOT }
+			}
+		}
+		cancel_trigger = {
+			ROOT = {
+			has_capitulated = yes
+			}
+		}
+		cost = HIRING_MERC_PP_COST
+		fire_only_once = no
+		days_remove = 365
+		modifier = {
+			civilian_factory_use = 2
+		}
+		complete_effect = {
+		clear_global_event_target = HIRER_OF_MIKE_HOARE
+		FROM = { add_offsite_building = { type = industrial_complex level = 2 } }
+		FROM = {
+		SAF_Mike_Hoare = { unit_leader_event = { id = southafrica_fascist.46 } set_nationality = ROOT clr_character_flag = FOR_HIRE_MERC unit_leader_event = { id = southafrica_fascist.47 days = 2 } }
+		}
+		set_country_flag = HIRING_MERCS_STATE
+		save_global_event_target_as = HIRER_OF_MIKE_HOARE
+   		}
+		remove_effect = {
+			SAF_Mike_Hoare = { unit_leader_event = { id = southafrica_fascist.45 } set_character_flag = FOR_HIRE_MERC set_nationality = FROM unit_leader_event = { id = southafrica_fascist.44 days = 3 } }
+			clr_country_flag = HIRING_MERCS_STATE
+			FROM = { add_offsite_building = { type = industrial_complex level = -2 } }
+			clear_global_event_target = HIRER_OF_MIKE_HOARE
+		}
+		cancel_effect = {
+			SAF_Mike_Hoare = { unit_leader_event = { id = southafrica_fascist.45 } set_character_flag = FOR_HIRE_MERC set_nationality = FROM unit_leader_event = { id = southafrica_fascist.44 days = 3 } }	
+			clr_country_flag = HIRING_MERCS_STATE
+			FROM = { add_offsite_building = { type = industrial_complex level = -2 } }
+			clear_global_event_target = HIRER_OF_MIKE_HOARE
+		}
+	}
+	retain_Mike_Hoare = {
+		icon = eng_trade_unions_support
+		target_root_trigger = {
+		has_country_flag = Mike_Hoare_base
+		}
+		ai_will_do = {
+			base = 1
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 1
+			any_unit_leader = {
+				is_character = SAF_Mike_Hoare
+				has_character_flag = FOR_HIRE_MERC
+			}
+		}
+		cost = HIRING_MERC_PP_COST
+		fire_only_once = no
+		days_remove = 365
+		modifier = {
+			civilian_factory_use = 1
+		}
+		complete_effect = {
+			SAF_Mike_Hoare = { clr_character_flag = FOR_HIRE_MERC unit_leader_event = { id = southafrica_fascist.47 days = 2 } }
+   		}
+		remove_effect = {
+			SAF_Mike_Hoare = { set_character_flag = FOR_HIRE_MERC }
+		}
+		cancel_effect = {
+			SAF_Mike_Hoare = { set_character_flag = FOR_HIRE_MERC }
+		}
+	}
+
+	hire_Bob_Denard = {
+		icon = generic_prepare_civil_war
+		target_root_trigger = {
+		is_communist = no
+		NOT = { has_country_flag = Bob_Denard_base }
+		}
+		targets_dynamic = yes
+		target_trigger = {
+			FROM = {
+				has_country_flag = Bob_Denard_base
+			}
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+			factor = 10
+			capital_scope = { is_on_continent = africa }
+			}
+			modifier = {
+			factor = 10
+			check_variable = { army_leaders < 3 }
+			}
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 2
+			FROM = {
+				any_unit_leader = {
+					is_character = SAF_Bob_Denard
+					has_character_flag = FOR_HIRE_MERC
+				}
+				NOT = { has_war_with = ROOT }
+			}
+		}
+		cancel_trigger = {
+			ROOT = {
+			has_capitulated = yes
+			}
+		}
+		cost = HIRING_MERC_PP_COST
+		fire_only_once = no
+		days_remove = 365
+		modifier = {
+			civilian_factory_use = 2
+		}
+		complete_effect = {
+		clear_global_event_target = HIRER_OF_Bob_Denard
+		FROM = { add_offsite_building = { type = industrial_complex level = 2 } }
+		FROM = {
+		SAF_Bob_Denard = { unit_leader_event = { id = southafrica_fascist.46 } set_nationality = ROOT clr_character_flag = FOR_HIRE_MERC unit_leader_event = { id = southafrica_fascist.47 days = 2 } }
+		}
+		set_country_flag = HIRING_MERCS_STATE
+		save_global_event_target_as = HIRER_OF_Bob_Denard
+   		}
+		remove_effect = {
+			SAF_Bob_Denard = { unit_leader_event = { id = southafrica_fascist.45 } set_character_flag = FOR_HIRE_MERC set_nationality = FROM unit_leader_event = { id = southafrica_fascist.44 days = 3 } }
+			clr_country_flag = HIRING_MERCS_STATE
+			FROM = { add_offsite_building = { type = industrial_complex level = -2 } }
+			clear_global_event_target = HIRER_OF_Bob_Denard
+		}
+		cancel_effect = {
+			SAF_Bob_Denard = { unit_leader_event = { id = southafrica_fascist.45 } set_character_flag = FOR_HIRE_MERC set_nationality = FROM unit_leader_event = { id = southafrica_fascist.44 days = 3 } }	
+			clr_country_flag = HIRING_MERCS_STATE
+			FROM = { add_offsite_building = { type = industrial_complex level = -2 } }
+			clear_global_event_target = HIRER_OF_Bob_Denard
+		}
+	}
+	retain_Bob_Denard = {
+		icon = eng_trade_unions_support
+		target_root_trigger = {
+		has_country_flag = Bob_Denard_base
+		}
+		ai_will_do = {
+			base = 1
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 1
+			any_unit_leader = {
+				is_character = SAF_Bob_Denard
+				has_character_flag = FOR_HIRE_MERC
+			}
+		}
+		cost = HIRING_MERC_PP_COST
+		fire_only_once = no
+		days_remove = 365
+		modifier = {
+			civilian_factory_use = 1
+		}
+		complete_effect = {
+			SAF_Bob_Denard = { clr_character_flag = FOR_HIRE_MERC unit_leader_event = { id = southafrica_fascist.47 days = 2 } }
+   		}
+		remove_effect = {
+			SAF_Bob_Denard = { set_character_flag = FOR_HIRE_MERC }
+		}
+		cancel_effect = {
+			SAF_Bob_Denard = { set_character_flag = FOR_HIRE_MERC }
+		}
+	}
+
+	hire_Mitchell_WerBell_III = {
+		icon = generic_prepare_civil_war
+		target_root_trigger = {
+		is_communist = no
+		NOT = { has_country_flag = Mitchell_WerBell_III_base }
+		}
+		targets_dynamic = yes
+		target_trigger = {
+			FROM = {
+				has_country_flag = Mitchell_WerBell_III_base
+			}
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+			factor = 10
+			capital_scope = { is_on_continent = south_america }
+			}
+			modifier = {
+			factor = 10
+			check_variable = { army_leaders < 3 }
+			}
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 2
+			FROM = {
+			any_unit_leader = {
+				is_character = SAF_Mitchell_WerBell_III
+				has_character_flag = FOR_HIRE_MERC
+			}
+			NOT = { has_war_with = ROOT }
+			}
+		}
+		cancel_trigger = {
+			ROOT = {
+			has_capitulated = yes
+			}
+		}
+		cost = HIRING_MERC_PP_COST
+		fire_only_once = no
+		days_remove = 365
+		modifier = {
+			civilian_factory_use = 2
+		}
+		complete_effect = {
+		clear_global_event_target = HIRER_OF_Mitchell_WerBell_III
+		FROM = { add_offsite_building = { type = industrial_complex level = 2 } }
+		FROM = {
+		SAF_Mitchell_WerBell_III = { unit_leader_event = { id = southafrica_fascist.46 } set_nationality = ROOT clr_character_flag = FOR_HIRE_MERC unit_leader_event = { id = southafrica_fascist.47 days = 2 } }
+		}
+		set_country_flag = HIRING_MERCS_STATE
+		save_global_event_target_as = HIRER_OF_Mitchell_WerBell_III
+   		}
+		remove_effect = {
+			SAF_Mitchell_WerBell_III = { unit_leader_event = { id = southafrica_fascist.45 } set_character_flag = FOR_HIRE_MERC set_nationality = FROM unit_leader_event = { id = southafrica_fascist.44 days = 3 } }
+			clr_country_flag = HIRING_MERCS_STATE
+			FROM = { add_offsite_building = { type = industrial_complex level = -2 } }
+			clear_global_event_target = HIRER_OF_Mitchell_WerBell_III
+		}
+		cancel_effect = {
+			SAF_Mitchell_WerBell_III = { unit_leader_event = { id = southafrica_fascist.45 } set_character_flag = FOR_HIRE_MERC set_nationality = FROM unit_leader_event = { id = southafrica_fascist.44 days = 3 } }	
+			clr_country_flag = HIRING_MERCS_STATE
+			FROM = { add_offsite_building = { type = industrial_complex level = -2 } }
+			clear_global_event_target = HIRER_OF_Mitchell_WerBell_III
+		}
+	}
+	retain_Mitchell_WerBell_III = {
+		icon = eng_trade_unions_support
+		target_root_trigger = {
+		has_country_flag = Mitchell_WerBell_III_base
+		}
+		ai_will_do = {
+			base = 1
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 1
+			any_unit_leader = {
+				is_character = SAF_Mitchell_WerBell_III
+				has_character_flag = FOR_HIRE_MERC
+			}
+		}
+		cost = HIRING_MERC_PP_COST
+		fire_only_once = no
+		days_remove = 365
+		modifier = {
+			civilian_factory_use = 1
+		}
+		complete_effect = {
+			SAF_Mitchell_WerBell_III = { clr_character_flag = FOR_HIRE_MERC unit_leader_event = { id = southafrica_fascist.47 days = 2 } }
+   		}
+		remove_effect = {
+			SAF_Mitchell_WerBell_III = { set_character_flag = FOR_HIRE_MERC }
+		}
+		cancel_effect = {
+			SAF_Mitchell_WerBell_III = { set_character_flag = FOR_HIRE_MERC }
+		}
+	}
+
+	hire_Siegfried_Muller = {
+		icon = generic_prepare_civil_war
+		target_root_trigger = {
+		is_communist = no
+		NOT = { has_country_flag = Siegfried_Muller_base }
+		}
+		targets_dynamic = yes
+		target_trigger = {
+			FROM = {
+				has_country_flag = Siegfried_Muller_base
+			}
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+			factor = 10
+			capital_scope = { is_on_continent = africa }
+			}
+			modifier = {
+			factor = 10
+			check_variable = { army_leaders < 3 }
+			}
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 2
+			FROM = {
+			any_unit_leader = {
+				is_character = SAF_Siegfried_Muller
+				has_character_flag = FOR_HIRE_MERC
+			}
+			NOT = { has_war_with = ROOT }
+			}
+		}
+		cancel_trigger = {
+			ROOT = {
+			has_capitulated = yes
+			}
+		}
+		cost = HIRING_MERC_PP_COST
+		fire_only_once = no
+		days_remove = 365
+		modifier = {
+			civilian_factory_use = 2
+		}
+		complete_effect = {
+		clear_global_event_target = HIRER_OF_Siegfried_Muller
+		FROM = { add_offsite_building = { type = industrial_complex level = 2 } }
+		FROM = {
+		SAF_Siegfried_Muller = { unit_leader_event = { id = southafrica_fascist.46 } set_nationality = ROOT clr_character_flag = FOR_HIRE_MERC unit_leader_event = { id = southafrica_fascist.47 days = 2 } }
+		}
+		set_country_flag = HIRING_MERCS_STATE
+		save_global_event_target_as = HIRER_OF_Siegfried_Muller
+   		}
+		remove_effect = {
+			SAF_Siegfried_Muller = { unit_leader_event = { id = southafrica_fascist.45 } set_character_flag = FOR_HIRE_MERC set_nationality = FROM unit_leader_event = { id = southafrica_fascist.44 days = 3 } }
+			clr_country_flag = HIRING_MERCS_STATE
+			FROM = { add_offsite_building = { type = industrial_complex level = -2 } }
+			clear_global_event_target = HIRER_OF_Siegfried_Muller
+		}
+		cancel_effect = {
+			SAF_Siegfried_Muller = { unit_leader_event = { id = southafrica_fascist.45 } set_character_flag = FOR_HIRE_MERC set_nationality = FROM unit_leader_event = { id = southafrica_fascist.44 days = 3 } }	
+			clr_country_flag = HIRING_MERCS_STATE
+			FROM = { add_offsite_building = { type = industrial_complex level = -2 } }
+			clear_global_event_target = HIRER_OF_Siegfried_Muller
+		}
+	}
+	retain_Siegfried_Muller = {
+		icon = eng_trade_unions_support
+		target_root_trigger = {
+		has_country_flag = Siegfried_Muller_base
+		}
+		ai_will_do = {
+			base = 1
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 1
+			any_unit_leader = {
+				is_character = SAF_Siegfried_Muller
+				has_character_flag = FOR_HIRE_MERC
+			}
+		}
+		cost = HIRING_MERC_PP_COST
+		fire_only_once = no
+		days_remove = 365
+		modifier = {
+			civilian_factory_use = 1
+		}
+		complete_effect = {
+			SAF_Siegfried_Muller = { clr_character_flag = FOR_HIRE_MERC unit_leader_event = { id = southafrica_fascist.47 days = 2 } }
+   		}
+		remove_effect = {
+			SAF_Siegfried_Muller = { set_character_flag = FOR_HIRE_MERC }
+		}
+		cancel_effect = {
+			SAF_Siegfried_Muller = { set_character_flag = FOR_HIRE_MERC }
+		}
+	}
+
+	hire_Dominique_Borella = {
+		icon = generic_prepare_civil_war
+		target_root_trigger = {
+		is_communist = no
+		NOT = { has_country_flag = Dominique_Borella_base }
+		}
+		targets_dynamic = yes
+		target_trigger = {
+			FROM = {
+				has_country_flag = Dominique_Borella_base
+			}
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+			factor = 10
+			capital_scope = { is_on_continent = asia }
+			}
+			modifier = {
+			factor = 10
+			check_variable = { army_leaders < 3 }
+			}
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 2
+			FROM = {
+			any_unit_leader = {
+				is_character = SAF_Dominique_Borella
+				has_character_flag = FOR_HIRE_MERC
+			}
+			NOT = { has_war_with = ROOT }
+			}
+		}
+		cancel_trigger = {
+			ROOT = {
+			has_capitulated = yes
+			}
+		}
+		cost = HIRING_MERC_PP_COST
+		fire_only_once = no
+		days_remove = 365
+		modifier = {
+			civilian_factory_use = 2
+		}
+		complete_effect = {
+		clear_global_event_target = HIRER_OF_Dominique_Borella
+		FROM = { add_offsite_building = { type = industrial_complex level = 2 } }
+		FROM = {
+		SAF_Dominique_Borella = { unit_leader_event = { id = southafrica_fascist.46 } set_nationality = ROOT clr_character_flag = FOR_HIRE_MERC unit_leader_event = { id = southafrica_fascist.47 days = 2 } }
+		}
+		set_country_flag = HIRING_MERCS_STATE
+		save_global_event_target_as = HIRER_OF_Dominique_Borella
+   		}
+		remove_effect = {
+			SAF_Dominique_Borella = { unit_leader_event = { id = southafrica_fascist.45 } set_character_flag = FOR_HIRE_MERC set_nationality = FROM unit_leader_event = { id = southafrica_fascist.44 days = 3 } }
+			clr_country_flag = HIRING_MERCS_STATE
+			FROM = { add_offsite_building = { type = industrial_complex level = -2 } }
+			clear_global_event_target = HIRER_OF_Dominique_Borella
+		}
+		cancel_effect = {
+			SAF_Dominique_Borella = { unit_leader_event = { id = southafrica_fascist.45 } set_character_flag = FOR_HIRE_MERC set_nationality = FROM unit_leader_event = { id = southafrica_fascist.44 days = 3 } }	
+			clr_country_flag = HIRING_MERCS_STATE
+			FROM = { add_offsite_building = { type = industrial_complex level = -2 } }
+			clear_global_event_target = HIRER_OF_Dominique_Borella
+		}
+	}
+	retain_Dominique_Borella = {
+		icon = eng_trade_unions_support
+		target_root_trigger = {
+		has_country_flag = Dominique_Borella_base
+		}
+		ai_will_do = {
+			base = 1
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 1
+			any_unit_leader = {
+				is_character = SAF_Dominique_Borella
+				has_character_flag = FOR_HIRE_MERC
+			}
+		}
+		cost = HIRING_MERC_PP_COST
+		fire_only_once = no
+		days_remove = 365
+		modifier = {
+			civilian_factory_use = 1
+		}
+		complete_effect = {
+			SAF_Dominique_Borella = { clr_character_flag = FOR_HIRE_MERC unit_leader_event = { id = southafrica_fascist.47 days = 2 } }
+   		}
+		remove_effect = {
+			SAF_Dominique_Borella = { set_character_flag = FOR_HIRE_MERC }
+		}
+		cancel_effect = {
+			SAF_Dominique_Borella = { set_character_flag = FOR_HIRE_MERC }
+		}
+	}
+
+	hire_Bruce_Conde = {
+		icon = generic_prepare_civil_war
+		target_root_trigger = {
+		is_communist = no
+		NOT = { has_country_flag = Bruce_Conde_base }
+		has_country_leader_ideology = monarchism
+		}
+		targets_dynamic = yes
+		target_trigger = {
+			FROM = {
+				has_country_flag = Bruce_Conde_base
+			}
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+			factor = 10
+			capital_scope = { is_on_continent = middle_east }
+			}
+			modifier = {
+			factor = 10
+			check_variable = { army_leaders < 3 }
+			}
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 2
+			FROM = {
+			any_unit_leader = {
+				is_character = SAF_Bruce_Conde
+				has_character_flag = FOR_HIRE_MERC
+			}
+			NOT = { has_war_with = ROOT }
+			}
+		}
+		cancel_trigger = {
+			ROOT = {
+			has_capitulated = yes
+			}
+		}
+		cost = HIRING_MERC_PP_COST
+		fire_only_once = no
+		days_remove = 365
+		modifier = {
+			civilian_factory_use = 2
+		}
+		complete_effect = {
+		clear_global_event_target = HIRER_OF_Bruce_Conde
+		FROM = { add_offsite_building = { type = industrial_complex level = 2 } }
+		FROM = {
+		SAF_Bruce_Conde = { unit_leader_event = { id = southafrica_fascist.46 } set_nationality = ROOT clr_character_flag = FOR_HIRE_MERC unit_leader_event = { id = southafrica_fascist.47 days = 2 } }
+		}
+		set_country_flag = HIRING_MERCS_STATE
+		save_global_event_target_as = HIRER_OF_Bruce_Conde
+   		}
+		remove_effect = {
+			SAF_Bruce_Conde = { unit_leader_event = { id = southafrica_fascist.45 } set_character_flag = FOR_HIRE_MERC set_nationality = FROM unit_leader_event = { id = southafrica_fascist.44 days = 3 } }
+			clr_country_flag = HIRING_MERCS_STATE
+			FROM = { add_offsite_building = { type = industrial_complex level = -2 } }
+			clear_global_event_target = HIRER_OF_Bruce_Conde
+		}
+		cancel_effect = {
+			SAF_Bruce_Conde = { unit_leader_event = { id = southafrica_fascist.45 } set_character_flag = FOR_HIRE_MERC set_nationality = FROM unit_leader_event = { id = southafrica_fascist.44 days = 3 } }	
+			clr_country_flag = HIRING_MERCS_STATE
+			FROM = { add_offsite_building = { type = industrial_complex level = -2 } }
+			clear_global_event_target = HIRER_OF_Bruce_Conde
+		}
+	}
+	retain_Bruce_Conde = {
+		icon = eng_trade_unions_support
+		target_root_trigger = {
+		has_country_flag = Bruce_Conde_base
+		}
+		ai_will_do = {
+			base = 1
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 1
+			any_unit_leader = {
+				is_character = SAF_Bruce_Conde
+				has_character_flag = FOR_HIRE_MERC
+			}
+		}
+		cost = HIRING_MERC_PP_COST
+		fire_only_once = no
+		days_remove = 365
+		modifier = {
+			civilian_factory_use = 1
+		}
+		complete_effect = {
+			SAF_Bruce_Conde = { clr_character_flag = FOR_HIRE_MERC unit_leader_event = { id = southafrica_fascist.47 days = 2 } }
+   		}
+		remove_effect = {
+			SAF_Bruce_Conde = { set_character_flag = FOR_HIRE_MERC }
+		}
+		cancel_effect = {
+			SAF_Bruce_Conde = { set_character_flag = FOR_HIRE_MERC }
+		}
+	}
+
+	hire_Jean_Schramme = {
+		icon = generic_prepare_civil_war
+		icon = generic_prepare_civil_war
+		target_root_trigger = {
+		is_communist = no
+		NOT = { has_country_flag = Jean_Schramme_base }
+		}
+		targets_dynamic = yes
+		target_trigger = {
+			FROM = {
+				has_country_flag = Jean_Schramme_base
+			}
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+			factor = 10
+			capital_scope = { is_on_continent = africa }
+			}
+			modifier = {
+			factor = 10
+			check_variable = { army_leaders < 3 }
+			}
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 2
+			FROM = {
+			any_unit_leader = {
+				is_character = KAT_Jean_Schramme
+				has_character_flag = FOR_HIRE_MERC
+			}
+			NOT = { has_war_with = ROOT }
+			}
+		}
+		cancel_trigger = {
+			ROOT = {
+			has_capitulated = yes
+			}
+		}
+		cost = HIRING_MERC_PP_COST
+		fire_only_once = no
+		days_remove = 365
+		modifier = {
+			civilian_factory_use = 2
+		}
+		complete_effect = {
+		clear_global_event_target = HIRER_OF_Jean_Schramme
+		FROM = { add_offsite_building = { type = industrial_complex level = 2 } }
+		FROM = {
+		KAT_Jean_Schramme = { unit_leader_event = { id = southafrica_fascist.46 } set_nationality = ROOT clr_character_flag = FOR_HIRE_MERC unit_leader_event = { id = southafrica_fascist.47 days = 2 } }
+		}
+		set_country_flag = HIRING_MERCS_STATE
+		save_global_event_target_as = HIRER_OF_Jean_Schramme
+   		}
+		remove_effect = {
+			KAT_Jean_Schramme = { unit_leader_event = { id = southafrica_fascist.45 } set_character_flag = FOR_HIRE_MERC set_nationality = FROM unit_leader_event = { id = southafrica_fascist.44 days = 3 } }
+			clr_country_flag = HIRING_MERCS_STATE
+			FROM = { add_offsite_building = { type = industrial_complex level = -2 } }
+			clear_global_event_target = HIRER_OF_Jean_Schramme
+		}
+		cancel_effect = {
+			KAT_Jean_Schramme = { unit_leader_event = { id = southafrica_fascist.45 } set_character_flag = FOR_HIRE_MERC set_nationality = FROM unit_leader_event = { id = southafrica_fascist.44 days = 3 } }	
+			clr_country_flag = HIRING_MERCS_STATE
+			FROM = { add_offsite_building = { type = industrial_complex level = -2 } }
+			clear_global_event_target = HIRER_OF_Jean_Schramme
+		}
+	}
+	retain_Jean_Schramme = {
+		icon = eng_trade_unions_support
+		target_root_trigger = {
+		has_country_flag = Jean_Schramme_base
+		}
+		ai_will_do = {
+			base = 1
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 1
+			any_unit_leader = {
+				is_character = KAT_Jean_Schramme
+				has_character_flag = FOR_HIRE_MERC
+			}
+		}
+		cost = HIRING_MERC_PP_COST
+		fire_only_once = no
+		days_remove = 365
+		modifier = {
+			civilian_factory_use = 1
+		}
+		complete_effect = {
+			KAT_Jean_Schramme = { clr_character_flag = FOR_HIRE_MERC unit_leader_event = { id = southafrica_fascist.47 days = 2 } }
+   		}
+		remove_effect = {
+			KAT_Jean_Schramme = { set_character_flag = FOR_HIRE_MERC }
+		}
+		cancel_effect = {
+			KAT_Jean_Schramme = { set_character_flag = FOR_HIRE_MERC }
+		}
+	}
+
+	hire_Peter_Walls = {
+		icon = generic_prepare_civil_war
+		target_root_trigger = {
+		is_communist = no
+		NOT = { has_country_flag = Peter_Walls_base }
+		}
+		targets_dynamic = yes
+		target_trigger = {
+			FROM = {
+				has_country_flag = Peter_Walls_base
+			}
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+			factor = 10
+			capital_scope = { is_on_continent = africa }
+			}
+			modifier = {
+			factor = 10
+			check_variable = { army_leaders < 3 }
+			}
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 2
+			FROM = {
+			any_unit_leader = {
+				is_character = RHD_Peter_Walls
+				has_character_flag = FOR_HIRE_MERC
+			}
+			NOT = { has_war_with = ROOT }
+			}
+		}
+		cancel_trigger = {
+			ROOT = {
+			has_capitulated = yes
+			}
+		}
+		cost = HIRING_MERC_PP_COST
+		fire_only_once = no
+		days_remove = 365
+		modifier = {
+			civilian_factory_use = 2
+		}
+		complete_effect = {
+		clear_global_event_target = HIRER_OF_Peter_Walls
+		FROM = { add_offsite_building = { type = industrial_complex level = 2 } }
+		FROM = {
+		RHD_Peter_Walls = { unit_leader_event = { id = southafrica_fascist.46 } set_nationality = ROOT clr_character_flag = FOR_HIRE_MERC unit_leader_event = { id = southafrica_fascist.47 days = 2 } }
+		}
+		set_country_flag = HIRING_MERCS_STATE
+		save_global_event_target_as = HIRER_OF_Peter_Walls
+   		}
+		remove_effect = {
+			RHD_Peter_Walls = { unit_leader_event = { id = southafrica_fascist.45 } set_character_flag = FOR_HIRE_MERC set_nationality = FROM unit_leader_event = { id = southafrica_fascist.44 days = 3 } }
+			clr_country_flag = HIRING_MERCS_STATE
+			FROM = { add_offsite_building = { type = industrial_complex level = -2 } }
+			clear_global_event_target = HIRER_OF_Peter_Walls
+		}
+		cancel_effect = {
+			RHD_Peter_Walls = { unit_leader_event = { id = southafrica_fascist.45 } set_character_flag = FOR_HIRE_MERC set_nationality = FROM unit_leader_event = { id = southafrica_fascist.44 days = 3 } }	
+			clr_country_flag = HIRING_MERCS_STATE
+			FROM = { add_offsite_building = { type = industrial_complex level = -2 } }
+			clear_global_event_target = HIRER_OF_Peter_Walls
+		}
+	}
+	retain_Peter_Walls = {
+		icon = eng_trade_unions_support
+		target_root_trigger = {
+		has_country_flag = Peter_Walls_base
+		}
+		ai_will_do = {
+			base = 1
+		}
+		available = {
+			num_of_civilian_factories_available_for_projects > 1
+			any_unit_leader = {
+				is_character = RHD_Peter_Walls
+				has_character_flag = FOR_HIRE_MERC
+			}
+		}
+		cost = HIRING_MERC_PP_COST
+		fire_only_once = no
+		days_remove = 365
+		modifier = {
+			civilian_factory_use = 1
+		}
+		complete_effect = {
+			RHD_Peter_Walls = { clr_character_flag = FOR_HIRE_MERC unit_leader_event = { id = southafrica_fascist.47 days = 2 } }
+   		}
+		remove_effect = {
+			RHD_Peter_Walls = { set_character_flag = FOR_HIRE_MERC }
+		}
+		cancel_effect = {
+			RHD_Peter_Walls = { set_character_flag = FOR_HIRE_MERC }
+		}
+	}
+}
+
+operations = {
+	GEN_authorise_lethal_biochemical_raids = {
+		icon = generic_scorched_earth
+		visible = {
+			is_special_project_completed = sp:sp_biological_studies
+			has_war = yes
+			NOT = { has_country_flag = CAN_USE_BIO_WEAPONS }
+		}
+
+		available = {
+		OR = {
+		count_triggers = {
+		amount = 3
+		any_enemy_country = { has_country_flag = HAS_USED_BIO_WEAPONS }
+		is_fascist = yes
+		has_country_leader_ideology = ultravisionary_marxism
+		has_country_leader_ideology = ultravanguardist_marxism
+		has_country_leader_ideology = marxism_leninism_zhukovism
+		casualties_k > 100
+		longest_war_length > 12
+		surrender_progress > 0.1
+				}
+		has_global_flag = GENIE_OUT_OF_BOTTLE
+			}
+		}
+
+		ai_will_do = {
+			base = 500
+		}
+
+		cost = 0
+		fire_only_once = yes
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GEN_authorise_lethal_biochemical_raids"
+			custom_effect_tooltip = CAN_DO_BIO_RAIDS
+			set_country_flag = CAN_USE_BIO_WEAPONS
+		}
+	}
+
+	BLR_LIT_border_war = {
+		icon = generic_independence
+		allowed = { tag = BLR }
+		visible = {
+			NOT = {
+			owns_state = 805
+			}
+			has_country_flag = BLR_PARTISAN_MEETING_AFTER
+			country_exists = LIT
+			LIT = { is_subject = no }
+			is_subject = no
+		}
+		cost = 0
+		fire_only_once = yes
+		days_remove = 14
+		war_with_on_remove = LIT
+		ai_will_do = {
+			base = 500
+		}
+		available = {
+			has_war = no
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision BLR_LIT_border_war"
+			LIT = { country_event = twrostlandcw.10 }
+			start_border_war = {
+				change_state_after_war = no
+				attacker = {
+					state = 96
+					num_provinces = 4
+					on_win = twrostlandcw.11
+					on_lose = twrostlandcw.12
+					on_cancel = twrostlandcw.12
+				}	
+				defender = {
+					state = 805
+					num_provinces = 3
+					on_win = twrostlandcw.12
+					on_lose = twrostlandcw.11
+					on_cancel = twrostlandcw.12
+				}
+			}
+		}
+	}
+
+	#This should be automatic
+	RKA_COM_reorg = {
+		icon = generic_independence
+		visible = {
+			OR = {
+			tag = RAC
+			tag = ZHU
+			tag = WRM
+			tag = KRU
+			}
+			NOT = {
+			has_global_flag = RKA_COM_REORG_HAPPENED
+			}
+		}
+		available = {
+			if = {
+			limit = { NOT = { tag = RAC } }
+			NOT = { country_exists = RAC }
+			}
+			owns_state = 218
+			has_war = no
+		}
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 500
+		}
+		complete_effect = {
+			set_global_flag = RKA_COM_REORG_HAPPENED
+			news_event = twrrkauprisings.14
+			RAC = {
+			transfer_state = 265
+			transfer_state = 245
+			transfer_state = 217
+			transfer_state = 238
+			transfer_state = 976
+			drop_cosmetic_tag = yes
+			set_cosmetic_tag = RAC_REORG
+			set_country_flag = WON_THEIR_RKA_REVOLT
+			}
+			KRU = {
+			transfer_state = 237
+			transfer_state = 977
+			transfer_state = 236
+			drop_cosmetic_tag = yes
+			set_cosmetic_tag = KRU_REORG
+			}
+			WRM = {
+			transfer_state = 234
+			transfer_state = 971
+			transfer_state = 235
+			transfer_state = 972
+			transfer_state = 973
+			drop_cosmetic_tag = yes
+			set_cosmetic_tag = WRM_REORG
+			}
+			ZHU = {
+			transfer_state = 970
+			transfer_state = 1236
+			transfer_state = 233
+			transfer_state = 974
+			transfer_state = 232
+			transfer_state = 975
+
+			add_state_core = 970
+			add_state_core = 1236
+			add_state_core = 233
+			add_state_core = 974
+			add_state_core = 232
+			add_state_core = 975
+			drop_cosmetic_tag = yes
+			set_cosmetic_tag = ZHU_REORG
+			}
+
+			if = {
+			limit = { is_faction_leader = yes }
+			dismantle_faction = yes
+			}
+
+			if = {
+			limit = { NOT = { tag = ZHU } }
+			puppet = ZHU
+			ZHU = {
+			set_politics = {	
+				ruling_party = bolshevik_leninist
+				elections_allowed = no
+			}
+
+			set_popularities = {
+			bolshevik_leninist = 100
+					}
+				}
+			}
+
+			if = {
+			limit = { NOT = { tag = RAC } }
+			puppet = RAC
+			RAC = {
+			set_politics = {	
+				ruling_party = bolshevik_leninist
+				elections_allowed = no
+			}
+
+			set_popularities = {
+			bolshevik_leninist = 100
+					}
+				}
+			}
+
+			if = {
+			limit = { NOT = { tag = KRU } }
+			puppet = KRU
+			KRU = {
+			set_politics = {	
+				ruling_party = bolshevik_leninist
+				elections_allowed = no
+			}
+
+			set_popularities = {
+			bolshevik_leninist = 100
+					}
+				}
+			}
+
+			if = {
+			limit = { NOT = { tag = WRM } }
+			puppet = WRM
+			WRM = {
+			set_politics = {	
+				ruling_party = bolshevik_leninist
+				elections_allowed = no
+			}
+
+			set_popularities = {
+			bolshevik_leninist = 100
+					}
+				}
+			}
+		}
+	}
+
+	CDA_COM_form = {
+		icon = generic_independence
+		visible = {
+			OR = {
+			tag = RAC
+			tag = ZHU
+			tag = WRM
+			tag = KRU
+			}
+			has_global_flag = RKA_COM_REORG_HAPPENED
+			is_subject = no
+		}
+		available = {
+			OR = {
+			has_subject = RAC
+			has_subject = ZHU
+			has_subject = WRM
+			has_subject = KRU
+			}
+			owns_state = 218
+			has_war = no
+		}
+		cost = 100
+		days_remove = 30
+		fire_only_once = yes
+		ai_will_do = {
+			base = 500
+		}
+		available = {
+			has_war = no
+		}
+		remove_effect = {
+			drop_cosmetic_tag = yes
+			set_cosmetic_tag = CIS_RAC
+			country_event = twrrkauprisings.17
+			set_capital = {
+				state = 218
+				remember_old_capital = no
+			}
+
+			every_owned_state = {
+				add_core_of = ROOT
+			}
+			every_subject_country = {
+				ROOT = {
+				annex_country = {
+					target = PREV
+					transfer_troops = yes
+					}
+				}
+				every_unit_leader = {
+					set_nationality = ROOT
+				}
+			}
+		}
+	}
+
+	CDA_COM_ABK_annex = {
+		icon = generic_independence
+		visible = {
+			has_cosmetic_tag = CIS_RAC
+			is_subject = no
+			country_exists = ABK
+		}
+		available = {
+			has_cosmetic_tag = CIS_RAC
+			ABK = {
+			has_war = no
+			}
+			has_war = no
+		}
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = {
+			base = 500
+		}
+		complete_effect = {
+			ABK = {
+			every_unit_leader = {
+			set_nationality = ROOT
+				}
+			}
+			annex_country = {
+			target = ABK
+			transfer_troops = yes
+			}
+			962 = {
+				add_core_of = ROOT
+			}
+		}
+	}
+
+	DON_reorg = {
+		icon = generic_independence
+		allowed = {
+		tag = DON
+		}
+		visible = {
+			is_subject = no
+			is_faction_leader = yes
+			NOT = {
+			has_global_flag = DON_DECLARED_SOUTH_RUSSIA
+			}
+		}
+		available = {
+			has_war = no
+			NOT = {
+			country_exists = RKA
+			country_exists = RAC
+			}
+		}
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 500
+		}
+		available = {
+			has_war = no
+		}
+		complete_effect = {
+			set_global_flag = DON_DECLARED_SOUTH_RUSSIA
+			IF =  {
+				limit = {
+					owns_state = 217
+				}
+				set_capital = {
+					state = 217
+				}
+			}
+			drop_cosmetic_tag = yes
+			set_cosmetic_tag = DON_UNION
+			set_party_name = {
+				ideology = paternal_autocrat
+				long_name = DON_REORG_party_long
+				name = DON_REORG_party
+			}
+			news_event = twrrkauprisings.16
+			set_country_flag = WON_THEIR_RKA_REVOLT
+			
+			if = {
+			limit = { country_exists = CDA }
+			puppet = CDA
+			CDA = {
+				set_cosmetic_tag = CDA_AUTONOMY
+			}
+			}
+
+			every_state = {
+			limit = { OR = { is_core_of = MTR is_core_of = ARR is_core_of = CDA } }
+			add_claim_by = ROOT
+			}
+
+			unlock_decision_tooltip = DON_demand_kalmyk_and_mountain_republic_subjugation
+
+			dismantle_faction = yes
+		}
+	}
+
+	DON_demand_kalmyk_and_mountain_republic_subjugation = {
+		icon = eng_trade_unions_demand
+		allowed = {
+		tag = DON
+		}
+		visible = {
+			has_global_flag = DON_DECLARED_SOUTH_RUSSIA
+			has_cosmetic_tag = DON_UNION	
+			OR = {
+				country_exists = ARR
+				country_exists = MTR
+			}
+		}
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 500
+		}
+		available = {
+			has_war = no
+		}
+		complete_effect = {
+			every_other_country = {
+				limit = {
+					OR = {
+						tag = ARR
+						tag = MTR
+					}
+				}
+				country_event = {
+					id = twrrkauprisings.18
+					hours = 2
+				}
+			}
+		}
+	}
+
+	MTR_ARR_split = {
+		icon = eng_trade_unions_demand
+		allowed = {
+		OR = {
+		tag = MTR
+		tag = ARR
+			}
+		}
+		visible = {
+			NOT = { country_exists = DON }
+			ARR = { exists = yes }
+			DON = { exists = yes }
+			ARR = { is_subject = no }
+			MTR = { is_subject = no }
+		}
+		available = {
+			MTR = {
+			has_war = no
+			}
+			ARR = {
+			has_war = no	
+			}
+			owns_state = 218
+		}
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 500
+		}
+		complete_effect = {
+			hidden_effect = {
+				MTR = {
+					add_state_claim = 234
+					add_state_claim = 976
+				}
+
+				ARR = {
+					add_state_claim = 217
+					add_state_claim = 238
+				}
+			}
+			every_state = {
+			limit = {
+			OR = {
+			is_claimed_by = ARR
+			is_claimed_by = MTR
+			is_core_of = ARR
+			is_core_of = MTR
+					}
+				}
+			remove_claim_by = DON
+			}
+			DON = {
+			transfer_state = 218
+			transfer_state = 245
+			transfer_state = 265
+			}
+			puppet = DON
+			DON = {
+			drop_cosmetic_tag = yes
+			set_cosmetic_tag = DON_FAILED
+			set_politics = {	
+			ruling_party = paternal_autocrat
+			elections_allowed = no
+				}
+			set_popularities = {
+			paternal_autocrat = 100
+				}
+			set_party_name = {
+			ideology = paternal_autocrat
+			long_name = DON_FAILED_party_long
+			name = DON_FAILED_party
+			}
+			create_country_leader = {
+			name = "Nikolai Nazarenko" 
+			desc = "Nikolai_Nazarenko_DESC" 
+			picture = "Nikolai_Nazarenko.dds" 
+			expire = "1961.2.19" 
+			ideology = reactionary_nationalism
+			traits = { } 
+				}
+			}
+
+			every_state = {
+			limit = {
+			NOT = { is_owned_by = MTR }
+			OR = {
+			is_claimed_by = MTR
+			is_core_of = MTR
+					}
+				}
+			transfer_state_to = MTR
+			}
+
+			every_state = {
+			limit = {
+			NOT = { is_owned_by = ARR }
+			OR = {
+			is_claimed_by = ARR
+			is_core_of = ARR
+					}
+				}
+			transfer_state_to = ARR
+			}
+		}
+	}
+
+	ABK_GEO_war = {
+		icon = generic_prepare_civil_war
+		allowed = {
+				OR = {
+					tag = GEO
+				}
+		    }
+		available = {
+			ABK = {
+				OR = {
+				has_capitulated = yes
+				exists = no
+				}
+			}
+		}
+		visible = {
+			GEO = {
+				has_war_with = ABK
+			}
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			always = no
+		}
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 180             # How many days before the mission fails?
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout ABK_GEO_war"
+			ABK = {
+			white_peace_with_ROOT = yes
+			set_global_flag = ABK_DEFENDED_ITSELF
+			}
+			add_stability = -0.05
+			country_event = {
+				id = twrgeorgia.3
+				days = 2
+				hours = 6
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision ABK_GEO_war"
+			add_stability = 0.05
+		}
+	}
+
+	ARM_AZR_war = {
+		icon = generic_prepare_civil_war
+		allowed = {
+				OR = {
+					tag = AZR
+					tag = ARM
+				}
+		    }
+		available = {
+			if = {
+				limit = {
+					tag = ARM
+				}
+				NOT = {
+					has_war_with = AZR
+				}
+			}
+			else_if = {
+				limit = {
+					tag = AZR
+				}
+				NOT = {
+					has_war_with = ARM
+				}
+			}
+			hidden_trigger = {
+				NOT = {
+					has_global_flag = ARM_AZR_timeout_happened
+				}
+			}
+		}
+		visible = {
+			OR = {
+				AND = {
+					tag = AZR
+					has_war_with = ARM
+				}
+				AND = {
+					tag = ARM
+					has_war_with = AZR
+				}
+			}
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			always = no
+		}
+		cancel_trigger = {
+			hidden_trigger = {
+				has_global_flag = ARM_AZR_timeout_happened
+			}
+		}
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 270             # How many days before the mission fails?
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout ABK_GEO_war"
+			if = {
+				limit = {
+					tag = AZR
+					
+				}
+				if = {
+					limit = {
+						controls_state = 968
+						surrender_progress < 0.5
+					}
+					transfer_state = 968
+					add_popularity = {
+						ideology = ROOT
+						popularity = 0.1
+					}
+				}
+				else = {
+					add_stability = -0.05
+					add_popularity = {
+						ideology = ROOT
+						popularity = -0.1
+					}
+				}
+				ARM = {
+					white_peace_with_ROOT = yes
+				}
+			}
+			if = {
+				limit = {
+					tag = ARM
+				}
+				effect_tooltip = {
+					if = {
+						limit = {
+							AZR = {
+								controls_state = 968
+								surrender_progress < 0.5
+							}
+						}
+						AZR = {
+							transfer_state = 968
+						}
+						add_popularity = {
+							ideology = ROOT
+							popularity = -0.1
+						}
+						add_stability = -0.05
+					}
+					else = {
+						add_popularity = {
+							ideology = ROOT
+							popularity = 0.1
+						}
+					}
+					
+					AZR = {
+						white_peace_with_ROOT = yes
+					}
+				}
+				
+			}
+			set_global_flag = ARM_AZR_timeout_happened
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision ABK_GEO_war"
+			add_stability = 0.05
+			add_popularity = {
+				ideology = ROOT
+				popularity = 0.1
+			}
+		}
+	}
+
+	BRT_win = {
+		icon = generic_independence
+		allowed = { tag = BRT }
+		visible = {
+			has_war_with = ZAM
+		}
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 500
+		}
+		available = {
+			959 = {
+				is_fully_controlled_by = RHD
+			}
+			has_war = yes
+			OR = {
+			war_length_with = {
+				tag = ZAM
+				months > 12
+				}
+			ZAM = {
+			surrender_progress > 0.4
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision BRT_win"
+			separate_peace_all_wars = yes
+		}
+	}
+	Merc_Return_Checker = {
+		icon = ger_mefo_bills
+		available = {
+			always = no
+		}
+		activation = {
+		OR = {
+			AND = {
+			has_country_flag = Mike_Hoare_base
+			NOT = {
+			any_unit_leader = {
+			has_character_flag = Mike_Hoare
+				}
+			}
+			event_target:HIRER_OF_MIKE_HOARE = { OR = { exists = no has_capitulated = yes } }
+				}
+			AND = {
+			has_country_flag = Siegfried_Muller_base
+			NOT = {
+			any_unit_leader = {
+			has_character_flag = Siegfried_Muller
+				}
+			}
+			event_target:HIRER_OF_Siegfried_Muller = { OR = { exists = no has_capitulated = yes } }
+				}
+			AND = {
+			has_country_flag = Bob_Denard_base
+			NOT = {
+			any_unit_leader = {
+			has_character_flag = Bob_Denard
+				}
+			}
+			event_target:HIRER_OF_Bob_Denard = { OR = { exists = no has_capitulated = yes } }
+				}
+			AND = {
+			has_country_flag = Mitchell_WerBell_III_base
+			NOT = {
+			any_unit_leader = {
+			has_character_flag = Mitchell_WerBell_III
+				}
+			}
+			event_target:HIRER_OF_Mitchell_WerBell_III = { OR = { exists = no has_capitulated = yes } }
+				}
+			AND = {
+			has_country_flag = Dominique_Borella_base
+			NOT = {
+			any_unit_leader = {
+			has_character_flag = Dominique_Borella
+				}
+			}
+			event_target:HIRER_OF_Dominique_Borella = { OR = { exists = no has_capitulated = yes } }
+				}
+			AND = {
+			has_country_flag = Bruce_Conde_base
+			NOT = {
+			any_unit_leader = {
+			has_character_flag = Bruce_Conde
+				}
+			}
+			event_target:HIRER_OF_Bruce_Conde = { OR = { exists = no has_capitulated = yes } }
+				}
+			AND = {
+			has_country_flag = Jean_Schramme_base
+			NOT = {
+			any_unit_leader = {
+			has_character_flag = Jean_Schramme
+				}
+			}
+			event_target:HIRER_OF_Jean_Schramme = { OR = { exists = no has_capitulated = yes } }
+				}
+
+			AND = {
+			has_country_flag = Peter_Walls_base
+			NOT = {
+			any_unit_leader = {
+			has_character_flag = Peter_Walls
+				}
+			}
+			event_target:HIRER_OF_Peter_Walls = { OR = { exists = no has_capitulated = yes } }
+				}
+			}
+		}
+		is_good = no
+		days_mission_timeout = 3
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout Merc_Return_Checker"
+			ROOT = {
+				if = {
+				limit = { has_country_flag = Mike_Hoare_base }
+				SAF_Mike_Hoare = { set_character_flag = FOR_HIRE_MERC set_nationality = ROOT unit_leader_event = { id = southafrica_fascist.44 } }
+				}
+				if = {
+				limit = { has_country_flag = Siegfried_Muller_base }
+				SAF_Siegfried_Muller = { set_character_flag = FOR_HIRE_MERC set_nationality = ROOT unit_leader_event = { id = southafrica_fascist.44 } }
+				}
+				if = {
+				limit = { has_country_flag = Bob_Denard_base }
+				SAF_Bob_Denard = { set_character_flag = FOR_HIRE_MERC set_nationality = ROOT unit_leader_event = { id = southafrica_fascist.44 } }
+				}
+				if = {
+				limit = { has_country_flag = Mitchell_WerBell_III_base }
+				SAF_Mitchell_WerBell_III = { set_character_flag = FOR_HIRE_MERC set_nationality = ROOT unit_leader_event = { id = southafrica_fascist.44 } }
+				}
+				if = {
+				limit = { has_country_flag = Dominique_Borella_base }
+				SAF_Dominique_Borella = { set_character_flag = FOR_HIRE_MERC set_nationality = ROOT unit_leader_event = { id = southafrica_fascist.44 } }
+				}
+				if = {
+				limit = { has_country_flag = Bruce_Conde_base }
+				SAF_Bruce_Conde = { set_character_flag = FOR_HIRE_MERC set_nationality = ROOT unit_leader_event = { id = southafrica_fascist.44 } }
+				}
+				if = {
+				limit = { has_country_flag = Jean_Schramme_base }
+				KAT_Jean_Schramme = { set_character_flag = FOR_HIRE_MERC set_nationality = ROOT unit_leader_event = { id = southafrica_fascist.44 } }
+				}
+				if = {
+				limit = { has_country_flag = Peter_Walls_base }
+				RHD_Peter_Walls = { set_character_flag = FOR_HIRE_MERC set_nationality = ROOT unit_leader_event = { id = southafrica_fascist.44 } }
+				}
+			}
+
+			add_offsite_building = { type = industrial_complex level = -2 }
+			clear_global_event_target = HIRER_OF_MIKE_HOARE
+		}
+		complete_effect = {
+		}
+	}
+	RHD_win_rhodesia = {
+		icon = generic_independence
+		allowed = { tag = RHD }
+		visible = {
+			has_country_flag = RHD_UPRISING_AGAINST_ZAM
+		}
+		cost = 0
+		ai_will_do = {
+			base = 500
+		}
+		available = {
+			OR = {
+			AND = {
+			946 = {
+				is_fully_controlled_by = RHD
+			}
+			771 = {
+				is_fully_controlled_by = RHD
+			}
+			1106 = {
+				is_fully_controlled_by = RHD
+				}
+			}
+			count_triggers = {
+    		amount = 2
+			controls_state = 545
+			controls_state = 959
+			controls_state = 930
+				}
+			}
+			has_war = yes
+			war_length_with = {
+				tag = ZAM
+				months > 6
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision RHD_win_rhodesia"
+			transfer_state = 946
+			transfer_state = 771
+			transfer_state = 1106
+			separate_peace_all_wars = yes
+
+			news_event = southafrica_fascist.62
+		}
+	}
+	GER_invade_norway = {
+		icon = generic_prepare_civil_war
+		allowed = { tag = GER }
+		available = {
+			NOR = {
+				OR = {
+					has_capitulated = yes
+					surrender_progress > 0.75
+				}
+			}
+			NOT = {
+			has_global_flag = hitler_is_dead
+			}
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			has_country_flag = NORWEGIAN_WAR_NOW                       # War with Germany
+		}
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 120             # How many days before the mission fails?
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout GER_invade_norway"
+			clr_country_flag = NORWEGIAN_WAR_NOW
+			add_political_power = -90
+			add_stability = -0.05
+			hidden_effect = {
+				if = {
+					limit = {
+						NOR = { controls_state = 1036 }
+					}
+				NOR = { transfer_state = 1036 }
+				}
+			}
+			NOR = {
+			white_peace_with_ROOT = yes
+			set_country_flag = DEFEATED_GER_BASED
+			}
+			news_event = twrNEWnorway.4
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GER_invade_norway"
+			country_event = twrNEWnorway.2
+			add_stability = 0.05
+			add_manpower = -50000
+			custom_effect_tooltip = NOR_LEGIONS
+			set_country_flag = NOR_LEGIONS_READY
+			clr_country_flag = NORWEGIAN_WAR_NOW
+			add_timed_idea = {
+			idea = NOR_paid
+			days = 80
+			}
+			add_offsite_building = { type = arms_factory level = 2 }
+		}
+	}
+	FFR_Algeria_war_dec = {
+		icon = generic_prepare_civil_war
+		allowed = {
+				OR = {
+					tag = FFR
+					tag = FRA
+				}
+		    }
+		available = {
+			ALG = {
+				has_capitulated = yes
+			}
+		}
+		visible = {
+			ALG = {
+				OR = {
+					has_war_with = FRA
+					has_war_with = FFR
+				}
+				
+			}
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			has_country_flag = ALGERIA_WAR_OF_LIBERATION                    # War with Algeria
+		}
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 90             # How many days before the mission fails?
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout FFR_Algeria_war_dec"
+			clr_country_flag = ALGERIA_WAR_OF_LIBERATION  
+			add_political_power = -100
+			add_stability = -0.05
+			ALG = {
+				white_peace_with_ROOT = yes
+				transfer_state = 842
+			}
+			remove_ideas = FFR_maintaining_algeria
+			news_event = twrNewFrance.63
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision FFR_Algeria_war_dec"
+			annex_country = {
+			target = ALG
+			transfer_troops = no
+			}
+			add_stability = 0.05
+			add_manpower = -5000
+			clr_country_flag = ALGERIA_WAR_OF_LIBERATION  
+		}
+	}
+	GER_install_loyal_ggp = {
+		icon = eng_trade_unions_support
+		allowed = { OR = { tag = GER tag = HGR tag = HSS } }
+		available = {
+			controls_state = 10
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			has_war_with = GGP
+		}
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 30             # How many days before the mission fails?
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout GER_invade_norway"
+			add_political_power = -90
+			add_stability = -0.05
+			GGP = {
+			white_peace_with_ROOT = yes
+			add_stability = 0.05
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision GER_invade_norway"
+			GGP = {
+			white_peace_with_ROOT = yes
+			country_event = gcw.200004
+			give_military_access = ROOT
+			}
+			add_stability = 0.05
+			add_political_power = 150
+			add_offsite_building = { type = arms_factory level = 1 }
+			add_offsite_building = { type = industrial_complex level = 1 }
+		}
+	}
+	congo_war_i = {
+		icon = generic_independence
+		allowed = { tag = BEL }
+		available = {
+			COG = {
+				has_capitulated = yes
+			}
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			has_country_flag = BELCONGOWAR                       # War with Germany
+		}
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 150             # How many days before the mission fails?
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout congo_war_i"
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision congo_war_i"
+			news_event = {
+				id = twrnews.2 days = 1
+			}
+			clr_country_flag = BELCONGOWAR
+		}
+	}
+	the_great_pat_war_1 = {
+		icon = ger_reichskommissariats
+		allowed = {
+			OR = {
+				tag = GER
+				tag = HSS
+				tag = HGR
+			}
+		}
+		available = {
+			NOT = {
+				country_exists = RUZ
+			}
+		}
+		visible = {
+			NOT = {
+				has_active_mission = the_great_pat_war_2
+				has_active_mission = the_great_pat_war_3
+				has_active_mission = the_great_pat_war_4
+			}
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			has_war_with = RUZ
+			NOT = {
+				has_idea = GER_SOV_supplies_1
+				has_idea = GER_SOV_supplies_2
+				has_idea = GER_SOV_supplies_3
+			}
+		}
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 100            # How many days before the mission fails?
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout the_great_pat_war_1"
+			add_war_support = -0.1
+			activate_mission = the_great_pat_war_2
+			
+			if = {
+				limit = {
+					RUZ = {
+						any_other_country = {
+							has_country_flag = POSSIBLE_RUZ_TAG_FLAG
+						}
+					}
+				}
+				RUZ = {
+					country_event = twrsovunitedfront.1
+				}
+			}
+			add_ideas = GER_SOV_supplies_1
+			
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision the_great_pat_war_1"
+			news_event = {
+				id = twrgeroccupation.38 hours = 8
+			}
+			hidden_effect = {
+				clr_global_flag = SOV_GER_WAR
+				RUZ = { save_event_target_as = white_peace_receiver }
+				GER = {
+					white_peace_with_TARGET = yes
+				}
+				RUZ = { save_event_target_as = white_peace_receiver }
+				HGR = {
+					white_peace_with_TARGET = yes
+				}
+				RUZ = { save_event_target_as = white_peace_receiver }
+				HSS = {
+					white_peace_with_TARGET = yes
+				}
+			}
+		}
+	}
+	the_great_pat_war_2 = {
+		icon = ger_reichskommissariats
+		allowed = {
+			OR = {
+				tag = GER
+				tag = HSS
+				tag = HGR
+			}
+		}
+		available = {
+			NOT = {
+				country_exists = RUZ
+			}
+		}
+		visible = {
+			NOT = {
+				has_active_mission = the_great_pat_war_1
+				has_active_mission = the_great_pat_war_3
+				has_active_mission = the_great_pat_war_4
+			}
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			always = no
+		}
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 300            # How many days before the mission fails?
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout the_great_pat_war_2"
+			add_war_support = -0.1
+			activate_mission = the_great_pat_war_3
+			swap_ideas = {
+				remove_idea = GER_SOV_supplies_1
+				add_idea = GER_SOV_supplies_2
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision the_great_pat_war_2"
+			news_event = {
+				id = twrgeroccupation.38 hours = 8
+			}
+			remove_ideas = GER_SOV_supplies_1
+			hidden_effect = {
+				clr_global_flag = SOV_GER_WAR
+				RUZ = { save_event_target_as = white_peace_receiver }
+				GER = {
+					white_peace_with_TARGET = yes
+				}
+				RUZ = { save_event_target_as = white_peace_receiver }
+				HGR = {
+					white_peace_with_TARGET = yes
+				}
+				RUZ = { save_event_target_as = white_peace_receiver }
+				HSS = {
+					white_peace_with_TARGET = yes
+				}
+			}
+		}
+	}
+	the_great_pat_war_3 = {
+		icon = ger_reichskommissariats
+		allowed = {
+			OR = {
+				tag = GER
+				tag = HSS
+				tag = HGR
+			}
+		}
+		available = {
+			NOT = {
+				country_exists = RUZ
+			}
+		}
+		visible = {
+			NOT = {
+				has_active_mission = the_great_pat_war_2
+				has_active_mission = the_great_pat_war_1
+				has_active_mission = the_great_pat_war_4
+			}
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			always = no
+		}
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 200            # How many days before the mission fails?
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout the_great_pat_war_3"
+			add_war_support = -0.1
+			activate_mission = the_great_pat_war_4
+			swap_ideas = {
+				remove_idea = GER_SOV_supplies_2
+				add_idea = GER_SOV_supplies_3
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision the_great_pat_war_3"
+			news_event = {
+				id = twrgeroccupation.38 hours = 8
+			}
+			hidden_effect = {
+				clr_global_flag = SOV_GER_WAR
+				RUZ = { save_event_target_as = white_peace_receiver }
+				GER = {
+					white_peace_with_TARGET = yes
+				}
+				RUZ = { save_event_target_as = white_peace_receiver }
+				HGR = {
+					white_peace_with_TARGET = yes
+				}
+				RUZ = { save_event_target_as = white_peace_receiver }
+				HSS = {
+					white_peace_with_TARGET = yes
+				}
+			}
+		}
+	}
+	the_great_pat_war_4 = {
+		icon = ger_reichskommissariats
+		allowed = {
+			OR = {
+				tag = GER
+				tag = HSS
+				tag = HGR
+			}
+		}
+		available = {
+			NOT = {
+				country_exists = RUZ
+			}
+		}
+		visible = {
+			NOT = {
+				has_active_mission = the_great_pat_war_2
+				has_active_mission = the_great_pat_war_3
+				has_active_mission = the_great_pat_war_1
+			}
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			always = no
+		}
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 200            # How many days before the mission fails?
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout the_great_pat_war_4"
+			add_war_support = -0.15
+			add_stability = -0.25
+			country_event = { id = twrgeroccupation.39 hours = 3 }
+			hidden_effect = {
+				set_country_flag = GER_SOV_WAR_FAILED
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision the_great_pat_war_4"
+			news_event = {
+				id = twrgeroccupation.38 hours = 8
+			}
+			hidden_effect = {
+				clr_global_flag = SOV_GER_WAR
+				RUZ = { save_event_target_as = white_peace_receiver }
+				GER = {
+					white_peace_with_TARGET = yes
+				}
+				RUZ = { save_event_target_as = white_peace_receiver }
+				HGR = {
+					white_peace_with_TARGET = yes
+				}
+				RUZ = { save_event_target_as = white_peace_receiver }
+				HSS = {
+					white_peace_with_TARGET = yes
+				}
+			}
+		}
+	}
+	TA_invasion_of_germany_gcw = {
+		icon = generic_prepare_civil_war
+		allowed = { 
+			OR = {
+				tag = USA
+			}
+		}
+		available = {
+			GER = {
+			OR = {
+				has_capitulated = yes
+				exists = no
+				}
+			}
+			HGR = {
+			OR = {
+				has_capitulated = yes
+				exists = no
+				}
+			}
+			HSS = {
+			OR = {
+				has_capitulated = yes
+				exists = no
+				}
+			}
+		}
+		activation = {
+			has_global_flag = ta_intervention
+		}
+		is_good = no
+		days_mission_timeout = 365
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout TA_invasion_of_germany_gcw"
+			every_country = {
+			limit = {
+			is_in_faction_with = USA
+			OR = {
+			has_war_with = HGR
+			has_war_with = GER
+			has_war_with = HSS
+					}
+				}
+			add_war_support = -0.1
+			every_country = {
+				limit = {
+					has_idea = USA_fanatic_german_defence
+				}
+				swap_ideas = {
+				    remove_idea = USA_fanatic_german_defence
+				    add_idea = USA_fanatic_german_defence_1
+				}
+			}
+
+			}
+			hidden_effect = {
+			set_global_flag = TA_FAILED_TO_INVADE
+			clr_country_flag = ta_intervention
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision TA_invasion_of_germany_gcw"
+		}
+	}
+	TA_invasion_of_germany_attritioning = {
+		icon = generic_prepare_civil_war
+		allowed = { 
+			OR = {
+				tag = USA
+			}
+		}
+		available = {
+			GER = {
+			OR = {
+				has_capitulated = yes
+				exists = no
+				}
+			}
+			HGR = {
+			OR = {
+				has_capitulated = yes
+				exists = no
+				}
+			}
+			HSS = {
+			OR = {
+				has_capitulated = yes
+				exists = no
+				}
+			}
+		}
+		activation = {
+			has_global_flag = TA_FAILED_TO_INVADE
+		}
+		is_good = no
+		days_mission_timeout = 40
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout TA_invasion_of_germany_attritioning"
+			swap_ideas = {
+				remove_idea = USA_fanatic_german_defence_1
+				add_idea = USA_fanatic_german_defence_2
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision TA_invasion_of_germany_attritioning"
+		}
+	}
+	TA_GER_war_in_italy = {
+		icon = generic_prepare_civil_war
+		allowed = { 
+			OR = {
+				tag = USA
+				tag = ENG
+				tag = GER
+				tag = HGR
+				tag = HSS
+			}
+		}
+		available = {
+			GER = {
+			OR = {
+				has_capitulated = yes
+				exists = no
+				}
+			}
+			HGR = {
+			OR = {
+				has_capitulated = yes
+				exists = no
+				}
+			}
+			HSS = {
+			OR = {
+				has_capitulated = yes
+				exists = no
+				}
+			}
+		}
+		activation = {
+			has_global_flag = war_over_italy
+		}
+		is_good = no
+		days_mission_timeout = 1000
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout TA_GER_war_in_italy"
+			USA = {
+		    GER = { save_event_target_as = white_peace_receiver }
+		    white_peace_with_TARGET = yes
+		    HGR = { save_event_target_as = white_peace_receiver }
+		    white_peace_with_TARGET = yes
+		    HSS = { save_event_target_as = white_peace_receiver }
+		    white_peace_with_TARGET = yes
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision TA_GER_war_in_italy"
+		}
+	}
+
+	southern_MTR_revolt = {
+		icon = generic_independence
+		allowed = { tag = MTR }
+		available = {
+			has_war = no
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			has_global_flag = MTR_SOUTHERN_INDEPENDENCE_WAR                       # War with Germany
+		}
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 730            # How many days before the mission fails?
+		timeout_effect = { #slo win
+			log = "[GetDateText]: [Root.GetName]: Decision timeout southern_MTR_revolt"
+			clr_global_flag = MTR_SOUTHERN_INDEPENDENCE_WAR
+			KMY = {
+			white_peace_with_ROOT = yes
+			}
+			add_war_support = -0.2
+
+		}
+		complete_effect = { #MTR win
+			log = "[GetDateText]: [Root.GetName]: Decision southern_MTR_revolt"
+			add_war_support = 0.1
+			add_stability = 0.1
+		}
+	}
+	slovak_hungarian_war = {
+		icon = generic_prepare_civil_war
+		allowed = { tag = HUN }
+		available = {
+			NOT = {
+				country_exists = SLO
+			}
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			has_global_flag = SLOHUNWAR                       # War with Germany
+		}
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 60            # How many days before the mission fails?
+		timeout_effect = { #slo win
+			log = "[GetDateText]: [Root.GetName]: Decision timeout slovak_hungarian_war"
+			clr_global_flag = SLOHUNWAR
+			SLO = {
+				country_event = slovakia.70123
+			}
+
+		}
+		complete_effect = { #hun win
+			log = "[GetDateText]: [Root.GetName]: Decision slovak_hungarian_war"
+			clr_global_flag = SLOHUNWAR
+			HUN = {
+				country_event = slovakia.70124
+			}
+		}
+	}
+	azawad_war = {
+		icon = generic_independence
+		allowed = { tag = MLI }
+		available = {
+			AZA = {
+				has_capitulated = yes
+			}
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			has_country_flag = AZAWAR                       # War with Germany
+		}
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 300             # How many days before the mission fails?
+		timeout_effect = { #azawad win ceasefire
+			log = "[GetDateText]: [Root.GetName]: Decision timeout azawad_war"
+		}
+		complete_effect = { #mali win #hurray
+			log = "[GetDateText]: [Root.GetName]: Decision azawad_war"
+			clr_country_flag = AZAWAR
+		}
+	}
+	norge_occupation = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = { tag = NOR }
+		}
+		visible = {
+			owns_state = 110
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			owns_state = 110
+			has_war = no
+			OR = {
+				is_democratic = yes
+				tag = ENG
+				tag = USA
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		selectable_mission = yes
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 70             # How many days before the mission fails?
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout norge_occupation"
+			if = {
+				limit = {
+					ROOT = {
+						OR = {
+							is_in_faction_with = USA
+							tag = USA
+						}
+					}
+				}
+				ROOT = {
+					country_event = twrnorway.100
+				}
+			}
+			else_if = {
+				limit = {
+					ROOT = {
+						is_democratic = yes
+					}
+				}
+				ROOT = {
+					country_event = twrnorway.100
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision norge_occupation"
+			if = {
+				limit = {
+					ROOT = {
+						is_in_faction_with = USA
+					}
+				}
+				ROOT = {
+					country_event = twrnorway.100
+				}
+			}
+			else_if = {
+				limit = {
+					ROOT = {
+						is_democratic = yes
+					}
+				}
+				ROOT = {
+					country_event = twrnorway.100
+				}
+			}
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision norge_occupation"
+			if = {
+				limit = {
+					ROOT = {
+						is_in_faction_with = USA
+					}
+				}
+				ROOT = {
+					country_event = twrnorway.100
+				}
+			}
+			else_if = {
+				limit = {
+					ROOT = {
+						is_democratic = yes
+					}
+				}
+				ROOT = {
+					country_event = twrnorway.100
+				}
+			}
+		}
+	}
+	japanese_occupation = {
+		icon = generic_form_nation
+		allowed = {
+			NOT = {
+				tag = JAP
+			}
+		}
+		visible = {
+			OR = {
+				NOT = {
+					country_exists = JAP
+				}
+				controls_state = 881
+				controls_state = 528
+				controls_state = 536
+			
+			}		
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			owns_state = 881
+			has_war = no
+		}
+		selectable_mission = yes
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 10             # How many days before the mission fails?
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout japanese_occupation"
+			if = {
+				limit = {
+					ROOT = {
+						OR = {
+							is_in_faction_with = USA
+							tag = CHI
+						}
+					}
+					has_global_flag = TA_CHI_coalition_war
+				}
+				ROOT = {
+					country_event = twrjapan.19
+				}
+			}
+			else = {
+				release_puppet = JAP
+				JAP = {
+					drop_cosmetic_tag = yes
+				}
+				set_autonomy = {
+					target = JAP
+					autonomy_state = autonomy_satellite
+					freedom_level = 0.5
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision japanese_occupation"
+			if = {
+				limit = {
+					ROOT = {
+						OR = {
+							is_in_faction_with = USA
+							tag = CHI
+						}
+					}
+					has_global_flag = TA_CHI_coalition_war
+				}
+				ROOT = {
+					country_event = twrjapan.19
+				}
+			}
+			else = {
+				release_puppet = JAP
+				JAP = {
+					drop_cosmetic_tag = yes
+				}
+				set_autonomy = {
+					target = JAP
+					autonomy_state = autonomy_satellite
+					freedom_level = 0.5
+				}
+
+			}
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision japanese_occupation"
+			if = {
+				limit = {
+					ROOT = {
+						OR = {
+							is_in_faction_with = USA
+							tag = CHI
+						}
+					}
+					has_global_flag = TA_CHI_coalition_war
+				}
+				ROOT = {
+					country_event = twrjapan.19
+				}
+			}
+		}
+	}
+	north_honshu = {      #north honshu
+		icon = generic_form_nation
+		allowed = {
+			tag = USA
+		}
+		visible = {
+			has_global_flag = TA_OCCUPYING_JAPAN
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			has_global_flag = TA_OCCUPYING_JAPAN
+		}
+		selectable_mission = yes
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 100             # How many days before the mission fails?
+		fire_only_once = yes
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout north_honshu"
+			NHF = {
+				transfer_state = 533
+				transfer_state = 534
+				transfer_state = 282
+				transfer_state = 882
+				transfer_state = 883
+				transfer_state = 532
+				transfer_state = 535
+				every_owned_state = {
+					add_core_of = NHF
+				}
+				give_military_access = USA
+				diplomatic_relation = {
+					country = USA
+					relation = docking_rights
+					active = no
+				}
+				add_ideas = {
+					JAP_total_military_restriction
+					JAP_industrial_limits
+					JAP_bitter_defeat
+					JAP_unfair_treaties
+					JAP_corruptions
+				}
+			}
+			add_political_power = 150
+			hidden_effect = {
+				news_event = {
+					id = twrjapan.21
+					days = 3
+					random = 50
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision north_honshu"
+			NHF = {
+				transfer_state = 533
+				transfer_state = 534
+				transfer_state = 282
+				transfer_state = 882
+				transfer_state = 883
+				transfer_state = 532
+				transfer_state = 535
+				every_owned_state = {
+					add_core_of = NHF
+				}
+				give_military_access = USA
+				diplomatic_relation = {
+					country = USA
+					relation = docking_rights
+					active = no
+				}
+				add_ideas = {
+					JAP_total_military_restriction
+					JAP_industrial_limits
+					JAP_bitter_defeat
+					JAP_unfair_treaties
+					JAP_corruptions
+				}
+			}
+			add_political_power = 150
+			hidden_effect = {
+				news_event = {
+					id = twrjapan.21
+					days = 3
+					random = 50
+				}
+			}
+		}
+	}
+	hokkaido = {      #hokkaido
+		icon = generic_form_nation
+		allowed = {
+			tag = CAN
+		}
+		visible = {
+			has_global_flag = TA_OCCUPYING_JAPAN
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			has_global_flag = TA_OCCUPYING_JAPAN
+			country_exists = NHF
+		}
+		selectable_mission = yes
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 30            # How many days before the mission fails?
+		fire_only_once = yes
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout hokkaido"
+			HOK = {
+				transfer_state = 536
+				every_owned_state = {
+					add_core_of = HOK
+				}
+				give_military_access = CAN
+				diplomatic_relation = {
+					country = CAN
+					relation = docking_rights
+					active = no
+				}
+				add_ideas = {
+					JAP_total_military_restriction
+					JAP_industrial_limits
+					JAP_bitter_defeat
+					JAP_unfair_treaties
+					JAP_corruptions
+				}
+			}
+			add_political_power = 150
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision hokkaido"
+			HOK = {
+				transfer_state = 536
+				every_owned_state = {
+					add_core_of = HOK
+				}
+				give_military_access = CAN
+				diplomatic_relation = {
+					country = CAN
+					relation = docking_rights
+					active = no
+				}
+				add_ideas = {
+					JAP_total_military_restriction
+					JAP_industrial_limits
+					JAP_bitter_defeat
+					JAP_unfair_treaties
+					JAP_corruptions
+				}
+			}
+			add_political_power = 150
+		}
+	}
+	south_japan = {      #south
+		icon = generic_form_nation
+		allowed = {
+			tag = ENG
+		}
+		visible = {
+			has_global_flag = TA_OCCUPYING_JAPAN
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			has_global_flag = TA_OCCUPYING_JAPAN
+			country_exists = NHF
+		}
+		selectable_mission = yes
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 45            # How many days before the mission fails?
+		fire_only_once = yes
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout south_japan"
+			JAP = {
+				transfer_state = 880
+				transfer_state = 531
+				transfer_state = 529
+				set_politics = {
+					ruling_party = conservative
+				}
+				add_popularity = {
+					ideology = conservative
+					popularity = 0.5
+				}
+				give_military_access = ENG
+				diplomatic_relation = {
+					country = ENG
+					relation = docking_rights
+					active = no
+				}
+				load_focus_tree = generic
+				set_cosmetic_tag = JAP_SHF
+			}
+			add_political_power = 150
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision south_japan"
+			JAP = {
+				transfer_state = 880
+				transfer_state = 531
+				transfer_state = 529
+				set_politics = {
+					ruling_party = conservative
+				}
+				add_popularity = {
+					ideology = conservative
+					popularity = 0.5
+				}
+				give_military_access = ENG
+				diplomatic_relation = {
+					country = ENG
+					relation = docking_rights
+					active = no
+				}
+				load_focus_tree = generic
+				set_cosmetic_tag = JAP_SHF
+			}
+			add_political_power = 150
+		}
+	}
+	shikoku = {      #shikoku
+		icon = generic_form_nation
+		allowed = {
+			tag = AST
+		}
+		visible = {
+			has_global_flag = TA_OCCUPYING_JAPAN
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			has_global_flag = TA_OCCUPYING_JAPAN
+			country_exists = NHF
+		}
+		selectable_mission = yes
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 45            # How many days before the mission fails?
+		fire_only_once = yes
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout shikoku"
+			SHK = {
+				transfer_state = 530
+				give_military_access = AST
+				diplomatic_relation = {
+					country = AST
+					relation = docking_rights
+					active = no
+				}
+				set_cosmetic_tag = JAP_SHF
+				add_ideas = {
+					JAP_total_military_restriction
+					JAP_industrial_limits
+					JAP_bitter_defeat
+					JAP_unfair_treaties
+					JAP_corruptions
+				}
+			}
+			add_political_power = 150
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision shikoku"
+			SHK = {
+				transfer_state = 530
+				give_military_access = AST
+				diplomatic_relation = {
+					country = AST
+					relation = docking_rights
+					active = no
+				}
+				set_cosmetic_tag = JAP_SHF
+				add_ideas = {
+					JAP_total_military_restriction
+					JAP_industrial_limits
+					JAP_bitter_defeat
+					JAP_unfair_treaties
+					JAP_corruptions
+				}
+			}
+			add_political_power = 150
+		}
+	}
+	kyushu = {      #kyushu
+		icon = generic_form_nation
+		allowed = {
+			tag = CHI
+		}
+		visible = {
+			has_global_flag = TA_OCCUPYING_JAPAN
+		}
+		activation = {                          # The mission appears and starts counting down under these circumstances:
+			has_global_flag = TA_OCCUPYING_JAPAN
+			country_exists = NHF
+		}
+		selectable_mission = yes
+		is_good = no                          # This mission is color coded to be a positive thing (not a crisis)
+		days_mission_timeout = 70            # How many days before the mission fails?
+		fire_only_once = yes
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout kyushu"
+			KYS = {
+				transfer_state = 528
+				transfer_state = 885
+				give_military_access = CHI
+				diplomatic_relation = {
+					country = CHI
+					relation = docking_rights
+					active = no
+				}
+				set_cosmetic_tag = JAP_SHF
+				add_ideas = {
+					JAP_total_military_restriction
+					JAP_industrial_limits
+					JAP_bitter_defeat
+					JAP_unfair_treaties
+					JAP_corruptions
+				}
+			}
+			add_stability = 0.15
+			add_war_support = 0.15
+			add_political_power = 150
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision kyushu"
+			KYS = {
+				transfer_state = 528
+				transfer_state = 885
+				give_military_access = CHI
+				diplomatic_relation = {
+					country = CHI
+					relation = docking_rights
+					active = no
+				}
+				set_cosmetic_tag = JAP_SHF
+				add_ideas = {
+					JAP_total_military_restriction
+					JAP_industrial_limits
+					JAP_bitter_defeat
+					JAP_unfair_treaties
+					JAP_corruptions
+				}
+			}
+			add_stability = 0.15
+			add_war_support = 0.15
+			add_political_power = 150
+		}
+	}
+}

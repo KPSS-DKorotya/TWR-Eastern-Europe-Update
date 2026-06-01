@@ -1,0 +1,409 @@
+ideas = {
+#################################################
+### Head of Government
+#################################################
+	Head_of_Government = {
+		RUK_HoG_Hellmuth_Will = { # Hellmuth Will
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea RUK_HoG_Hellmuth_Will"}
+			picture = RUK_Hellmuth_Will
+			allowed = { tag = RUK }
+			available = {
+				NS_Minister_Allowed = yes
+				custom_trigger_tooltip = {
+					tooltip = minister_able_and_can_be_selected
+					NOT = {
+						OR = {
+							has_country_flag = Hellmuth_Will_unavailable
+							has_country_leader = {
+								name = "Andriy Melnyk"
+								ruling_only = yes
+							}
+						}
+					}
+				}
+			}
+			cost = 150
+			removal_cost = 10
+			traits = {
+				ideology_NS
+				HoG_Brutal_Maniac
+			}
+		}
+		RUK_HoG_Oleh_Olzhych = { # Oleh Olzhych
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea RUK_HoG_Oleh_Olzhych"}
+			picture = RUK_Oleh_Olzhych
+			allowed = { tag = RUK }
+			available = {
+				FA_Minister_Allowed = yes
+				custom_trigger_tooltip = {
+					tooltip = minister_able_and_can_be_selected
+					NOT = {
+						has_country_flag = Oleh_Olzhych_unavailable
+					}
+				}
+			}
+			cost = 150
+			removal_cost = 10
+			traits = {
+				ideology_FA
+				HoG_Local_Tyrant
+			}
+		}
+	}
+#################################################
+### Foreign Minister
+#################################################
+	Foreign_Minister = {
+		RUK_FM_Ewald_Oppermann = { # Ewald Oppermann
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea RUK_FM_Ewald_Oppermann"}
+			picture = RUK_Ewald_Oppermann
+			allowed = { tag = RUK }
+			available = {
+				NS_Minister_Allowed = yes
+				custom_trigger_tooltip = {
+					tooltip = minister_able_and_can_be_selected
+					NOT = {
+						OR = {
+							has_country_flag = Ewald_Oppermann_unavailable
+							has_country_leader = {
+								name = "Andriy Melnyk"
+								ruling_only = yes
+							}
+						}
+					}
+				}
+			}
+			cost = 150
+			removal_cost = 10
+			traits = {
+				ideology_NS
+				FM_Iron_Fisted_Brute
+			}
+		}
+		RUK_FM_Dmytro_Andriyevskyi = { # Dmytro Andriyevskyi
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea RUK_FM_Dmytro_Andriyevskyi"}
+			picture = RUK_Dmytro_Andriyevskyi
+			allowed = { tag = RUK }
+			available = {
+				FA_Minister_Allowed = yes
+				custom_trigger_tooltip = {
+					tooltip = minister_able_and_can_be_selected
+					NOT = {
+						has_country_flag = Dmytro_Andriyevskyi_unavailable
+					}
+				}
+			}
+			cost = 150
+			removal_cost = 10
+			traits = {
+				ideology_FA
+				FM_Biased_Intellectual
+			}
+		}
+	}
+#################################################
+### Minister of Security
+#################################################
+	Minister_of_Security = {
+		RUK_MoS_Hans-Adolf_Prutzmann = { # Hans-Adolf Prützmann
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea RUK_MoS_Hans-Adolf_Prutzmann"}
+			picture = RUK_Hans-Adolf_Prutzmann
+			allowed = { tag = RUK }
+			available = {
+				NS_Minister_Allowed = yes
+				custom_trigger_tooltip = {
+					tooltip = minister_able_and_can_be_selected
+					NOT = {
+						OR = {
+							has_country_flag = Hans-Adolf_Prutzmann_unavailable
+							has_country_leader = {
+								name = "Andriy Melnyk"
+								ruling_only = yes
+							}
+						}
+					}
+				}
+			}
+			cost = 150
+			removal_cost = 10
+			traits = {
+				ideology_NS
+				MoS_Secret_Police_Chief
+			}
+		}
+		RUK_MoS_Roman_Sushko = { # Roman Sushko
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea RUK_MoS_Roman_Sushko"}
+			picture = RUK_Roman_Sushko
+			allowed = { tag = RUK }
+			available = {
+				FA_Minister_Allowed = yes
+				custom_trigger_tooltip = {
+					tooltip = minister_able_and_can_be_selected
+					NOT = {
+						has_country_flag = Roman_Shusko_unavailable
+					}
+				}
+			}
+			cost = 150
+			removal_cost = 10
+			traits = {
+				ideology_FA
+				MoS_Prince_Of_Terror
+			}
+		}
+}
+#################################################
+### Economy Minister
+#################################################
+	Minister_of_Economy = {
+		RUK_AM_Waldemar_Magunia = { # Waldemar Magunia
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea RUK_AM_Waldemar_Magunia"}
+			picture = RUK_Waldemar_Magunia
+			allowed = { tag = RUK }
+			available = {
+				NS_Minister_Allowed = yes
+				custom_trigger_tooltip = {
+					tooltip = minister_able_and_can_be_selected
+					NOT = {
+						OR = {
+							has_country_flag = Waldemar_Magunia_unavailable
+							has_country_leader = {
+								name = "Andriy Melnyk"
+								ruling_only = yes
+							}
+						}
+					}
+				}
+			}
+			cost = 150
+			removal_cost = 10
+			traits = {
+				ideology_NS
+				AM_Steel_Magnate
+			}
+		}
+		RUK_AM_Mykola_Velychkivskyi = { # Mykola Velychkivskyi
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea RUK_AM_Mykola_Velychkivskyi"}
+			picture = RUK_Mykola_Velychkivskyi
+			allowed = { tag = RUK }
+			available = {
+				FA_Minister_Allowed = yes
+				custom_trigger_tooltip = {
+					tooltip = minister_able_and_can_be_selected
+					NOT = {
+						has_country_flag = Mykola_Velychkivskyi_unavailable
+					}
+				}
+			}
+			cost = 150
+			removal_cost = 10
+			traits = {
+				ideology_FA
+				AM_Corrupt_Kleptocrat
+			}
+		}
+}
+#################################################
+### Chief of Staff
+#################################################
+	Chief_of_Staff = {
+		RUK_CoS_Fritz_Freitag = { # Fritz Freitag
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea RUK_CoS_Fritz_Freitag"}
+			picture = RUK_Fritz_Freitag
+			allowed = { tag = RUK }
+			available = {
+				NS_Minister_Allowed = yes
+				custom_trigger_tooltip = {
+					tooltip = minister_able_and_can_be_selected
+					NOT = {
+						OR = {
+							has_country_flag = Fritz_Freitag_unavailable
+							has_country_leader = {
+								name = "Andriy Melnyk"
+								ruling_only = yes
+							}
+						}
+					}
+				}
+			}
+			ledger = army
+			cost = 150
+			removal_cost = 10
+			traits = {
+				ideology_NS
+				CoStaff_School_Of_Fire_Support
+			}
+		}
+		RUK_CoS_Pavlo_Shandruk = { # Pavlo Shandruk
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea RUK_CoS_Pavlo_Shandruk"}
+			picture = RUK_Pavlo_Shandruk
+			allowed = { tag = RUK }
+			available = {
+				FA_Minister_Allowed = yes
+				custom_trigger_tooltip = {
+					tooltip = minister_able_and_can_be_selected
+					NOT = {
+						has_country_flag = Pavlo_Shandruk_unavailable
+					}
+				}
+			}
+			ledger = army
+			cost = 150
+			removal_cost = 10
+			traits = {
+				ideology_FA
+				CoStaff_School_Of_Mass_Combat
+			}
+		}
+	}
+#################################################
+### Chief of Army
+#################################################
+	Chief_of_Army = {
+		RUK_CoA_Sylvester_Stadler = { # Sylvester Stadler
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea RUK_CoA_Sylvester_Stadler"}
+			picture = RUK_Sylvester_Stadler
+			allowed = { tag = RUK }
+			available = {
+				NS_Minister_Allowed = yes
+				custom_trigger_tooltip = {
+					tooltip = minister_able_and_can_be_selected
+					NOT = {
+						OR = {
+							has_country_flag = Sylvester_Stadler_unavailable
+							has_country_leader = {
+								name = "Andriy Melnyk"
+								ruling_only = yes
+							}
+						}
+					}
+				}
+			}
+			ledger = army
+			cost = 150
+			removal_cost = 10
+			traits = {
+				ideology_NS
+				CoArmy_Doctrine_Of_Autonomy
+			}
+		}
+		RUK_CoA_Yevhen_Pobihushchyi = { # Yevhen Pobihushchyi
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea RUK_CoA_Yevhen_Pobihushchyi"}
+			picture = RUK_Yevhen_Pobihushchyi
+			allowed = { tag = RUK }
+			available = {
+				NS_Minister_Allowed = yes
+				custom_trigger_tooltip = {
+					tooltip = minister_able_and_can_be_selected
+					NOT = {
+						has_country_flag = Yevhen_Pobihushchyi_unavailable
+					}
+				}
+			}
+			ledger = army
+			cost = 150
+			removal_cost = 10
+			traits = {
+				ideology_FA
+				CoArmy_Static_Defence_Doctrine
+			}
+		}
+	}
+#################################################
+### Chief of Air Force
+#################################################
+	Chief_of_Airforce = {
+		RUK_CoAir_Karl_Kitzinger = { # Karl Kitzinger
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea RUK_CoAir_Karl_Kitzinger"}
+			picture = RUK_Karl_Kitzinger
+			allowed = { tag = RUK }
+			available = {
+				NS_Minister_Allowed = yes
+				custom_trigger_tooltip = {
+					tooltip = minister_able_and_can_be_selected
+					NOT = {
+						OR = {
+							has_country_flag = Karl_Kitzinger_unavailable
+							has_country_leader = {
+								name = "Andriy Melnyk"
+								ruling_only = yes
+							}
+						}
+					}
+				}
+			}
+			ledger = air
+			cost = 150
+			removal_cost = 10
+			traits = {
+				ideology_NS
+				Coair_superiority_Doctrine
+			}
+		}
+		RUK_CoAir_Robert_Olejnik = { # Robert Olejnik
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea RUK_CoAir_Robert_Olejnik"}
+			picture = RUK_Robert_Olejnik
+			allowed = { tag = RUK }
+			available = {
+				FA_Minister_Allowed = yes
+				custom_trigger_tooltip = {
+					tooltip = minister_able_and_can_be_selected
+					NOT = {
+						has_country_flag = Robert_Olejnik_unavailable
+					}
+				}
+			}
+			ledger = air
+			cost = 150
+			removal_cost = 10
+			traits = {
+				ideology_FA
+				CoAir_Army_Aviation_Doctrine
+			}
+		}
+	}
+#################################################
+### Chief of Navy
+#################################################
+	Chief_of_Navy = {
+		RUK_CoNavy_Karl_Bergelt = { # Karl Bergelt
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea RUK_CoNavy_Karl_Bergelt"}
+			picture = RUK_Karl_Bergelt
+			allowed = { tag = RUK }
+			available = {
+				NS_Minister_Allowed = yes
+				custom_trigger_tooltip = {
+					tooltip = minister_able_and_can_be_selected
+					NOT = {
+						OR = {
+							has_country_flag = Karl_Bergelt_unavailable
+							has_country_leader = {
+								name = "Andriy Melnyk"
+								ruling_only = yes
+							}
+						}
+					}
+				}
+			}
+			ledger = navy
+			cost = 150
+			removal_cost = 10
+			traits = {
+				ideology_NS
+				CoNavy_Indirect_Approach_Doctrine
+			}
+		}
+		RUK_CoNavy_Vacant = {
+			picture = vacant
+			allowed = { tag = RUK }
+			available = {
+				always = yes
+			}
+			ledger = navy
+			cost = 150
+			removal_cost = 10
+			traits = { 
+			}
+		}
+	}
+}

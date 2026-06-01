@@ -1,0 +1,517 @@
+on_actions = {
+	on_daily = {
+		effect = {
+			if = {
+				limit = {
+					AND = {
+						OR = {
+							126 = { is_controlled_by = GER }
+							126 = { is_controlled_by = HSS }
+							126 = { is_controlled_by = HGR }
+							126 = { is_controlled_by = RGO }
+						}
+						OR = {
+							GER = { has_war_with = ENG }
+							HGR = { has_war_with = ENG }
+							HSS = { has_war_with = ENG }
+							RGO = { has_war_with = ENG }
+						}
+						126 = { is_owned_by = ENG }
+						NOT = { has_global_flag = fall_of_london_ger }
+					}
+				}
+				ENG = {
+					country_event = { hours = 7 id = twrcitiesfall.0 } #London
+				}
+			}
+			if = {
+				limit = {
+					AND = {
+						OR = {
+							358 = { is_controlled_by = GER }
+							358 = { is_controlled_by = HSS }
+							358 = { is_controlled_by = HGR }
+							358 = { is_controlled_by = RGO }
+						}
+						OR = {
+							GER = { has_war_with = USA }
+							HGR = { has_war_with = USA }
+							HSS = { has_war_with = USA }
+							RGO = { has_war_with = USA }
+						}
+						358 = { is_owned_by = USA }
+						NOT = { has_global_flag = fall_of_ny_ger }
+					}
+				}
+				USA = {
+					country_event = { hours = 7 id = twrcitiesfall.2 } #New York
+				}
+			}
+			if = {
+				limit = {
+					AND = {
+						OR = {
+							784 = { is_controlled_by = GER }
+							784 = { is_controlled_by = HSS }
+							784 = { is_controlled_by = HGR }
+							784 = { is_controlled_by = RGO }
+						}
+						OR = {
+							GER = { has_war_with = USA }
+							HGR = { has_war_with = USA }
+							HSS = { has_war_with = USA }
+							RGO = { has_war_with = USA }
+						}
+						784 = { is_owned_by = USA }
+						NOT = { has_global_flag = fall_of_dc_ger }
+					}
+				}
+				USA = {
+					country_event = { hours = 7 id = twrcitiesfall.6 } #New York
+				}
+			}
+			if = {
+				limit = {
+					AND = {
+						OR = {
+							855 = { is_owned_by = GER }
+							855 = { is_owned_by = HSS }
+							855 = { is_owned_by = HGR }
+							855 = { is_owned_by = RGO }
+						}
+						OR = {
+							GER = { has_war_with = RUZ }
+							HGR = { has_war_with = RUZ }
+							HSS = { has_war_with = RUZ }
+							RGO = { has_war_with = RUZ }
+						}
+						855 = { is_controlled_by = RUZ }
+						NOT = { has_global_flag = fall_of_berlin_ger }
+					}
+				}
+				RUZ = {
+					country_event = { hours = 7 id = twrcitiesfall.4 } #Berlin
+				}
+			}
+			if = {
+				limit = {
+					AND = {
+						OR = {
+							855 = { is_owned_by = GER }
+							855 = { is_owned_by = HSS }
+							855 = { is_owned_by = HGR }
+							855 = { is_owned_by = RGO }
+						}
+						OR = {
+							GER = { has_war_with = USA }
+							HGR = { has_war_with = USA }
+							HSS = { has_war_with = USA }
+							RGO = { has_war_with = USA }
+						}
+						855 = { is_controlled_by = USA }
+						NOT = { has_global_flag = fall_of_berlin_ger }
+					}
+				}
+				RUZ = {
+					country_event = { hours = 7 id = twrcitiesfall.8 } #Berlin
+				}
+			}
+			if = {
+				limit = {
+					AND = {
+						OR = {
+							398 = { is_controlled_by = GER }
+							398 = { is_controlled_by = HSS }
+							398 = { is_controlled_by = HGR }
+							398 = { is_controlled_by = RGO }
+						}
+						OR = {
+							RUZ = { has_war_with = GER }
+							RUZ = { has_war_with = HSS }
+							RUZ = { has_war_with = HGR }
+							RUZ = { has_war_with = RGO }
+						}
+						398 = {
+						is_owned_by = RUZ
+						}
+						NOT = { has_global_flag = fall_of_perm_sov_ger }
+					}
+				}
+				USA = {
+					country_event = { hours = 7 id = twrcitiesfall.10 } #Perm
+				}
+			}
+			if = {
+				limit = {
+					AND = {
+						811 = { 
+							is_controlled_by = SER 
+							is_owned_by = ITA
+						}
+						ITA = { has_war_with = SER }
+					}
+				}
+				SER = {
+					country_event = { hours = 7 id = twrserbiaflavour.29 } #Trieste
+				}
+			}
+			if = {
+				limit = {
+					AND = {
+						815 = { 
+							is_fully_controlled_by = CRO 
+							is_owned_by = ITA
+						}
+						ITA = { has_war_with = CRO }
+					}
+				}
+				news_event = { hours = 2 id = croatianews.3 }
+				CRO = {
+					country_event = {
+						id = croatianews.5
+						hours = 7
+					}
+					IF = {
+						limit = {
+							is_communist = no
+						}
+						country_event = {
+							id = twrcroatia.97
+							hours = 7
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					AND = {
+						CRO = {
+							is_communist = yes
+						}
+						813 = { is_fully_controlled_by = CRO }
+						815 = { is_fully_controlled_by = CRO }
+						163 = { is_fully_controlled_by = CRO }
+					}
+				}
+				CRO = {
+					country_event = {
+						id = twr_cro_flavour.24
+						hours = 7
+					}
+				}
+			}
+			if = {
+				limit = {
+					AND = {
+						OR = {
+							255 = { is_controlled_by = TRV }
+							255 = { is_controlled_by = KAZ }
+						}
+						OR = {
+							RUZ = { has_war_with = TRV }
+							RUZ = { has_war_with = KAZ }
+						}
+						255 = {
+							is_owned_by = RUZ
+						}
+						OR = {
+							TRV = {
+								has_active_mission = TRV_race_to_perm
+							}
+							KAZ = {
+								has_active_mission = KAZ_race_to_perm
+							}
+						}
+						NOT = { has_global_flag = BONUS_ONE_SET_PERM_WAR }
+					}
+				}
+				TRV = {
+					add_days_mission_timeout = {
+						mission = TRV_race_to_perm
+						days = 30
+					}
+				}
+				KAZ = {
+					add_days_mission_timeout = {
+						mission = KAZ_race_to_perm
+						days = 30
+					}
+				}
+				set_global_flag = BONUS_ONE_SET_PERM_WAR
+			}
+			if = {
+				limit = {
+					AND = {
+						OR = {
+							252 = { is_controlled_by = TRV }
+							252 = { is_controlled_by = KAZ }
+						}
+						OR = {
+							SOV = { has_war_with = TRV }
+							SOV = { has_war_with = KAZ }
+						}
+						252 = {
+							is_owned_by = SOV
+						}
+						OR = {
+							TRV = {
+								has_active_mission = TRV_race_to_perm
+							}
+							KAZ = {
+								has_active_mission = KAZ_race_to_perm
+							}
+						}
+					NOT = { has_global_flag = BONUS_TWO_SET_PERM_WAR }
+					}
+				}
+				TRV = {
+					add_days_mission_timeout = {
+						mission = TRV_race_to_perm
+						days = 30
+					}
+				}
+				KAZ = {
+					add_days_mission_timeout = {
+						mission = KAZ_race_to_perm
+						days = 30
+					}
+				}
+				set_global_flag = BONUS_TWO_SET_PERM_WAR
+			}
+			if = {
+				limit = {
+					AND = {
+						OR = {
+							651 = { is_controlled_by = TRV }
+							651 = { is_controlled_by = KAZ }
+						}
+						OR = {
+							SOV = { has_war_with = TRV }
+							SOV = { has_war_with = KAZ }
+						}
+						651 = {
+							is_owned_by = SOV
+						}
+						OR = {
+							TRV = {
+								has_active_mission = TRV_race_to_perm
+							}
+							KAZ = {
+								has_active_mission = KAZ_race_to_perm
+							}
+						}
+					NOT = { has_global_flag = BONUS_THREE_SET_PERM_WAR }
+					}
+				}
+				TRV = {
+					add_days_mission_timeout = {
+						mission = TRV_race_to_perm
+						days = 30
+					}
+				}
+				KAZ = {
+					add_days_mission_timeout = {
+						mission = KAZ_race_to_perm
+						days = 30
+					}
+				}
+				set_global_flag = BONUS_THREE_SET_PERM_WAR
+			}
+			if = {
+				limit = {
+					AND = {
+						OR = {
+							399 = { is_controlled_by = TRV }
+							399 = { is_controlled_by = KAZ }
+						}
+						OR = {
+							SOV = { has_war_with = TRV }
+							SOV = { has_war_with = KAZ }
+						}
+						399 = {
+							is_owned_by = SOV
+						}
+						OR = {
+							TRV = {
+								has_active_mission = TRV_race_to_perm
+							}
+							KAZ = {
+								has_active_mission = KAZ_race_to_perm
+							}
+						}
+					NOT = { has_global_flag = BONUS_FOUR_SET_PERM_WAR }
+					}
+				}
+				TRV = {
+					add_days_mission_timeout = {
+						mission = TRV_race_to_perm
+						days = 30
+					}
+				}
+				KAZ = {
+					add_days_mission_timeout = {
+						mission = KAZ_race_to_perm
+						days = 30
+					}
+				}
+				set_global_flag = BONUS_FOUR_SET_PERM_WAR
+			}
+			if = {
+				limit = {
+					AND = {
+						OR = {
+							402 = { is_controlled_by = TRV }
+							402 = { is_controlled_by = KAZ }
+						}
+						OR = {
+							SOV = { has_war_with = TRV }
+							SOV = { has_war_with = KAZ }
+						}
+						402 = {
+							is_owned_by = SOV
+						}
+						OR = {
+							TRV = {
+								has_active_mission = TRV_race_to_perm
+							}
+							KAZ = {
+								has_active_mission = KAZ_race_to_perm
+							}
+						}
+					NOT = { has_global_flag = BONUS_FIVE_SET_PERM_WAR }
+					}
+				}
+				TRV = {
+					add_days_mission_timeout = {
+						mission = TRV_race_to_perm
+						days = 30
+					}
+				}
+				KAZ = {
+					add_days_mission_timeout = {
+						mission = KAZ_race_to_perm
+						days = 30
+					}
+				}
+				set_global_flag = BONUS_FIVE_SET_PERM_WAR
+			}
+			if = {
+				limit = {
+					AND = {
+						OR = {
+							590 = { is_controlled_by = TRV }
+							590 = { is_controlled_by = KAZ }
+						}
+						OR = {
+							SOV = { has_war_with = TRV }
+							SOV = { has_war_with = KAZ }
+						}
+						590 = {
+							is_owned_by = SOV
+						}
+						OR = {
+							TRV = {
+								has_active_mission = TRV_race_to_perm
+							}
+							KAZ = {
+								has_active_mission = KAZ_race_to_perm
+							}
+						}
+					NOT = { has_global_flag = BONUS_SIX_SET_PERM_WAR }
+					}
+				}
+				TRV = {
+					add_days_mission_timeout = {
+						mission = TRV_race_to_perm
+						days = 30
+					}
+				}
+				KAZ = {
+					add_days_mission_timeout = {
+						mission = KAZ_race_to_perm
+						days = 30
+					}
+				}
+				set_global_flag = BONUS_SIX_SET_PERM_WAR
+			}
+			if = {
+				limit = {
+					AND = {
+						OR = {
+							571 = { is_controlled_by = TRV }
+							571 = { is_controlled_by = KAZ }
+						}
+						OR = {
+							SOV = { has_war_with = TRV }
+							SOV = { has_war_with = KAZ }
+						}
+						571 = {
+							is_owned_by = SOV
+						}
+						OR = {
+							TRV = {
+								has_active_mission = TRV_race_to_perm
+							}
+							KAZ = {
+								has_active_mission = KAZ_race_to_perm
+							}
+						}
+					NOT = { has_global_flag = BONUS_SEVEN_SET_PERM_WAR }
+					}
+				}
+				TRV = {
+					add_days_mission_timeout = {
+						mission = TRV_race_to_perm
+						days = 30
+					}
+				}
+				KAZ = {
+					add_days_mission_timeout = {
+						mission = KAZ_race_to_perm
+						days = 30
+					}
+				}
+				set_global_flag = BONUS_SEVEN_SET_PERM_WAR
+			}
+			if = {
+				limit = {
+					AND = {
+						OR = {
+							572 = { is_controlled_by = TRV }
+							572 = { is_controlled_by = KAZ }
+						}
+						OR = {
+							SOV = { has_war_with = TRV }
+							SOV = { has_war_with = KAZ }
+						}
+						572 = {
+							is_owned_by = SOV
+						}
+						OR = {
+							TRV = {
+								has_active_mission = TRV_race_to_perm
+							}
+							KAZ = {
+								has_active_mission = KAZ_race_to_perm
+							}
+						}
+					NOT = { has_global_flag = BONUS_EIGHT_SET_PERM_WAR }
+					}
+				}
+				TRV = {
+					add_days_mission_timeout = {
+						mission = TRV_race_to_perm
+						days = 30
+					}
+				}
+				KAZ = {
+					add_days_mission_timeout = {
+						mission = KAZ_race_to_perm
+						days = 30
+					}
+				}
+				set_global_flag = BONUS_EIGHT_SET_PERM_WAR
+			}
+		}
+	}
+}

@@ -1,0 +1,236 @@
+ideas = {
+	country = {
+		LIT_partisan_infighting = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea LIT_brink_of_civil_war"}
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			
+
+			picture = LIT_resistance_unrest
+
+			modifier = {
+			political_power_factor = -0.3
+			industry_repair_factor = -0.5
+			}
+		}
+		LIT_ethnic_violence = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea LIT_ethnic_violence"}
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			
+
+			picture = GENERIC_Jew_Star_Burning
+
+			modifier = {
+			stability_factor = -0.25
+			conscription_factor = -0.3
+			fascist_drift = 0.01
+			monthly_population = -0.1
+			}
+		}
+
+		LIT_LLA_idea = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea LIT_LLA_idea"}
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			cancel = {
+				OR = {
+				is_subject = yes
+				is_fascist = yes
+				is_communist = yes
+				}
+			}
+
+			picture = LIT_resistance_unrest
+
+			modifier = {
+			modifier_army_sub_unit_militia_attack_factor = 0.1
+			modifier_army_sub_unit_militia_defence_factor = 0.1
+			army_core_defence_factor = 0.1
+			surrender_limit = 0.2
+			}
+		}
+
+		SWE_military_assistance = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea SWE_military_assistance"}
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			cancel = {
+				has_war = no
+			}
+
+			picture = generic_attack_sweden
+
+			modifier = {
+				experience_loss_factor = -0.1
+				planning_speed = 0.1
+			}
+		}
+
+		LAT_fascist_influence = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea LAT_fascist_influence"}
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			
+
+			picture = LAT_fascist_influence
+
+			modifier = {
+			fascist_drift = 0.01
+			stability_factor = -0.1
+			encryption_factor = -0.2
+			}
+		}
+		EST_SS_dominant = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea EST_SS_dominant"}
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			cancel = {
+				OR = {
+				is_communist = yes
+				is_subject = yes
+				}
+			}			
+
+			picture = GER_SS_Army_Man
+
+			modifier = {
+			national_socialist_drift = 0.01
+			stability_factor = -0.1
+			army_morale_factor = 0.1
+			}
+		}
+		BALT_Legionary_Government = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea BALT_Legionary_Government"}
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			cancel = {
+				OR = {
+				is_subject = yes
+				is_fascist = no
+				}
+			}
+
+			picture = GER_SS_Army_Man
+
+			modifier = {
+				conscription_factor = 0.2
+				army_core_defence_factor = 0.2
+				political_power_factor = -0.15
+				stability_factor = -0.15
+			}
+		}
+
+		BALT_Anti_Fash_Crackdown = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea BALT_Anti_Fash_Crackdown"}
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = GER_Purge_High_Command
+
+			modifier = {
+				stability_weekly = -0.02
+				army_org_factor = -0.05
+			}
+		}
+
+		BALT_Defense_Force = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea BALT_Defense_Force"}
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			cancel = {
+				is_subject = yes
+			}
+
+			picture = hun_secret_rearmament
+
+			modifier = {
+				army_morale_factor = 0.05
+				minimum_training_level = -0.2
+			}
+		}
+		EST_political_confusion = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea EST_political_confusion"}
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			
+
+			picture = EST_confusion
+
+			modifier = {
+			political_power_factor = -0.2
+			stability_factor = -0.15
+			war_support_factor = -0.2
+			}
+		}
+	}
+}

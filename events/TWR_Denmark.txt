@@ -1,0 +1,1026 @@
+	add_namespace = twrdenmark
+	add_namespace = twrdenmarknews
+
+	country_event = {
+		id = twrdenmark.1 #Danish freedom
+		immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.1"}
+		title = twrdenmark.1.t
+		desc = twrdenmark.1.d
+		picture = GFX_report_event_DEN_liberation
+		
+		is_triggered_only = yes
+		
+		fire_only_once = yes
+		
+		option = {
+			name = twrdenmark.1.a
+			add_political_power = 100
+			add_stability = 0.1
+			hidden_effect = { 
+				complete_national_focus = DEN_Germany_in_Chaos
+				remove_ideas = {
+					DEN_Samarbejdspolitikken
+					DEN_uncertainty
+				}
+			}
+
+		}
+	}
+	country_event = {
+		id = twrdenmark.2 #Heer junta losing control
+		immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.2"}
+		title = twrdenmark.2.t
+		desc = twrdenmark.2.d
+		picture = GFX_report_event_danish_car
+		
+		is_triggered_only = yes
+		
+		fire_only_once = yes
+		
+		option = {
+			name = twrdenmark.2.a
+			add_political_power = -150
+			add_popularity = {
+				ideology = national_socialist
+				popularity = -0.05
+			}
+			
+			hidden_effect = { 
+				country_event = { id = twrdenmark.3 days = 4 }
+				add_ideas = RMO_chaos_state_focus3
+			}
+		}
+	}
+	country_event = {
+		id = twrdenmark.3 #freedom council
+		immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.3"}
+		title = twrdenmark.3.t
+		desc = twrdenmark.3.d
+		picture = GFX_report_event_freedom_council
+		
+		is_triggered_only = yes
+		
+		fire_only_once = yes
+		
+		option = {
+			name = twrdenmark.3.a
+			add_political_power = -150
+			hidden_effect = { 
+				country_event = { id = twrdenmark.4 days = 4 }
+				swap_ideas = {
+					remove_idea = RMO_chaos_state_focus3
+					add_idea = RMO_chaos_state_focus2
+				}
+			}
+		}
+	}
+	country_event = {
+		id = twrdenmark.4 #danish general strike
+		immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.4"}
+		title = twrdenmark.4.t
+		desc = twrdenmark.4.d
+		picture = GFX_report_event_danish_strike
+		
+		is_triggered_only = yes
+		
+		fire_only_once = yes
+		
+		option = {
+			name = twrdenmark.4.a #Democracy prevails
+			add_political_power = 150
+			ai_chance = {
+				factor = 90
+				modifier = {
+					factor = 0
+					has_global_flag = COUNTRY_PATH_DEN_HEER
+				}
+				modifier = {
+					factor = 0
+					has_global_flag = COUNTRY_PATH_DEN_SS
+				}
+			}
+			add_stability = 0.1
+			kill_country_leader = yes
+			set_politics = {
+				ruling_party = social_democrat
+			}
+			add_ideas = ideological_fanaticism_focus
+			news_event = twrdenmark.101
+			hidden_effect = {
+				add_popularity = {
+					ideology = social_democrat
+					popularity = 0.25
+				}
+				country_event = { id = twrdenmark.5 days = 3 }
+				complete_national_focus = DEN_Peoples_Revolution
+				remove_ideas = RMO_chaos_state_focus2
+				remove_ideas = DEN_Aftermath_Telegram
+				remove_ideas = DEN_Samarbejdspolitkken
+				every_army_leader = {
+					retire = yes
+				}
+				every_navy_leader = {
+					retire = yes
+				}
+				separate_peace_all_wars = yes
+				every_country = {
+					limit = {
+						OR = {
+							tag = GER
+							tag = HSS
+							tag = HGR
+							tag = RKN
+							tag = GGP
+							tag = ROS
+							tag = RMO
+							tag = RKA
+							tag = RUK
+							AND = {
+								tag = NOR
+								NOR = {
+									is_fascist = yes
+								}
+							}
+						}
+					}
+					diplomatic_relation = {
+						country = DEN
+						relation = non_aggression_pact
+						active = no
+					}
+					DEN = {
+						diplomatic_relation = {
+							country = PREV
+							relation = non_aggression_pact
+							active = no
+						}
+					}
+				}
+			}
+		}
+		option = {
+			name = twrdenmark.4.b #Election Announced
+			ai_chance = {
+				factor = 30
+			}
+			add_political_power = -100
+			add_stability = 0.2
+			add_popularity = {
+				ideology = liberal
+				popularity = 0.05
+			}
+			add_popularity = {
+				ideology = conservative
+				popularity = 0.05
+			}
+			add_popularity = {
+				ideology = social_democrat
+				popularity = 0.05
+			}
+			hidden_effect = {
+				complete_national_focus = DEN_Announce_Election
+				remove_ideas = RMO_chaos_state_focus2
+				remove_ideas = DEN_Aftermath_Telegram
+				remove_ideas = DEN_Samarbejdspolitkken
+			#news_event = twrdenmarknews.1
+			}
+		}
+
+	}
+	country_event = {
+		id = twrdenmark.5 #monarchy question
+		immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.5"}
+		title = twrdenmark.5.t
+		desc = twrdenmark.5.d
+		picture = GFX_report_event_freedom_council
+		
+		is_triggered_only = yes
+		
+		fire_only_once = yes
+		
+		option = {
+			name = twrdenmark.5.a #A republic
+			ai_chance = {
+				factor = 0
+				modifier = {
+					add = 50
+					has_global_flag = COUNTRY_PATH_DEN_REPUBLIC
+				}
+			}
+			set_cosmetic_tag = DEN_REP
+			news_event = twrdenmark.102
+			remove_ideas = {
+				DEN_uncertainty
+			}
+			hidden_effect = {
+				complete_national_focus = DEN_The_Danish_Republic
+			}
+		}
+	}
+	country_event = {
+		id = twrdenmark.51 #monarch
+		immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.51"}
+		title = twrdenmark.51.t
+		desc = twrdenmark.51.d
+		picture = GFX_report_event_return_of_the_king
+		
+		is_triggered_only = yes
+		
+		fire_only_once = yes
+
+		option = {
+			name = twrdenmark.5.b #A kingdom
+			add_stability = 0.01
+			set_politics = {
+				ruling_party = social_democrat
+			}
+			news_event = twrdenmarknews.3
+			hidden_effect = {
+				add_popularity = {
+					ideology = social_democrat
+					popularity = 0.6
+				}
+				add_ideas = hos_popular_figurehead
+			}
+		}
+	}
+	country_event = {
+		id = twrdenmark.100 #Liberation time
+		immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.100"}
+		title = twrdenmark.100.t
+		desc = twrdenmark.100.d
+		picture = GFX_report_event_danish_car
+		
+		is_triggered_only = yes
+		
+		option = {
+			name = twrdenmark.100.a
+			trigger = {
+				is_in_faction_with = USA
+			}
+			DEN = {
+				transfer_state = 37
+				transfer_state = 99
+				transfer_state = 804
+			}
+			USA = {
+				puppet = DEN
+				set_autonomy = {
+					target = DEN
+					autonomy_state = autonomy_USA_Sponsored_Regime
+				}
+			}
+			hidden_effect = {
+					every_country = {
+						limit = {
+							is_in_faction_with = ROOT
+						}
+						release = DEN
+					}
+				DEN = {
+					drop_cosmetic_tag = yes
+					set_politics = {
+						ruling_party = paternal_autocrat
+					}
+					add_popularity = {
+						ideology = paternal_autocrat
+						popularity = 0.3
+					}
+					create_country_leader = {
+						name = "Danish Occupation Command"
+						desc = "Danish_Occupation_Command_DESC"
+						picture = "Danish_Occupation_Command.dds"
+						expire = "1965.1.1"
+						ideology = transitional_regime
+						traits = {
+
+						}
+					}			
+					set_party_name = { 
+						ideology = paternal_autocrat 
+						long_name = TA_MILITARY_PARTY_LONG 
+						name = TA_MILITARY_PARTY
+					}
+					complete_national_focus = DEN_The_Accords_Occupation
+					add_ideas = facade_democracy
+					remove_ideas = {
+						DEN_nazi_regime
+						DEN_Heer_Junta
+						DEN_Martial_Law
+						DEN_For_the_Heer
+						DEN_Denmark_for_itself
+						DEN_SS_Cooperation
+						DEN_For_the_SS
+						DEN_uncertainty
+					}
+					set_country_flag = ns_germans_gone
+					set_cosmetic_tag = DEN_TA
+					every_navy_leader = {
+						retire = yes
+					}
+					every_army_leader = {
+						retire = yes
+					}
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						tag = USA
+					}
+				}
+				add_offsite_building = { type = industrial_complex level = 2 }
+			}
+		}
+		option = {
+			name = twrdenmark.100.a
+			trigger = {
+				NOT = {
+					is_in_faction_with = USA
+				}
+			}
+			release = DEN
+			set_autonomy = {
+				target = DEN
+				autonomy_state = autonomy_puppet
+			}
+			hidden_effect = {
+					every_country = {
+						limit = {
+							is_in_faction_with = ROOT
+						}
+						release = DEN
+					}
+					DEN = {
+					set_politics = {
+						ruling_party = social_democrat 
+					}
+					add_popularity = {
+						ideology = social_democrat 
+						popularity = 0.3
+					}
+					add_ideas = facade_democracy
+					set_country_flag = ns_germans_gone
+					every_navy_leader = {
+						retire = yes
+					}
+					every_army_leader = {
+						retire = yes
+					}
+				}
+			}
+		}
+		option = {
+			name = twrdenmark.100.a
+			trigger = {
+				NOT = {
+					is_in_faction_with = USA
+				}
+			}
+			release = DEN
+			hidden_effect = {
+					every_country = {
+						limit = {
+							is_in_faction_with = ROOT
+						}
+						release = DEN
+					}
+					DEN = {
+					set_politics = {
+						ruling_party = social_democrat 
+					}
+					add_popularity = {
+						ideology = social_democrat 
+						popularity = 0.3
+					}
+					add_ideas = facade_democracy
+					set_country_flag = ns_germans_gone
+					every_navy_leader = {
+						retire = yes
+					}
+					every_army_leader = {
+						retire = yes
+					}
+				}
+			}
+		}
+	}
+	news_event = { #Danish Revolution
+		id = twrdenmark.101
+		immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.101"}
+		title = twrdenmark.101.t
+		desc = twrdenmark.101.d
+		picture = GFX_news_event_danish_revolution
+		show_major = {
+		has_country_flag = NEWS_EVENTS_EUROPE_FLAG
+		}
+		major = yes
+
+		is_triggered_only = yes
+		
+		option = {
+			trigger = {
+				NOT = {
+					tag = DEN
+				}
+			}
+			name = twrdenmark.101.a
+		}
+		option = {
+			trigger = {
+				tag = DEN
+			}
+			name = twrdenmark.101.b
+		}
+	}
+	news_event = { #Danish Republic
+		id = twrdenmark.102
+		immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.102"}
+		title = twrdenmark.102.t
+		desc = twrdenmark.102.d
+		picture = GFX_news_event_danish_flag
+		show_major = {
+		has_country_flag = NEWS_EVENTS_EUROPE_FLAG
+		}
+		major = yes
+
+		is_triggered_only = yes
+		
+		option = {
+			trigger = {
+				NOT = {
+					tag = DEN
+				}
+			}
+			name = twrdenmark.102.a
+		}
+		option = {
+			trigger = {
+				tag = DEN
+			}
+			name = twrdenmark.102.b
+		}
+	}
+		country_event = {
+			id = twrdenmark.6 #SS joins side
+			immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.6"}
+			title = twrdenmark.6.t
+			desc = twrdenmark.6.d
+			picture = GFX_report_event_SS_moving
+
+			is_triggered_only = yes
+
+			fire_only_once = yes
+
+			option = {
+				name = twrdenmark.6.a
+				add_war_support = 0.1
+				hidden_effect = {
+					HSS = {
+					if = {
+					limit = {
+						has_dlc = "Together for Victory"
+					}
+					set_autonomy = {
+						target = DEN
+						autonomous_state = autonomy_SS_Ordenstaat
+					}
+					else = {
+						puppet = DEN
+							}
+						}
+					}
+				}
+			}
+		}
+
+		country_event = {
+			id = twrdenmark.7 #Heer joins side
+			immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.7"}
+			title = twrdenmark.7.t
+			desc = twrdenmark.7.d
+			picture = GFX_report_event_heer_victory
+
+			is_triggered_only = yes
+
+			fire_only_once = yes
+
+			option = {
+				name = twrdenmark.7.a
+				ai_chance = {
+					factor = 20
+				}
+				add_war_support = 0.1
+				HGR = {
+					puppet = DEN
+				}
+				hidden_effect = {
+					complete_national_focus = DEN_Fight_for_the_Heer
+				}
+			}
+
+			option = {
+				name = twrdenmark.7.b
+				ai_chance = {
+					factor = 50
+				}
+				add_stability = 0.1
+				hidden_effect = {
+					complete_national_focus = DEN_Danish_Neutrality
+				}
+			}
+		}
+
+		country_event = {
+			id = twrdenmark.8 #German Denmark Occupation
+			immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.8"}
+			title = twrdenmark.8.t
+			desc = twrdenmark.8.d
+			picture = GFX_report_event_heer_victory
+
+			is_triggered_only = yes
+
+			fire_only_once = yes
+
+			option = {
+				name = twrdenmark.8.a
+				ai_chance = {
+					factor = 50
+				}
+				add_political_power = 50
+				add_war_support = 0.05
+				add_stability = 0.05
+				set_country_flag = DEN_FASH_OCC
+			}
+		}
+
+
+		country_event = {
+			id = twrdenmark.9 #Election
+			immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.8"}
+			title = twrdenmark.9.t
+			desc = twrdenmark.9.d
+			picture = GFX_report_event_election_vote
+
+			is_triggered_only = yes
+
+			fire_only_once = yes
+
+			option = { #soc dems
+				name = twrdenmark.9.a
+				ai_chance = {
+					factor = 100
+				}
+				add_popularity = {
+					ideology = social_democrat
+					popularity = 0.3
+				}
+				set_politics = {
+					ruling_party = social_democrat
+					elections_allowed = yes
+					election_frequency = 48
+				}
+				add_ideas = established_democracy 
+				add_stability = 0.15
+				remove_ideas = DEN_Scaveniusisme
+		
+			}
+			option = { #conservatives
+			name = twrdenmark.9.b
+			ai_chance = {
+				factor = 50
+			}
+			add_popularity = {
+				ideology = conservative
+				popularity = 0.3
+			}
+			set_politics = {
+				ruling_party = conservative
+				elections_allowed = yes
+				election_frequency = 48
+			}
+			add_ideas = established_democracy 
+			add_stability = 0.15
+			remove_ideas = DEN_Scaveniusisme
+	
+		    }
+			option = { #libs
+			name = twrdenmark.9.c
+			ai_chance = {
+				factor = 50
+			}
+			add_popularity = {
+				ideology = liberal
+				popularity = 0.3
+			}
+			set_politics = {
+				ruling_party = liberal
+				elections_allowed = yes
+				election_frequency = 48
+			}
+			add_ideas = established_democracy 
+			add_stability = 0.15
+			remove_ideas = DEN_Scaveniusisme
+	
+		    }
+		}
+
+		country_event = {
+			id = twrdenmark.10 #Nordic Council Invitation
+			immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.10"}
+			title = twrdenmark.10.t
+			desc = twrdenmark.10.d
+			picture = GFX_report_event_DEN_Nordic_flags
+
+			is_triggered_only = yes
+			fire_only_once = no
+
+			option = {
+			 trigger = {
+				OR = {
+				 is_democratic = yes 
+				 has_government = socialist
+				}
+				}
+				name = twrdenmark.10.a
+				ai_chance = {
+					factor = 50
+				}
+				add_ideas = DEN_Nordic_Council_idea
+				add_political_power = 10
+				reverse_add_opinion_modifier = {
+						target = PREV
+						modifier = large_increase 
+				}
+				
+			}
+			
+			option = {
+				name = twrdenmark.10.b #No thanks
+				ai_chance = {
+					factor = 0
+				}
+
+			}
+		}
+
+
+		
+
+
+		country_event = {
+			id = twrdenmark.11 #Out of the closet
+			immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.8"}
+			title = twrdenmark.11.t
+			desc = twrdenmark.11.d
+			picture = GFX_report_event_DEN_resistance
+
+			is_triggered_only = yes
+
+			fire_only_once = yes
+
+			option = {
+				name = twrdenmark.11.a
+				add_political_power = -10
+				create_corps_commander = {
+					name = "Peder Valdemar Tøger Ahnfeldt-Mollerup"
+					portrait_path = "gfx/leaders/DEN/Peder_Valdemar_Tøger_Ahnfeldt-Mollerup.dds"
+					traits = { commando }
+					skill = 3
+					attack_skill = 2
+					defense_skill = 3
+					planning_skill = 4
+					logistics_skill = 2
+				}
+				create_corps_commander = {
+					name = "Ole Lippmann"
+					portrait_path = "gfx/leaders/DEN/Ole_Lippmann.dds"
+					traits = { commando }
+					skill = 2
+					attack_skill = 2
+					defense_skill = 2
+					planning_skill = 3
+					logistics_skill = 2
+				}
+			}
+
+		}
+
+		country_event = {
+			id = twrdenmark.12 #Starting Event
+			immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.8"}
+			title = twrdenmark.12.t
+			desc = twrdenmark.12.d
+			picture = GFX_report_event_DEN_DNSP_girl
+
+			is_triggered_only = yes
+
+			fire_only_once = yes
+
+			option = {
+				name = twrdenmark.12.a
+			}
+
+		}
+
+
+		country_event = {
+			id = twrdenmark.13 #Denmark requests control of Greenland
+			immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.8"}
+			title = twrdenmark.13.t
+			desc = twrdenmark.13.d
+			picture = GFX_report_event_greenland
+
+			is_triggered_only = yes
+
+			fire_only_once = yes
+
+			option = {
+				name = twrdenmark.13.a #sure have it back
+				ai_chance = {
+					factor = 100
+				}
+				DEN = { country_event = { id = twrdenmark.14 days = 2 } }
+				reverse_add_opinion_modifier = {
+					target = DEN
+					modifier = small_increase
+				}
+			}
+
+			option = {
+				name = twrdenmark.13.b #we'll buy it off you
+				ai_chance = {
+					factor = 20
+				}
+				DEN = { country_event = { id = twrdenmark.15 days = 2 } }
+
+			}
+
+			option = {
+				name = twrdenmark.13.c #ours now suckas
+				ai_chance = {
+					factor = 0
+				}
+				reverse_add_opinion_modifier = {
+					target = DEN
+					modifier = large_decrease
+				}
+
+
+			}
+
+		}
+
+		country_event = {
+			id = twrdenmark.14 #Return of Greenland
+			immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.8"}
+			title = twrdenmark.14.t
+			desc = twrdenmark.14.d
+			picture = GFX_report_event_greenland
+
+			is_triggered_only = yes
+
+			fire_only_once = yes
+
+			option = {
+				name = twrdenmark.14.a
+				DEN = {
+					transfer_state = 841
+					transfer_state = 101
+				}
+				news_event = twrdenmarknews.6
+			}
+
+		}
+		country_event = {
+			id = twrdenmark.15 #america wants to buy greenland
+			immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.8"}
+			title = twrdenmark.15.t
+			desc = twrdenmark.15.d
+			picture = GFX_report_event_greenland
+
+			is_triggered_only = yes
+
+			fire_only_once = yes
+
+			option = { #No, gib greenland
+				name = twrdenmark.15.a
+				USA = { country_event = { id = twrdenmark.16 days = 2 } }
+
+			}
+			option = { #Alright, gib money
+				name = twrdenmark.15.b
+				add_offsite_building = { type = industrial_complex level = 3 }
+				841 = {  remove_claim_by = DEN }
+				101 = {  remove_claim_by = DEN }
+				news_event = twrdenmarknews.7
+
+			}
+
+		}
+
+		country_event = {
+			id = twrdenmark.16 #Denmark still wants Greenland
+			immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.8"}
+			title = twrdenmark.16.t
+			desc = twrdenmark.16.d
+			picture = GFX_report_event_greenland
+
+			is_triggered_only = yes
+
+			fire_only_once = yes
+
+			option = { #fine, have it back
+				name = twrdenmark.16.a
+				ai_chance = {
+					factor = 20
+				}
+					DEN = { country_event = { id = twrdenmark.14 days = 2 } }
+			}
+			option = { #yeah, i think we'll just keep it
+				name = twrdenmark.13.c
+				ai_chance = {
+					factor = 8
+				}
+				reverse_add_opinion_modifier = {
+					target = DEN
+					modifier = large_decrease
+				}
+			}
+
+		}
+
+
+		country_event = {
+			id = twrdenmark.18 #Nordic Country ascension to Nordic Alliance
+			immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.18"}
+			title = twrdenmark.18.t
+			desc = twrdenmark.18.d
+			picture = GFX_report_event_DEN_Nordic_flags
+
+			is_triggered_only = yes
+			fire_only_once = no
+
+			option = {
+				name = twrdenmark.18.a
+				
+
+			}
+			
+		}
+
+
+		country_event = {
+			id = twrdenmark.17 #Nordic Country ascension to Nordic Alliance
+			immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmark.17"}
+			title = twrdenmark.17.t
+			desc = twrdenmark.17.d
+			picture = GFX_report_event_DEN_Nordic_flags
+
+			trigger = {
+				AND = {
+				 has_idea = DEN_Nordic_Council_idea 
+				 is_in_faction = no
+				}
+			}
+
+			is_triggered_only = yes
+			fire_only_once = no
+
+			option = {
+				name = twrdenmark.17.a
+				   ai_chance = {
+					   factor = 50
+				   }
+				   DEN = { add_to_faction = ROOT }
+				   DEN = { country_event = { id = twrdenmark.18 days = 2 } }
+   
+			}
+			option = {
+				name = twrdenmark.17.b
+				   ai_chance = {
+					   factor = 0
+				   }
+			}
+			
+		}
+
+		news_event = {#Heer crushes protestors
+			id = twrdenmarknews.1
+			immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmarknews.1"}
+			title = twrdenmarknews.1.t
+			desc = twrdenmarknews.1.d
+			picture = GFX_news_event_danish_rebellion_crushed
+
+			is_triggered_only = yes
+			major = yes
+			show_major = {
+			has_country_flag = NEWS_EVENTS_EUROPE_FLAG
+			}
+
+			option = {
+				name = twrdenmarknews.1.a
+			}
+		}
+		news_event = {#SS crushes protestors
+			id = twrdenmarknews.2
+			immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmarknews.2"}
+			title = twrdenmarknews.2.t
+			desc = twrdenmarknews.2.d
+			picture = GFX_news_event_waffen_ss_in_denmark
+			show_major = {
+			has_country_flag = NEWS_EVENTS_EUROPE_FLAG
+			}
+			is_triggered_only = yes
+			major = yes
+			
+
+			option = {
+				name = twrdenmarknews.2.a
+			}
+		}
+		news_event = {#King Returns
+			id = twrdenmarknews.3
+			immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmarknews.3"}
+			title = twrdenmarknews.3.t
+			desc = twrdenmarknews.3.d
+			picture = GFX_news_event_monarchy_returns_to_denmark
+
+			is_triggered_only = yes
+			major = yes
+			show_major = {
+			has_country_flag = NEWS_EVENTS_EUROPE_FLAG
+			}
+
+			option = {
+				name = twrdenmarknews.3.a
+			}
+		}
+		news_event = {#TA Invasion of Denmark
+			id = twrdenmarknews.4
+			immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmarknews.4"}
+			title = twrdenmarknews.4.t
+			desc = twrdenmarknews.4.d
+			picture = GFX_news_event_ta_invasion_denmark
+
+			is_triggered_only = yes
+			major = yes
+
+			option = {
+				name = twrdenmarknews.4.a
+			}
+		}
+
+		news_event = {#Nordic Council formed
+		id = twrdenmarknews.5
+		immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmarknews.4"}
+		title = twrdenmarknews.5.t
+		desc = twrdenmarknews.5.d
+		picture = GFX_news_event_danish_nordic_council
+
+		is_triggered_only = yes
+		major = yes
+		show_major = {
+			has_country_flag = NEWS_EVENTS_EUROPE_FLAG
+			}
+
+		option = {
+			name = twrdenmarknews.5.a
+		}
+	}
+
+	news_event = { #Greenland Returned
+	id = twrdenmarknews.6
+	immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmarknews.6"}
+	title = twrdenmarknews.6.t
+	desc = twrdenmarknews.6.d
+	picture = GFX_news_event_greenland
+
+	is_triggered_only = yes
+	major = yes
+	show_major = {
+		has_country_flag = NEWS_EVENTS_EUROPE_FLAG
+	}
+
+	option = {
+		name = twrdenmarknews.6.a
+		}
+	}
+
+   news_event = { #Greenland Purchased
+   id = twrdenmarknews.7
+   immediate = {log = "[GetDateText]: [Root.GetName]: event twrdenmarknews.7"}
+   title = twrdenmarknews.7.t
+   desc = twrdenmarknews.7.d
+   picture = GFX_news_event_greenland
+
+   is_triggered_only = yes
+   major = yes
+   show_major = {
+		has_country_flag = NEWS_EVENTS_EUROPE_FLAG
+	}
+
+   option = {
+	   name = twrdenmarknews.7.a
+		}
+	}

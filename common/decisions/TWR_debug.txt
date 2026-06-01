@@ -1,0 +1,184 @@
+debug_decisions = {
+	debug_decisions_toggle = {
+		cost = freedec?0
+		days_remove = 0
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = {
+					has_global_flag = TWR_ENABLE_DEBUG_DEC
+				}
+				clr_global_flag = TWR_ENABLE_DEBUG_DEC
+			}
+			else = {
+				set_global_flag = TWR_ENABLE_DEBUG_DEC
+			}
+		}
+	}
+	debug_kill_hitler = {
+		cost = freedec?0
+		visible = {
+			has_global_flag = TWR_ENABLE_DEBUG_DEC
+			is_ai = no
+		}
+		complete_effect = {
+			GER = {
+				country_event = hidnews.6
+			}
+		}
+	}
+	debug_toggle_ETC_Member = {
+		cost = freedec?0
+		visible = {
+			is_debug = yes
+			is_ai = no
+		}
+		complete_effect = {
+			if = {
+				limit = { NOT = { has_country_flag = ETC_Member } }
+				set_country_flag = ETC_Member
+				add_dynamic_modifier = {
+					modifier = GER_ETC
+				}
+				country_event = twrETC.2
+			}
+			else = {
+				clr_country_flag = ETC_Member
+			}
+
+		}
+	}
+	debug_clr_global_ETC_dec = {
+		cost = freedec?0
+		visible = {
+			is_debug = yes
+			is_ai = no
+		}
+		complete_effect = {
+			clr_global_flag = ONGOING_ETC_APPLICATION_GLOBAL
+
+		}
+	}
+
+	debug_DDR_wtf = {
+		cost = freedec?0
+		visible = {
+			is_debug = yes
+			is_ai = no
+		}
+		complete_effect = {
+			USA = { add_to_faction = DDR }
+			#USA = { remove_from_faction = DDR }
+
+		}
+	}
+	debug_toggle_ETC_President = {
+		cost = freedec?0
+		visible = {
+			is_debug = yes
+			is_ai = no
+		}
+		complete_effect = {
+			if = {
+				limit = { NOT = { has_country_flag = ETC_President } }
+				set_country_flag = ETC_President
+				country_event = twrETC.5
+			}
+			else = {
+				clr_country_flag = ETC_President
+			}
+
+		}
+	}
+	debug_make_big_ETC = {
+		cost = freedec?0
+		visible = {
+			is_debug = yes
+			is_ai = no
+		}
+		complete_effect = {
+			GER = { set_country_flag = ETC_Member set_country_flag = ETC_President }
+			add_to_array = { global.ETC_Members = GER }
+			FRA = { set_country_flag = ETC_Member }
+			add_to_array = { global.ETC_Members = FRA }
+			RUK = { set_country_flag = ETC_Member }
+			add_to_array = { global.ETC_Members = RUK }
+			DEN = { set_country_flag = ETC_Member }
+			add_to_array = { global.ETC_Members = DEN }
+			ROS = { set_country_flag = ETC_Member }
+			add_to_array = { global.ETC_Members = ROS }
+			NOR = { set_country_flag = ETC_Member }
+			add_to_array = { global.ETC_Members = NOR }
+			DEN = { set_country_flag = ETC_Member }
+			add_to_array = { global.ETC_Members = DEN }
+			SWE = { set_country_flag = ETC_Member }
+			add_to_array = { global.ETC_Members = SWE }
+		}
+	}
+	debug_collapse_ENG = {
+		cost = freedec?0
+		visible = {
+			has_global_flag = TWR_ENABLE_DEBUG_DEC
+			is_ai = no
+		}
+		complete_effect = {
+			ENG = {
+				TA_collapse_british_empire = yes
+			}
+		}
+	}
+	debug_collapse_TA_GER = {
+		cost = freedec?0
+		visible = {
+			has_global_flag = TWR_ENABLE_DEBUG_DEC
+			is_ai = no
+		}
+		available = {
+			GER = {
+				has_war_with = USA
+			}
+		}
+		complete_effect = {
+			GER = {
+				save_event_target_as = ta_defeated_by
+			}
+			TA_collapse = yes
+		}
+	}
+	debug_collapse_TA_SOV = {
+		cost = freedec?0
+		visible = {
+			has_global_flag = TWR_ENABLE_DEBUG_DEC
+			is_ai = no
+		}
+		available = {
+			SOV = {
+				has_war_with = USA
+			}
+		}
+		complete_effect = {
+			SOV = {
+				save_event_target_as = ta_defeated_by
+			}
+			TA_collapse = yes
+		}
+	}
+	debug_toggle_russia_decisions = {
+		cost = freedec?0
+		visible = {
+			has_global_flag = TWR_ENABLE_DEBUG_DEC
+			is_ai = no
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					has_global_flag = TWR_RUSSIA_DEBUG_ENABLED
+				}
+				clr_global_flag = TWR_RUSSIA_DEBUG_ENABLED
+				else = {
+					set_global_flag = TWR_RUSSIA_DEBUG_ENABLED
+				}
+			}
+		}
+	}
+}

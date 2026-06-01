@@ -1,0 +1,20 @@
+state={
+	id=977
+	name="STATE_977"
+	history={
+		owner = TRV
+		buildings = {
+			infrastructure = 4
+
+		}
+		add_core_of = SOV
+
+	}
+	provinces={
+		498 3461 3475 3487 6486 6516 9440 9455 11429 11447 11579 
+	}
+	manpower=143410
+	buildings_max_level_factor=1.000
+	local_supplies=1.000
+	state_category=rural
+}

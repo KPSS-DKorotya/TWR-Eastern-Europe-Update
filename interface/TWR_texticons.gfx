@@ -1,0 +1,5195 @@
+spriteTypes = {	
+	
+	spriteType = {
+		name = "GFX_Red_Wings_icon"
+		texturefile = "gfx/texticons/Red_Wings_icon.tga"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_twropiumtrail_7_c_body"
+		texturefile = "gfx/texticons/twropiumtrail_7_c_body.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_FN_icon"
+		texturefile = "gfx/texticons/FN_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_autonomy_texticon"
+		texturefile = "gfx/texticons/autonomy_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_supply_texticon"
+		texturefile = "gfx/texticons/supply_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_convoy_texticon"
+		texturefile = "gfx/texticons/convoy_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_mapicon_port_strike_result_text"
+		texturefile = "gfx/texticons/mapicon_port_strike_result_text.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_wing_rebase_status_texticon"
+		textureFile = "gfx/texticons/wing_rebase_status_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_national_unity_texticon"
+		texturefile = "gfx/texticons/national_unity_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_stability_texticon"
+		texturefile = "gfx/texticons/stability_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_manpower_texticon"
+		texturefile = "gfx/texticons/manpower_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_gun_texticon"
+		texturefile = "gfx/texticons/gun_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_organization_texticon"
+		texturefile = "gfx/texticons/organization_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_strenght_texticon"
+		texturefile = "gfx/texticons/strenght_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_windmill_button"
+		texturefile = "gfx/texticons/windmill_button.dds"
+	}
+
+	spriteType = {
+		name = "GFX_mission_efficiency_strip"
+		texturefile = "gfx/texticons/mission_efficiency_strip.dds"
+		legacy_lazy_load = no
+		noOfFrames = 3
+	}
+
+	spriteType = {
+		name = "GFX_civ_factory_output"
+		texturefile = "gfx/texticons/civ_factory_output.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_civ_factory"
+		texturefile = "gfx/texticons/civ_factory.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_decrease_texticon"
+		texturefile = "gfx/texticons/decrease_texticon.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_increase_texticon"
+		texturefile = "gfx/texticons/increase_texticon.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_decrease_reversed_texticon"
+		texturefile = "gfx/texticons/decrease_reversed_texticon.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_increase_reversed_texticon"
+		texturefile = "gfx/texticons/increase_reversed_texticon.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_infinity_icon"
+		texturefile = "gfx/texticons/infinity_icon.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_army_experience"
+		texturefile = "gfx/texticons/army_experience_20x20.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_victory_points"
+		texturefile = "gfx/texticons/victory_point_texticon.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_navy_experience"
+		texturefile = "gfx/texticons/navy_experience_20x20.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_air_experience"
+		texturefile = "gfx/texticons/air_experience_20x20.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_locked"
+		texturefile = "gfx/texticons/locked.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_pol_power"
+		texturefile = "gfx/texticons/pol_power_20x20.dds"
+		legacy_lazy_load = no
+	}
+
+	#### unit texticons
+
+	spriteType = {
+		name = "GFX_unit_anti_tank_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_anti_tank_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_rocket_artillery_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_rocket_artillery_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_artillery_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_artillery_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_anti_air_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_anti_air_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}		
+	
+	spriteType = {
+		name = "GFX_unit_anti_air_icon_small"
+		texturefile = "gfx/texticons/support_AA_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_artillery_icon_small"
+		texturefile = "gfx/texticons/support_art_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}		
+	
+	spriteType = {
+		name = "GFX_unit_rocket_artillery_icon_small"
+		texturefile = "gfx/texticons/support_rocket_art_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_anti_tank_icon_small"
+		texturefile = "gfx/texticons/support_AT_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}		
+	
+	spriteType = {
+		name = "GFX_unit_engineer_icon_small"
+		texturefile = "gfx/texticons/support_engineer_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}		
+	
+	spriteType = {
+		name = "GFX_unit_field_hospital_icon_small"
+		texturefile = "gfx/texticons/support_field_hospital_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}		
+	
+	spriteType = {
+		name = "GFX_unit_military_police_icon_small"
+		texturefile = "gfx/texticons/support_military_police_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}		
+	
+	spriteType = {
+		name = "GFX_unit_signal_company_icon_small"
+		texturefile = "gfx/texticons/support_signal_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_maintenance_company_icon_small"
+		texturefile = "gfx/texticons/support_maintenance_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_logistics_company_icon_small"
+		texturefile = "gfx/texticons/support_logistics_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}	
+	
+	spriteType = {
+		name = "GFX_nato_unit_motorized_artillery_icon_small"
+		texturefile = "gfx/texticons/nato_unit_motorized_artillery_icon_small.dds"
+		legacy_lazy_load = no
+	}		
+	
+	spriteType = {
+		name = "GFX_nato_unit_recon_icon_small"
+		texturefile = "gfx/texticons/nato_unit_recon_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+	
+	spriteType = {
+		name = "GFX_nato_unit_paratrooper_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+	
+	spriteType = {
+		name = "GFX_nato_unit_mechanized_icon_small"
+		texturefile = "gfx/texticons/nato_unit_mechanized_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+	
+	spriteType = {
+		name = "GFX_nato_unit_marine_icon_small"
+		texturefile = "gfx/texticons/nato_unit_marine_icon_small.dds"
+		legacy_lazy_load = no
+	}		
+	
+	spriteType = {
+		name = "GFX_nato_unit_motorized_icon_small"
+		texturefile = "gfx/texticons/nato_unit_motorized_icon_small.dds"
+		legacy_lazy_load = no
+	}		
+
+	spriteType = {
+		name = "GFX_nato_unit_SS_motorized_icon_small"
+		texturefile = "gfx/texticons/nato_unit_motorized_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+	
+	spriteType = {
+		name = "GFX_nato_unit_heavy_armor_icon_small"
+		texturefile = "gfx/texticons/nato_unit_heavy_armor_icon_small.dds"
+		legacy_lazy_load = no
+	}		
+	
+	spriteType = {
+		name = "GFX_nato_unit_rocket_artillery_icon_small"
+		texturefile = "gfx/texticons/nato_unit_rocket_artillery_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+	
+	spriteType = {
+		name = "GFX_nato_unit_modern_armor_icon_small"
+		texturefile = "gfx/texticons/nato_unit_modern_armor_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+	
+	spriteType = {
+		name = "GFX_nato_unit_light_armor_icon_small"
+		texturefile = "gfx/texticons/nato_unit_light_armor_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+	
+	spriteType = {
+		name = "GFX_nato_unit_artillery_icon_small"
+		texturefile = "gfx/texticons/nato_unit_artillery_icon_small.dds"
+		legacy_lazy_load = no
+	}		
+	
+	spriteType = {
+		name = "GFX_nato_unit_anti_air_icon_small"
+		texturefile = "gfx/texticons/nato_unit_anti_air_icon_small.dds"
+		legacy_lazy_load = no
+	}		
+	
+	spriteType = {
+		name = "GFX_nato_unit_mountaineers_icon_small"
+		texturefile = "gfx/texticons/nato_unit_mountaineers_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+	
+	spriteType = {
+		name = "GFX_nato_unit_infantry_icon_small"
+		texturefile = "gfx/texticons/nato_unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+	
+	spriteType = {
+		name = "GFX_nato_unit_super_heavy_armor_icon_small"
+		texturefile = "gfx/texticons/nato_unit_super_heavy_armor_icon_small.dds"
+		legacy_lazy_load = no
+	}		
+	
+	spriteType = {
+		name = "GFX_nato_unit_engineer_icon_small"
+		texturefile = "gfx/texticons/nato_unit_engineer_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+	
+	spriteType = {
+		name = "GFX_nato_unit_medium_armor_icon_small"
+		texturefile = "gfx/texticons/nato_unit_medium_armor_icon_small.dds"
+		legacy_lazy_load = no
+	}		
+	
+	spriteType = {
+		name = "GFX_nato_unit_cavalry_icon_small"
+		texturefile = "gfx/texticons/nato_unit_cavalry_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+
+	spriteType = {
+		name = "GFX_nato_unit_SS_cavalry_icon_small"
+		texturefile = "gfx/texticons/nato_unit_cavalry_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+		
+	spriteType = {
+		name = "GFX_nato_unit_anti_tank_icon_small"
+		texturefile = "gfx/texticons/nato_unit_anti_tank_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+
+	spriteType = {
+		name = "GFX_unit_motorized_rocket_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_motorized_artillery_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_paratrooper_icon_small"
+		texturefile = "gfx/texticons/unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_recon_icon_small"
+		texturefile = "gfx/texticons/unit_recon_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_anti_tank_icon_small"
+		texturefile = "gfx/texticons/support_AT_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_rocket_artillery_icon_small"
+		texturefile = "gfx/texticons/support_rocket_art_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_artillery_icon_small"
+		texturefile = "gfx/texticons/support_art_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_infantry_icon_small"
+		texturefile = "gfx/texticons/unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}		
+	
+	spriteType = {
+		name = "GFX_unit_cavalry_icon_small"
+		texturefile = "gfx/texticons/unit_cavalry_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}		
+	spriteType = {
+		name = "GFX_unit_SS_cavalry_icon_small"
+		texturefile = "gfx/texticons/unit_cavalry_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_anti_air_icon_small"
+		texturefile = "gfx/texticons/support_AA_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}	
+
+	spriteType = {
+		name = "GFX_unit_mechanized_icon_small"
+		texturefile = "gfx/texticons/unit_mechanized_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {
+		name = "GFX_unit_motorized_icon_small"
+		texturefile = "gfx/texticons/unit_motorized_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}		
+	spriteType = {
+		name = "GFX_unit_SS_motorized_icon_small"
+		texturefile = "gfx/texticons/unit_motorized_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_mountaineers_icon_small"
+		texturefile = "gfx/texticons/unit_mountaineers_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}		
+	
+	spriteType = {
+		name = "GFX_unit_marine_icon_small"
+		texturefile = "gfx/texticons/unit_marine_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}		
+
+	spriteType = {
+		name = "GFX_unit_modern_sp_anti_air_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_modern_armor_icon_AA_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}		
+	
+	spriteType = {
+		name = "GFX_unit_modern_tank_destroyer_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_modern_armor_icon_AT_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_modern_sp_artillery_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_modern_armor_icon_art_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {
+		name = "GFX_unit_modern_armor_icon_small"
+		texturefile = "gfx/texticons/unit_modern_armor_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}	
+
+	spriteType = {
+		name = "GFX_unit_super_heavy_sp_anti_air_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_super_heavy_armor_icon_AA_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_super_heavy_tank_destroyer_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_super_heavy_armor_icon_AT_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_super_heavy_sp_artillery_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_super_heavy_armor_icon_art_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {
+		name = "GFX_unit_super_heavy_armor_icon_small"
+		texturefile = "gfx/texticons/unit_super_heavy_armor_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}	
+
+	spriteType = {
+		name = "GFX_unit_heavy_sp_anti_air_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_heavy_armor_icon_AA_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}		
+	
+	spriteType = {
+		name = "GFX_unit_heavy_tank_destroyer_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_heavy_armor_icon_AT_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_heavy_sp_artillery_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_heavy_armor_icon_art_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {
+		name = "GFX_unit_heavy_armor_icon_small"
+		texturefile = "gfx/texticons/unit_heavy_armor_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+
+	spriteType = {
+		name = "GFX_unit_medium_sp_anti_air_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_medium_armor_icon_AA_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}		
+	
+	spriteType = {
+		name = "GFX_unit_medium_tank_destroyer_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_medium_armor_icon_AT_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_medium_sp_artillery_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_medium_armor_icon_art_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_medium_armor_icon_small"
+		texturefile = "gfx/texticons/unit_medium_armor_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}	
+
+	spriteType = {
+		name = "GFX_unit_light_sp_anti_air_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_light_armor_icon_art_AA_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}		
+	
+	spriteType = {
+		name = "GFX_unit_light_tank_destroyer_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_light_armor_icon_art_AT_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}	
+	
+	spriteType = {
+		name = "GFX_unit_light_sp_artillery_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_light_armor_icon_art_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {
+		name = "GFX_unit_light_armor_icon_small"
+		texturefile = "gfx/texticons/unit_light_armor_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {
+		name = "GFX_unit_bicycle_battalion_icon_small"
+		texturefile = "gfx/texticons/unit_bicycle_infantry_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {
+		name = "GFX_production_cost"
+		texturefile = "gfx/texticons/production_cost.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_navprod_cost"
+		texturefile = "gfx/texticons/production_naval_cost.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_ship_battle_cruiser_icon_small"
+		texturefile = "gfx/texticons/ship_battlecruiser_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_ship_battleship_icon_small"
+		texturefile = "gfx/texticons/ship_battleship_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_ship_carrier_icon_small"
+		texturefile = "gfx/texticons/ship_carrier_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_ship_destroyer_icon_small"
+		texturefile = "gfx/texticons/ship_destroyer_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_ship_heavy_cruiser_icon_small"
+		texturefile = "gfx/texticons/ship_heavy_cruiser_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_ship_light_cruiser_icon_small"
+		texturefile = "gfx/texticons/ship_light_cruiser_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_ship_sh_battleship_icon_small"
+		texturefile = "gfx/texticons/ship_sh_battleship_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_ship_submarine_icon_small"
+		texturefile = "gfx/texticons/ship_submarine_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_ship_transport_icon_small"
+		texturefile = "gfx/texticons/ship_transport_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_prod_eff"
+		texturefile = "gfx/texticons/efficiency_texticon.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_prod_eff_cap"
+		texturefile = "gfx/texticons/efficiency_cap_texticon.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_tech_mod"
+		texturefile = "gfx/texticons/technology_texticon.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_pol_idea"
+		texturefile = "gfx/texticons/pol_idea_texticon.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_trigger_no"
+		texturefile = "gfx/texticons/trigger_no.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_trigger_yes"
+		texturefile = "gfx/texticons/trigger_yes.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_infrastructure_texticon"
+		texturefile = "gfx/texticons/infrastructure_texticon.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_right_arrow"
+		texturefile = "gfx/texticons/right_arrow_texticon.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_decision_icon_small"
+		texturefile = "gfx/texticons/decision_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_location_pointer"
+		texturefile = "gfx/texticons/location_pointer.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_divisions"
+		texturefile = "gfx/texticons/divisions.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_daynight"
+		texturefile = "gfx/texticons/daynight_text.dds"
+		noOfFrames = 2
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_temperature"
+		texturefile = "gfx/texticons/temperature_text.dds"
+		noOfFrames = 4
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_weather"
+		texturefile = "gfx/texticons/weather_text.dds"
+		noOfFrames = 6
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nsdap_icon"
+		texturefile = "gfx/texticons/nsdap_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_hitler_poster"
+		texturefile = "gfx/texticons/hitler_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SSPRSP_icon"
+		texturefile = "gfx/texticons/SSPRSP_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ikl_icon"
+		texturefile = "gfx/texticons/ikl_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_puolustusvoimat_icon"
+		texturefile = "gfx/texticons/puolustusvoimat_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_maalaisliitto_icon"
+		texturefile = "gfx/texticons/maalaisliitto_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_edistyspuolue_icon"
+		texturefile = "gfx/texticons/edistyspuolue_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SDP_icon"
+		texturefile = "gfx/texticons/SDP_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_skp_icon"
+		texturefile = "gfx/texticons/skp_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_NEW_ORDER_TEXTICON"
+		texturefile = "gfx/texticons/NEW_ORDER_TEXTICON.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_MED_PACT_TEXTICON"
+		texturefile = "gfx/texticons/MED_PACT_TEXTICON.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TA_texticon"
+		texturefile = "gfx/texticons/TA_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KOMMISSARFRONT"
+		texturefile = "gfx/texticons/KOMMISSARFRONT.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ANTI_GERMAN_FRONT"
+		texturefile = "gfx/texticons/ANTI_GERMAN_FRONT.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_HGR_NEW_ORDER"
+		texturefile = "gfx/texticons/HGR_NEW_ORDER.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_REFORMED_GERMAN_FACTION"
+		texturefile = "gfx/texticons/REFORMED_GERMAN_FACTION.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_minsk_faction_icon"
+		texturefile = "gfx/texticons/minsk_faction_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_baltic_faction"
+		texturefile = "gfx/texticons/baltic_faction.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Anti_Nazi_Front"
+		texturefile = "gfx/texticons/Anti_Nazi_Front.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_RKA_Soviet_Faction"
+		texturefile = "gfx/texticons/RKA_Soviet_Faction.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Southern_Nationalists_Faction"
+		texturefile = "gfx/texticons/Southern_Nationalists_Faction.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_UNC_FACTION"
+		texturefile = "gfx/texticons/UNC_FACTION.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SOUTHREVOLT"
+		texturefile = "gfx/texticons/SOUTHREVOLT.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_COMINTERN"
+		texturefile = "gfx/texticons/COMINTERN.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TRV_Socialist_Alliance"
+		texturefile = "gfx/texticons/TRV_Socialist_Alliance.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_GERMAN_UNITED_FRONT"
+		texturefile = "gfx/texticons/GERMAN_UNITED_FRONT.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_RUS_LIBERATION_FRONT"
+		texturefile = "gfx/texticons/RUS_LIBERATION_FRONT.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Iberian_Pact"
+		texturefile = "gfx/texticons/Iberian_Pact.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Indian_Unity_League"
+		texturefile = "gfx/texticons/Indian_Unity_League.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_White_Russian_Front"
+		texturefile = "gfx/texticons/White_Russian_Front.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_The_Belgrade_Pact"
+		texturefile = "gfx/texticons/The_Belgrade_Pact.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_COMECON"
+		texturefile = "gfx/texticons/COMECON.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_RIBBENTROP_FACTION"
+		texturefile = "gfx/texticons/RIBBENTROP_FACTION.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KMT_NANJING_FACTION"
+		texturefile = "gfx/texticons/KMT_NANJING_FACTION.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SOUTHERN_ALLIANCE_MTR"
+		texturefile = "gfx/texticons/SOUTHERN_ALLIANCE_MTR.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ROM_burcharest_pact"
+		texturefile = "gfx/texticons/ROM_burcharest_pact.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SER_belgrade_Pact"
+		texturefile = "gfx/texticons/SER_belgrade_Pact.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Democratic_Coalition"
+		texturefile = "gfx/texticons/Democratic_Coalition.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_RUSSIAN_UNITED_FRONT"
+		texturefile = "gfx/texticons/RUSSIAN_UNITED_FRONT.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_IND_The_Indochinese_Comintern"
+		texturefile = "gfx/texticons/IND_The_Indochinese_Comintern.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_The_Tirana_Pact"
+		texturefile = "gfx/texticons/The_Tirana_Pact.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_faction_man"
+		texturefile = "gfx/texticons/faction_man.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_socialist_international_icon"
+		texturefile = "gfx/texticons/socialist_international_icon.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_VIN_FACTION_TEXTICON"
+		texturefile = "gfx/texticons/VIN_FACTION_TEXTICON.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_BURMESE_NATIONAL_GOVERNMENT"
+		texturefile = "gfx/texticons/BURMESE_NATIONAL_GOVERNMENT.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SOCIALIST_FACTION"
+		texturefile = "gfx/texticons/SOCIALIST_FACTION.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_UAS_FACTION"
+		texturefile = "gfx/texticons/UAS_faction.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CAIRO_PACT_FACTION"
+		texturefile = "gfx/texticons/cairo_pact_faction.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_IRQ_FACTION"
+		texturefile = "gfx/texticons/IRQ_faction.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_FEDERALIST_FACTION"
+		texturefile = "gfx/texticons/FEDERALIST_FACTION.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_funny_black_sun"
+		texturefile = "gfx/texticons/funny_black_sun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_military_government_icon"
+		texturefile = "gfx/texticons/military_government_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nsf_icon"
+		texturefile = "gfx/texticons/nsf_icon.dds"
+		legacy_lazy_load = no
+	}       
+	
+	spriteType = {
+		name = "GFX_map_coats_of_arms_sicily"
+		texturefile = "gfx/texticons/map_coats_of_arms_sicily.tga"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_labour_icon"
+		texturefile = "gfx/texticons/labour_icon.tga"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_windsor_icon"
+		texturefile = "gfx/texticons/windsor_icon.tga"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_liberals_icon"
+		texturefile = "gfx/texticons/liberals_icon.tga"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_NDP_icon"
+		texturefile = "gfx/texticons/NDP_icon.tga"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+                name = "GFX_ccf_icon"
+		texturefile = "gfx/texticons/ccf_icon.tga"
+		legacy_lazy_load = no
+        }
+	spriteType = {
+		name = "GFX_conpro_icon"
+		texturefile = "gfx/texticons/conpro_icon.tga"
+		legacy_lazy_load = no
+        }
+	spriteType = {
+		name = "GFX_social_icon"
+		texturefile = "gfx/texticons/social_icon.tga"
+		legacy_lazy_load = no
+        }
+	spriteType = {
+		name = "GFX_liberal_icon"
+		texturefile = "gfx/texticons/liberal_icon.tga"
+		legacy_lazy_load = no
+        }
+        spriteType = {
+		name = "GFX_tory_icon"
+		texturefile = "gfx/texticons/tory_icon.tga"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unionist_icon"
+		texturefile = "gfx/texticons/unionist_icon.tga"
+		legacy_lazy_load = no
+	}
+    
+	spriteType = {
+		name = "GFX_republican_icon"
+		texturefile = "gfx/texticons/republican_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_kuomin_icon"
+		texturefile = "gfx/texticons/kuomin_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_huangpu_clique"
+		texturefile = "gfx/texticons/huangpu_clique.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_cc_faction"
+		texturefile = "gfx/texticons/cc_faction.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_guangxi_clique"
+		texturefile = "gfx/texticons/guangxi_clique.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_pol_science_clique"
+		texturefile = "gfx/texticons/pol_science_clique.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_chi_blueshirts"
+		texturefile = "gfx/texticons/chi_blueshirts.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_falange_icon"
+		texturefile = "gfx/texticons/falange_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_kurd_flag"
+		texturefile = "gfx/texticons/kurdistan_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_san_marino_flag_icon"
+		texturefile = "gfx/texticons/san_marino_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_monaco_flag_icon"
+		texturefile = "gfx/texticons/monaco_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_andorra_flag_icon"
+		texturefile = "gfx/texticons/andorra_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_vatican_flag_icon"
+		texturefile = "gfx/texticons/vatican_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_soviet_riga_flag_icon"
+		texturefile = "gfx/texticons/soviet_riga_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Israel_Fisanovich"
+		texturefile = "gfx//texticons//Israel_Fisanovich.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Giuliano_Gozi"
+		texturefile = "gfx//texticons//Giuliano_Gozi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Sammarinese_Congress"
+		texturefile = "gfx//texticons//Sammarinese_Congress.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Charlotte_Louise_Juliette_Grimaldi"
+		texturefile = "gfx//texticons//Charlotte_Louise_Juliette_Grimaldi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ramon_Iglesias_i_Navarri"
+		texturefile = "gfx//texticons//Ramon_Iglesias_i_Navarri.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Pius_XII"
+		texturefile = "gfx//texticons//Pius_XII.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Gregory_XVII"
+		texturefile = "gfx//texticons//Gregory_XVII.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Rainier_Louis_Henri_Maxence_Bertrand_Grimaldi"
+		texturefile = "gfx//texticons//Rainier_Louis_Henri_Maxence_Bertrand_Grimaldi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_repairing"
+		texturefile = "gfx/texticons/repairing.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_going_to_repair"
+		texturefile = "gfx/texticons/going_to_repair.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_in_combat"
+		texturefile = "gfx/texticons/in_combat.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_going_to_combat"
+		texturefile = "gfx/texticons/going_to_combat.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_refitting"
+		texturefile = "gfx/texticons/refitting.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_going_to_refit"
+		texturefile = "gfx/texticons/going_to_refit.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_merging"
+		texturefile = "gfx/texticons/merging.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_spotting"
+		texturefile = "gfx/texticons/spotting.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_population_texticon"
+		texturefile = "gfx/texticons/population_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_fuel_texticon"
+		texturefile = "gfx/texticons/fuel_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_APC_icon_small"
+		texturefile = "gfx/texticons/unit_armored_car_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_APC_icon_small"
+		texturefile = "gfx/texticons/nato_unit_armored_car_icon_small.dds"
+		legacy_lazy_load = no
+	}		
+	spriteType = {
+		name = "GFX_unit_SS_APC_icon_small"
+		texturefile = "gfx/texticons/unit_armored_car_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_SS_APC_icon_small"
+		texturefile = "gfx/texticons/nato_unit_armored_car_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_unit_IFV_icon_small"
+		texturefile = "gfx/texticons/unit_light_armor_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_IFV_icon_small"
+		texturefile = "gfx/texticons/nato_unit_light_armor_icon_small.dds"
+		legacy_lazy_load = no
+	}		
+	spriteType = {
+		name = "GFX_unit_militia_icon_small"
+		texturefile = "gfx/texticons/unit_militia_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_militia_icon_small"
+		texturefile = "gfx/texticons/nato_unit_militia_icon_small.dds"
+		legacy_lazy_load = no
+	}		
+	spriteType = {
+		name = "GFX_unit_light_infantry_icon_small"
+		texturefile = "gfx/texticons/unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_light_infantry_icon_small"
+		texturefile = "gfx/texticons/nato_unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_category_all_infantry_icon_small"
+		texturefile = "gfx/texticons/unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_category_all_infantry_icon_small"
+		texturefile = "gfx/texticons/nato_unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_category_special_forces_icon_small"
+		texturefile = "gfx/texticons/unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_category_special_forces_icon_small"
+		texturefile = "gfx/texticons/nato_unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_category_light_infantry_icon_small"
+		texturefile = "gfx/texticons/unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_category_light_infantry_icon_small"
+		texturefile = "gfx/texticons/nato_unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_category_army_icon_small"
+		texturefile = "gfx/texticons/unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_category_army_icon_small"
+		texturefile = "gfx/texticons/nato_unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_category_fighter_icon_small"
+		texturefile = "gfx/texticons/unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_category_fighter_icon_small"
+		texturefile = "gfx/texticons/nato_unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_category_heavy_fighter_icon_small"
+		texturefile = "gfx/texticons/unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_nato_unit_category_heavy_fighter_icon_small"
+		texturefile = "gfx/texticons/nato_unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_category_line_artillery_icon_small"
+		texturefile = "gfx/texticons/unit_artillery_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_nato_unit_category_line_artillery_icon_small"
+		texturefile = "gfx/texticons/nato_unit_artillery_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_unit_SS_infantry_icon_small"
+		texturefile = "gfx/texticons/unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_SS_infantry_icon_small"
+		texturefile = "gfx/texticons/nato_unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_MBT_icon_small"
+		texturefile = "gfx/texticons/unit_modern_armor_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_MBT_icon_small"
+		texturefile = "gfx/texticons/nato_unit_modern_armor_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_unit_SS_armor_icon_small"
+		texturefile = "gfx/texticons/unit_modern_armor_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_SS_armor_icon_small"
+		texturefile = "gfx/texticons/nato_unit_modern_armor_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_unit_MBT_sp_anti_air_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_modern_armor_icon_AA_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_MBT_sp_anti_air_brigade_icon_small"
+		texturefile = "gfx/texticons/nato_unit_modern_armor_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_unit_MBT_sp_artillery_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_modern_armor_icon_art_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_MBT_sp_artillery_brigade_icon_small"
+		texturefile = "gfx/texticons/nato_unit_modern_armor_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_unit_manpad_anti_air _icon_small"
+		texturefile = "gfx/texticons/unit_anti_air_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_manpad_anti_air _icon_small"
+		texturefile = "gfx/texticons/nato_unit_anti_air_icon_small.dds"
+		legacy_lazy_load = no
+	}	
+			
+					
+	spriteType = {
+		name = "GFX_unit_mot_anti_tank_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_mot_anti_tank_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_mot_rocket_artillery_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_mot_rocket_artillery_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_mot_artillery_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_mot_artillery_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_mot_anti_air_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_mot_anti_air_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_amphibious_armor_icon_small"
+		texturefile = "gfx/texticons/unit_amphibious_tank_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	spriteType = {
+		name = "GFX_unit_amphibious_mechanized_icon_small"
+		texturefile = "gfx/texticons/unit_amphibious_mechanized_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {
+		name = "GFX_unit_v2_rocket_icon_small"
+		texturefile = "gfx/texticons/unit_air_v2_rocket_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {
+		name = "GFX_unit_transport_plane_icon_small"
+		texturefile = "gfx/texticons/unit_air_transport_plane_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {
+		name = "GFX_unit_tac_bomber_icon_small"
+		texturefile = "gfx/texticons/unit_air_tac_bomber_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+
+	spriteType = {
+		name = "GFX_unit_supply_plane_icon_small"
+		texturefile = "gfx/texticons/unit_air_supply_plane_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+
+	spriteType = {
+		name = "GFX_unit_strat_bomber_icon_small"
+		texturefile = "gfx/texticons/unit_air_strat_bomber_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+
+	spriteType = {
+		name = "GFX_unit_nav_bomber_icon_small"
+		texturefile = "gfx/texticons/unit_air_nav_bomber_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+
+	spriteType = {
+		name = "GFX_unit_jet_tac_bomber_icon_small"
+		texturefile = "gfx/texticons/unit_air_jet_tac_bomber_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+
+	spriteType = {
+		name = "GFX_unit_jet_strat_bomber_icon_small"
+		texturefile = "gfx/texticons/unit_air_jet_strat_bomber_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+
+	spriteType = {
+		name = "GFX_unit_jet_fighter_icon_small"
+		texturefile = "gfx/texticons/unit_air_jet_fighter_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+
+	spriteType = {
+		name = "GFX_unit_jet_CAS_icon_small"
+		texturefile = "gfx/texticons/unit_air_jet_tac_bomber_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+
+	spriteType = {
+		name = "GFX_unit_jet_interceptor_icon_small"
+		texturefile = "gfx/texticons/unit_air_jet_fighter_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+
+	spriteType = {
+		name = "GFX_unit_mca_icon_small"
+		texturefile = "gfx/texticons/unit_air_jet_fighter_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+
+	spriteType = {
+		name = "GFX_unit_battleship_icon_small"
+		texturefile = "gfx/texticons/ship_battleship_icon_small.dds"
+		legacy_lazy_load = no	
+	}
+	spriteType = {
+		name = "GFX_unit_cruiser_icon_small"
+		texturefile = "gfx/texticons/ship_light_cruiser_icon_small.dds"
+		legacy_lazy_load = no	
+	}
+	spriteType = {
+		name = "GFX_unit_destroyer_icon_small"
+		texturefile = "gfx/texticons/ship_destroyer_icon_small.dds"
+		legacy_lazy_load = no	
+	}
+	spriteType = {
+		name = "GFX_unit_carrier_icon_small"
+		texturefile = "gfx/texticons/ship_carrier_icon_small.dds"
+		legacy_lazy_load = no	
+	}
+	
+	spriteType = {
+		name = "GFX_unit_heavy_fighter_icon_small"
+		texturefile = "gfx/texticons/unit_air_heavy_fighter_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+
+	spriteType = {
+		name = "GFX_unit_fighter_icon_small"
+		texturefile = "gfx/texticons/unit_air_fighter_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+
+	spriteType = {
+		name = "GFX_unit_cas_icon_small"
+		texturefile = "gfx/texticons/unit_air_cas_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {
+		name = "GFX_mount_athos_flag_icon"
+		texturefile = "gfx/texticons/mount_athos_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Athinagoras"
+		texturefile = "gfx//texticons//Athinagoras.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_nazi_mouth_athos_flag_icon"
+		texturefile = "gfx/texticons/nazi_mouth_athos_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Francis_Joseph_II"
+		texturefile = "gfx//texticons//Francis_Joseph_II.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_Liechtenstein_flag_icon"
+		texturefile = "gfx/texticons/Liechtenstein_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_cyprus_flag_icon"
+		texturefile = "gfx/texticons/cyprus_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_RONA_flag_icon"
+		texturefile = "gfx/texticons/RONA_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_muja_flag_icon"
+		texturefile = "gfx/texticons/muja_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_tuva_flag_icon"
+		texturefile = "gfx/texticons/tuva_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_Novaya_Zemlya_flag_icon"
+		texturefile = "gfx/texticons/Novaya_Zemlya_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_Yakut_ASSR_icon"
+		texturefile = "gfx/texticons/Yakut_ASSR.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_Tartar_ASSR_flag_icon"
+		texturefile = "gfx/texticons/Tartar_ASSR_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_Nenets_ASSR_flag_icon"
+		texturefile = "gfx/texticons/Nenets_ASSR_flag.dds"
+		legacy_lazy_load = no
+	}	
+	
+	spriteType = {
+		name = "GFX_Kazakh_ASSR_flag_icon"
+		texturefile = "gfx/texticons/Kazakh_ASSR_flag.dds"
+		legacy_lazy_load = no
+	}	
+		
+	spriteType = {
+		name = "GFX_portrait_Rauf_Denktas"
+		texturefile = "gfx//texticons//Rauf_Denktas.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Pyotr_Gavrilov"
+		texturefile = "gfx//texticons//Pyotr_Gavrilov.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Bronislav_Kaminski_1"
+		texturefile = "gfx//texticons//Bronislav_Kaminski_1.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Konstantin_Pankov"
+		texturefile = "gfx//texticons//Konstantin_Pankov.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Tyko_Vylka"
+		texturefile = "gfx//texticons//Tyko_Vylka.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Semyon_Borisov"
+		texturefile = "gfx//texticons//Semyon_Borisov.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Salken_Daulenov"
+		texturefile = "gfx//texticons//Salken_Daulenov.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Salchak_Toka_2"
+		texturefile = "gfx//texticons//Salchak_Toka_2.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_bosnia_flag_icon"
+		texturefile = "gfx/texticons/bosnia_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Alija_Suljak"
+		texturefile = "gfx//texticons//Alija_Suljak.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Kasim_Dobraca"
+		texturefile = "gfx//texticons//Kasim_Dobraca.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_No_Leader_Bosnia"
+		texturefile = "gfx//texticons//No_Leader_Bosnia.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Mehmed_Handzic"
+		texturefile = "gfx//texticons//Mehmed_Handzic.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SOV_kalininist_faction"
+		texturefile = "gfx//texticons//SOV_kalininist_faction.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SOV_orthodox_faction"
+		texturefile = "gfx//texticons//SOV_orthodox_faction.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SOV_reformist_faction"
+		texturefile = "gfx//texticons//SOV_reformist_faction.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SOV_nkvd_faction"
+		texturefile = "gfx//texticons//SOV_nkvd_faction.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Kosomol_Faction"
+		texturefile = "gfx//texticons//Kosomol_Faction.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_YOUNG_GUARDS_faction"
+		texturefile = "gfx//texticons//YOUNG_GUARDS_faction.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_BUSINESS_FACTION_SOV"
+		texturefile = "gfx//texticons//BUSINESS_FACTION_SOV.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_RURALIST_FACTION_SOV"
+		texturefile = "gfx//texticons//RURALIST_FACTION_SOV.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_NATIONAL_SECURITY_FACTION_SOV"
+		texturefile = "gfx//texticons//NATIONAL_SECURITY_FACTION_SOV.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SOV_red_army_faction"
+		texturefile = "gfx//texticons//SOV_red_army_faction.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SOV_propaganda_department_faction"
+		texturefile = "gfx//texticons//SOV_propaganda_department_faction.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SOV_foreign_ministry_faction"
+		texturefile = "gfx//texticons//SOV_foreign_ministry_faction.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SOV_big_ass_seal"
+		texturefile = "gfx//texticons//SOV_big_ass_seal.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_abkhaz_assr_flag_icon"
+		texturefile = "gfx//texticons//abkhaz_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_north_ossetia_assr_flag_icon"
+		texturefile = "gfx//texticons//north_ossetia_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_udmurt_assr_flag_icon"
+		texturefile = "gfx//texticons//udmurt_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_dagestan_assr_flag_icon"
+		texturefile = "gfx//texticons//dagestan_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_kalmyk_assr_flag_icon"
+		texturefile = "gfx//texticons//kalmyk_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_chechen_ingush_assr_flag_icon"
+		texturefile = "gfx//texticons//chechen_ingush_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_byelorussian_assr_flag_icon"
+		texturefile = "gfx//texticons//byelorussian_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_ukrainian_assr_flag_icon"
+		texturefile = "gfx//texticons//ukrainian_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_buryat_assr_flag_icon"
+		texturefile = "gfx//texticons//buryat_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_georgian_ssr_flag_icon"
+		texturefile = "gfx//texticons//georgian_ssr_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_armenian_ssr_flag_icon"
+		texturefile = "gfx//texticons//armenian_ssr_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_azerbaijan_ssr_flag_icon"
+		texturefile = "gfx//texticons//azerbaijan_ssr_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_azerbaijan_assr_flag_icon"
+		texturefile = "gfx//texticons//azerbaijan_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_chuvash_assr_flag_icon"
+		texturefile = "gfx//texticons//chuvash_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_mordovian_assr_flag_icon"
+		texturefile = "gfx//texticons//mordovian_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_bashkir_assr_flag_icon"
+		texturefile = "gfx//texticons//bashkir_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_karelian_assr_flag_icon"
+		texturefile = "gfx//texticons//karelian_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_mari_assr_flag_icon"
+		texturefile = "gfx//texticons//mari_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_crimean_assr_flag_icon"
+		texturefile = "gfx//texticons//crimean_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_komi_assr_flag_icon"
+		texturefile = "gfx//texticons//komi_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_georgian_assr_flag_icon"
+		texturefile = "gfx//texticons//georgian_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_armenian_assr_flag_icon"
+		texturefile = "gfx//texticons//armenian_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_kabardin_assr_flag_icon"
+		texturefile = "gfx//texticons//kabardin_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_ukrainian_ssr_flag_icon"
+		texturefile = "gfx//texticons//ukrainian_ssr_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_byelorussian_ssr_flag_icon"
+		texturefile = "gfx//texticons//byelorussian_ssr_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_baltic_sfsr_flag_icon"
+		texturefile = "gfx//texticons//baltic_sfsr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+		
+	spriteType = {
+		name = "GFX_Kazakh_SSR_flag_icon"
+		texturefile = "gfx//texticons//Kazakh_SSR_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_Kirghiz_SSR_flag_icon"
+		texturefile = "gfx//texticons//Kirghiz_SSR_flag.dds"
+		legacy_lazy_load = no
+	}		
+		
+	spriteType = {
+		name = "GFX_Kirghiz_ASSR_flag_icon"
+		texturefile = "gfx//texticons//Kirghiz_SSR_flag.dds"
+		legacy_lazy_load = no
+	}		
+		
+	spriteType = {
+		name = "GFX_Uzbek_SSR_flag_icon"
+		texturefile = "gfx//texticons//Uzbek_SSR_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_Uzbek_ASSR_flag_icon"
+		texturefile = "gfx//texticons//Uzbek_ASSR_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_Turkmen_SSR_flag_icon"
+		texturefile = "gfx//texticons//Turkmen_SSR_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_Turkmen_ASSR_flag_icon"
+		texturefile = "gfx//texticons//Turkmen_ASSR_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_Tajik_SSR_flag_icon"
+		texturefile = "gfx//texticons//Tajik_SSR_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_Tajik_ASSR_flag_icon"
+		texturefile = "gfx//texticons//Tajik_ASSR_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Tatar_ASSR_flag_icon"
+		texturefile = "gfx//texticons//Tartar_ASSR_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_arkhangelsk_seo_flag_icon"
+		texturefile = "gfx//texticons//arkhangelsk_seo_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_talinn_seo_flag_icon"
+		texturefile = "gfx//texticons//talinn_seo_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_dolgikhgrad_seo_flag_icon"
+		texturefile = "gfx//texticons//dolgikhgrad_seo_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_magadan_seo_flag_icon"
+		texturefile = "gfx//texticons//magadan_seo_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_kharbarovsk_seo_flag_icon"
+		texturefile = "gfx//texticons//kharbarovsk_seo_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_vitebsk_seo_flag_icon"
+		texturefile = "gfx//texticons//vitebsk_seo_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_suvorovgrad_seo_flag_icon"
+		texturefile = "gfx//texticons//suvorovgrad_seo_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_rostov_seo_flag_icon"
+		texturefile = "gfx//texticons//rostov_seo_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_norilsk_seo_flag_icon"
+		texturefile = "gfx//texticons//norilsk_seo_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_moscow_seo_flag_icon"
+		texturefile = "gfx//texticons//moscow_seo_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_magnitogorsk_seo_flag_icon"
+		texturefile = "gfx//texticons//magnitogorsk_seo_flag.dds"
+		legacy_lazy_load = no
+	}
+		
+	spriteType = {
+		name = "GFX_armenia_flag_icon"
+		texturefile = "gfx//texticons//armenia_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_azerbaijan_flag_icon"
+		texturefile = "gfx//texticons//azerbaijan_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_eoka_flag_icon"
+		texturefile = "gfx//texticons//eoka_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_jewish_autonomy_flag_icon"
+		texturefile = "gfx//texticons//jewish_autonomy_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_cossacks_flag_icon"
+		texturefile = "gfx//texticons//cossacks_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_crimea_flag_icon"
+		texturefile = "gfx//texticons//crimea_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_georgia_flag_icon"
+		texturefile = "gfx//texticons//georgia_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_mandate_palestine_flag_icon"
+		texturefile = "gfx//texticons//mandate_palestine_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_kuwait_flag_icon"
+		texturefile = "gfx//texticons//kuwait_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_flag_of_dubai_icon"
+		texturefile = "gfx//texticons//flag_of_dubai.png"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_flag_of_Abu_Dhabi_icon"
+		texturefile = "gfx//texticons//flag_of_Abu_Dhabi.png"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_flag_of_Bahrain_icon"
+		texturefile = "gfx//texticons//flag_of_Bahrain.png"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_flag_of_Qatar_icon"
+		texturefile = "gfx//texticons//flag_of_Qatar.png"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_flag_of_Trucial_States_icon"
+		texturefile = "gfx//texticons//flag_of_Trucial_States.png"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_mountain_republic_flag_icon"
+		texturefile = "gfx//texticons//mountain_republic_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_ossetia_flag_icon"
+		texturefile = "gfx//texticons//ossetia_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_birobidzhan_special_economic_region_icon"
+		texturefile = "gfx//texticons//birobidzhan_special_economic_region.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_jewish_assr_flag_icon"
+		texturefile = "gfx//texticons//jewish_assr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_komi_nr_flag_icon"
+		texturefile = "gfx//texticons//komi_nr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_ossetian_nr_flag_icon"
+		texturefile = "gfx//texticons//ossetian_nr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_buryat_nr_flag_icon"
+		texturefile = "gfx//texticons//buryat_nr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_abkhaz_nr_flag_icon"
+		texturefile = "gfx//texticons//abkhaz_nr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_kazakh_nr_flag_icon"
+		texturefile = "gfx//texticons//kazakh_nr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_kalmyk_nr_flag_icon"
+		texturefile = "gfx//texticons//kalmyk_nr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_tatar_nr_flag_icon"
+		texturefile = "gfx//texticons//tatar_nr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_yakut_nr_flag_icon"
+		texturefile = "gfx//texticons//yakut_nr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_jewish_nr_flag_icon"
+		texturefile = "gfx//texticons//jewish_nr_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_kazakh_flag_icon"
+		texturefile = "gfx//texticons//kazakh_flag.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Irakli_Bagrationi"
+		texturefile = "gfx//texticons//Irakli_Bagrationi.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Mairbek_Sheripov"
+		texturefile = "gfx//texticons//Mairbek_Sheripov.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Semyon_Krasnov"
+		texturefile = "gfx//texticons//Semyon_Krasnov.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Vazgen_I"
+		texturefile = "gfx//texticons//Vazgen_I.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_AZ_flag_icon"
+		texturefile = "gfx/texticons/AZ_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_AR_flag_icon"
+		texturefile = "gfx/texticons/AR_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_AL_flag_icon"
+		texturefile = "gfx/texticons/AL_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_CA_flag_icon"
+		texturefile = "gfx/texticons/CA_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_CT_flag_icon"
+		texturefile = "gfx/texticons/CT_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_CO_flag_icon"
+		texturefile = "gfx/texticons/CO_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_FL_flag_icon"
+		texturefile = "gfx/texticons/FL_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_DE_flag_icon"
+		texturefile = "gfx/texticons/DE_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_IL_flag_icon"
+		texturefile = "gfx/texticons/IL_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_ID_flag_icon"
+		texturefile = "gfx/texticons/ID_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_IN_flag_icon"
+		texturefile = "gfx/texticons/IN_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_KY_flag_icon"
+		texturefile = "gfx/texticons/KY_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_KS_flag_icon"
+		texturefile = "gfx/texticons/KS_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_IA_flag_icon"
+		texturefile = "gfx/texticons/IA_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_LA_flag_icon"
+		texturefile = "gfx/texticons/LA_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_ME_flag_icon"
+		texturefile = "gfx/texticons/ME_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_MA_flag_icon"
+		texturefile = "gfx/texticons/MA_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_MD_flag_icon"
+		texturefile = "gfx/texticons/MD_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_MI_flag_icon"
+		texturefile = "gfx/texticons/MI_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Mir_Jafar_Baghirov"
+		texturefile = "gfx//texticons//Mir_Jafar_Baghirov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Kubadi_Kulov"
+		texturefile = "gfx//texticons//Kubadi_Kulov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Pitirim_Razmyslov"
+		texturefile = "gfx//texticons//Pitirim_Razmyslov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Anatoly_Chekinov"
+		texturefile = "gfx//texticons//Anatoly_Chekinov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Abdurakhman_Daniyalov"
+		texturefile = "gfx//texticons//Abdurakhman_Daniyalov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Nikolai_Zhezlov"
+		texturefile = "gfx//texticons//Nikolai_Zhezlov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Muslim_Gairbekov"
+		texturefile = "gfx//texticons//Muslim_Gairbekov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Nikifor_Natalevich"
+		texturefile = "gfx//texticons//Nikifor_Natalevich.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ivan_Hrushetsky"
+		texturefile = "gfx//texticons//Ivan_Hrushetsky.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Alexander_Khakhalov"
+		texturefile = "gfx//texticons//Alexander_Khakhalov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Kandid_Charkviani"
+		texturefile = "gfx//texticons//Kandid_Charkviani.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Mikhail_Delba"
+		texturefile = "gfx//texticons//Mikhail_Delba.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Yakov_Zarobyan"
+		texturefile = "gfx//texticons//Yakov_Zarobyan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Nikolai_Patolichev"
+		texturefile = "gfx//texticons//Nikolai_Patolichev.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Leonid_Melnikov"
+		texturefile = "gfx//texticons//Leonid_Melnikov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Baltic_SSR_Council"
+		texturefile = "gfx//texticons//Baltic_SSR_Council.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_MN_flag_icon"
+		texturefile = "gfx/texticons/MN_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_MS_flag_icon"
+		texturefile = "gfx/texticons/MS_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_MO_flag_icon"
+		texturefile = "gfx/texticons/MO_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_MT_flag_icon"
+		texturefile = "gfx/texticons/MT_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_NV_flag_icon"
+		texturefile = "gfx/texticons/NV_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_NE_flag_icon"
+		texturefile = "gfx/texticons/NE_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_NH_flag_icon"
+		texturefile = "gfx/texticons/NH_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_NJ_flag_icon"
+		texturefile = "gfx/texticons/NJ_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_NM_flag_icon"
+		texturefile = "gfx/texticons/NM_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_NY_flag_icon"
+		texturefile = "gfx/texticons/NY_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_NC_flag_icon"
+		texturefile = "gfx/texticons/NC_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_PR_flag_icon"
+		texturefile = "gfx/texticons/PR_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_HI_flag_icon"
+		texturefile = "gfx/texticons/HI_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_AK_flag_icon"
+		texturefile = "gfx/texticons/AK_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_WI_flag_icon"
+		texturefile = "gfx/texticons/WI_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_DC_flag_icon"
+		texturefile = "gfx/texticons/DC_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_WY_flag_icon"
+		texturefile = "gfx/texticons/WY_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_WA_flag_icon"
+		texturefile = "gfx/texticons/WA_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_WV_flag_icon"
+		texturefile = "gfx/texticons/WV_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_VA_flag_icon"
+		texturefile = "gfx/texticons/VA_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_GA_flag_icon"
+		texturefile = "gfx/texticons/GA_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_TX_flag_icon"
+		texturefile = "gfx/texticons/TX_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_VT_flag_icon"
+		texturefile = "gfx/texticons/VT_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_UT_flag_icon"
+		texturefile = "gfx/texticons/UT_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_TN_flag_icon"
+		texturefile = "gfx/texticons/TN_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SD_flag_icon"
+		texturefile = "gfx/texticons/SD_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SC_flag_icon"
+		texturefile = "gfx/texticons/SC_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_OR_flag_icon"
+		texturefile = "gfx/texticons/OR_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_RI_flag_icon"
+		texturefile = "gfx/texticons/RI_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_PA_flag_icon"
+		texturefile = "gfx/texticons/PA_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_OH_flag_icon"
+		texturefile = "gfx/texticons/OH_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_ND_flag_icon"
+		texturefile = "gfx/texticons/ND_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_OK_flag_icon"
+		texturefile = "gfx/texticons/OK_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Pyotr_Shirshov"
+		texturefile = "gfx//texticons//Pyotr_Shirshov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Nikolai_Yegipko"
+		texturefile = "gfx//texticons//Nikolai_Yegipko.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Leonid_Abalkin"
+		texturefile = "gfx//texticons//Leonid_Abalkin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Nikolai_Dygai"
+		texturefile = "gfx//texticons//Nikolai_Dygai.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Aleksandr_Panyushkin"
+		texturefile = "gfx//texticons//Aleksandr_Panyushkin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Nikolai_Valentinov"
+		texturefile = "gfx//texticons//Nikolai_Valentinov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Maria_Smith-Falkner"
+		texturefile = "gfx//texticons//Maria_Smith-Falkner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Olimpiada_Kozlova"
+		texturefile = "gfx//texticons//Olimpiada_Kozlova.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Alexander_Tarasov"
+		texturefile = "gfx//texticons//Alexander_Tarasov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Stanislav_Menshikov"
+		texturefile = "gfx//texticons//Stanislav_Menshikov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Aleksey_Kleshchev"
+		texturefile = "gfx//texticons//Aleksey_Kleshchev.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_Depressed_Corn_Man"
+		texturefile = "gfx//texticons//Depressed_Corn_Man.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Alexey_Shitikov"
+		texturefile = "gfx//texticons//Alexey_Shitikov.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Vasily_Abaev"
+		texturefile = "gfx//texticons//Vasily_Abaev.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Dzhebbar_Akimov"
+		texturefile = "gfx//texticons//Dzhebbar_Akimov.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Hamid_Arasly"
+		texturefile = "gfx//texticons//Hamid_Arasly.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Peretz_Markish"
+		texturefile = "gfx//texticons//Peretz_Markish.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Alexander_Ershov"
+		texturefile = "gfx//texticons//Alexander_Ershov.dds"
+		legacy_lazy_load = no
+	}
+					
+	spriteType = {
+		name = "GFX_TRADSOC_FACTION_KRA"
+		texturefile = "gfx//texticons//KRA_Sniper_Clique.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_PLURINATIONAL_FACTION_KRA"
+		texturefile = "gfx//texticons//KRA_Committee_Faction.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Portrait_Konstantin_Chernenko"
+		texturefile = "gfx//texticons//Konstantin_Chernenko.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_info_button"
+		texturefile = "gfx//texticons//info_button.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Portrait_Vasily_Blokhin"
+		texturefile = "gfx//texticons//Vasily_Blokhin.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_NOV_Idealist_Faction_icon"
+		texturefile = "gfx//texticons//NOV_Idealist_Faction.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_NOV_Realist_Faction_icon"
+		texturefile = "gfx//texticons//NOV_Realist_Faction.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Portrait_Yegor_Ligachev"
+		texturefile = "gfx//texticons//Yegor_Ligachev.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Ismail_Ulbashev"
+		texturefile = "gfx//texticons//Ismail_Ulbashev.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Zoya_Andreeva"
+		texturefile = "gfx//texticons//Zoya_Andreeva.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Vasily_Zakurdaev"
+		texturefile = "gfx//texticons//Vasily_Zakurdaev.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Pavel_Prokkonen"
+		texturefile = "gfx//texticons//Pavel_Prokkonen.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Nina_Popova"
+		texturefile = "gfx//texticons//Nina_Popova.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Dmitry_Polyansky"
+		texturefile = "gfx//texticons//Dmitry_Polyansky.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Nasyr_Urazbayev"
+		texturefile = "gfx//texticons//Nasyr_Urazbayev.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_NOV_apathists_faction_icon"
+		texturefile = "gfx//texticons//NOV_apathists_faction.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_YCP_emblem"
+		texturefile = "gfx//texticons//YCP_emblem.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CDL_emblem"
+		texturefile = "gfx//texticons//CDL_emblem.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_CDL_CDSP_emblem"
+		texturefile = "gfx//texticons//CDL_CDSP_emblem.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_CDSP_emblem"
+		texturefile = "gfx//texticons//CDSP_emblem.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_KMT_emblem"
+		texturefile = "gfx//texticons//KMT_emblem.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_CPC_emblem"
+		texturefile = "gfx//texticons//CPC_emblem.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_NIL_emblem"
+		texturefile = "gfx//texticons//NIL_emblem.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_national_assembly_emblem"
+		texturefile = "gfx//texticons//national_assembly_emblem.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_national_assembly_emblem_ABOLISHED"
+		texturefile = "gfx//texticons//national_assembly_emblem_ABOLISHED.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_legislative_yuan_emblem"
+		texturefile = "gfx//texticons//legislative_yuan_emblem.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_control_yuan_emblem"
+		texturefile = "gfx//texticons//control_yuan_emblem.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_control_yuan_emblem_new"
+		texturefile = "gfx//texticons//control_yuan_emblem_new.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_control_yuan_emblem_DISSOLVED"
+		texturefile = "gfx//texticons//control_yuan_emblem_DISSOLVED.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CC_clique_logo_1"
+		texturefile = "gfx//texticons//CC_clique_logo_1.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CC_clique_logo_2"
+		texturefile = "gfx//texticons//CC_clique_logo_2.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PolSci_logo_1"
+		texturefile = "gfx//texticons//PolSci_logo_1.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PolSci_logo_2"
+		texturefile = "gfx//texticons//PolSci_logo_2.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_labour_party_icon"
+		texturefile = "gfx//texticons//ENG_labour_party_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_liberal_party_logo"
+		texturefile = "gfx//texticons//ENG_liberal_party_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_conservative_party_logo"
+		texturefile = "gfx//texticons//ENG_conservative_party_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_parliament_UK"
+		texturefile = "gfx//texticons//parliament_UK.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_CDL_flag"
+		texturefile = "gfx//texticons//CDL_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_YCP_flag"
+		texturefile = "gfx//texticons//YCP_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CPC_flag"
+		texturefile = "gfx//texticons//CPC_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CPC_flag_2"
+		texturefile = "gfx//texticons//CPC_flag_2.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Liu_and_Zhou"
+		texturefile = "gfx//texticons//Liu_and_Zhou.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CDSP_flag"
+		texturefile = "gfx//texticons//CDSP_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KMT_flag"
+		texturefile = "gfx//texticons//KMT_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_internal_situation"
+		texturefile = "gfx//texticons//CHI_internal_situation.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KMT_texticon"
+		texturefile = "gfx//texticons//KMT_20x20.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CDL_texticon"
+		texturefile = "gfx//texticons//CDL_20x20.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_YCP_texticon"
+		texturefile = "gfx//texticons//YCP_20x20.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CDSP_texticon"
+		texturefile = "gfx//texticons//CDSP_20x20.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CPC_texticon"
+		texturefile = "gfx//texticons//CPC_20x20.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_NILL_texticon"
+		texturefile = "gfx//texticons//independents_20x20.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_ENG_balance_of_payments_texticon"
+		texturefile = "gfx//texticons//ENG_balance_of_payments_2.tga"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_unemployment_texticon"
+		texturefile = "gfx//texticons//ENG_unemployment.tga"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_inflation_texticon"
+		texturefile = "gfx//texticons//ENG_inflation.tga"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_con_moderniser_texticon"
+		texturefile = "gfx//texticons//ENG_con_moderniser.tga"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_con_traditionalist_texticon"
+		texturefile = "gfx//texticons//ENG_con_traditionalist.tga"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_coalition_stability_texticon"
+		texturefile = "gfx//texticons//ENG_coalition_stability.tga"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_defence_texticon"
+		texturefile = "gfx//texticons//ENG_defence_texticon.tga"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_LAB_texticon"
+		texturefile = "gfx//texticons//labour_icon_20x20.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CON_texticon"
+		texturefile = "gfx//texticons//conservative_icon_20x20.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_LIB_texticon"
+		texturefile = "gfx//texticons//liberal_icon_20x20.dds"
+		legacy_lazy_load = no
+
+	}
+	spriteType = {
+		name = "GFX_nanking_restaurant"
+		texturefile = "gfx/texticons/nanking_restaurant.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_mongolia_revolutionary_base"
+		texturefile = "gfx/texticons/mongolia_revolutionary_base.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_CPC_NORTH_MONGOLIA_flag"
+		texturefile = "gfx/texticons/CPC_NORTH_MONGOLIA_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Ulanha_and_Damba"
+		texturefile = "gfx/texticons/Ulanha_and_Damba.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_french_brittany_flag"
+		texturefile = "gfx/texticons/french_brittany_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_brittany_flag"
+		texturefile = "gfx/texticons/brittany_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_murmansk_flag"
+		texturefile = "gfx/texticons/murmansk_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ningxia_flag"
+		texturefile = "gfx/texticons/ningxia_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_dongbei_revolutionary_flag"
+		texturefile = "gfx/texticons/dongbei_revolutionary_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_inner_mongolian_peoples_government_flag"
+		texturefile = "gfx/texticons/inner_mongolian_peoples_government_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ShaanGanNing_flag"
+		texturefile = "gfx/texticons/ShaanGanNing_flag.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_tibetan_area_flag"
+		texturefile = "gfx/texticons/tibetan_area_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_outer_mongolia_area"
+		texturefile = "gfx/texticons/outer_mongolia_area.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Yu_Ching_tang"
+		texturefile = "gfx/texticons/Yu_Ching_tang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Xiong_Yaowen"
+		texturefile = "gfx/texticons/Xiong_Yaowen.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_italian_sphereling"
+		texturefile = "gfx/texticons/italian_sphereling.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_german_sphereling"
+		texturefile = "gfx/texticons/german_sphereling.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ta_sphereling"
+		texturefile = "gfx/texticons/ta_sphereling.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_soviet_sphereling"
+		texturefile = "gfx/texticons/soviet_sphereling.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_russia_sphereling"
+		texturefile = "gfx/texticons/russia_sphereling.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_indian_sphereling"
+		texturefile = "gfx/texticons/indian_sphereling.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_china_sphereling"
+		texturefile = "gfx/texticons/china_sphereling.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_prc_sphereling"
+		texturefile = "gfx/texticons/prc_sphereling.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_sphereling_man"
+		texturefile = "gfx/texticons/sphereling_man.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SCOTUS_Seal"
+		texturefile = "gfx/texticons/SCOTUS_Seal.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_General_Secretary_CPC_frame"
+		texturefile = "gfx/texticons/General_Secretary_CPC_frame.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PRC_interface_scale_75"
+		texturefile = "gfx/texticons/PRC_interface_scale_75.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PRC_Seal"
+		texturefile = "gfx/texticons/PRC_Seal.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CDL_logo"
+		texturefile = "gfx/texticons/CHI_CDL_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_KMT_logo"
+		texturefile = "gfx/texticons/CHI_KMT_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CDSP_logo"
+		texturefile = "gfx/texticons/CHI_CDSP_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_YCP_logo"
+		texturefile = "gfx/texticons/CHI_YCP_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CPC_logo"
+		texturefile = "gfx/texticons/CHI_CPC_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CCP_logo"
+		texturefile = "gfx/texticons/CHI_CCP_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_RCPC_logo"
+		texturefile = "gfx/texticons/CHI_RCPC_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_minor_parties_logo"
+		texturefile = "gfx/texticons/CHI_minor_parties_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CPWDP_logo"
+		texturefile = "gfx/texticons/CHI_CPWDP_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_KMCT_logo"
+		texturefile = "gfx/texticons/CHI_KMCT_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_JSDP_logo"
+		texturefile = "gfx/texticons/CHI_JSDP_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_ACPP_logo"
+		texturefile = "gfx/texticons/CHI_ACPP_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CTSA_logo"
+		texturefile = "gfx/texticons/CHI_CTSA_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_UML_logo"
+		texturefile = "gfx/texticons/CHI_UML_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_UACL_logo"
+		texturefile = "gfx/texticons/CHI_UACL_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_LP_logo"
+		texturefile = "gfx/texticons/CHI_LP_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CLP_logo"
+		texturefile = "gfx/texticons/CHI_CLP_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CZGP_logo"
+		texturefile = "gfx/texticons/CHI_CZGP_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_Freemasons_logo"
+		texturefile = "gfx/texticons/CHI_Freemasons_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CYLP_logo"
+		texturefile = "gfx/texticons/CHI_CYLP_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CDP_logo"
+		texturefile = "gfx/texticons/CHI_CDP_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_AP_logo"
+		texturefile = "gfx/texticons/CHI_AP_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_Sanmin_Party_logo"
+		texturefile = "gfx/texticons/CHI_Sanmin_Party_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_Republicans_logo"
+		texturefile = "gfx/texticons/CHI_Republicans_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_DPP_logo"
+		texturefile = "gfx/texticons/CHI_DPP_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_parliament_party_icon"
+		texturefile = "gfx/texticons/CHI_parliament_party_icon.dds"
+		noOfFrames = 23 # number of parties you have in the gfx file
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_KMT_banner"
+		texturefile = "gfx/texticons/CHI_KMT_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_YCP_banner"
+		texturefile = "gfx/texticons/CHI_YCP_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CDL_banner"
+		texturefile = "gfx/texticons/CHI_CDL_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_KMCT_banner"
+		texturefile = "gfx/texticons/CHI_KMCT_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_RCPC_banner"
+		texturefile = "gfx/texticons/CHI_RCPC_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CCP_banner"
+		texturefile = "gfx/texticons/CHI_CCP_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_DPP_banner"
+		texturefile = "gfx/texticons/CHI_DPP_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CDSP_banner"
+		texturefile = "gfx/texticons/CHI_CDSP_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_SDP_banner"
+		texturefile = "gfx/texticons/CHI_SDP_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_ACPP_banner"
+		texturefile = "gfx/texticons/CHI_ACPP_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CTSA_banner"
+		texturefile = "gfx/texticons/CHI_CTSA_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CYLP_banner"
+		texturefile = "gfx/texticons/CHI_CYLP_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_UML_banner"
+		texturefile = "gfx/texticons/CHI_UML_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_UACL_banner"
+		texturefile = "gfx/texticons/CHI_UACL_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_LP_banner"
+		texturefile = "gfx/texticons/CHI_LP_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CLP_banner"
+		texturefile = "gfx/texticons/CHI_CLP_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CLP_banner_2"
+		texturefile = "gfx/texticons/CHI_CLP_banner_2.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CPC_banner"
+		texturefile = "gfx/texticons/CHI_CPC_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CPWDP_banner"
+		texturefile = "gfx/texticons/CHI_CPWDP_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_CZGP_banner"
+		texturefile = "gfx/texticons/CHI_CZGP_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_Freemasons_banner"
+		texturefile = "gfx/texticons/CHI_Freemasons_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_Republican_banner"
+		texturefile = "gfx/texticons/CHI_Republican_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_AP_banner"
+		texturefile = "gfx/texticons/CHI_AP_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_Sanmin_Party_banner"
+		texturefile = "gfx/texticons/CHI_Sanmin_Party_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CPC_support_30x30"
+		texturefile = "gfx/texticons/CPC_support_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CDL_coalition_member_30x30"
+		texturefile = "gfx/texticons/CDL_coalition_member_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_left_coalition_member_30x30"
+		texturefile = "gfx/texticons/left_coalition_member_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_blue_coalition_member_30x30"
+		texturefile = "gfx/texticons/blue_coalition_member_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_free_coalition_member_30x30"
+		texturefile = "gfx/texticons/free_coalition_member_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_forward_coalition_member_30x30"
+		texturefile = "gfx/texticons/forward_coalition_member_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_public_gong_yi_bloc_member_30x30"
+		texturefile = "gfx/texticons/public_gong_yi_bloc_member_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_government_30x30"
+		texturefile = "gfx/texticons/CHI_government_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_independetly_operating_30x30"
+		texturefile = "gfx/texticons/CHI_independetly_operating_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_banned"
+		texturefile = "gfx/texticons/CHI_party_banned.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_coalition_government_30x30"
+		texturefile = "gfx/texticons/coalition_government_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_confidence_and_supply_30x30"
+		texturefile = "gfx/texticons/confidence_and_supply_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_opposition_30x30"
+		texturefile = "gfx/texticons/opposition_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_limited_party_30x30"
+		texturefile = "gfx/texticons/limited_party_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_illegal_party_30x30"
+		texturefile = "gfx/texticons/illegal_party_30x30.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_CHI_zero_support_30x30"
+		texturefile = "gfx/texticons/CHI_zero_support_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_one_support_30x30"
+		texturefile = "gfx/texticons/CHI_one_support_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_two_support_30x30"
+		texturefile = "gfx/texticons/CHI_two_support_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_three_support_30x30"
+		texturefile = "gfx/texticons/CHI_three_support_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_four_support_30x30"
+		texturefile = "gfx/texticons/CHI_four_support_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_five_support_30x30"
+		texturefile = "gfx/texticons/CHI_five_support_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_six_support_30x30"
+		texturefile = "gfx/texticons/CHI_six_support_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_seven_support_30x30"
+		texturefile = "gfx/texticons/CHI_seven_support_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_eight_support_30x30"
+		texturefile = "gfx/texticons/CHI_eight_support_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_nine_support_30x30"
+		texturefile = "gfx/texticons/CHI_nine_support_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_ten_support_30x30"
+		texturefile = "gfx/texticons/CHI_ten_support_30x30.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_whats_support_30x30"
+		texturefile = "gfx/texticons/CHI_whats_support_30x30.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_CHI_normal_situation"
+		texturefile = "gfx/texticons/CHI_normal_situation.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_at_war_situation"
+		texturefile = "gfx/texticons/CHI_at_war_situation.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_riot_situation"
+		texturefile = "gfx/texticons/CHI_riot_situation.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_political_crisis_situation"
+		texturefile = "gfx/texticons/CHI_political_crisis_situation.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_shanghai_government"
+		texturefile = "gfx/texticons/shanghai_government.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_shanghai_elites"
+		texturefile = "gfx/texticons/shanghai_elites.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_shanghai_gangs"
+		texturefile = "gfx/texticons/shanghai_gangs.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_shanghai_big_ones"
+		texturefile = "gfx/texticons/shanghai_big_ones.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_KOR_PPK_Left_logo"
+		texturefile = "gfx/texticons/KOR_PPK_Left_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KOR_PPK_Right_logo"
+		texturefile = "gfx/texticons/KOR_PPK_Right_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KOR_KCP_logo"
+		texturefile = "gfx/texticons/KOR_KCP_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KOR_KNA_logo"
+		texturefile = "gfx/texticons/KOR_KNA_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KOR_DPK_logo"
+		texturefile = "gfx/texticons/KOR_DPK_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KOR_KNP_logo"
+		texturefile = "gfx/texticons/KOR_KNP_logo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KOR_Independents"
+		texturefile = "gfx/texticons/KOR_Independents.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_war_support_text"
+		texturefile = "gfx/texticons/war_support_text.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_KOR_CPK_banner"
+		texturefile = "gfx/texticons/KOR_CPK_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KOR_PPK_left_banner"
+		texturefile = "gfx/texticons/KOR_PPK_left_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KOR_PPK_right_banner"
+		texturefile = "gfx/texticons/KOR_PPK_right_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KOR_DPK_banner"
+		texturefile = "gfx/texticons/KOR_DPK_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KOR_KNP_banner"
+		texturefile = "gfx/texticons/KOR_KNP_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KOR_KNA_banner"
+		texturefile = "gfx/texticons/KOR_KNA_banner.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_parliament_of_korea_governor_general_office"
+		texturefile = "gfx/texticons/parliament_of_korea_governor_general_office.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_ENG_coalition_bar_1"
+		texturefile = "gfx/texticons/ENG_coalition_bar_1.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_coalition_bar_2"
+		texturefile = "gfx/texticons/ENG_coalition_bar_2.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_coalition_bar_3"
+		texturefile = "gfx/texticons/ENG_coalition_bar_3.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_coalition_bar_4"
+		texturefile = "gfx/texticons/ENG_coalition_bar_4.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_coalition_bar_5"
+		texturefile = "gfx/texticons/ENG_coalition_bar_5.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_coalition_bar_6"
+		texturefile = "gfx/texticons/ENG_coalition_bar_6.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_coalition_bar_7"
+		texturefile = "gfx/texticons/ENG_coalition_bar_7.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_coalition_bar_8"
+		texturefile = "gfx/texticons/ENG_coalition_bar_8.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_coalition_bar_9"
+		texturefile = "gfx/texticons/ENG_coalition_bar_9.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ENG_coalition_bar_10"
+		texturefile = "gfx/texticons/ENG_coalition_bar_10.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Germania"
+		texturefile = "gfx//texticons//City_Germania.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_DOK"
+		texturefile = "gfx//texticons//City_DOK.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Toyohara"
+		texturefile = "gfx//texticons//City_Toyohara.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Nevskygrad"
+		texturefile = "gfx//texticons//City_Nevskygrad.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Detroit"
+		texturefile = "gfx//texticons//City_Detroit.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Bucharest"
+		texturefile = "gfx//texticons//City_Bucharest.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Shanghai"
+		texturefile = "gfx//texticons//City_Shanghai.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Brussels"
+		texturefile = "gfx//texticons//City_Brussels.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Edinburgh"
+		texturefile = "gfx//texticons//City_Edinburgh.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Koln"
+		texturefile = "gfx//texticons//City_Koln.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Kiel"
+		texturefile = "gfx//texticons//City_Kiel.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Tehran"
+		texturefile = "gfx//texticons//City_Tehran.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Breslau"
+		texturefile = "gfx//texticons//City_Breslau.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Amsterdam"
+		texturefile = "gfx//texticons//City_Amsterdam.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_New_York"
+		texturefile = "gfx//texticons//City_New_York.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_UN_HQ"
+		texturefile = "gfx//texticons//City_UN_HQ.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Kyiv"
+		texturefile = "gfx//texticons//City_Kyiv.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Lodz"
+		texturefile = "gfx//texticons//City_Lodz.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Lyon"
+		texturefile = "gfx//texticons//City_Lyon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Warsaw_fixed"
+		texturefile = "gfx//texticons//City_Warsaw_fixed.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Warsaw"
+		texturefile = "gfx//texticons//City_Warsaw.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_London"
+		texturefile = "gfx//texticons//City_London.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Istanbul"
+		texturefile = "gfx//texticons//City_Istanbul.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Manchester"
+		texturefile = "gfx//texticons//City_Manchester.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Bristol"
+		texturefile = "gfx//texticons//City_Bristol.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Moscow"
+		texturefile = "gfx//texticons//City_Moscow.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Nanjing"
+		texturefile = "gfx//texticons//City_Nanjing.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Beijing"
+		texturefile = "gfx//texticons//City_Beijing.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Nordstern"
+		texturefile = "gfx//texticons//City_Nordstern.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Rijeka"
+		texturefile = "gfx//texticons//City_Rijeka.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Dubrovnik"
+		texturefile = "gfx//texticons//City_Dubrovnik.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Washington"
+		texturefile = "gfx//texticons//City_Washington.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Houston"
+		texturefile = "gfx//texticons//City_Houston.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Chicago"
+		texturefile = "gfx//texticons//City_Chicago.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Helsinki"
+		texturefile = "gfx//texticons//City_Helsinki.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Perm"
+		texturefile = "gfx//texticons//City_Perm.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Sevastapol"
+		texturefile = "gfx//texticons//City_Sevastapol.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Tokyo"
+		texturefile = "gfx//texticons//City_Tokyo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Seoul"
+		texturefile = "gfx//texticons//City_Seoul.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Paris"
+		texturefile = "gfx//texticons//City_Paris.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Delhi"
+		texturefile = "gfx//texticons//City_Delhi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Vladivostok"
+		texturefile = "gfx//texticons//City_Vladivostok.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Etil"
+		texturefile = "gfx//texticons//City_Etil.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Koenigsberg"
+		texturefile = "gfx//texticons//City_Koenigsberg.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_koenigsberg_polish"
+		texturefile = "gfx//texticons//City_koenigsberg_polish.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_SF"
+		texturefile = "gfx//texticons//City_SF.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Munich"
+		texturefile = "gfx//texticons//City_Munich.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Hamburg"
+		texturefile = "gfx//texticons//City_Hamburg.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Byneset"
+		texturefile = "gfx//texticons//City_Byneset.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Stockholm"
+		texturefile = "gfx//texticons//City_Stockholm.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Volgaburg"
+		texturefile = "gfx//texticons//City_volgaburg.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Petrograd"
+		texturefile = "gfx//texticons//City_Petrograd.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Adolfsburg"
+		texturefile = "gfx//texticons//City_Adolfsburg.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Copenhagen"
+		texturefile = "gfx//texticons//City_Copenhagen.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Moscow_Healed"
+		texturefile = "gfx//texticons//City_Moscow_Healed.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Berlin"
+		texturefile = "gfx//texticons//City_Berlin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_HK"
+		texturefile = "gfx//texticons//City_HK.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Oslo"
+		texturefile = "gfx//texticons//City_Oslo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Prague"
+		texturefile = "gfx//texticons//City_Prague.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Zagreb"
+		texturefile = "gfx//texticons//City_Zagreb.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Belgrade"
+		texturefile = "gfx//texticons//City_Belgrade.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Trondheim"
+		texturefile = "gfx//texticons//City_Trondheim.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Mexico_City"
+		texturefile = "gfx//texticons//City_Mexico_City.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_LA"
+		texturefile = "gfx//texticons//City_LA.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Pretoria"
+		texturefile = "gfx//texticons//City_Pretoria.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Cape_Town"
+		texturefile = "gfx//texticons//City_Cape_Town.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Brum"
+		texturefile = "gfx//texticons//City_Brum.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Budapest"
+		texturefile = "gfx//texticons//City_Budapest.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_City_Frankfurt"
+		texturefile = "gfx//texticons//City_Frankfurt.dds"
+		legacy_lazy_load = no
+	}
+
+
+
+
+	spriteType = {
+		name = "GFX_PGR_flag_east_prussia"
+		texturefile = "gfx//texticons//PGR_flag_east_prussia.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PGR_flag_bavaria"
+		texturefile = "gfx//texticons//PGR_flag_bavaria.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PGR_flag_austria"
+		texturefile = "gfx//texticons//PGR_flag_austria.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PGR_flag_brandenburg"
+		texturefile = "gfx//texticons//PGR_flag_brandenburg.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PGR_flag_BW"
+		texturefile = "gfx//texticons/PGR_flag_BW.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PGR_flag_hannover"
+		texturefile = "gfx//texticons//PGR_flag_hannover.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PGR_flag_mecklenburg"
+		texturefile = "gfx//texticons//PGR_flag_mecklenburg.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PGR_flag_pomerania"
+		texturefile = "gfx//texticons//PGR_flag_pomerania.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PGR_flag_RLW"
+		texturefile = "gfx//texticons//PGR_flag_RLW.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PGR_flag_saxony"
+		texturefile = "gfx//texticons//PGR_flag_saxony.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PGR_flag_SH"
+		texturefile = "gfx//texticons//PGR_flag_SH.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PGR_flag_silesia"
+		texturefile = "gfx//texticons//PGR_flag_silesia.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PGR_flag_thuringen"
+		texturefile = "gfx//texticons//PGR_flag_thuringen.dds"
+	}
+
+	spriteType = {
+		name = "GFX_CRO_Balkan_Socialist_Pact"
+		texturefile = "gfx/texticons/CRO_Balkan_Socialist_Pact.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_natsoc_faction"
+		texturefile = "gfx/texticons/CRO_natsoc_faction.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Nordic_Security"
+		texturefile = "gfx/texticons/Nordic_Security.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_natsoc_faction_diploicon"
+		texturefile = "gfx/texticons/CRO_natsoc_faction_diploicon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_croat_slovenia_flag"
+		texturefile = "gfx/texticons/croat_slovenia_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_crownland_bosnia_flag"
+		texturefile = "gfx/texticons/crownland_bosnia_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_croat_slovenia_modifier_icon"
+		texturefile = "gfx/interface/croat_slovenia_modifier_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_crownland_bosnia_modifier_icon"
+		texturefile = "gfx/interface/crownland_bosnia_modifier_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_generic_croatia_modifier_icon"
+		texturefile = "gfx/interface/generic_croatia_modifier_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Vladimir_Kosak"
+		texturefile = "gfx//leaders//CRO//Vladimir_Kosak.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Vjekoslav_Luburic"
+		texturefile = "gfx//leaders//CRO//Vjekoslav_Luburic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Quirino_Armellini"
+		texturefile = "gfx//leaders//CRO//Quirino_Armellini.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_hop_movement_flag"
+		texturefile = "gfx/texticons/hop_movement_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_italian_trust_zara_flag"
+		texturefile = "gfx/texticons/italian_trust_zara_flag.dds"
+		legacy_lazy_load = no
+	}		
+	spriteType = {
+		name = "GFX_Portrait_Stjepan_Hefer"
+		texturefile = "gfx//leaders//CRO//Stjepan_Hefer.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_yugo_sr_modifier_icon"
+		texturefile = "gfx/interface/yugo_sr_modifier_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_croatian_button"
+		texturefile = "gfx/texticons/croatian_button.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Ustase_Faction"
+		texturefile = "gfx/texticons/Ustase_Faction.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_Ustase_Headquaters_modifier_icon"
+		texturefile = "gfx/interface/CRO_Ustase_Headquaters.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_Partisan_Headquaters_modifier_icon"
+		texturefile = "gfx/interface/CRO_Partisan_Headquaters.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_Chetnik_Headquaters_modifier_icon"
+		texturefile = "gfx/interface/CRO_Chetnik_Headquaters.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_cro_socialist_flag"
+		texturefile = "gfx/texticons/cro_socialist_flag.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_cro_ustase_flag"
+		texturefile = "gfx/texticons/cro_ustase_flag.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_cro_vokic_flag"
+		texturefile = "gfx/texticons/cro_vokic_flag.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_BOS_Chetnik_flag"
+		texturefile = "gfx/texticons/BOS_Chetnik_flag.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_homeguard_button"
+		texturefile = "gfx/texticons/homeguard_button.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_ustase_intro_poster"
+		textureFile = "gfx/texticons/CRO_ustase_intro_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_ustase_civil_war_poster"
+		textureFile = "gfx/texticons/CRO_ustase_civil_war_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_zavnoh_civil_war_poster"
+		textureFile = "gfx/texticons/CRO_zavnoh_civil_war_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_hebrang_end_poster"
+		textureFile = "gfx/texticons/CRO_hebrang_end_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_nikola_car_end_poster"
+		textureFile = "gfx/texticons/CRO_nikola_car_end_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_bakaric_end_poster"
+		textureFile = "gfx/texticons/CRO_bakaric_end_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_tito_end_poster"
+		textureFile = "gfx/texticons/CRO_tito_end_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_mrazovic_end_poster"
+		textureFile = "gfx/texticons/CRO_mrazovic_end_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_tripalo_end_poster"
+		textureFile = "gfx/texticons/CRO_tripalo_end_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_magovac_end_poster"
+		textureFile = "gfx/texticons/CRO_magovac_end_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_gotovac_end_poster"
+		textureFile = "gfx/texticons/CRO_gotovac_end_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_krnjevic_end_poster"
+		textureFile = "gfx/texticons/CRO_krnjevic_end_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_vokic_end_poster"
+		textureFile = "gfx/texticons/CRO_vokic_end_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_lorkovic_end_poster"
+		textureFile = "gfx/texticons/CRO_lorkovic_end_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_francetic_end_poster"
+		textureFile = "gfx/texticons/CRO_francetic_end_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_artukovic_end_poster"
+		textureFile = "gfx/texticons/CRO_artukovic_end_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_collapse_end_poster"
+		textureFile = "gfx/texticons/CRO_collapse_end_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_crusaders_end_poster"
+		textureFile = "gfx/texticons/CRO_crusaders_end_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_cervenko_end_poster"
+		textureFile = "gfx/texticons/CRO_cervenko_end_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CRO_kingdom_end_poster"
+		textureFile = "gfx/texticons/CRO_kingdom_end_poster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_UNSAP_CON_icon"
+		texturefile = "gfx//texticons//UNSAP_CON_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_UNSAP_LIB_icon"
+		texturefile = "gfx//texticons//UNSAP_LIB_icon.dds"
+	}
+
+	spriteType = {
+		name = "GFX_SAF_NP_reformist"
+		texturefile = "gfx//texticons//SAF_NP_reformist.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SAF_NP_hardliner"
+		texturefile = "gfx//texticons//SAF_NP_hardliner.dds"
+	}
+
+	spriteType = {
+		name = "GFX_social_democrat_art"
+		texturefile = "gfx/texticons/social_democrat_art.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_social_democrat_art_ENG"
+		texturefile = "gfx/texticons/social_democrat_art_ENG.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_socialist_art"
+		texturefile = "gfx/texticons/socialist_art.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_marxist_leninist_art"
+		texturefile = "gfx/texticons/marxist_leninist_art.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_bolshevik_leninist_art"
+		texturefile = "gfx/texticons/bolshevik_leninist_art.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_paternal_autocrat_art"
+		texturefile = "gfx/texticons/paternal_autocrat_art.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_fascist_art"
+		texturefile = "gfx/texticons/fascist_art.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_national_socialist_art"
+		texturefile = "gfx/texticons/national_socialist_art.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_liberal_art"
+		texturefile = "gfx/texticons/liberal_art.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_conservative_art"
+		texturefile = "gfx/texticons/conservative_art.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_country_selection_bg_TWR"
+		texturefile = "gfx/texticons/country_selection_bg_TWR.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_majors_sticker"
+		texturefile = "gfx/texticons/majors_sticker.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_minor_powers_sticker"
+		texturefile = "gfx/texticons/minor_powers_sticker.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_focuses_and_spirits_note"
+		texturefile = "gfx/texticons/focuses_and_spirits_note.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_folder_header"
+		texturefile = "gfx/texticons/folder_header.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CC_big"
+		texturefile = "gfx/texticons/CC_big.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KMT_reformist_big"
+		texturefile = "gfx/texticons/KMT_reformist_big.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KMT_review_big"
+		texturefile = "gfx/texticons/KMT_review_big.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KMT_light_blue_big"
+		texturefile = "gfx/texticons/KMT_light_blue_big.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_madame_clique_big"
+		texturefile = "gfx/texticons/madame_clique_big.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ROC_military_big"
+		texturefile = "gfx/texticons/ROC_military_big.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_20th_club_big"
+		texturefile = "gfx/texticons/20th_club_big.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_intel_bureau_big"
+		texturefile = "gfx/texticons/intel_bureau_big.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_polsci_big"
+		texturefile = "gfx/texticons/polsci_big.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CC_20x20"
+		texturefile = "gfx/texticons/CC_20x20.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_reformist_20x20"
+		texturefile = "gfx/texticons/reformist_20x20.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_review_20x20"
+		texturefile = "gfx/texticons/review_20x20.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KMT_light_20x20"
+		texturefile = "gfx/texticons/KMT_light_20x20.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_madame_20x20"
+		texturefile = "gfx/texticons/madame_20x20.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ROCA_20x20"
+		texturefile = "gfx/texticons/ROCA_20x20.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_20th_20x20"
+		texturefile = "gfx/texticons/20th_20x20.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_intel_20x20"
+		texturefile = "gfx/texticons/intel_20x20.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_polsci_20x20"
+		texturefile = "gfx/texticons/polsci_20x20.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_commonwealth_sphereling"
+		texturefile = "gfx/texticons/commonwealth_sphereling.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_galician_committee_flag"
+		texturefile = "gfx/texticons/galician_committee_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_mizo_flag_icon"
+		texturefile = "gfx/texticons/mizo_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_naga_flag_icon"
+		texturefile = "gfx/texticons/naga_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_punjab_flag_icon"
+		texturefile = "gfx/texticons/punjab_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_chinese_uk_flag"
+		texturefile = "gfx/texticons/chinese_uk_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_tamil_flag_icon"
+		texturefile = "gfx/texticons/tamil_flag.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_infantry_equipment_text_icon"
+		texturefile = "gfx/texticons/infantry_equipment_text_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_support_equipment_text_icon"
+		texturefile = "gfx/texticons/support_equipment_text_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_at_equipment_text_icon"
+		texturefile = "gfx/texticons/at_equipment_text_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Africanist_Coalition"
+		texturefile = "gfx/texticons/Africanist_Coalition.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SACP_Faction"
+		texturefile = "gfx/texticons/SACP_Faction.dds"
+		legacy_lazy_load = no
+	}
+	#####################################
+	## T E R R I T O R I E S O F U S A ##
+	#####################################
+	spriteType = {
+		name = "GFX_Flag_of_Alaska_text_icon"
+		texturefile = "gfx/texticons/Flag_of_Alaska.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Flag_of_Hawaii_text_icon"
+		texturefile = "gfx/texticons/Flag_of_Hawaii.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Flag_of_Puerto_Rico_text_icon"
+		texturefile = "gfx/texticons/Flag_of_Puerto_Rico.dds"
+		legacy_lazy_load = no
+	}
+	#####################################
+	### D O M E S T I C A F F A I R S ###
+	#####################################
+	spriteType = {
+		name = "GFX_USA_NSA_text_icon"
+		texturefile = "gfx/texticons/USA_NSA.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_USA_USIA_text_icon"
+		texturefile = "gfx/texticons/USA_USIA.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_USA_HHS_text_icon"
+		texturefile = "gfx/texticons/USA_HHS.dds"
+		legacy_lazy_load = no
+	}
+	#########################
+	### GOA GIGACHAD BRUH ###
+	#########################
+	spriteType = {
+		name = "GFX_RAJ_Flag_of_Portuguese_Goa_text_icon"
+		texturefile = "gfx/texticons/Flag_of_Portuguese_Goa.dds"
+		legacy_lazy_load = no
+	}
+	###########################
+	### INDIA FACTION ICONS ###
+	###########################
+	spriteType = {
+		name = "GFX_RAJ_Orthodox_texticon"
+		texturefile = "gfx/texticons/RAJ_Orthodox_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_RAJ_Agrarian_texticon"
+		texturefile = "gfx/texticons/RAJ_Agrarian_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_RAJ_Subhasist_texticon"
+		texturefile = "gfx/texticons/RAJ_Subhasist_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_white_international_diploicon"
+		texturefile = "gfx/texticons/white_international_diploicon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_party_pop_topbar_icon"
+		texturefile = "gfx/interface/party_pop_topbar_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_coalition_party_grid"
+		texturefile = "gfx/interface/coalition_party_grid.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ISR_mapai_texticon"
+		texturefile = "gfx/texticons/ISR_mapai.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ISR_mapam_texticon"
+		texturefile = "gfx/texticons/ISR_mapam.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_ISR_etzel_texticon"
+		texturefile = "gfx/texticons/ISR_etzel.dds"
+		legacy_lazy_load = no
+	}
+	#BUILDINGS
+	spriteType = {
+		name = "GFX_microstate_icon_small"
+		texturefile = "gfx/interface/buildings/historical_buildings/small/microstate_icon_small.dds"
+		noOfFrames = 2
+	}
+
+	#SPECIAL UNITS
+	spriteType = {
+		name = "GFX_unit_assault_engineer_icon_small_texticon"
+		texturefile = "gfx/texticons/unit_engineer_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}	
+	spriteType = {
+		name = "GFX_unit_assault_engineer_icon_small"
+		texturefile = "gfx/texticons/unit_engineer_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_IFV_terrain_icon_small"
+		texturefile = "gfx/texticons/unit_amphibious_tank_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_SAF_OB_CON"
+		texturefile = "gfx/texticons/SAF_OB_CON.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SAF_OB_SADF"
+		texturefile = "gfx/texticons/SAF_OB_SADF.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SAF_OB_NAZI"
+		texturefile = "gfx/texticons/SAF_OB_NAZI.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SAF_OB_NP"
+		texturefile = "gfx/texticons/SAF_OB_NP.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_not_in_faction_icon"
+		texturefile = "gfx/texticons/not_in_faction_icon.dds"
+		legacy_lazy_load = no
+	}
+
+	#Raids
+	spriteType = {
+		name = "GFX_raid_type_icon_hydrogen_bomb_strike"
+		texturefile = "gfx/interface/military_raids/map_icons/raid_type_icon_nuclear_strike.dds"
+	}
+	spriteType = {
+		name = "GFX_raid_type_icon_tactical_nuke_strike"
+		texturefile = "gfx/interface/military_raids/map_icons/raid_type_icon_nuclear_strike.dds"
+	}
+	spriteType = {
+		name = "GFX_raid_type_icon_hydrogen_bomb_missile_strike"
+		texturefile = "gfx/interface/military_raids/map_icons/raid_type_icon_nuclear_strike.dds"
+	}
+	spriteType = {
+		name = "GFX_raid_type_icon_tactical_nuclear_missile_strike"
+		texturefile = "gfx/interface/military_raids/map_icons/raid_type_icon_nuclear_strike.dds"
+	}
+
+	spriteType = {
+		name = "GFX_raid_type_icon_plague_raid"
+		texturefile = "gfx/interface/military_raids/map_icons/raid_unit_icon_biological_raids.dds"
+	}
+	spriteType = {
+		name = "GFX_raid_type_icon_anthrax_raid"
+		texturefile = "gfx/interface/military_raids/map_icons/raid_unit_icon_biological_raids.dds"
+	}
+
+	spriteType = {
+		name = "GFX_raid_type_icon_deforest_raid"
+		texturefile = "gfx/interface/military_raids/map_icons/raid_unit_icon_chemical_raids.dds"
+	}
+	spriteType = {
+		name = "GFX_raid_type_icon_sarin_raid"
+		texturefile = "gfx/interface/military_raids/map_icons/raid_unit_icon_chemical_raids.dds"
+	}
+
+	spriteType = {
+		name = "GFX_raid_type_icon_anti_resistance_raid"
+		texturefile = "gfx/interface/military_raids/map_icons/raid_unit_icon_land_infiltration_raids.dds"
+	}
+
+	#Abilities
+	spriteType = {
+		name = "GFX_ability_issue_combat_drugs"
+		texturefile = "gfx/interface/abilitylist/ability_drugs.dds"
+	}
+	spriteType = {
+		name = "GFX_ability_issue_deploy_herbicides"
+		texturefile = "gfx/interface/abilitylist/ability_deploy_herbicides.dds"
+	}
+
+	#Raids
+	spriteType = {
+		name = "GFX_raid_category_small_biological_raids"
+		texturefile = "gfx/interface/military_raids/map_icons/raid_unit_icon_biological_raids.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_raid_unit_icon_biological_raids"
+		texturefile = "gfx/interface/military_raids/map_icons/raid_unit_icon_biological_raids.dds"
+	}
+
+	spriteType = {
+		name = "GFX_raid_category_small_chemical_raids"
+		texturefile = "gfx/interface/military_raids/map_icons/raid_unit_icon_chemical_raids.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_raid_unit_icon_chemical_raids"
+		texturefile = "gfx/interface/military_raids/map_icons/raid_unit_icon_chemical_raids.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_leading_from_the_front"
+		texturefile = "gfx/interface/officer_corp/spirits/spirit_idea_upbeat_command.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_leading_from_behind"
+		texturefile = "gfx/interface/officer_corp/spirits/spirit_idea_naval_wargames.dds"
+	}
+
+	spriteType = {
+		name = "GFX_GER_history"
+		texturefile = "gfx/texticons/GER_history.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_ENG_history"
+		texturefile = "gfx/texticons/ENG_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_USA_history"
+		texturefile = "gfx/texticons/USA_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_history"
+		texturefile = "gfx/texticons/CHI_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SOV_history"
+		texturefile = "gfx/texticons/SOV_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KRA_history"
+		texturefile = "gfx/texticons/KRA_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_NOV_history"
+		texturefile = "gfx/texticons/NOV_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TRV_history"
+		texturefile = "gfx/texticons/TRV_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KAZ_history"
+		texturefile = "gfx/texticons/KAZ_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_NRI_history"
+		texturefile = "gfx/texticons/NRI_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_RUS_history"
+		texturefile = "gfx/texticons/RUS_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_BRY_history"
+		texturefile = "gfx/texticons/BRY_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ITA_history"
+		texturefile = "gfx/texticons/ITA_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SAF_history"
+		texturefile = "gfx/texticons/SAF_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_FFR_history"
+		texturefile = "gfx/texticons/FFR_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_FRA_history"
+		texturefile = "gfx/texticons/FRA_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_JAP_history"
+		texturefile = "gfx/texticons/JAP_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_KOR_history"
+		texturefile = "gfx/texticons/KOR_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_RAJ_history"
+		texturefile = "gfx/texticons/RAJ_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ISR_history"
+		texturefile = "gfx/texticons/ISR_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PAL_history"
+		texturefile = "gfx/texticons/PAL_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_IRQ_history"
+		texturefile = "gfx/texticons/IRQ_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SYR_history"
+		texturefile = "gfx/texticons/SYR_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_LEB_history"
+		texturefile = "gfx/texticons/LEB_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_YEM_history"
+		texturefile = "gfx/texticons/YEM_history.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EGY_history"
+		texturefile = "gfx/texticons/EGY_history.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_CRO_history"
+		texturefile = "gfx/texticons/CRO_history.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SER_history"
+		texturefile = "gfx/texticons/SER_history.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_generic_history"
+		texturefile = "gfx/texticons/generic_history.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_CAN_history"
+		texturefile = "gfx/texticons/CAN_history.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_GRE_history"
+		texturefile = "gfx/texticons/GRE_history.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_BUL_history"
+		texturefile = "gfx/texticons/BUL_history.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_PAK_history"
+		texturefile = "gfx/texticons/PAK_history.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_MAL_history"
+		texturefile = "gfx/texticons/MAL_history.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_HUN_history"
+		texturefile = "gfx/texticons/HUN_history.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_NOR_history"
+		texturefile = "gfx/texticons/NOR_history.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_PHI_history"
+		texturefile = "gfx/texticons/PHI_history.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_POR_history"
+		texturefile = "gfx/texticons/POR_history.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_RMO_history"
+		texturefile = "gfx/texticons/RMO_history.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_ROM_history"
+		texturefile = "gfx/texticons/ROM_history.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SLO_history"
+		texturefile = "gfx/texticons/SLO_history.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPA_history"
+		texturefile = "gfx/texticons/SPA_history.dds"
+		legacy_lazy_load = no
+	}
+
+	maskedShieldType = {
+		name = "GFX_shield_unsc_medium"
+		textureFile1 = "gfx/interface/flag_overlay_UNSC.dds"
+		textureFile2 = "gfx/interface/shield_medium_mask.tga"
+		effectFile = "gfx/FX/maskedflag.lua"
+	}
+}

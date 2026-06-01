@@ -1,0 +1,273 @@
+###German Sphere
+FFR = "countries/WestEur_Alt_TOR.txt" #Free France
+FFP = "countries/WestEur_Alt_TOR.txt" #Free France Pacific
+###India
+ASS = "countries/Indian_Sub.txt" #Assam
+BUR = "countries/Burmese.txt" #Burma
+BRM = "countries/Burmese.txt" #Shan Nation
+HYD = "countries/Indian_Sub.txt" #Hyderabad
+TAM = "countries/Indian_Sub.txt" #Unused, used to be Tamil, its now RSS
+MAR = "countries/Indian_Sub.txt" #Marathi
+SKM = "countries/Indian_Sub.txt" #Sikkim
+BEN = "countries/Indian_Sub.txt" #Bengal
+KSH = "countries/Indian_Sub.txt" #Kashmir
+CMA = "countries/Asian_Alt_SOV.txt" #Communist Malaya
+RSS = "countries/Asian_RAJ.txt" #Tamils in Sri Lanka
+HUK = "countries/Asian_Alt_SOV.txt" #Huks
+###Former USSR
+TRK = "countries/MidEast_Alt_GER.txt" #Turkestan
+TCC = "countries/GenericRus.txt" #Red Turkestan
+FTK = "countries/GenericRus.txt" #Turkestani Legion
+KHV = "countries/MidEast_Alt_SOV.txt" #Khiva
+
+RUS = "countries/GenericRus.txt" #Russia
+TRV = "countries/GenericRus.txt" #Transvolga
+NRI = "countries/GenericRus.txt" #Norilsk
+BRY = "countries/GenericRus.txt" #Buryatia
+KRA = "countries/GenericRus.txt" #Krasnoyarsk
+KCS = "countries/GenericRus.txt" #Krasnoyarsk City State
+IRK = "countries/GenericRus.txt" #Irkutusk
+NOV = "countries/GenericRus.txt" #Novosibirsk
+IDE = "countries/GenericRus.txt" #Idel-Ural
+FAR = "countries/GenericRus.txt" #Chita
+TAJ = "countries/Asian_SOV.txt" #Tajikistan
+KYR = "countries/Asian_SOV.txt" #Kyrgyzstan
+UZB = "countries/Asian_SOV.txt" #Uzbekistan
+TRA = "countries/Asian_SOV.txt" #Turkmen Red Army
+OST = "countries/EastEur_SOV.txt" # OstGermany
+KAR = "countries/EastEur_SOV.txt" #Karelia
+PEC = "countries/GenericRus.txt" #Peasant Council
+RFP = "countries/GenericRus.txt" #Russian Fascist Party
+SBR = "countries/GenericRus.txt" #Socialist Buryatia
+
+###Middle East
+JLM = "countries/MidEast_TOR.txt" #Jerusalem
+BAL = "countries/Indian_Sub.txt" #Baluchistan
+ASA = "countries/MidEast_Alt_GER.txt" # Arab Salvation Army
+PAS = "countries/Indian_Sub.txt" # Pashtunistan
+IOM = "countries/MidEast_ITA.txt" # Imam Oman
+
+####GCW
+HSS = "countries/German.txt" #Himmlers Reich
+HGR = "countries/German.txt" #Heers Reich
+BGR = "countries/German.txt" #Bormanns Reich
+JGR = "countries/German.txt" #Goebbels Reich
+SGR = "countries/German.txt" #Nordstern
+GGR = "countries/German.txt" #RK Norway 2
+BKU = "countries/German.txt" #Baku
+PET = "countries/German.txt" #Petersburg
+STR = "countries/German.txt" #Astrakhan
+WSP = "countries/German.txt" #Arkhangelsk
+RGO = "countries/German.txt" #ReichskommissariatGotenland
+SBA = "countries/German.txt" #WestBanat
+ROS = "countries/German.txt" #ReichskommissariatOstland
+RUK = "countries/German.txt" #ReichskommissariatUkraine
+RMO = "countries/German.txt" #ReichskommissariatMoskowien
+RKA = "countries/German.txt" #ReichskommissariatKaukasien
+RTU = "countries/German.txt" #ReichskommissariatTurkestan
+RFA = "countries/German.txt" #ReichskommissariatFranken
+MTA = "countries/German.txt" #Mittelafrika
+GGP = "countries/German.txt" #Generalgovernment
+SSB = "countries/German.txt" #SS-Staat Burgund
+RKN = "countries/German.txt" #RK Netherlands
+RKB = "countries/German.txt" #RK Belgen
+RKE = "countries/German.txt" #Far East RK
+RUR = "countries/German.txt" #Another SIberia thing?
+
+BGS = "countries/German.txt" #To be repurosed
+#####OTHER
+BAK = "countries/African.txt" #Bakongo
+RYK = "countries/Asian_TOR.txt" #Ryukyu
+HOK = "countries/Asian_TOR.txt" #Hokkaido
+NHF = "countries/Asian_TOR.txt" #NorthHonshu
+KYS = "countries/Asian_TOR.txt" #Kyushu
+SHK = "countries/Asian_TOR.txt" #Shikoku
+DWP = "countries/Asian_Alt_RAJ.txt" #WestPapua
+SAR = "countries/Asian_Alt_COM.txt" #Sarawak
+LOL = "countries/Indian_Sub.txt" #Mustang
+KAM = "countries/EastEur_GER.txt" #Kalmykia
+MTR = "countries/EastEur_SOV.txt" #Mountain Republic
+DON = "countries/EastEur_SOV.txt" #Don Cossacks
+CDA = "countries/EastEur_SOV.txt" #Kuban
+UIA = "countries/Ukrainian.txt" #Ukraine Collab
+UKW = "countries/Ukrainian.txt" #Ukraine West
+URP = "countries/Ukrainian.txt" #Ukraine Poland
+CKR = "countries/Ukrainian.txt" #Ukraine Cap
+SUK = "countries/GenericRus.txt" #Soviet Ukraine
+SMO = "countries/GenericRus.txt" #Soviet Moscow
+RAR = "countries/German.txt" #ReichsautonomieRussland
+BQC = "countries/WestEur_GER.txt" #BaqueCountry
+PGR = "countries/WestEur_GER.txt" #Prison Germany
+ICL = "countries/WestEur_GER.txt" #Occupied Iceland
+QUE = "countries/WestEur_TOR.txt" #Quebec
+OCN = "countries/WestEur_TOR.txt" #Occupied Canada
+SPR = "countries/WestEur_GER.txt" #Catalonia
+NOG = "countries/EastEur_SOV.txt" #Chenchen Ingush
+LZG = "countries/GenericRus.txt" #Dagestan
+KMY = "countries/EastEur_SOV.txt" #Cricassia
+CAF = "countries/Asian_Alt_TOR.txt" #Cambodian Armed Forces
+RSB = "countries/GenericRus.txt" #Moskow Prisoners
+RMD = "countries/EastEur_GER.txt" #Moskow Fascists
+TMS = "countries/GenericRus.txt" #Special Russian Puppet Tag
+BLC = "countries/EastEur_SOV.txt" #Commie Bulgaria
+MCD = "countries/Balkans_ITA.txt" #Macedonia
+
+KMV = "countries/Asian_Alt_CHI.txt" #KMT VIet
+HMO = "countries/Asian_Alt_CHI.txt" #Hmong
+CMK = "countries/Asian_Alt_CHI.txt" #Champasak
+
+GXC = "countries/Asian_CHI.txt" #China Puppet
+YUN = "countries/Asian_CHI.txt" #Yunnan
+XSM = "countries/Asian_CHI.txt" #Qinghai
+SHX = "countries/Asian_CHI.txt" #Shanxi
+GSU = "countries/Asian_CHI.txt" #Gansu
+NXN = "countries/Asian_CHI.txt" #Ningxia
+SIK = "countries/Asian_CHI.txt" #Xinjiang
+MAN = "countries/Asian_CHI.txt" #Manchuria
+MEN = "countries/Asian_CHI.txt" #Inner Mongolia
+KOS = "countries/Balkans_ITA.txt" #Autonomous State of Kosovo
+CPS = "countries/Balkans_SOV.txt" #Croatian Partisan State
+DPS = "countries/Balkans_SOV.txt" #Dalmatian Partisan State
+ISC = "countries/Balkans_ITA.txt" #Istrian Slovenian Coalition
+TLA = "countries/Balkans_ITA.txt" #Thracian Liberation Army
+CRE = "countries/Balkans_ITA.txt" #Crete
+DOE = "countries/Balkans_ITA.txt" #Dodecanese
+MOL = "countries/EastEur_GER.txt" #Moldova
+WCH = "countries/EastEur_GER.txt" #Wallachia
+NUK = "countries/EastEur_GER.txt" #Transnistria
+BNT = "countries/Balkans_GER.txt" #Special Banat
+TRY = "countries/Balkans_GER.txt" #Transylvania
+HER = "countries/Balkans_GER.txt" #Crusader Revolt
+
+PRC = "countries/Asian_Alt_SOV.txt" #PRC
+
+TAH = "countries/Asian_Alt_TOR.txt" #Tahiti
+NCA = "countries/Asian_Alt_TOR.txt" #New Caledonia
+
+BLG = "countries/GenericRus.txt" #Novgorod
+
+ABK = "countries/GenericRus.txt"
+
+#Partisans
+KRU = "countries/GenericRus.txt" #Kalmyk Reds
+WRM = "countries/GenericRus.txt" #'Southern Star' Partisan Command
+ARR = "countries/EastEur_SOV.txt" #Kalmykia Actual
+ZHU = "countries/GenericRus.txt" #Ossetia Soviets
+RAC = "countries/GenericRus.txt" #Stalingrad Front
+SIS = "countries/GenericRus.txt" #Murmansk
+
+####Occupation
+VIC = "countries/WestEur_GER.txt" #Vichy France
+EGL = "countries/WestEur_GER.txt" #England
+
+####Reichskommissariat
+
+#AFRICANNEW#
+IEA = "countries/Balkans_ITA.txt" #Italian East Africa
+SWA = "countries/African_COM.txt" #Swaziland
+LES = "countries/African_COM.txt" #Lesotho
+DRF = "countries/African_Alt_2.txt" #Darfur
+ARD = "countries/African_COM.txt" #Ardjubania/South Sudan
+AZA = "countries/African_Alt_2.txt" #Azawad
+BRT = "countries/African_COM.txt" #Barotseland
+CMS = "countries/African_COM.txt" #Comoros
+SAH = "countries/MidEast_Alt_ITA.txt" #Sahwaria
+RHD = "countries/WestEur_COM.txt" #Rhodesia
+BIA = "countries/African_COM.txt" #Biafra
+ZAN = "countries/African_COM.txt" #Zanzibar
+ZUL = "countries/African_COM.txt" #Zululand
+SP1 = "countries/WestEur_GER.txt" #Spanish Casablanca Protectorate
+GRL = "countries/WestEur_GER.txt" #Greenland
+FIS = "countries/WestEur_GER.txt" #Faroes
+SRK = "countries/WestEur_GER.txt" #Puppet Italy
+ORA = "countries/WestEur_GER.txt" #Oran Free State
+SAC = "countries/African_Alt_2.txt" #Saharan Council
+BAR = "countries/African_Alt_2.txt" #Barbary Republic
+CRA = "countries/EastEur_GER.txt" #Croatian Expedition in Africa
+USV = "countries/Indian_Sub.txt" #United Suvadive Republic
+
+KAT = "countries/African_Alt.txt" #Katanga
+ZAI = "countries/African_Alt_3.txt" #Zaire-CONGO OPPOSITION GOVERNMENT
+KVU = "countries/African_Alt_3.txt" #Kivu
+KAI = "countries/African_Alt_2.txt" #Kasai/South Kasai
+UCG = "countries/African_Alt_3.txt" #Upper Congo
+
+#Burmese Schizo
+ARK = "countries/Burmese.txt" #Arakan
+BCP = "countries/Burmese.txt" #Red Flag
+CNN = "countries/Burmese.txt" #Chin
+CPB = "countries/Burmese.txt" #White Flag
+KCH = "countries/Burmese.txt" #Kachin
+KNI = "countries/Burmese.txt" #Karenni
+KOK = "countries/Burmese.txt" #Kokang
+KRN = "countries/Burmese.txt" #Karens
+MNN = "countries/Burmese.txt" #Mon
+PAO = "countries/Burmese.txt" #Pa-O
+ROY = "countries/Burmese.txt" #Rohingya
+WAS = "countries/Burmese.txt" #Wa
+
+#Copied from Base Game
+BAY = "countries/German.txt" #Bavaria
+MEK = "countries/German.txt" #Mecklenburg
+PRE = "countries/German.txt" #Brandenburg
+SAX = "countries/German.txt" #Saxony
+HAN = "countries/German.txt" #Hanover
+WUR = "countries/German.txt" #Württemberg
+SHL = "countries/German.txt" #Schleswig-Holstein
+SAA = "countries/WestEur_GER.txt" #Saarland
+RHI = "countries/German.txt" #Rhineland
+SIL = "countries/German.txt" #Silesia
+POM = "countries/German.txt" #Pommerania
+THU = "countries/German.txt" #Thuringia
+WET = "countries/German.txt" #Westphalia
+HES = "countries/German.txt" #Hesse
+VGE = "countries/German.txt" #East Prussia
+
+#British Schizoids
+ADM = "countries/Asian_Alt_COM.txt" #Andaman Islands
+NII = "countries/Asian_Alt_COM.txt" #Nicobar Islands
+
+#South African Insanity
+ANC = "countries/African_COM.txt" #African National Congress
+ORJ = "countries/WestEur_TOR.txt" #Orange Free State
+TSW = "countries/African_COM.txt" #Bophuthatswana
+PDI = "countries/African_COM.txt" #Pedi
+VND = "countries/African_COM.txt" #Venda
+TSO = "countries/African_COM.txt" #Tsonga
+XHO = "countries/African_COM.txt" #Xhosa
+MPG = "countries/African_COM.txt" #Mpumalanga
+
+#Oceania
+PAU = "countries/Asian_Alt_TOR.txt" #Palau
+FSM = "countries/Asian_Alt_TOR.txt" #Micronesia
+MSI = "countries/Asian_Alt_TOR.txt" #Marshall Islands
+NAU = "countries/Asian_Alt_TOR.txt" #Nauru
+KBS = "countries/Asian_Alt_COM.txt" #Gilbert - Kiribati  
+TVL = "countries/Asian_Alt_COM.txt" #Tuvalu
+VAN = "countries/Asian_Alt_COM.txt" #Vanuatu
+TON = "countries/Asian_Alt_COM.txt" #Tonga
+SAM = "countries/Asian_Alt_TOR.txt" #Samoa
+WAF = "countries/Asian_Alt_TOR.txt" #Wallis and Futuna
+NIU = "countries/Asian_Alt_COM.txt" #Niue
+COK = "countries/Asian_Alt_COM.txt" #Cook Islands
+TOK = "countries/Asian_Alt_COM.txt" #Tokelau
+
+#Caribbean
+GRA = "countries/SouthAm.txt" # Grenada
+SVG = "countries/SouthAm.txt" # Saint Vincent
+SLC = "countries/SouthAm.txt" # Saint Lucia
+MAQ = "countries/SouthAm.txt" # Martinique
+DMC = "countries/SouthAm.txt" # Dominica
+ANB = "countries/SouthAm.txt" # Antigua
+SKN = "countries/SouthAm.txt" # Saint Kitts
+SMS = "countries/SouthAm.txt" # Sint Maarten and Saba
+
+#UNITED NATIONS WOW
+UNQ = "countries/united_nations.txt" #United Nations WOWWW
+
+#MEX
+AIR = "countries/SouthAm.txt" #Repurposed - Reserved for Mexican
+
+
+#### GFX storage only - These tags should always be at the end of this list
+XXA = "countries/WestEur_TOR.txt"

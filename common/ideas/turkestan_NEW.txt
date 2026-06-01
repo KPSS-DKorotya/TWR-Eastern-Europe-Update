@@ -1,0 +1,312 @@
+ideas = {
+	country = {
+		#Turkmenistan
+		TRA_Recovering_From_Ashgabat_Earthquake = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea TRA_Recovering_From_Ashgabat_Earthquake"}
+			
+			picture = GENERIC_eeire_skull_fog
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+				production_factory_max_efficiency_factor = -0.2
+				monthly_population = -0.5
+				production_speed_buildings_factor = -0.3
+				research_speed_factor = -0.3
+			}
+		}
+		TRA_Tribal_Conflicts = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea TRA_Tribal_Conflicts"}
+			
+			picture = generic_motorized_equipment_manufacturer_2
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+			stability_factor = -0.15
+			}
+		}
+		TRA_Little_Patriotic_War = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea TRA_Little_Patriotic_War"}
+			
+			picture = SOV_red_army
+			allowed = {
+				always = no
+			}
+			cancel = {
+			NOT = {
+			country_exists = FTK
+				}
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+			war_support_factor = 0.2
+			surrender_limit = 0.3
+			army_core_attack_factor = 0.1
+			army_core_defence_factor = 0.1
+			}
+		}
+
+		#Turkestan Liberation Army
+		FTK_Caspian_Support = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FTK_Caspian_Support"}
+			
+			picture = GER_Mobilize_the_Stockpile
+			allowed = {
+				always = no
+			}
+			cancel = {
+			RKA = {
+			has_war = yes
+				}
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+			supply_consumption_factor = -0.15
+			production_factory_max_efficiency_factor = 0.05
+			production_speed_buildings_factor = 0.05
+			}
+		}
+		FTK_Pan_Turkicism = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FTK_Pan_Turkicism"}
+			
+			picture = tur_arctic_wolves
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+			political_power_factor = 0.01
+			bolshevik_leninist_acceptance = -100
+			marxist_leninist_acceptance = -100
+			socialist_acceptance = -100
+			}
+		}
+		FTK_A_Messy_Legion = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FTK_A_Messy_Legion"}
+			
+			picture = TRA_Turkestan_Legion
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+			war_support_factor = -0.1
+			army_org_factor = -0.1
+			army_morale_factor = -0.05
+			}
+		}
+
+		#Red Turkestan
+		TCC_Trafficking_Hub = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea TCC_Trafficking_Hub"}
+			
+			picture = TJK_Checkpoint
+			allowed = {
+				always = no
+			}
+			cancel = {
+			NOT = {
+			has_government = paternal_autocrat
+				}
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+			consumer_goods_factor = -0.1
+			production_factory_efficiency_gain_factor = 0.03
+			stability_factor = -0.1
+			}
+		}
+		TCC_Party_Turmoil = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea TCC_Party_Turmoil"}
+			
+			picture = GENERIC_Communist_Flame
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+			encryption_factor = -0.1
+			drift_defence_factor = -0.5
+			paternal_autocrat_drift = 0.01
+			bolshevik_leninist_drift = 0.01
+			marxist_leninist_drift = 0.01
+			socialist_drift = 0.01
+			}
+		}
+		TCC_Legitimate_Government_of_Turkestan = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea TCC_Legitimate_Government_of_Turkestan"}
+			
+			picture = SOV_Great_War
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+			political_power_factor = 0.05
+			command_power_gain_mult = 0.1
+			recruitable_population_factor = 0.05
+			}
+		}
+
+		#Jadidist Turkestan
+		TRK_Jadidism = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea TRK_Jadidism"}
+			
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+			research_speed_factor = 0.05
+			stability_factor = 0.05
+			}
+		}
+		TRK_Last_Stand_of_Modern_Turkestan = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea TRK_Last_Stand_of_Modern_Turkestan"}
+			
+			picture = TRK_Central_Asian_Civil_War
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+			army_core_defence_factor = 0.2
+			}
+		}
+		TRK_Diplomatic_Isolation = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea TRK_Diplomatic_Isolation"}
+			
+			picture = isolation
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+			trade_opinion_factor = -0.5
+			}
+		}
+		TRK_Question_of_Political_Reforms = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea TRK_Question_of_Political_Reforms"}
+			
+			picture = KAZ_State_Role_In_Freedom_2
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+			}
+		}
+
+		#Bukhara
+		UZB_A_Reluctant_Monarchy = {
+		on_add = {log = "[GetDateText]: [Root.GetName]: add idea UZB_A_Reluctant_Monarchy"}
+			
+			picture = UZB_Red_Emir
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+			political_power_factor = -0.1
+			war_support_factor = 0.05
+			}
+		}
+		UZB_The_Cotton_Economy = {
+		on_add = {log = "[GetDateText]: [Root.GetName]: add idea UZB_The_Cotton_Economy"}
+			
+			picture = GENERIC_farming
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+			consumer_goods_factor = -0.15
+			monthly_population = 0.1
+			production_factory_start_efficiency_factor = -0.05
+			}
+		}
+
+		#Khiva
+		KHV_Empty_Throne = {
+		on_add = {log = "[GetDateText]: [Root.GetName]: add idea KHV_Empty_Throne"}
+			
+			picture = GENERIC_tight_deadline
+			allowed = {
+				always = no
+			}
+			cancel = {
+			is_communist = yes
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+			}
+		}
+	}
+}

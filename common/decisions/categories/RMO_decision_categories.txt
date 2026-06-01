@@ -1,0 +1,3 @@
+# TWR Eastern Europe Update skeleton override
+# Original TWR decision content intentionally disabled for clean submod development.
+# Keep this file path so the parent TWR file is overridden by the submod.

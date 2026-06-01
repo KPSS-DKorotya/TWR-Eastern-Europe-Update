@@ -1,0 +1,6392 @@
+on_actions = {
+	on_send_volunteers = {
+    effect = {
+	IF = {
+	limit = { ROOT = { is_sphere_leader = yes } }
+	generic_from_increase_influence_1 = yes
+			}
+	IF = {
+	limit = { ROOT = { OR = { has_completed_focus = SAF_Denounce_Revisionism has_completed_focus = SAF_We_Shall_Go_Alone } } }
+	generic_decrease_ALL_influence_1 = yes
+			}
+	IF = {
+	limit = { ROOT = { tag = SAF } }
+	FROM = { set_country_flag = SAF_SENT_VOLUNTEERS_HERE }
+			}
+		}
+	}
+	on_startup = {
+		effect = {
+			every_possible_country = {
+				add_dynamic_modifier = {
+					modifier = GENERIC_arms_deal_paying
+				}
+				add_dynamic_modifier = {
+					modifier = arms_deal_modifier
+				}
+				set_variable = { LIMIT_GEN_ARMS_DEAL_CIV_USE = 10 }
+
+				set_variable = { HIRING_MERC_PP_COST = 50 }
+
+				add_dynamic_modifier = {
+					modifier = GENERIC_civvies_sphere
+				}
+				set_variable = { GEN_country_investment = 50 }
+				set_variable = { MAXIMUM_LIMIT_INVESTMENTS = 5 }
+				set_variable = { SPHERE_COOLDOWN_ACTION = 30 }
+				set_variable = {
+				var = SPHERE_INFLUENCE_COST
+				value = 35
+				}
+			}
+			every_country = {
+				limit = {
+					OR = {
+						count_triggers = {
+							amount = 3
+							AND = {
+								capital_scope = { is_on_continent = africa }
+								NOT = { tag = SAF }
+								NOT = { tag = BEL }
+							}
+							is_major = no
+							num_of_military_factories < 5
+							surrender_progress > 0.4
+							has_capitulated = yes
+							num_of_controlled_factories < 10
+							}
+						has_country_flag = UNLOCKED_HOMEMADE_WEAPONS_ALWAYS
+					}
+				}
+				set_technology = {
+					improv_weapons = 1
+					popup = no
+				}
+			}
+			
+			#Party Coalition At Game Start Set Up Here
+
+			SAF = {
+				set_temp_variable = { coalition_partner_var = token:liberal }
+				add_to_coalition = yes
+				set_variable = { coalition_stability = 0.5 tooltip = coalition_stability_tooltip }
+			}
+
+			USA = {
+				set_temp_variable = { coalition_partner_var = token:liberal }
+				add_to_coalition = yes
+				set_variable = { coalition_stability = 0.5 tooltip = coalition_stability_tooltip }
+			}
+
+			ISR = {
+				set_temp_variable = { coalition_partner_var = token:conservative }
+				add_to_coalition = yes
+				set_temp_variable = { coalition_partner_var = token:social_democrat }
+				add_to_coalition = yes
+				set_variable = { coalition_stability = 0.6 }
+			}
+
+			PAL = {
+				set_temp_variable = { coalition_partner_var = token:conservative }
+				add_to_coalition = yes
+				set_variable = { coalition_stability = 0.15 }
+			}
+
+			LEB = {
+				set_temp_variable = { coalition_partner_var = token:fascist }
+				add_to_coalition = yes
+				set_variable = { coalition_stability = 0.75 }
+			}
+
+			
+			IRQ = {
+				set_temp_variable = { coalition_partner_var = token:conservative }
+				add_to_coalition = yes
+				set_variable = { coalition_stability = 0.6 }
+			}
+			
+			ITA = {
+				
+				set_temp_variable = { coalition_partner_var = token:paternal_autocrat }
+				add_to_coalition = yes
+				set_variable = { coalition_stability = 0.8 tooltip = coalition_stability_tooltip }
+			}
+
+			TUR = {
+				set_temp_variable = { coalition_partner_var = token:social_democrat }
+				add_to_coalition = yes
+				set_variable = { coalition_stability = 0.7 }
+			}
+			AZR = {
+				set_temp_variable = { coalition_partner_var = token:conservative }
+				add_to_coalition = yes
+				set_variable = { coalition_stability = 0.8 }
+			}
+			every_possible_country = {
+				#Party Popularity Setup
+				run_the_party_pop_formula = yes
+				IF = {
+					limit = { has_variable = political_power_ideology }
+					map_party_popularity_PP_gain_to_ideology = yes
+				}
+				else = {
+					default_party_popularity_PP_gain = yes
+				}
+			}
+
+			
+			
+			
+			
+
+			every_country = {
+				limit = {
+					OR = {
+						original_tag = GER
+						original_tag = CRO
+						original_tag = PAL
+						is_subject_of = GER
+					}
+				}
+				add_opinion_modifier = {
+					target = ISR
+					modifier = hostile_status
+				}
+
+				reverse_add_opinion_modifier = {
+					target = ISR
+					modifier = hostile_status
+				}
+			}
+			
+			every_state = {
+				limit = { is_core_of = KAZ }
+				set_state_flag = REAL_KAZAKHSTAN_BORDERS
+			}
+			every_state = {
+				limit = {
+					AND = {
+						OR = {
+							is_owned_by = SOV
+							is_owned_by = TRV
+						}
+					NOT = { has_state_flag = REAL_KAZAKHSTAN_BORDERS }
+					}
+				}
+				set_state_flag = MINI_SOVIET_BORDERS
+			}
+			every_state = {
+				limit = {
+				is_core_of = NMB
+				}
+				add_dynamic_modifier = {
+					modifier = SAF_South_West_Africa
+				}
+				set_variable = {
+					SWA_MODIFIER_BUILDINGS = -0.25
+				}
+				set_variable = {
+					SWA_MODIFIER_LOCAL_MANPOWER = -0.9
+				}
+				set_variable = {
+					SWA_MODIFIER_LOCAL_RESOURCES = -0.5
+				}
+				set_variable = {
+					SWA_MODIFIER_COMPLIANCE_GROWTH = 0
+				}
+
+				set_variable = {
+					GENERIC_resistance_growth = 0.01
+				}
+				set_variable = {
+					GENERIC_resistance_target = 0.05
+				}
+				add_dynamic_modifier = {
+					modifier = GENERIC_colonial_resistance
+				}
+			}
+
+			544 = {
+				add_dynamic_modifier = {
+					modifier = GENERIC_colonial_resistance
+				}
+			}
+			951 = {
+				add_dynamic_modifier = {
+					modifier = GENERIC_colonial_resistance
+				}
+			}
+			952 = {
+				add_dynamic_modifier = {
+					modifier = GENERIC_colonial_resistance
+				}
+			}
+
+			947 = {
+				add_dynamic_modifier = {
+					modifier = GENERIC_colonial_resistance
+				}
+			}
+			948 = {
+				add_dynamic_modifier = {
+					modifier = GENERIC_colonial_resistance
+				}
+			}
+			540 = {
+				add_dynamic_modifier = {
+					modifier = GENERIC_colonial_resistance
+				}
+			}
+			1131 = {
+				add_dynamic_modifier = {
+					modifier = GENERIC_colonial_resistance
+				}
+			}
+			#Starting Diplomacy
+			CHI = {
+			add_opinion_modifier = {
+			target = RAJ
+			modifier = hostile_status
+			}
+			reverse_add_opinion_modifier = {
+			target = RAJ
+			modifier = hostile_status
+				}
+			}
+
+			every_country = {
+			limit = { OR = { has_country_flag = FLAG_GERMAN_ALIGNED AND = { is_in_faction_with = GER is_faction_leader = no } } }
+			change_to_german_alignment = yes
+			}
+			every_country = {
+			limit = { OR = { has_country_flag = FLAG_ITALIAN_ALIGNED AND = { is_in_faction_with = ITA is_faction_leader = no } } }
+			change_to_italian_alignment = yes
+			}
+			every_country = {
+			limit = { OR = { has_country_flag = FLAG_TA_ALIGNED AND = { is_in_faction_with = TOR is_faction_leader = no } } }
+			change_to_ta_alignment = yes
+			}
+			every_country = {
+			limit = { OR = { has_country_flag = FLAG_CHINA_ALIGNED AND = { is_in_faction_with = CHI is_faction_leader = no } } }
+			change_to_china_alignment = yes
+			}
+			every_country = {
+			limit = { OR = { has_country_flag = FLAG_INDIAN_ALIGNED AND = { is_in_faction_with = RAJ is_faction_leader = no } } }
+			change_to_indian_alignment = yes
+			}
+			every_state = {
+			limit = { is_core_of = BUR }
+			add_dynamic_modifier = {
+    		modifier = BUR_welcome_to_burma
+				}
+			}
+			set_global_flag = high_german_resistance
+			NRI = {
+			country_event = twrnorilsk.1
+			}
+			CAM = {
+			country_event = { id = twrcambodia.1 days = 60 random_days = 30 }
+			}
+
+			NZL = {
+			news_event = { #LOTR Releases
+				id = twrnews.223
+				days = 940
+				}
+			}
+			SWE = {
+			news_event = { #Furniture wars (IKEA)
+				id = twrnews.220
+				days = 1226
+			}
+			news_event = { #Ikea deal with Germany
+				id = twrnews.221
+				days = 2665
+			}
+			news_event = { #Ikea deal with Poland
+				id = twrnews.222
+				days = 2665
+				}
+			}
+
+			ROM = {
+				ROM_power_init = yes
+			}
+			RUK = {
+			country_event = { id = twrukraine.1 days = 14 } #Plot
+			}
+			SLO = {
+			country_event = twrslovakstart.1  #Slovak starting event
+			}
+			ITA = {
+				country_event = { days = 288 id = twritalystrikes.1 } #Bergamo Strikes 1952.10.15
+				country_event = { id = twritalygreece.1 days = 64 } #corfu incident 1952.03.05
+				country_event = { id = twritalymontenegro.1 days = 124 } #rebels in montenegro 1952.05.04
+				country_event = { id = twritalyethiopia.1 days = 185 } #1952.7.4
+				country_event = { id = twritalypolitics.200 days = 2857 } #mussolini dies 1959.10.28
+				country_event = { id = twritalymontenegro.5 days = 192 } #Gang Conflict in Podgorica 1952.07.11
+				country_event = { id = twritalymontenegro.7 days = 256 } #Terrorist Strike in Montenegro 1952.9.13
+				country_event = { id = twritalymontenegro.10 days = 316 } #Conflict with the Police 1952.11.12
+				country_event = { id = twritalyethiopia.2 days = 249 } #1952.09.06 Poor Colonial Management in Ethiopia
+			}
+			TRA = {
+				country_event = { id = twrTurkmenistanPhaseI.1 days = 35 } 
+			}
+			MAL = {
+				#country_event = { id = malaya.1 days = 0 } # Intro Event 1952.1.1
+				country_event = { id = malayaemergency.1 days = 120 } # Malayan Emergency chain 1952.06.01
+			}
+			IDE = {
+				country_event = { id = idelural.1 days = 2 } #The First Complaints
+			}
+			ENG = {
+				country_event = { days = 6 id = twrbritainflavour.1 } # London flavour event 1952.1.7
+				country_event = { days = 12 id = twrbritainflavour.36 } #mosley assassinated 1952.1.13
+				country_event = { days = 32 id = twrbritain.7 } #british victory day 1952.2.2
+				country_event = { days = 36 id = twrbritainflavour.3 } # King dies 1952.2.6
+				country_event = { days = 83 id = twr_gulf.1 } #Trucial States Council Formed
+				country_event = { days = 41 id = twrbritainflavour.4 } # Edward Returns 1952.2.11
+				country_event = { days = 111 id = twrbritainflavour.6 } # Death of Cripps 1952.4.21
+				country_event = { days = 121 id = twrbritainflavour.7 } # Churchill speaks 1952.5.1
+				country_event = { days = 359 id = twrbritainflavour.8 } # Christmas Speech 1952.12.25
+				country_event = { days = 657 id = twrbritainflavour.66 } # 'The Intruder' 1953.10.19
+				country_event = { days = 315 id = twrbritainflavour.12 } # Remembrance Day 1952.11.11
+				country_event = { days = 1299 id = twrbritainflavour.20 } # Hong Kong riot 1955.7.23
+				country_event = { days = 700 id = twrbritainflavour.2 } # 1952 smog 1952.12.1
+				country_event = { days = 1433 id = twrbritainflavour.14 } # Churchill Dies 1955.12.4
+				country_event = { days = 1102 id = twrbritainflavour.19 } # Animal Farm 1955.1.7
+				country_event = { days = 122 id = twrbritainflavour.24 } # de Havilland Comet 1952.5.2
+				country_event = { id = twrbritainpolitics.101 days = 85 } #instability within the government
+				country_event = { id = twrbritainpolitics.1 days = 91 } #Prime Minister Calls General Election 1952.4.1
+				country_event = { days = 1186 id = twrcyprus.1 } #Cyprus Emergency
+
+				set_variable = { ENG_52_labour_gain = 0 }
+				set_variable = { ENG_52_conservative_gain = 0 }
+				set_variable = { ENG_52_liberal_gain = 0 }
+				set_variable = { ENG_52_labour_poll = 315 }
+				set_variable = { ENG_52_conservative_poll = 279 }
+				set_variable = { ENG_52_liberal_poll = 28 }
+				sp:sp_modern_atomic_bomb = {
+				  add_project_progress_ratio = 0.70
+				}
+				add_breakthrough_points = {
+					specialization = specialization_nuclear
+					value = 1
+				}
+
+				# so sabah stays ENG until needed
+				860 = {
+					set_state_flag = TWR_keeping_state@PREV
+				}
+				824 = { #Jerusalem
+					set_state_flag = TWR_keeping_state@PREV
+					set_compliance = 40
+					set_resistance = 20
+				}
+				
+				1121 = { #Jaffa
+					set_state_flag = TWR_keeping_state@PREV
+					set_compliance = 40
+					set_resistance = 20
+				}
+
+				658 = {
+					set_compliance = 70
+				}
+				1010 = {
+					set_compliance = 70
+				}
+				1011= {
+					set_compliance = 70
+				}
+				656 = {
+					set_compliance = 70
+				}
+				1228 = {
+					set_compliance = 90
+				}
+				773 = {
+					set_compliance = 90
+				}
+			}
+			USA = {
+				set_variable = { USA_WOKENESS_METER = 0 }
+				country_event = { days = 173 id = twrnewus.6 } #nationality act 1952.June
+				country_event = { days = 64 id = twrusaflavour.13 } # UFO 1 1952.3.5
+				country_event = { days = 150 id = twrusaflavour.22 } # Adiation poisoning
+				
+				country_event = { days = 192 id = twrUSelection.4 } # RNC 1952.7.11
+				country_event = { days = 207 id = twrUSelection.3 } # DNC 1952.7.26
+
+				country_event = { days = 1658 id = twrUSelection.41 } # DNC 1956.7.17 
+				country_event = { days = 1664 id = twrUSelection.42 } # RNC 1956.7.23 # moved these back a month because it kind of messes with election campaigning
+				
+				country_event = { days = 3114 id = twrUSelection.46 } # DNC 1960.7.11
+				country_event = { days = 3128 id = twrUSelection.48 } # RNC 1960.7.25
+
+				country_event = { days = 298 id = twrusa.4 } # Victory over Japan
+				country_event = { days = 308 id = twrUSelection.6 } # 1952 Presidential Election
+				country_event = { days = 1769 id = twrUSelection.6 } # 1956 Presidential Election
+				country_event = { days = 3231 id = twrUSelection.6 } # 1960 Presidential Election
+				country_event = { days = 69 id = twrusaflavour.14 } # UFO 2 1952.3.10
+				country_event = { days = 210 id = twrusaflavour.16 } # UFO 4 1952.7.29
+				country_event = { days = 213 id = twrusaflavour.17 } # UFO 5 1952.8.1
+				country_event = { days = 231 id = twrusaflavour.18 } # UFO 6 1952.8.19
+				country_event = { days = 322 id = twrusaflavour.44 } # Chaplin's return 1952.11.15
+				country_event = { days = 655 id = twrusaflavour.5 } # Fahrenheit 451 1953.10.19
+				country_event = { days = 1100 id = twrusaflavour.20 } # CIA meets artists, art 2 1955.1.5
+				country_event = { days = 1135 id = twrusaflavour.21 } # art 3 1955.2.9
+				country_event = { days = 1394 id = twrusa.0 } # VJ day 10 years 1955.10.26
+				country_event = { days = 5047 id = twrusa.1 } # VJ day 20 years 1965.10.26
+				country_event = { id = hidnews.5 days = 1197 } #Polio vaccine 1955.4.12
+				country_event = { days = 185 id = twrusa.3 } # Independence Day 1952.7.4
+				country_event = { days = 1197 id = twrusaflavour.11 } # Polio 3 - full vaccine 1955.4.12
+				country_event = { days = 1102 id = twrbritainflavour.19 } # Animal Farm USA 1955.1.7
+				country_event = { days = 1657 id = twrusaflavour.6 } # Elvis 2 1956.7.15
+				country_event = { days = 1713 id = twrusaflavour.7 } # Elvis 3 1956.9.9
+				country_event = { days = 2590 id = twrusaflavour.12 } # The day music died 1959.2.3
+				country_event = { days = 255 id = twrusaflavour.40 } # Suburban Growth
+				country_event = { days = 1707 id = twrusahidden.7 } # 1956.9.3 Climate change
+				country_event = { days = 1264 id = india_flavour.2 } #Ali Akbar Khan Plays in America 1955.06.17
+				country_event = { days = 3170 id = twrusaflavour.100} #Alfred Hitchcock Psycho
+				country_event = { days = 3312 id = twrusaflavour.101} #One Hundred and One Dalmatians
+				country_event = { days = 1293 id = twrusaflavour.102} #Disneyland Opens
+				country_event = { days = 3199 id = twrusaflavour.103} #Stanley Kubrick Spartacus
+				country_event = { days = 1915 id = twrusaflavour.104} #12 Angry Men
+				country_event = { days = 2124 id = twrusaflavour.105} #Pal Joey
+				country_event = { days = 987 id = twrusaflavour.106} #Comic Code Authority
+				country_event = { days = 2758 id = twrusaflavour.107} #End of Baseball's Color Barrier
+				
+				country_event = { days = 114 id = twrSCOTUS.2 } #Joseph Burstyn, Inc. v. Wilson April 24, 1952
+				country_event = { days = 343 id = twrSCOTUS.7 } #Brown v Board December 9, 1952
+
+				country_event = { id = twrUSAcrimes.1 days = 1319 } #Mob meeting
+				activate_mission = USA_wallace_must_go
+
+				country_event = { id = twrnewus.9 days = 320 } #NSA
+				country_event = { id = twrnewus.10 days = 592 } #USIA
+				country_event = { id = twrnewus.11 days = 466 } #HHS
+
+				country_event = { days = 332 id = twrusaflavour.108 } # Indians of America
+				country_event = { days = 115 id = twrusaflavour.109 } # The Lost Children
+				country_event = { days = 230 id = twrusaflavour.110 } # The New Diaspora
+			}
+			GER = {
+			set_variable = { GEN_country_investment = 50 }
+			country_event = { days = 133 id = germanflavours.100 } #getting sick hitler 1952.5.13
+			country_event = { days = 121 id = germanflavours.1 } #mayday 1952.5.1
+			country_event = { days = 5 id = germanflavours.777 random = 30 } #Polish attacks 1952.1.6
+			country_event = { days = 10 id = germanflavours.14 } #Polish hunt 1952.1.11
+			country_event = { days = 33 id = germanflavours.778 } #French strikes 1952.2.3
+			country_event = { days = 53 id = germanflavours.2 } #Heinrich von Vietinghoff dies 1952.2.23
+			country_event = { days = 60 id = germanflavours.17 } #morell hospital 1952.3.1
+			country_event = { days = 74 id = germanflavours.3 } #Heros Day 1952.3.15
+			country_event = { days = 109 id = germanflavours.4 } #Hitler 63 Birthday 1952.4.19
+			country_event = { days = 110 id = germanflavours.5 } #FRAUENSCHICKSALE 1952.4.20
+			country_event = { days = 172 id = germanflavours.6 } #Fanta 1952.6.21
+			country_event = { days = 313 id = germanflavours.7 } #Memorial Day for the martyrs of the Movement 1952.11.9
+			country_event = { days = 305 id = germanflavours.8 } #Lufthansa 1952.11.1
+			country_event = { days = 296 id = germanflavours.9 } #Alraune 1952.10.23
+			country_event = { days = 102 id = germanflavours.12 } #u bahn 1952.4.12
+			country_event = { days = 190 id = germanflavours.18 } #Space 1952.7.9
+			country_event = { days = 125 id = twrsport.1 } #1952.5.5 EFC event for Germany
+			country_event = { days = 45 id = gern.9 random = 300 } #Dirly fucking dies
+			sp:sp_modern_atomic_bomb = {
+			  add_project_progress_ratio = 0.9
+			}
+			add_breakthrough_points = {
+				specialization = specialization_nuclear
+				value = 1
+			}
+			}
+			BHU = {
+			country_event = { id = bhutan.1 days = 89 } #1952.3.30 Kill Monarch
+			}
+			RGO = {
+			country_event = { days = 43 id = twrgotenland.2 } #europes best beach 1952.2.13
+			country_event = { days = 63 id = twrgotenland.3 } #goebbels son visit gotenland 1952.3.4
+			}
+			SBA = {
+			country_event = { days = 65 id = twrbanat.10 } #italian gang 1952.3.5
+			}
+			SAR = {
+			country_event = { days = 11 id = twrsarawak.1 } #1952.1.12
+			}
+			ICE = {
+			country_event = { days = 24 id = twriceland.2 } #President died 1952.1.25
+			}
+			SWE = {
+			country_event = { days = 264 id = twrsweden.1 } #Swedish Election 1952.9.21
+			}
+			MEX = {
+			country_event = { days = 188 id = twrMexico.1 } #Mexican Election 1952.7.7
+			}
+			RAJ = {
+				set_variable = {
+					RAJ_CRIPPLING_POVERTY_RECRUITABLE_POPULATION_FACTOR_VAR = -0.2
+				}
+				set_variable = {
+					RAJ_CRIPPLING_POVERTY_consumer_goods_expected_value_VAR = 0.3
+				}
+				set_variable = {
+					RAJ_CRIPPLING_POVERTY_CONSTRUCTION_SPEED_VAR = -0.3
+				}
+				
+				set_variable = {
+					RAJ_CRIPPLING_POVERTY_MONTHLY_POPULATION_FACTOR_VAR = -0.2
+				}
+				set_variable = {
+					RAJ_CRIPPLING_POVERTY_STABILITY_FACTOR_VAR = -0.1
+				}
+				set_variable = {
+					RAJ_CRIPPLING_POVERTY_WAR_SUPPORT_FACTOR_VAR = -0.1
+				}
+				set_variable = {
+					
+					RAJ_CRIPPLING_POVERTY_POLITICAL_POWER_GAIN_VAR = -0.25
+				}
+				set_variable = { GEN_country_investment = 50 }
+				country_event = { days = 1264 id = india_flavour.2 } #Ali Akbar Khan Plays in America 1955.06.17
+				country_event = { days = 2125 id = india_flavour.3 } #Mother India Released 1957.10.25
+			}
+			ISR = {
+			# country_event = { id = twrisraelpres.1 days = 313 } #1952.11.9
+			# country_event = { id = twrisrael.0 days = 258 } #1952.9.15
+				country_event = { id = twrisrael.399 days = 2128 } #1957.10.29 Knesset Grenade Attack
+			}
+			YEM = {
+				country_event = twryemen.1
+				activate_mission = YEM_taif_expiration
+			}
+			SAU = {
+				country_event = {
+					id = twr_saudi_arabia.20
+					days = 668
+				}
+				country_event = {
+					id = twr_saudi_arabia.22
+					days = 678
+				}
+				activate_mission = SAU_taif_expiration
+			}
+			CAN = {
+			country_event = { id = twrcanada_quebec.1 days = 197 } #1952.07.16
+			country_event = { id = twrcanada.5 days = 253 } #1952.10.10
+			#country_event = { id = twrcanada_elect.3 days = 586 } #1957.08.09 Not Normal Federal Election
+			}
+			TUR = {
+			country_event = { id = twrturkey.1 days = 302 } #1952.10.29
+			country_event = { id = twrturkey.4 days = 3069  } #1960.5.27
+			}
+			ROM = {
+				country_event = twrromania.0 #Romanian starting event
+				country_event = { id = twrromania.1 days = 3 }
+				country_event = { id = twrromflav.1 days = 24 }
+			}
+			HUN = {
+				country_event = twrhungary.0 #Hungarian starting event
+				country_event = { id = twrhungary.1 days = 2 }
+				country_event = { id = twrhungary.301 days = 13 random = 300 }
+			}
+			every_country = {
+				limit = { is_ai = no }
+				country_event = { id = twrecon.1 }
+				#country_event = { id = twrecon.4 hours = 30 }
+				#country_event = { id = twrecon.6 hours = 60 }
+			}
+
+			every_country = {
+				limit = {
+					OR = {
+						is_in_faction_with = USA
+						is_subject_of = USA
+						is_puppet_of = USA
+						is_subject_of = ENG
+						is_puppet_of = ENG
+					}
+				}
+				add_opinion_modifier = {
+					target = HUK
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = GER
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = GER
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = NOR
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = NOR
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = RMO
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = RMO
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = RKA
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = RKA
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = DEN
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = DEN
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = RUK
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = RUK
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = SLO
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = SLO
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = SBA
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = SBA
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = RGO
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = RGO
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = ITA
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = ITA
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = ALB
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = ALB
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = IEA
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = IEA
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = GRE
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = GRE
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = SYR
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = SYR
+					modifier = embargo
+				}
+			}
+			SOV = {
+				country_event = twrUSSR.1
+				add_opinion_modifier = {
+					target = GER
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = GER
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = NOR
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = NOR
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = RMO
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = RMO
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = RKA
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = RKA
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = DEN
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = DEN
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = RUK
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = RUK
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = SLO
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = SLO
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = SBA
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = SBA
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = RGO
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = RGO
+					modifier = embargo
+				}
+
+				add_opinion_modifier = {
+					target = ITA
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = ITA
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = ALB
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = ALB
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = IEA
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = IEA
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = GRE
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = GRE
+					modifier = embargo
+				}
+				add_opinion_modifier = {
+					target = SYR
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = SYR
+					modifier = embargo
+				}
+			}
+			
+			
+			104 = {
+            	add_dynamic_modifier = { modifier = bosnia_i }
+            }
+			981 = {
+            	add_dynamic_modifier = { modifier = bosnia_i }
+            }
+			982 = {
+            	add_dynamic_modifier = { modifier = bosnia_i }
+            }
+			224 = {
+			add_dynamic_modifier = { modifier = bryansk_i } 
+			}
+			14 = {
+			add_dynamic_modifier = { modifier = FRA_brittany_autonomy } 
+			}
+			
+			every_country = {
+				country_event = TWR_gov_opinion.1
+			}
+			POR = {
+				country_event = { id = twrportugal.100 days = 0 }
+			}
+			ANG = {
+				add_state_core = 1131
+			}
+			SYR = {
+				#country_event = { id = twrsyria.0 days = 0 }
+			}
+			KOR = {
+				country_event = { id = korea.0 days = 0 }
+				country_event = { id = korea.1 days = 125 } #Korean Stuff
+				#country_event = { id = korea.26 days = 299 } #Celeberate 1952.10.26
+			}
+			FIN = {
+				country_event = { id = finland.87 days = 199 }
+				every_unit_leader = {
+					limit = { has_id = 183 }
+					unit_leader_event = { id = finland.27000 days = 364 random = 50 }
+				}
+				every_unit_leader = {
+					limit = { has_id = 182 }
+					unit_leader_event = { id = finland.27000 days = 1077 random = 80 }
+				}
+			}
+			SBA = {
+				country_event = { id = twrbanat.1 days = 0 }
+			}
+			RGO = {
+				country_event = { id = twrgotenland.1 days = 0 }
+			}
+			FFR = {
+				country_event = twrffr.0
+				#country_event = { id = twrffr.1 days = 15 random = 300 } #Protest in Dakar 15ish days in
+				add_opinion_modifier = {
+					target = FRA
+					modifier = embargo
+				}
+				reverse_add_opinion_modifier = {
+					target = FRA
+					modifier = embargo
+				}
+			}
+			SYR = {
+				country_event = { id = twrsyriaNEW.0 days = 0 }
+			}
+			IRQ = {
+				country_event = { id = twriraq.0 days = 0 }
+				give_resource_rights = {
+					receiver = ENG
+					state = 291
+					resources = {
+						oil
+					}
+				}
+				give_resource_rights = {
+					receiver = ENG
+					state = 1008
+					resources = {
+						oil
+					}
+				}
+
+				give_resource_rights = {
+					receiver = ENG
+					state = 1129
+					resources = {
+						oil
+					}
+				}
+				country_event = {
+					id = twriraq.44
+					days = 193
+				}
+				country_event = {
+					id = twriraq.45
+					days = 235
+				}
+				country_event = {
+					id = twriraq.47
+					days = 382 
+				}
+			}
+			EGY = {
+				country_event = { id = twregypt.0 days = 0 }
+			}
+			NOR = {
+				country_event = twrnorway.1
+				country_event = { id = twrNEWnorway.46 days = 136 }
+				country_event = { id = twrNEWnorway.45 days = 136 }
+				country_event = { id = twrnorway.2 days = 60 random = 300 }
+				set_popularities = {
+					national_socialist = 0
+					fascist = 21
+					paternal_autocrat = 5
+					conservative = 24
+					liberal = 23
+					social_democrat = 20
+					socialist = 0
+					bolshevik_leninist = 0
+					marxist_leninist = 7
+				}
+			}
+			DEN = {
+			country_event = twrdenmark.12
+			}
+			FRA = {
+				country_event = twrFranceNew.8
+				country_event = { id = twrFranceNew.9 days = 1 }
+			}
+			
+			USA = {
+				country_event = { id = twrusa.2 days = 0 } #Intro event
+				country_event = { id = twrusa.27 days = 3 } #Tutorial
+				country_event = { id = twrusaflavour.37 days = 25 } #Nazi
+				add_opinion_modifier = {
+					target = GER
+					modifier = hostile_status
+				}
+				set_variable = { global.USA_german_occ_troops = 0 }
+				set_variable = { global.UN_german_occ_troops = 20000 }
+				set_variable = { global.TOTAL_german_occ_troops = 20000 }
+				set_variable = { USA_var_interest_rate = 2.5 }
+				set_variable = { USA_var_inflation = 3.0 }
+				# for civil rights decisions
+				set_variable = { desegregation_decisions_time_variable = 60 }
+				set_variable = { desegregation_FBI_decisions_time_variable = 30 }
+				set_variable = { FBI_desegregation_operation_cost_variable = 50 }
+				set_variable = { GEN_country_investment = 50 }
+			}
+			ITA = {
+				add_opinion_modifier = {
+					target = GER
+					modifier = hostile_status
+				}
+				country_event = twritalypolitics.1
+				country_event = { id = twritalypolitics.0 days = 3 }
+				set_variable = { ita_var_slovenia_opposition = 0.32 }
+				set_variable = { ita_var_dalmatia_opposition = 0.31 }
+				set_variable = { ita_var_domestic_opposition = 0.30 }
+				set_variable = { ita_var_montenegrin_opposition = 0.61 }
+				set_variable = { ita_var_north_african_opposition = 0.41 }
+				set_variable = { ita_var_albania_opposition = 0.39 }
+				set_variable = { ita_var_sardinia_corsica_opposition = 0.31 }
+				set_variable = { ita_var_sicily_opposition = 0.38 }
+				set_variable = { ita_var_veneto_opposition = 0.36 }
+				set_variable = { ita_var_south_italy_opposition = 0.38 }
+				set_variable = { ita_var_ethiopian_opposition = 0.71 }
+
+				set_variable = { ita_var_coup_chance = 0.35 }
+
+				set_variable = { ita_var_gcf_loyalty = 0.70 }
+				set_variable = { ita_var_mvsn_loyalty = 0.55 }
+
+				set_variable = { var = var_ciano_influence_gcf value = 382 }
+				set_variable = { var = var_balbo_influence_gcf value = 218 }
+				set_variable = { var = var_gfc_total value = 600 }
+
+				set_variable = { GEN_country_investment = 50 }
+
+				set_temp_variable = { var_balbo_influence_gcf_temp = var_balbo_influence_gcf }
+				divide_temp_variable = { var_balbo_influence_gcf_temp = var_gfc_total }
+				set_variable = { var_balbo_influence_gcf_percentage = var_balbo_influence_gcf_temp }
+
+				set_temp_variable = { var_ciano_influence_gcf_temp = var_ciano_influence_gcf }
+				divide_temp_variable = { var_ciano_influence_gcf_temp = var_gfc_total }
+				set_variable = { var_ciano_influence_gcf_percentage = var_ciano_influence_gcf_temp }
+
+				set_temp_variable = { house_temp = var_balbo_influence_gcf }
+				divide_temp_variable = { house_temp = var_gfc_total }
+				multiply_temp_variable = { house_temp = 23 }
+				IF = {
+					limit = {
+						check_variable = { house_temp > 0 }
+					}
+					clamp_temp_variable = {
+						var = house_temp
+						min = 1
+						max = 23
+					}
+				}
+				else = {
+					set_temp_variable = { house_temp = 1 }
+				}
+				set_variable = { current_council_fascists_icon_frame = house_temp }
+			}
+			GER = {
+				country_event = { id = twrgermany.1 days = 0 }
+				add_opinion_modifier = {
+					target = SOV
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = GER
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = ITA
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = USA
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = RUS
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = SBR
+					modifier = hostile_status
+				}
+			}
+			RFP = {
+				add_opinion_modifier = {
+					target = RUS
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = SOV
+					modifier = hostile_status
+				}
+			}
+			SBR = {
+				add_opinion_modifier = {
+					target = GER
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = ROS
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = RUK
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = RKA
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = RGO
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = SOV
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = RUS
+					modifier = hostile_status
+				}
+			}
+			RUS = {
+				add_opinion_modifier = {
+					target = GER
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = ROS
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = RUK
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = RKA
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = RGO
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = SOV
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = RFP
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = SBR
+					modifier = hostile_status
+				}
+				add_opinion_modifier = {
+					target = IRK
+					modifier = hostile_status
+				}
+				remove_state_core = 561
+				remove_state_core = 574
+				remove_state_core = 644
+				country_event = { id = russiaflavour.3 days = 77 }
+				country_event = { id = russiaflavour.5 days = 2191 }
+				country_event = { id = russia.204 days = 418 }
+				set_country_flag = IVANOMIKA_broke
+
+			}
+			HOL = {
+				country_event = { id = TWR_HOL_intro.1 days = 0 }
+			}
+			CHI = {
+				set_variable = { GEN_country_investment = 50 }
+				country_event = twrchinaNEW.1
+				CHI_CAL_KMT_FULL_NUMBER = yes
+				CHI_CAL_CDL_FULL_NUMBER = yes
+				CHI_CAL_INDEPENDENTS_FULL_NUMBER = yes
+				CHI_CAL_MAJORITY_NUMBER = yes
+			}
+			ENG = {
+				country_event = { id = twrbritainflavour.0 days = 0 }
+				country_event = { id = twrbritainpolitics.1000 days = 1 }
+				country_event = { id = twrbritainflavour.1000 days = 3 }
+				country_event = { id = twrusaflavour.37 days = 25 }
+				add_opinion_modifier = {
+					target = GER
+					modifier = hostile_status
+				}
+				set_variable = { global.ENG_german_occ_troops = 0 }
+				set_variable = { GEN_country_investment = 50 }
+				# labour variables
+				set_variable = { ENG_LAB_var_inflation = 7.0 }
+				set_variable = { ENG_LAB_var_unemployment = 8.0 }
+				# thorneycroft inflation
+				set_variable = { ENG_Thorneycroft_var_inflation = 6.5 }
+				clamp_variable = {
+					var = ENG_LAB_var_unemployment
+					min = 0
+					max = 100
+				}
+				# conservative variables
+				set_variable = { ENG_var_moderniser_support = 55 }
+				set_variable = { ENG_var_traditionalist_support = 45 }
+				clamp_variable = {
+					var = ENG_var_moderniser_support
+					min = 0
+					max = 100
+				}
+				clamp_variable = {
+					var = ENG_var_traditionalist_support
+					min = 0
+					max = 100
+				}
+			}
+			CAN = {
+				country_event = { id = twrusaflavour.37 days = 25 }
+				set_variable = { global.CAN_german_occ_troops = 0 }
+			}
+			AST = {
+				country_event = { id = twrusaflavour.37 days = 25 }
+				set_variable = { global.AST_german_occ_troops = 0 }
+			}
+			NZL = {
+				country_event = { id = twrusaflavour.37 days = 25 }
+			}
+			ROS = {
+				country_event = { id = twrostland.0 days = 0 }
+			}
+			RAJ = {
+				country_event = { id = twrindia.0 days = 0 }
+			}
+			BRA = {
+				#country_event = { id = twrbrazil.0 days = 0 }
+			}
+			BUL = {
+				country_event = { id = bulgaria.19 days = 22 } #1952.1.23 Journal 1
+				country_event = { id = bulgaria.26 days = 0 }
+				country_event = { id = bulgaria.15 days = 55 } #The Crash of 52 1952.2.25
+				country_event = { id = bulgaria.1 days = 160 } #1952.6.9
+				#country_event = { id = bulgaria.9 days = 135 } #1952.5.16 i highly doubt bulgaria wont be fascist by this time (removed from on_actions KEEP THIS DISABLED)
+				set_variable = { BUL_var_fascist_support = 50 }
+				set_variable = { BUL_var_monarchist_support = 50 }
+				clamp_variable = {
+					var = BUL_var_fascist_support
+					min = 0
+					max = 100
+				}
+				clamp_variable = {
+					var = BUL_var_monarchist_support
+					min = 0
+					max = 100
+				}
+			}
+			SAF = {
+				country_event = { id = southafrica.1 hours = 2 }
+				country_event = { days = 95 id = southafricaflavour.1 } #6.4.1952
+				country_event = { days = 253 id = southafrica.2 } #11.9.1952
+				country_event = { days = 349 id = southafrica.3 } #16.12.1952
+				country_event = { days = 546 id = southafrica.4 } #1.7.1953
+			}
+			KRA = {
+				country_event = { id = twrkrasnoyarskflavour.11 days = 45 random = 50 }
+				country_event = { id = twrkrasnoyarskflavour.13 days = 860 random = 400 }
+			}
+			CRO = {
+				country_event = { id = twrcroatia.1 days = 0 }
+				country_event = { id = twr_cro_flavour.16 days = 737 } #Milan Emil Uzelac's Death 7.1.1954.
+				add_opinion_modifier = {
+					target = SER
+					modifier = hostile_status
+				}
+				reverse_add_opinion_modifier = {
+					target = SER
+					modifier = hostile_status
+				}
+			}
+			1016 = {
+				add_dynamic_modifier = {
+					modifier = croatian_partisan_hq
+				}
+			}
+			109 = {
+				add_dynamic_modifier = {
+					modifier = croatian_ustase_hq
+				}
+			}
+            103 = { #Dubrovnik
+                add_province_modifier = {
+                    static_modifiers = { terrain_dubrovnik }
+                    province = { id = 6889 }
+                }
+            }
+            815 = { #Rijeka
+                add_province_modifier = {
+                    static_modifiers = { terrain_rijeka }
+                    province = { id = 11564 }
+                }
+            }
+            109 = { #Zagreb
+                add_province_modifier = {
+                    static_modifiers = { terrain_zagreb }
+                    province = { id = 11581 }
+                }
+            }
+			#TAN = {
+			#	set_variable = {
+			#		var = altai_cohesion
+			#		value = 25
+				#}
+				#clamp_variable = {
+				#	var = altai_cohesion
+				#	min = 0
+				#	max = 50
+				#}
+				#add_ideas = altai_federation_cohesion_idea
+				#TAN_UPDATE_IDEA_AND_BUILDINGS = yes
+			#}
+			TRV = {
+				country_event = { days = 0 id = twrkazan.0 }
+				country_event = { id = twrkazan_flavour.2 days = 20 random = 10 }
+			}
+			SER = {
+				country_event = { id = twryugoslavia_democratic.1 days = 3244 } #Trifunovic's Death 17.11.1960
+			}
+			ARG = {
+				country_event = { id = twrargentina.1 days = 1262 } #Coup Attempt 16.6.1955
+				country_event = { id = twrargentina.3 days = 1362 } #Coup 23.9.1955
+			}
+			BOL = {
+				country_event = { id = twrbolivia.1 days = 101 } #MNR Coup 10.4.1952
+			}
+			CHL = {
+				country_event = { id = twrchile.1 days = 266 } #Chile Elections 22.9.1952
+				country_event = { id = twrchile.10 days = 3233 } #Chile Earthquake 6.11.1960
+			}
+			PRU = {
+				country_event = { id = twrperu.1 days = 1448 } #1955 December Revolution
+			}
+			PHI = {
+				country_event = { id = twrhuk_insurgency.9 days = 12 }
+				country_event = { id = twrphilipines_hidden.1 days = 544 } #Quirino's death 28.6.1953
+			}
+			
+		}
+	}
+
+	on_daily = {
+		effect = {
+			run_the_party_pop_formula = yes
+
+			IF = {
+				limit = {
+				has_global_flag = SAF_CIVIL_WAR_FLAG
+				NOT = {
+				country_exists = ANC
+				}
+				country_exists = SAF
+				SAF = { has_war = no }
+				}
+				SAF = {
+				news_event = { id = southafrica_anc.6 days = 3}
+				}
+				clr_global_flag = SAF_CIVIL_WAR_FLAG
+			}
+			IF = {
+				limit = {
+				has_global_flag = SAF_CIVIL_WAR_FLAG
+				NOT = {
+				country_exists = SAF
+				}
+				country_exists = ANC
+				ANC = { has_war = no }
+				}
+				ANC = {
+				news_event = { id = southafrica_anc.5 days = 3}
+				}
+				clr_global_flag = SAF_CIVIL_WAR_FLAG
+			}
+			IF = {
+				limit = {
+				has_global_flag = czech_revolt
+				NOT = {
+				country_exists = CZE
+					}
+				}
+				clr_global_flag = czech_revolt
+			}
+			IF = {
+				limit = {
+					is_nazi_germany_almost_dead = yes
+					OR = {
+						DDR = { has_war_with = GER }
+						DDR = { has_war_with = HGR }
+						DDR = { has_war_with = HSS }
+					}
+					
+				}
+				USA = { add_to_faction = DDR }
+			}
+			IF = {
+				limit = {
+					tag = GER
+					has_global_flag = gcw_avoided
+					NOT = { has_global_flag = gcw_avoided_effects_fired }
+				}
+				set_global_flag = gcw_avoided_effects_fired
+				ROS = {
+					complete_national_focus = ROS_The_Fatherland_Stands
+				}
+				USA = {
+					country_event = { days = 0 id = twrusahidden.2 } # Hidden event - No GCW
+				}
+			}
+			IF = {
+				limit = {
+					tag = FRA
+					has_global_flag = GCW_FRA_MODIFIER_MECHANIC
+				}
+				IF = {
+					limit = {
+						855 = {
+							controller = {
+								is_in_faction_with = USA
+								NOT = { tag = DDR }
+							}
+						}
+					}
+					clr_global_flag = GCW_FRA_MODIFIER_MECHANIC
+					set_global_flag = GCW_FRA_MODIFIER_MECHANIC_OVER
+					GCW_fra_clear_province_modifiers = yes
+				}
+				else = {
+					FRA = {
+						GCW_fra_reload_province_modifiers = yes
+					}
+				}
+			}
+			IF = {
+				limit = {
+					#date > 1952.6.1
+					country_exists = ENG
+					ENG = {
+						is_ai = yes
+						has_country_flag = special_AI_event
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritainpolitics.2000 } # Hidden event for AI
+				}
+			}
+			IF = {
+				limit = {
+					tag = RUS
+					has_country_flag = RUS_Ivanomika_decisions_flag
+					check_variable = { var = RUS_Ivanomika_spending value = 8000 compare = less_than }
+				}
+				set_country_flag = IVANOMIKA_broke
+			}
+		}
+	}
+
+	on_monthly = {
+		effect = {
+			IF = {
+				limit = {
+					NOT = {
+						has_variable = LIMIT_GEN_ARMS_DEAL_CIV_USE
+					}
+				}
+				set_variable = { LIMIT_GEN_ARMS_DEAL_CIV_USE = 10 }
+				hidden_effect = {
+					add_dynamic_modifier = {
+						modifier = GENERIC_arms_deal_paying
+					}
+					add_dynamic_modifier = {
+						modifier = arms_deal_modifier
+					}
+
+					set_variable = { HIRING_MERC_PP_COST = 50 }
+
+					add_dynamic_modifier = {
+						modifier = GENERIC_civvies_sphere
+					}
+					set_variable = { GEN_country_investment = 50 }
+					set_variable = { MAXIMUM_LIMIT_INVESTMENTS = 5 }
+					set_variable = { SPHERE_COOLDOWN_ACTION = 30 }
+					set_variable = {
+					var = SPHERE_INFLUENCE_COST
+					value = 35
+					}
+				}
+			}
+			IF = {
+				limit = {
+				NOT = { has_global_flag = CHI_USA_CLASH_EVENT_FIRED }
+				has_country_flag = FLAG_TA_BATTLEGROUND
+				has_country_flag = FLAG_CHINA_ALIGNED	
+				CHI = { is_democratic = no }
+				}
+				USA = { country_event = { id = twrusachi.11 days = 2 } }
+				CHI = { country_event = { id = twrusachi.11 days = 2 } }
+				set_global_flag = CHI_USA_CLASH_EVENT_FIRED
+			}
+			IF = {
+				limit = {
+					date > 1955.3.17
+					NOT = {
+						country_exists = QUE
+					}
+				}
+				CAN = {
+					country_event = { days = 0 id = twrcanada.7 }
+				}
+			}
+			IF = {
+				limit = {
+					date > 1958.7.22
+					OR = {
+						country_exists = GER
+						country_exists = HSS
+						country_exists = HGR
+					}
+					HGR = { is_democratic = no }
+					10 = {
+						OR = {
+							is_owned_by = GER
+							is_owned_by = HGR
+							is_owned_by = HSS
+						}
+					}
+					NOT = { has_global_flag = Koenigsberg_terriorist_attack }
+						
+				}
+				GER = {
+					country_event = twrheer.20
+				}
+				HGR = {
+					country_event = twrheer.20
+				}
+				HSS = {
+					country_event = twrheer.20
+				}
+
+			}
+
+
+
+			IF = {
+				limit = {
+					ITA = {
+						check_variable = {
+						var = ita_var_albania_opposition
+						value = 0.65
+						compare = greater_than_or_equals
+						}
+					}
+					ALB = {
+						is_subject_of = ITA
+					}
+				}
+				ALB = {
+					country_event = { id = twralbania.7 days = 2 random = 300 }
+				}
+			}
+			IF = {
+				limit = {
+					ITA = {
+						count_triggers = {
+							amount = 4
+							is_ai = yes
+							check_variable = { ita_var_gcf_loyalty < 0.50 }
+							check_variable = { ita_var_domestic_opposition > 0.70 }
+							has_country_flag = ITA_bowed_to_ta
+							GRE = {
+								has_civil_war = no
+								NOT = {
+									is_ally_with = ITA
+								}
+							}
+							ALB = {
+								NOT = {
+									is_subject_of = ITA
+								}
+							}
+							IEA = {
+								exists = no
+							}
+							has_global_flag = ITA_LOST_TO_TURKEY
+						}
+						is_fascist = yes
+						is_subject = no
+					}
+				}
+				ITA = {
+					country_event = { days = 3 id = twritalypolitics.100 }
+					set_country_flag = ITA_fascism_failed
+				}
+			}
+			IF = {
+				limit = {
+					ITA = {
+						OR = {
+							AND = {
+								check_variable = { ita_var_coup_chance > 0.6 }
+								check_variable = { ita_var_mvsn_loyalty < 0.4 }
+							}
+							check_variable = { ita_var_coup_chance > 0.8 }
+						}
+						is_fascist = yes
+					}
+				}
+				ITA = {
+					country_event = { days = 3 id = twritalyborghese.1 } #Borghese
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						has_idea = ENG_railway_improvements_level_3
+					}
+				}
+				ENG = {
+					country_event = { days = 10 id = twrbritainflavour.78 } # rail ridership falls
+				}
+			}
+			IF = {
+				limit = {
+					PAK = {
+						check_variable = { PAK_army_coup_var > 2 }
+					}
+				}
+				PAK = {
+					IF = {
+						limit = {
+							has_government = liberal
+						}
+						country_event = pakistan.51
+					}
+					IF = {
+						limit = {
+							has_government = conservative
+						}
+						country_event = pakistan.22
+					}
+				}
+			}
+		}
+	}
+
+	on_weekly = {
+		effect = {
+			every_state = {
+			limit = { has_dynamic_modifier = { modifier = plague_effect } }
+			add_manpower = -200
+			}
+			every_state = {
+			limit = { has_dynamic_modifier = { modifier = anthrax_effect } }
+			add_manpower = -1000
+			}
+			every_state = {
+			limit = { has_dynamic_modifier = { modifier = SAF_Deporting_Model } }
+			add_manpower = -100
+			}
+			every_state = {
+			limit = { has_dynamic_modifier = { modifier = SAF_Deporting_Model_2 } }
+			add_manpower = -250
+			}
+			every_state = {
+			limit = { has_dynamic_modifier = { modifier = SAF_Immigranting_Model } }
+			add_manpower = 250
+			}
+			every_state = {
+			limit = {
+			has_dynamic_modifier = { modifier = OMA_musandam }
+			is_demilitarized_zone = no
+			}
+			set_demilitarized_zone = yes
+			}
+			IF = {
+			limit = {
+			has_global_flag = OMA_CIVIL_WAR_STARTED
+			NOT = { has_global_flag = OMA_musandam_occupied }
+			294 = {
+			OR = {
+			is_controlled_by = OML
+			is_controlled_by = IOM
+					}
+				}
+			1073 = {
+			has_dynamic_modifier = { modifier = OMA_musandam }
+			owner = { original_tag = OMA }
+				}
+			}
+			1235 = {
+			owner = {
+			country_event = twr_oman.10
+					}
+				}
+			every_country = {
+			limit = { original_tag = OMA }
+			country_event = twr_oman.10
+				}
+			}
+			IF = {
+				limit = {
+					NOT = { country_exists = SYR }
+					country_exists = IRQ
+					IRQ = {
+						has_war = no
+					}
+				}
+				USA = {
+					country_event = { days = 1 id = twrusaflavour.49 } # Oil Shock Over
+				}
+			}
+			IF = {
+				limit = {
+					SYR = {
+						controls_state = 266
+					}
+				}
+				SYR = {
+					country_event = { days = 1 id = twrsyria.4 } # Syrian victory against Iran
+				}
+			}
+			IF = {
+				limit = {
+					SYR = {
+						controls_state = 49
+					}
+				}
+				SYR = {
+					country_event = { days = 1 id = twrsyria.6 } # Syrian victory against Turkey
+				}
+			}
+			IF = {
+				limit = {
+					has_global_flag = {
+						flag = anglo_iraq_war
+						days > 365
+					}
+					IRQ = {
+						has_war_with = ENG
+						controls_state = 656
+					}
+				}
+				IRQ = {
+					country_event = { days = 0 id = twriraq.31 } # Iraq beats Britain
+				}
+			}
+			IF = {
+				limit = {
+					SYR = {
+						has_war_with = ENG
+						controls_state = 656
+						controls_state = 183
+					}
+				}
+				SYR = {
+					country_event = { days = 1 id = twrsyria.12 } # Syria wins
+				}
+			}
+			IF = {
+				limit = {
+					BUL = {
+						has_war_with = ROM
+					}
+				}
+				set_global_flag = BULGARIA_ALREADY_FOUGHT_ROMANIA
+			}
+			IF = {
+				limit = {
+					BUL = {
+						has_war_with = ROM
+						any_war_score > 10
+					}
+					ROM = {
+						surrender_progress > 0.2
+					}
+				}
+				BUL = {
+					country_event = { days = 0 id = bulgaria.40 } # Bulgaria wins
+				}
+			}
+			IF = {
+			    limit = {
+			        any_country = {
+			            controls_state = 855
+			            is_in_faction_with = USA
+			            NOT = { tag = DDR }
+			        }
+			        has_global_flag = nazis_gone
+			    }
+			    USA = {
+					#Need a new method to do this
+					#country_event = { days = 1 id = twrusa.6 }
+			        country_event = { days = 20 id = twrusahidden.5 }
+			    }
+			}
+			IF = {
+			    limit = {
+			        has_global_flag = indian_communist_faction
+			        VIN = {
+			            is_faction_leader = yes
+			        }
+			    }
+			    VIN = {
+			        country_event = { days = 1 id = twrvietnam.4 }
+			    }
+			}
+
+			IF = {
+			    limit = {
+			        country_exists = CSA
+			        CSA = {
+			            is_communist = no
+			        }
+			        OR = {
+			        country_exists = OCN
+			        CAN = {
+			        OR = {
+			        exists = no
+			        has_war = no
+			    	NOT = {
+			    	is_in_faction_with = AST
+			    				}
+			        		}
+			    		}
+			        }
+			    }
+			    CSA = {
+			        country_event = twrgeroccupation.202020
+			    }
+			    AST = {
+			        country_event = { id = twrgeroccupation.22 days = 2 random = 300 }
+			    }
+			}
+
+			IF = {
+			    limit = {
+			        country_exists = CSA
+			        country_exists = OCN
+			        country_exists = EGL
+			        CSA = {
+			            is_communist = yes
+			        }
+			    }
+			    SOV = {
+			        country_event = { id = twrsovoccupation.34 days = 2 random = 300 }
+			    }
+			}
+
+			IF = {
+				limit = {
+					country_exists = ETH
+					NOT = { country_exists = IEA }
+					ETH = {
+						has_war = no
+						has_government = paternal_autocrat
+					}
+				}
+				ETH = {
+					country_event = { days = 5 id = twriea.3 } # Selassie returns
+				}
+			}
+			IF = { #inflation stuff around here
+			    limit = {
+			        USA = {
+			            NOT = {
+			                has_idea = USA_excessive_inflation
+			                has_country_flag = inflation_event_fired
+			            }
+			            check_variable = {
+			                var = USA_var_inflation
+			                value = 5
+			                compare = greater_than
+			            }
+			        }
+			    }
+			    USA = {
+			        country_event = { days = 0 id = twrusa.64 }
+			        set_country_flag = inflation_event_fired
+			    }
+			}
+			IF = { #
+			    limit = {
+			        USA = {
+			            NOT = {
+			                has_country_flag = inflation_event_fired
+			            }
+			            has_idea = USA_excessive_inflation
+			            check_variable = { USA_var_inflation < 5 }
+			        }
+			    }
+			    USA = {
+			        country_event = { days = 0 id = twrusa.66 }
+			        set_country_flag = inflation_event_fired
+			    }
+			}
+			IF = {
+			    limit = {
+			        USA = {
+			            NOT = {
+			                has_idea = USA_deflation
+			                has_country_flag = inflation_event_fired
+			            }
+			            check_variable = {
+			                var = USA_var_inflation
+			                value = 0
+			                compare = less_than
+			            }
+			        }
+			    }
+			    USA = {
+			        country_event = { days = 0 id = twrusa.65 }
+			        set_country_flag = inflation_event_fired
+			    }
+			}
+			IF = {
+			    limit = {
+			        USA = {
+			            NOT = {
+			                has_country_flag = inflation_event_fired
+			            }
+			            has_idea = USA_deflation
+			            check_variable = { USA_var_inflation > 0 }
+			        }
+			    }
+			    USA = {
+			        country_event = { days = 0 id = twrusa.66 }
+			    }
+			}
+			IF = {
+			    limit = {
+			        any_country = {
+			            controls_state = 2
+			            is_in_faction_with = USA
+			        }
+			        NOT = { has_global_flag = anglo_italian_war }
+			        GER = {
+			            has_war = no
+			        }
+			        country_exists = GER
+					NOT = {
+					country_exists = HGR
+					country_exists = HSS
+					}
+			    }
+			    GER = {
+			        country_event = { days = 1 id = twroccupation.4 }
+			    }
+			}
+			IF = {
+			    limit = {
+			        any_country = {
+			            controls_state = 2
+			            is_in_faction_with = USA
+			        }
+			        NOT = { has_global_flag = anglo_italian_war }
+			        HGR = {
+			            has_war = no
+			        }
+			        country_exists = HGR
+					NOT = {
+					country_exists = GER
+					country_exists = HSS
+					}
+			    }
+			    HGR = {
+			        country_event = { days = 1 id = twroccupation.401 }
+			    }
+			}
+			IF = {
+			    limit = {
+			        any_country = {
+			            controls_state = 2
+			            is_in_faction_with = USA
+			        }
+			        NOT = { has_global_flag = anglo_italian_war }
+			        HSS = {
+			            has_war = no
+			        }
+					NOT = {
+					country_exists = GER
+					country_exists = HGR
+					}
+			        country_exists = HSS
+			    }
+			    HSS = {
+			        country_event = { days = 1 id = twroccupation.4 }
+			    }
+			}
+			IF = {
+			    limit = {
+			        USA = {
+			            controls_state = 735
+			        }
+			        any_country = {
+			            controls_state = 764
+			            is_in_faction_with = USA
+			        }
+			        any_country = {
+			            controls_state = 1
+			            is_in_faction_with = USA
+			        }
+			        country_exists = FRA
+			        FRA = {
+			            NOT = {
+			                has_government = fascist
+			            }
+			            NOT = {
+			                has_government = national_socialist
+			            }
+			            NOT = {
+			                is_in_faction_with = GER
+			            }
+			        }
+			    }
+			    USA = {
+			        country_event = { days = 15 id = twroccupation.7 }
+			    }
+			}
+			IF = {
+			    limit = {
+			        ENG = {
+			            controls_state = 735
+			        }
+			        any_country = {
+			            controls_state = 764
+			            is_in_faction_with = ENG
+			        }
+			        any_country = {
+			            controls_state = 1
+			            is_in_faction_with = ENG
+			        }
+			        country_exists = FRA
+			        FRA = {
+			            NOT = {
+			                has_government = fascist
+			            }
+			            NOT = {
+			                has_government = national_socialist
+			            }
+			            NOT = {
+			                is_in_faction_with = GER
+			            }
+			        }
+			    }
+			    ENG = {
+			        country_event = { days = 15 id = twroccupation.7 }
+			    }
+			}
+			IF = {
+			    limit = {
+			        has_global_flag = german_civil_war_started
+			    }
+			    USA = {
+			        country_event = { days = 0 id = twrusahidden.1 }
+			        country_event = { days = 10 id = twrta.1 } # Intervention?
+			        country_event = { days = 5 id = twrusaflavour.45 } # Economic Shock
+			    }
+			}
+			IF = {
+			    limit = {
+			        NOT = {
+			            ENG = { has_country_flag = ENG_bevan_appointed }
+			        }
+			        date > 1960.7.7
+			    }
+			    ENG = {
+			        country_event = { days = 0 id = twrbritainflavour.15 } # Bevan Dies - normal
+			    }
+			}
+			IF = {
+			    limit = {
+			        ENG = { has_country_flag = ENG_bevan_appointed }
+			        date > 1960.7.7
+			    }
+			    ENG = {
+			        country_event = { days = 0 id = twrbritainflavour.16 } # Bevan Dies - socialist
+			    }
+			}
+
+			IF = {
+				limit = {
+					country_exists = PER
+					PER = {
+						has_war = no
+					}
+					OR = {
+						PER = {
+							owns_state = 413
+						}
+						ENG = {
+							owns_state = 413
+						}
+						USA = {
+							owns_state = 413
+						}
+					}
+					has_global_flag = iran_at_war
+				}
+				USA = {
+					country_event = { days = 3 id = twrusaflavour.53 } # Iran oil shock over
+				}
+				clr_global_flag = iran_at_war
+			}
+
+			
+			
+
+			IF = {
+			    limit = {
+			        NOT = {
+						has_global_flag = nazis_gone
+			            country_exists = GER
+			            country_exists = HSS
+			            country_exists = HGR
+			        }
+			    }
+				random_country = {
+			    set_global_flag = nazis_gone
+				}
+			}
+			IF = {
+			    limit = {
+			        has_global_flag = {
+			            flag = anglo_iran_war
+			            days > 365
+			        }
+			        PER = { has_war_with = ENG }
+			    }
+			    PER = {
+			        country_event = { days = 0 id = twrbritainforeign.14 } # Iran wins the war
+			    }
+			}
+			IF = {
+			    limit = {
+			        has_global_flag = {
+			            flag = ITA_TUR_war
+			            days > 365
+			        }
+			        TUR = { has_war_with = ITA }
+			    }
+			    ITA = {
+			        country_event = { days = 0 id = twritalyforeign.51 } # Italy loses war against Turkey
+			    }
+			}
+			IF = {
+			    limit = {
+			        ITA = {
+			            NOT = { has_global_flag = ethiopian_uprising_started }
+			            NOT = { has_global_flag = anglo_italian_war }
+			            NOT = { country_exists = ETH }
+			            check_variable = {
+			                var = ita_var_ethiopian_opposition
+			                value = 0.9
+			                compare = greater_than_or_equals
+			            }
+			        }
+			    }
+			    ITA = {
+			        country_event = twritalyethiopia.5
+			    }
+			}
+			IF = {
+			    limit = {
+			        has_global_flag = ethiopian_war_ongoing
+			        country_exists = ITA
+			        country_exists = IEA
+			        IEA = {
+			            has_war = no
+			        }
+			        ITA = {
+			        is_fascist = yes
+			        }
+			    }
+			    IEA = {
+			        country_event = { days = 1 id = twriea.1 }
+			    }
+			}
+
+
+			IF = {
+			    limit = {
+			        any_country = {
+			            OR = {
+			                controls_state = 195
+			                controls_state = 208
+			                controls_state = 265
+			                controls_state = 209
+			                controls_state = 210
+			            }
+			            is_in_faction_with = USA
+			        }
+			        SMO = {
+			            controls_state = 244
+			            controls_state = 1006
+			        }
+			    }
+			    SMO = {
+			        country_event = { days = 1 id = twrusaforeign.8 }
+			    }
+			}
+			IF = {
+			    limit = {
+			        NOT = {
+			            country_exists = RKA #rka news
+			        }
+			        has_global_flag = RKA_WAR
+			    }
+			    219 = {
+			    owner = {
+			        country_event = twrslavnews.31
+			    	}
+			    }
+			}
+			IF = {
+			    limit = {
+			        NOT = {
+			            country_exists = RMO #rmo news
+			        }
+			        has_global_flag = RMO_slavic_revolt
+			    }
+			    219 = {
+			    owner = {
+			        country_event = twrslavnews.10
+			    	}
+			    }
+			}
+			IF = {
+			    limit = {
+			        ROS = {
+			            OR = {
+			                has_capitulated = yes
+			                exists = no
+			            }
+			        }
+			    }
+			    RGO = {
+			    }
+			}
+
+			IF = {
+				limit = {
+					GER = {
+						has_country_flag = sssolelyforce
+						has_country_flag = side_with_the_senate
+					}
+				}
+				GER = {
+					country_event = { days = 5 id = germanps.13 } #switch sides time
+				}
+			}
+			IF = {
+				limit = {
+					has_global_flag = anglo_iran_war
+					NOT = {	country_exists = PER }
+				}
+				ENG = {
+					country_event = { days = 1 id = twrbritainforeign.15 } # UK beats Iran
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						check_variable = {
+						    var = eng_unrest_nigeria
+						    value = 100
+						    compare = greater_than_or_equals
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritaindecol.15 } # Nigerian Rebellion
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						check_variable = {
+						    var = eng_unrest_nigeria
+						    value = 0
+						    compare = less_than
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritaindecol.100 } # Reset to 0
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						check_variable = {
+						    var = eng_unrest_east_africa
+						    value = 100
+						    compare = greater_than_or_equals
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritaindecol.20 } # East African Rebellion
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						check_variable = {
+						    var = eng_unrest_east_africa
+						    value = 0
+						    compare = less_than
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritaindecol.101 } # Reset to 0
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						check_variable = {
+						    var = eng_unrest_west_africa
+						    value = 100
+						    compare = greater_than_or_equals
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritaindecol.25 } # West African Rebellion
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						check_variable = {
+						    var = eng_unrest_west_africa
+						    value = 0
+						    compare = less_than
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritaindecol.102 } # Reset to 0
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						check_variable = {
+						    var = eng_unrest_rhodesia
+						    value = 100
+						    compare = greater_than_or_equals
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritaindecol.30 } # Southern African Rebellion
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						check_variable = {
+						    var = eng_unrest_rhodesia
+						    value = 0
+						    compare = less_than
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritaindecol.103 } # Reset to 0
+				}
+			}
+			IF = {
+				limit = {
+					DDR = {
+					exists = yes
+					has_war = no
+					}
+				}
+				DDR = {
+					country_event = { hours = 1 id = tgcw.9994 } #GCW DDR Victory
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						AND = {
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 0
+							    compare = greater_than_or_equals
+							}
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 10
+							    compare = less_than
+							}
+						}
+						NOT = {
+							has_idea = ENG_National_Defence_State_0
+						}
+						NOT = {
+							has_country_flag = UK_national_mobilisation_level_0
+						}
+						NOT = {
+							has_country_flag = UK_cold_war_over
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritainmilitary.0 }
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						AND = {
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 10
+							    compare = greater_than_or_equals
+							}
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 20
+							    compare = less_than
+							}
+						}
+						NOT = {
+							has_idea = ENG_National_Defence_State_1
+						}
+						NOT = {
+							has_country_flag = UK_national_mobilisation_level_1
+						}
+						NOT = {
+							has_country_flag = UK_cold_war_over
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritainmilitary.1 }
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						AND = {
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 20
+							    compare = greater_than_or_equals
+							}
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 30
+							    compare = less_than
+							}
+						}
+						NOT = {
+							has_idea = ENG_National_Defence_State_2
+						}
+						NOT = {
+							has_country_flag = UK_national_mobilisation_level_2
+						}
+						NOT = {
+							has_country_flag = UK_cold_war_over
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritainmilitary.2 }
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						AND = {
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 30
+							    compare = greater_than_or_equals
+							}
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 40
+							    compare = less_than
+							}
+						}
+						NOT = {
+							has_idea = ENG_National_Defence_State_3
+						}
+						NOT = {
+							has_country_flag = UK_national_mobilisation_level_3
+						}
+						NOT = {
+							has_country_flag = UK_cold_war_over
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritainmilitary.3 }
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						AND = {
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 40
+							    compare = greater_than_or_equals
+							}
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 50
+							    compare = less_than
+							}
+						}
+						NOT = {
+							has_idea = ENG_National_Defence_State_4
+						}
+						NOT = {
+							has_country_flag = UK_national_mobilisation_level_4
+						}
+						NOT = {
+							has_country_flag = UK_cold_war_over
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritainmilitary.4 }
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						AND = {
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 50
+							    compare = greater_than_or_equals
+							}
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 60
+							    compare = less_than
+							}
+						}
+						NOT = {
+							has_idea = ENG_National_Defence_State_5
+						}
+						NOT = {
+							has_country_flag = UK_national_mobilisation_level_5
+						}
+						NOT = {
+							has_country_flag = UK_cold_war_over
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritainmilitary.5 }
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						AND = {
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 60
+							    compare = greater_than_or_equals
+							}
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 70
+							    compare = less_than
+							}
+						}
+						NOT = {
+							has_idea = ENG_National_Defence_State_6
+						}
+						NOT = {
+							has_country_flag = UK_national_mobilisation_level_6
+						}
+						NOT = {
+							has_country_flag = UK_cold_war_over
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritainmilitary.6 }
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						AND = {
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 70
+							    compare = greater_than_or_equals
+							}
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 80
+							    compare = less_than
+							}
+						}
+						NOT = {
+							has_idea = ENG_National_Defence_State_7
+						}
+						NOT = {
+							has_country_flag = UK_national_mobilisation_level_7
+						}
+						NOT = {
+							has_country_flag = UK_cold_war_over
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritainmilitary.7 }
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						AND = {
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 80
+							    compare = greater_than_or_equals
+							}
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 90
+							    compare = less_than
+							}
+						}
+						NOT = {
+							has_idea = ENG_National_Defence_State_8
+						}
+						NOT = {
+							has_country_flag = UK_national_mobilisation_level_8
+						}
+						NOT = {
+							has_country_flag = UK_cold_war_over
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritainmilitary.8 }
+				}
+			}
+			IF = {
+				limit = {
+					ENG = {
+						AND = {
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 90
+							    compare = greater_than_or_equals
+							}
+							check_variable = {
+							    var = ENG_defence_readiness_level
+							    value = 100
+							    compare = less_than
+							}
+						}
+						NOT = {
+							has_idea = ENG_National_Defence_State_9
+						}
+						NOT = {
+							has_country_flag = UK_national_mobilisation_level_9
+						}
+						NOT = {
+							has_country_flag = UK_cold_war_over
+						}
+					}
+				}
+				ENG = {
+					country_event = { days = 0 id = twrbritainmilitary.9 }
+				}
+			}
+			IF = {
+				limit = {
+					AND = {
+					    NOT = {
+					    	country_exists = GER
+					    }
+					    NOT = {
+					    	country_exists = HSS
+					    }
+					    NOT = {
+					    	country_exists = HGR
+					    }
+					}
+				}
+				ENG = {
+					country_event = { days = 1 id = twrbritainmilitary.10 }
+				}
+			}
+			IF = {
+				limit = {
+					original_tag = RUS
+					has_country_flag = RUS_Ivanomika_decisions_flag
+					check_variable = {  RUS_Ivanomika_consciousness > 79 }
+					PEC = {
+						exists = no
+					}
+				}
+				RUS = {
+					country_event = { days = 1 id = ivanomika.1 }
+				}
+			}
+			every_country = {
+				limit = {
+					AND = {
+						is_ai = no
+						has_fuel < 1
+						NOT = {
+							has_country_flag = already_low_oil
+						}
+					}
+				}
+				country_event = { id = twrecon.5 hours = 0 }
+			}
+			every_country = {
+				limit = {
+					AND = {
+						is_ai = no
+						has_fuel > 1
+						has_country_flag = already_low_oil
+					}
+				}
+				clr_country_flag = already_low_oil
+			}
+		}
+	}
+	on_new_term_election = {
+		effect = {
+			IF = {
+				limit = {
+					tag = IRA
+					NOT = {
+						has_global_flag = TWR_iranian_civil_war
+					}
+				}
+				country_event = twriran.3
+			}
+			IF = {
+				limit = {
+					tag = CHI
+				}
+				country_event = twrchinaNEW.118
+			}
+			IF = {
+				limit = {
+					tag = BOT
+				}
+				#AFRICAN GENERIC ELECTION
+			}
+			IF = {
+				limit = {
+					tag = SAF
+					has_country_flag = SAF_53_ELECTIONS
+				}
+				country_event = southafrica_elections.11
+			}
+			IF = {
+				limit = {
+					tag = SAF
+					has_government = paternal_autocrat
+					NOT = { has_country_flag = SAF_53_ELECTIONS }
+				}
+				country_event = southafrica_elections.18
+
+				#NP win again
+			}
+			IF = {
+				limit = {
+					tag = SAF
+					OR = {
+					has_government = conservative
+					has_government = liberal
+					}
+					NOT = { has_country_flag = SAF_53_ELECTIONS }
+					NOT = { has_completed_focus = SAF_Reconciliation }
+					NOT = { has_completed_focus = SAF_Republic_An_Executive_Presidency }
+				}
+				country_event = southafrica_elections.19
+
+				#NP win again
+			}
+			IF = {
+				limit = {
+					OR = {
+					tag = SAF
+					tag = ANC
+					}
+					has_completed_focus = SAF_Reconciliation
+				}
+				country_event = southafrica_anc.63
+			}
+			IF = {
+				limit = {
+					tag = CAN
+				}
+				country_event = twrcanada_elect.1
+				country_event = twrcanada_elect.3
+			}
+			IF = {
+				limit = {
+					tag = ICE
+				}
+				country_event = twriceland.1
+			}
+			IF = {
+				limit = {
+					tag = CAM
+					date < 1956.01.01
+				}
+				country_event = twrcambodia.5
+			}
+			IF = {
+				limit = {
+					tag = SRL
+					date < 1954.01.01
+				}
+				country_event = twrceylon.0
+			}
+			IF = {
+				limit = {
+					tag = SRL
+					date > 1954.01.01
+				}
+				country_event = twrceylon.1
+			}
+			IF = {
+				limit = {
+					tag = SUD
+					date < 1960.01.01
+				}
+				country_event = twrsudan.1
+			}
+		}
+	}
+
+	on_nuke_drop = {
+
+		effect = {
+			ROOT = {
+			add_to_variable = { global.WMD_pandoras_box = 1 }
+			}
+			IF = {
+				limit = {
+					tag = GER
+					FROM = {
+						OR = {
+							is_core_of = ENG
+							is_core_of = USA
+							is_core_of = CAN
+						}
+					}
+				}
+				set_global_flag = TA_nuked
+			}
+		}
+	}
+	on_capitulation_immediate = {
+		effect = {
+			if = {
+			limit = {
+			tag = DON
+			DON = { is_faction_leader = yes NOT = { has_country_flag = WON_THEIR_RKA_REVOLT } }
+				}
+			DON = { dismantle_faction = yes }
+			}
+			
+			if = {
+			limit = {
+			tag = RAC
+			RAC = { is_faction_leader = yes NOT = { has_country_flag = WON_THEIR_RKA_REVOLT } }
+				}
+			RAC = { dismantle_faction = yes }
+			}
+		}
+	}
+	on_capitulation = {
+		effect = {
+			IF = {
+				limit = {
+					original_tag = PER
+					FROM = {
+						original_tag = IRQ
+					}
+				}
+				white_peace = IRQ
+				every_country_with_original_tag = {
+					original_tag_to_check = PER
+					white_peace = IRQ
+				}
+				IRQ = {
+					transfer_state = 413
+				}
+			}
+			IF = {
+				limit = {
+					original_tag = IRQ
+					FROM = {
+						original_tag = PER
+					}
+				}
+				every_country_with_original_tag = {
+					original_tag_to_check = PER
+					white_peace = IRQ
+				}
+				
+			}
+			IF = {
+				limit = {
+					tag = ALG
+					FROM = {
+						tag = ORA
+					}
+				}
+				FRE = {
+					country_event = {
+						id = twrNewFrance.27
+						days = 1
+						hours = 6
+					}
+				}
+			}
+			IF = {
+				limit = {
+					tag = ORA
+					FROM = {
+						tag = ALG
+					}
+				}
+				ALG = {
+					drop_cosmetic_tag = yes
+				}
+			}
+			IF = {
+				limit = {
+					tag = ISR
+					FROM = {
+						OR = {
+							tag = PAL
+							tag = ASA
+						}
+					}
+					PAL = {
+						exists = yes
+					}
+				}
+				ISR = {
+					every_owned_state = {
+						transfer_state_to = controller
+					}
+				}
+				IF = {
+					limit = {
+						NOT = {
+							has_global_flag = PAL_halatz_rebellion
+						}
+					}
+					PAL = {
+						country_event = { id = twrpalestine.89 }
+					}
+				}
+				else = {
+					PAL = {
+						country_event = { id = twrpalestine.252 }
+					}
+				}
+			}
+			
+			IF = {
+				limit = {
+					tag = PAL
+					FROM = {
+						tag = ISR
+					}
+					has_global_flag = PAL_halatz_rebellion
+				}
+				JOR = {
+					country_event = { id = twrpalestine.251 }
+				}
+				SYR = {
+					country_event = { id = twrpalestine.251 }
+				}
+				EGY = {
+					country_event = { id = twrpalestine.251 }
+				}
+			}
+			IF = {
+				limit = {
+					tag = SYR
+					FROM = {
+						tag = GSR
+						}
+					}
+				every_unit_leader = {
+						limit = {
+							has_trait = right_wing_general
+						}
+				set_nationality = GSR
+				}
+			}
+			IF = {
+				limit = {
+					FROM = {
+						original_tag = EGY
+					}
+					ROOT = {
+						original_tag = IRQ
+					}
+				}
+				FROM = {
+					set_country_flag = EGY_won
+					IF = {
+						limit = {
+							has_completed_focus = EGY_free_officers_coup
+						}
+						news_event = { id = twregypt.105 hours = 6 }
+					}
+					else = {
+						news_event = { id = twregypt.106 hours = 6 }
+					}
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = {
+					OR = {
+					original_tag = PDI
+					original_tag = TSW
+					AND = {
+					original_tag = ZUL
+					NOT = { has_cosmetic_tag = ZUL_dominion }
+					}
+					original_tag = XHO
+						}
+					}
+					FROM = {
+					AND = {
+					tag = SAF
+					OR = { has_focus_tree = SAF_Fascist_Tree has_focus_tree = SAF_Fascist_Tree_2 }
+						}
+					}
+				}
+				news_event = southafrica_anc.7
+				separate_peace_all_wars = yes
+				annex_country = {
+					target = SAF
+					transfer_troops = no
+				}
+				every_state = {
+				remove_core_of = SAF
+				}
+				set_global_flag = SOUTH_AFRICA_DISSOLVED
+				release = MPG
+				release = PDI
+				release = VND
+				release = LES
+				release = SWA
+				release = ZUL
+				release = XHO
+				release = TSW
+				release = TSO
+				release = NMB
+				release = ORJ
+				create_dynamic_country = {
+				original_tag = SAF
+				copy_tag = SAF
+				set_country_flag = PRETORIA_TIME
+				set_capital = { state = 275 }
+				transfer_state = 275
+				add_state_core = 275
+				set_cosmetic_tag = PRETORIA
+				create_country_leader = {
+				name = "Pretoria Council"
+				picture = "gfx/leaders/SAF/Pretoria_Council.dds"
+				expire = "1965.1.1"
+				ideology = civilian_dictatorship
+				traits = {}
+					}
+				set_party_name = {
+				ideology = paternal_autocrat
+				long_name = PRETORIA_paternal_autocrat_party_long
+				name = PRETORIA_paternal_autocrat_party
+				}
+				load_oob = "PRETORIA_POLICE"
+				}
+				create_dynamic_country = {
+				original_tag = SAF
+				copy_tag = SAF
+				set_country_flag = CAPE_REPUBLIC_TAG
+				transfer_state = 681
+				transfer_state = 940
+				add_state_core = 681
+				add_state_core = 940
+				set_capital = { state = 681 }
+				load_oob = "CAPE_REPUBLIC"
+				set_cosmetic_tag = CAPE_REPUBLIC_TIME
+				create_country_leader = {
+				name = "Cape Council"
+				picture = "gfx/leaders/SAF/Cape_Council.dds"
+				expire = "1965.1.1"
+				ideology = civilian_dictatorship
+				traits = {}
+				}
+				create_country_leader = {
+				name = "Bram Fischer"
+				picture = "gfx/leaders/SAF/Bram_Fischer.dds"
+				expire = "1965.1.1"
+				ideology = popular_frontism
+				traits = {}
+				}
+				set_politics = {
+    			ruling_party = paternal_autocrat
+					}
+				add_popularity = {
+				ideology = paternal_autocrat
+				popularity = 1.0
+					}
+				set_party_name = {
+				ideology = paternal_autocrat
+				long_name = CAPE_paternal_autocrat_party_long
+				name = CAPE_paternal_autocrat_party
+					}
+				}
+
+				#Pretoria
+			}
+			IF = {
+				limit = {
+					ROOT = {
+						original_tag = LEB
+					}
+					LEB = {
+						has_country_flag = LEB_TRUCE
+					}
+				}
+				GSR = {
+					owner = {
+						declare_war_on = {
+							target = LOP
+							type = annex_everything
+						}
+					}
+				}
+			}
+			IF = { #Transfer german scientists
+				limit = {
+					ROOT = {
+						OR = {
+							original_tag = GER
+							original_tag = HGR
+							original_tag = SGR
+							original_tag = BGR
+							original_tag = HSS
+							original_tag = JGR
+						}
+					}
+					FROM = {
+						OR = {
+							original_tag = GER
+							original_tag = HGR
+							original_tag = SGR
+							original_tag = BGR
+							original_tag = HSS
+							original_tag = JGR
+						}
+					}
+				}
+				ROOT = {
+					every_scientist = {
+						set_nationality = ROOT.FROM
+					}
+				}
+			}
+			IF = { #Transfer soviet scientists
+				limit = {
+					ROOT = {
+						OR = {
+							original_tag = SOV
+							original_tag = KRA
+							original_tag = NOV
+							original_tag = KAZ
+							original_tag = TRV
+							original_tag = KCS
+							original_tag = NRI
+							original_tag = SBR
+						}
+					}
+					FROM = {
+						OR = {
+							original_tag = SOV
+							original_tag = KRA
+							original_tag = NOV
+							original_tag = KAZ
+							original_tag = TRV
+							original_tag = KCS
+							original_tag = NRI
+							original_tag = SBR
+						}
+					}
+				}
+				ROOT = {
+					every_scientist = {
+						set_nationality = ROOT.FROM
+					}
+				}
+			}
+			IF = { #Transfer russian scientists
+				limit = {
+					ROOT = {
+						OR = {
+							original_tag = RUS
+							original_tag = IRK #PDR
+							AND = {
+								original_tag = RMD
+								has_government = paternal_autocrat
+							}
+						}
+					}
+					FROM = {
+						OR = {
+							original_tag = RUS
+							original_tag = IRK #PDR
+							AND = {
+								original_tag = RMD
+								has_government = paternal_autocrat
+							}
+						}
+					}
+				}
+				ROOT = {
+					every_scientist = {
+						set_nationality = ROOT.FROM
+					}
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = TIB }
+					FROM = { tag = CHI }
+					CHI = {
+						has_war_with = RAJ
+					}
+					NOT = { has_global_flag = RAJ_CHI_TOTAL_WAR }
+					NOT = { has_global_flag = RAJ_CHI_WAR_SECOND_STAGE }
+					NOT = { has_global_flag = ALTERNATIVE_CAUSE_OF_SINO_INDIAN_WAR }
+				}
+				RAJ = { save_event_target_as = white_peace_receiver }
+				CHI = {
+					white_peace_with_TARGET = yes
+					news_event = twrnews.149
+					annex_country = {
+						target = TIB
+						transfer_troops = no
+					}
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = GRM is_fascist = yes }
+					FROM = { NOT = { has_government = national_socialist } }
+					ROOT = {
+						IF = {
+							limit = {
+								tag = HGR
+							}
+							GER = {
+								OR = {
+									has_capitulated = yes
+									exists = no
+								}
+							}
+							HSS = {
+								OR = {
+									has_capitulated = yes
+									exists = no
+								}
+							}
+						}
+						else_IF = {
+							limit = {
+								tag = GER
+							}
+							HGR = {
+								OR = {
+									has_capitulated = yes
+									exists = no
+								}
+							}
+							HSS = {
+								OR = {
+									has_capitulated = yes
+									exists = no
+								}
+							}
+						}
+						else_IF = {
+							limit = {
+								tag = HSS
+							}
+							HGR = {
+								OR = {
+									has_capitulated = yes
+									exists = no
+								}
+							}
+							GER = {
+								OR = {
+									has_capitulated = yes
+									exists = no
+								}
+							}
+						}
+					}
+				}
+				FROM = {
+					country_event = { id = hidnews.0  days = 1 }
+				}
+			}
+			IF = {
+				limit = {
+					has_global_flag = TWR_malayan_emergency
+					ROOT = { tag = CMA }
+					FROM = { tag = MAL }
+				}
+				MAL = {
+					country_event = { id = malayaemergency.7 days = 3 }
+					news_event = { id = malayanews.1 days = 3 }
+					clr_global_flag = TWR_malayan_emergency
+				}
+			}
+			IF = {
+				limit = {
+					has_global_flag = TWR_malayan_emergency
+					ROOT = { tag = MAL }
+					FROM = { tag = CMA }
+				}
+				CMA = {
+					news_event = { id = malayanews.2 days = 3 }
+					clr_global_flag = TWR_malayan_emergency
+					set_global_flag = CMA_CRUSHED
+					remove_ideas = CMA_The_Malayan_Revolution
+				}
+			}
+			IF = {
+				limit = {
+					has_global_flag = TWR_iranian_civil_war
+					ROOT = { tag = PER }
+					FROM = { tag = IRA }
+				}
+				IRA = {
+					news_event = { days = 1 id = twriran.2 }
+					IF = {
+					limit = { is_communist = no }
+					country_event = { id = twriran.3 days = 14 }
+					country_event = { id = twriran.6 days = 30 }
+					}
+					drop_cosmetic_tag = yes
+					clr_global_flag = TWR_iranian_civil_war
+					set_capital = {
+						state = 266
+					}
+				}
+			}
+			IF = {
+				limit = {
+					has_global_flag = FCW_HAS_STARTED_LOL
+					ROOT = { tag = FRA }
+					FROM = { tag = FFR }
+				}
+				FFR = {
+					news_event = { days = 1 id = twrNewFrance.6 }
+				}
+			}
+			IF = {
+				limit = {
+					has_global_flag = FCW_HAS_STARTED_LOL
+					ROOT = { tag = FFR }
+					FROM = { tag = FRA }
+					
+				}
+				FFR = {
+					save_event_target_as = white_peace_receiver
+				}
+				FRA = {
+					white_peace_with_TARGET = yes
+					news_event = twrFranceNew.40
+				}
+			}
+			IF = {
+				limit = {
+					has_global_flag = TWR_iranian_civil_war
+					ROOT = { tag = IRA }
+					FROM = { tag = PER }
+				}
+				PER = {
+					news_event = { days = 1 id = twriran.1 }
+					drop_cosmetic_tag = yes
+					clr_global_flag = TWR_iranian_civil_war
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = AZR }
+					FROM = { tag = BKU }
+				}
+				set_global_flag = TUR_musavat_lost
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = AZR }
+					FROM = { tag = ARM }
+				}
+				set_global_flag = TUR_musavat_lost
+			}
+			IF = {
+				limit = {
+					SER = {
+						is_subject = no
+					}
+					ROOT = { tag = BUL }
+					FROM = { tag = SER }
+				}
+				SER = {
+					country_event = { days = 1 id = twrserbia.105 }
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = CRO }
+					FROM = { tag = CRP }
+				}
+				random_country = {
+					limit = {
+						original_tag = CRO
+						is_communist = no
+					}
+					every_unit_leader = {
+						limit = { 
+							OR = {
+								has_trait = ustashe_general
+								AND = {
+									is_navy_leader = yes
+									has_trait = homeguard_general 
+								}
+							}
+						}
+						set_nationality = HER
+					}				
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = CRP }
+					FROM = { tag = CRO }
+				}
+				random_country = {
+					limit = {
+						original_tag = CRO
+						is_communist = no
+					}
+					every_unit_leader = {
+						limit = { 
+							OR = {
+								has_trait = ustashe_general
+								AND = {
+									is_navy_leader = yes
+									has_trait = homeguard_general 
+								}
+							}
+						}
+						set_nationality = HER
+					}				
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = CRO }
+					FROM = { tag = HER }
+				}
+				CRO = { change_tag_from = HER }
+				CRO = { annex_country = { target = HER transfer_troops = yes } }
+				CRO = {
+					load_focus_tree = CRO_Crusader_Croatia_Tree
+					complete_national_focus = CRO_Crusaders_Victorious
+				}
+				HER = { 
+					remove_state_core = 983 
+				}
+				CRO = {
+					country_event = {
+						id = twr_croatia_crusader.1
+						days = 4
+					}
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = HER }
+					FROM = { tag = CRO }
+				}
+				CRO = {
+					country_event = {
+						id = croatiauprising.27
+					}
+					CRO = { annex_country = { target = HER transfer_troops = no } }
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = BRY }
+					FROM = { tag = RFP }
+				}
+				RFP = {
+					country_event = {
+						id = rfp.1
+						days = 2
+					}
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = RFP }
+					FROM = { tag = RUS }
+				}
+				every_state = {
+			        limit = {
+			            is_core_of = RFP
+			        }
+			        remove_core_of = RFP
+			    }
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = SBR }
+					FROM = { tag = RUS }
+				}
+				every_state = {
+			        limit = {
+			            is_core_of = SBR
+			        }
+			        remove_core_of = SBR
+			    }
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = BRY }
+					FROM = { tag = SBR }
+				}
+				SBR = {
+					country_event = {
+						id = sbr.1
+						days = 2
+					}
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = TRK }
+					FROM = { tag = KAZ }
+				}
+				TRK = {
+					country_event = { days = 5 id = twrtrk.8 }
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = PAS }
+					FROM = { tag = PAK }
+				}
+				PAS = {
+					become_exiled_in = {
+						target = AFG
+						legitimacy = 100
+					}
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = PAK }
+					FROM = { tag = PAS }
+				}
+				PAK = { save_event_target_as = white_peace_receiver }
+				PAS = {
+					white_peace_with_TARGET = yes
+				}
+				PAK = {
+					set_politics = {
+						ruling_party = paternal_autocrat
+					}
+					create_country_leader = {
+						name = "Collapsed Government"
+						desc = "POLITICS_PAKISTAN_COLLAPSED_GOVERNMENT_DESC"
+						picture = "No_Government.dds"
+						expire = "1976.1.1"
+						ideology = warlordist_autocracy
+						traits = {
+						}
+					}
+				}
+				RAJ = {
+					country_event = {
+						id = pakistan.39
+						days = 3
+					}
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = PAK }
+					FROM = {
+						OR = {
+							tag = CAN
+							tag = CHI
+							tag = ENG
+							tag = USA
+						}
+					}
+				}
+				IF = {
+					limit = {
+						OR = {
+							ENG = {
+								is_ai = no
+							}
+							AND = {
+								CAN = {
+									is_ai = yes
+								}
+								CHI = {
+									is_ai = yes
+								}
+								ENG = {
+									is_ai = yes
+								}
+								USA = {
+									is_ai = yes
+								}
+							}
+						}
+					}
+					ENG = {
+						annex_country = {
+							target = PAK
+							transfer_troops = no
+						}
+						country_event = {
+							id = pakistan.40
+							days = 5
+						}
+					}
+				}
+				else_IF = {
+					limit = {
+						USA = {
+							is_ai = no
+						}
+					}
+					USA = {
+						annex_country = {
+							target = PAK
+							transfer_troops = no
+						}
+						country_event = {
+							id = pakistan.40
+							days = 5
+						}
+					}
+				}
+				else_IF = {
+					limit = {
+						CHI = {
+							is_ai = no
+						}
+					}
+					CHI = {
+						annex_country = {
+							target = PAK
+							transfer_troops = no
+						}
+						country_event = {
+							id = pakistan.40
+							days = 5
+						}
+					}
+				}
+				else_IF = {
+					limit = {
+						CAN = {
+							is_ai = no
+						}
+					}
+					CAN = {
+						annex_country = {
+							target = PAK
+							transfer_troops = no
+						}
+						country_event = {
+							id = pakistan.40
+							days = 5
+						}
+					}
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = RUK }
+					FROM = {
+						OR = {
+							tag = UKR
+							tag = SUK
+							tag = UIA
+						}
+					}
+				}
+				UKR = {
+					country_event = {
+						id = ukraine_congress.1
+						days = 5
+					}
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { has_country_flag = BRITISH_MILITARY_COMMITMENT }
+				}
+				ROOT = {
+					clr_country_flag = BRITISH_MILITARY_COMMITMENT
+				}
+				ENG = {
+					country_event = { id = twrbritaindecol.33 days = 2 }
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = NEP }
+					FROM = {
+						OR = {
+							tag = RAJ
+							tag = NNC
+						}
+					}
+					RAJ = {
+						NOT = {
+							has_country_flag = CHI_RAJ_Himalayan_Crisis_decision_flag
+						}
+					}
+				}
+				RAJ = {
+					set_country_flag = RAJ_CAN_SUBJUGATE_NEP
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = NEP }
+					FROM = { tag = RAJ }
+					RAJ = {
+						has_country_flag = CHI_RAJ_Himalayan_Crisis_decision_flag
+					}
+				}
+				CHI = {
+					country_event = india_forpol.63
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = PAK }
+					FROM = { tag = RAJ }
+					date < 1953.1.1
+				}
+				RAJ = {
+					country_event = twrindia.15
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = LAO }
+					FROM = { has_country_flag = LAO_REVOLT }
+				}
+				FROM = {
+					country_event = twrLAO.3
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = PHI }
+					FROM = { tag = HUK }
+				}
+				FROM = {
+					country_event = twrhuks.16
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = SPA }
+					FROM = { tag = SPR }
+				}
+				SPA = {
+					white_peace = SPR
+				}
+				news_event = { id = twrspanews.20 hours = 2 }
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = SPA }
+					FROM = { tag = BQC }
+				}
+				SPA = {
+					white_peace = BQC
+				}
+				news_event = { id = twrspanews.21 hours = 2 }
+			}
+		}
+	}
+
+	on_declare_war = {
+		effect = {
+			hidden_effect = {
+			update_world_sphere = yes
+			}
+			IF = {
+				limit = {
+					OR = {
+					tag = ANC
+					tag = SAF	
+					}
+					is_fascist = no
+					FROM = { tag = ZUL }
+				}
+				activate_mission = SAF_invading_zulu
+				ZUL = {
+					news_event = southafricaflavour.38
+				}
+			}
+			
+			IF = {
+				limit = {
+					OR = {
+					tag = ANC
+					tag = SAF	
+					}
+					is_fascist = no
+					FROM = { tag = ORJ }
+				}
+				activate_mission = SAF_invading_transoranje
+			}
+			IF = {
+				limit = {
+					original_tag = PER
+				}
+				USA = {
+					country_event = { days = 3 id = twrusaflavour.52 } # Iran oil shock
+				}
+				set_global_flag = iran_at_war
+			}
+			# IF = {
+			# 	limit = {
+			# 		country_exists = IRQ
+			# 		country_exists = SYR
+			# 		IRQ = {
+			# 			has_war_with = SYR
+			# 		}
+			# 	}
+			# 	USA = {
+			# 		country_event = { days = 3 id = twrusaflavour.48 } # Middle Eastern oil shock
+			# 	}
+			# }
+
+			IF = {
+			    limit = {
+			        FROM = { original_tag = GER }
+			        original_tag = USA
+					NOT = { has_global_flag = ACTIVE_UNSC_RESOLUTION }
+			    }
+			    USA = {
+			        country_event = { days = 5 id = twrusa.50 }
+			    }
+			}
+			IF = {
+			    limit = {
+			        FROM = { original_tag = HSS }
+			        original_tag = USA
+					NOT = { has_global_flag = ACTIVE_UNSC_RESOLUTION }
+			    }
+			    USA = {
+			        country_event = { days = 5 id = twrusa.50 }
+			    }
+			}
+			IF = {
+			    limit = {
+			        FROM = { original_tag = HGR }
+			        original_tag = USA
+					NOT = { has_global_flag = ACTIVE_UNSC_RESOLUTION }
+			    }
+			    USA = {
+			        country_event = { days = 5 id = twrusa.50 }
+			    }
+			}
+			IF = {
+			    limit = {
+			        MEX = { has_war_with = ELS }
+			    }
+			    USA = {
+			        country_event = { days = 5 id = twrusaforeign.12 }
+			    }
+			}
+			IF = {
+			    limit = {
+					FROM = {
+						OR = {
+							original_tag = GER
+							original_tag = HGR
+							original_tag = HSS
+						}
+					}
+					original_tag = USA
+			    }
+			    USA = {
+			        country_event = { days = 3 id = twrusa.140 }
+			        country_event = { days = 6 id = twrusaflavour.46 }
+			    }
+			    every_country = {
+			        limit = {
+			            is_in_faction_with = USA
+			            NOT = {
+			                has_country_flag = GOT_DEBUFF_EPIC_NO_FUCK_YOU
+			            }
+			        }
+			        country_event = { id = twrusaforeign.14 days = 1 }
+			        set_country_flag = GOT_DEBUFF_EPIC_NO_FUCK_YOU
+			    }
+			}
+			IF = {
+				limit = {
+					OR = {
+						ROOT = {
+							tag = GER
+						}
+						ROOT = {
+							tag = HSS
+						}
+						ROOT = {
+							tag = HGR
+						}
+					}
+					FROM = { tag = RUZ }
+				}
+				RUZ = {
+					country_event = { id = twrcitiesfall.7777 hours = 8 } #and other effects united front
+					set_global_flag = SOV_GER_WAR
+				}
+				#RUS = {
+				#	country_event = { id = russia.128 days = 2 } #United Front
+				#}
+				ROOT = {
+					add_named_threat = {
+						threat = 15
+						name = GER_RUS_WAR
+					}
+				}
+			}
+			IF = {
+				limit = {
+					country_exists = SER
+					country_exists = CRO
+					SER = {
+						has_civil_war =  yes
+					}
+					CRO = {
+						has_civil_war = yes
+					}
+					OR = {
+						CRO = {
+							is_communist = yes
+						}
+						SER = {
+							is_communist = yes
+						}
+						SRB = {
+							is_communist = yes
+						}
+						CRP = {
+							is_communist = yes
+						}
+					}
+				}
+				every_country = {
+			        limit = {
+			            original_tag = SER
+			            is_communist = yes
+			        }
+			        country_event = { id = twrserbia.100 days = 2 }
+			    }
+			}
+			IF = {
+			    limit = {
+			        ROOT = {
+						original_tag = CRO
+						has_country_flag = FLAG_ITALIAN_ALIGNED
+					}
+			        FROM = {
+						original_tag = ITA
+					}
+			    }
+			    CRO = {
+			        country_event = { id = twrcroatia.94 }
+			    }
+			}
+		}
+	}
+
+	#ROOT is winner #FROM gets annexed - This will also fire on_annex
+	on_civil_war_end = {
+		effect = {
+			IF = {
+				limit = {
+					original_tag = LEB
+					has_war = no
+					is_subject = no
+					NOT = { has_completed_focus = LEB_Contact_Shishakli }
+				}
+				set_cosmetic_tag = LOP_VICTORY
+			}
+			IF = {
+				limit = {
+					original_tag = OMA
+					is_communist = yes
+					has_war = no
+				}
+				country_event = twr_oman.5
+			}
+			IF = {
+				limit = {
+					tag = IOM
+					has_war = no
+					has_global_flag = OMAN_SOCIALIST_UPRISING
+				}
+				country_event = twr_oman.9
+			}
+			IF = { #Fascist Greece wins
+				limit = {
+					FROM = {
+						original_tag = GRE
+					}
+					ROOT = {
+						original_tag = GRE
+						has_government = fascist
+					}
+				}
+				country_event = {
+					id = twrGreeceRework.14
+					days = 3
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = ROM }
+					FROM = { tag = RMR }
+				}
+				ROM = {
+					IF = {
+						limit = {
+							has_government = national_socialist
+						}
+						country_event = twrromania_cw.4
+						else = { country_event = twrromania_cw.3 }
+					}
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = RMR }
+					FROM = { original_tag = ROM }
+				}
+				log = "RMR defeated ROM"
+				RMR = {
+					country_event = twrromania_cw.2
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = GKK }
+					FROM = { original_tag = GRE }
+				}
+				log = "GKK defeated GRE"
+				GKK = {
+					country_event = { id = twrGreeceRework.228 days = 5 }
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = MGK }
+					FROM = { original_tag = GRE }
+				}
+				log = "MGK defeated GRE"
+				MGK = {
+					country_event = { id = twrGreeceRework.215 days = 5 }
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = SER }
+					FROM = { tag = SRB }
+				}
+				SER = {
+					country_event = twrserbia.14
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = SRB }
+					FROM = { original_tag = SER }
+				}
+				log = "SRB defeated SER"
+				SRB = {
+					country_event = twrserbia.995
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = CRP }
+					FROM = { original_tag = CRO }
+				}
+				log = "CRP defeated CRO"
+				CRP = {
+					country_event = croatiauprising.999
+				}
+			}
+			IF = {
+				limit = {
+					ROOT = { tag = CRO }
+					FROM = { tag = CRP }
+				}
+				log = "CRO defeated CRP"
+				CRO = {
+					country_event = croatiauprising.11
+					CRO_return_characters_after_civil_war = yes
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						OR = {
+							AND = {
+								original_tag = SER
+								is_communist = yes
+								has_civil_war = no
+								has_war = no
+								is_in_faction = yes
+							}
+							AND = {
+								original_tag = CRO
+								is_communist = yes
+								has_civil_war = no
+								has_war = no
+								is_in_faction = yes
+							}
+						}
+					}
+					has_global_flag = YUGO_PARTISAN_FACTION
+                }
+				clr_global_flag = YUGO_PARTISAN_FACTION
+                SER = {
+					dismantle_faction = yes
+				}
+			}
+			IF = {
+				limit = {
+					FROM = { original_tag = COL }
+					ROOT = { original_tag = COL }
+				}
+				log = "Colombian civil war ends"
+				CLM = {
+					country_event = twrcolombia.0
+				}
+			}
+		}
+	}
+
+    on_state_control_changed = {
+        effect = {
+			IF = {
+			limit = {
+			FROM.FROM = {
+			NOT = {
+			has_dynamic_modifier = { modifier = GENERIC_colonial_resistance }
+				}
+			OR = {
+			has_variable = GENERIC_resistance_growth
+			has_variable = GENERIC_resistance_target
+			has_variable = GENERIC_compliance_growth
+			has_variable = GENERIC_required_garrison_factor
+				}
+			}
+				}
+			FROM.FROM = {
+			clear_variable = GENERIC_resistance_growth
+			clear_variable = GENERIC_resistance_target
+			clear_variable = GENERIC_compliance_growth
+			clear_variable = GENERIC_required_garrison_factor
+				}
+			}
+			IF = {
+			limit = {
+			original_tag = PER
+			NOT = {
+			has_global_flag = IRAN_SHAHDOM_ABOLISHED
+			has_global_flag = PUPPET_SHAH_IDEA_DISABLED
+			has_idea = shah_Mohammad_Reza_Pahlavi
+			}
+			FROM.FROM = {
+			state = 266
+				}
+			}
+			set_country_flag = com
+			add_ideas = shah_Mohammad_Reza_Pahlavi
+			}
+			IF = {
+				limit = {
+					OR = {
+						has_global_flag = ROMHUN_ROM_refused_peace
+						HUN = {
+							has_active_mission = ROMHUN_HUN_fight_off_romania
+						}
+					}
+					ROOT = { tag = HUN }
+					FROM = { tag = ROM }
+					FROM.FROM = { state = 1015 }
+				}
+				ROOT = {
+					clr_global_flag = ROMHUN_ROM_refused_peace
+					ROM = {
+						white_peace = HUN
+					}
+					country_event = {
+						id = twrromania_war.15
+						hours = 2
+					}
+				}
+			}
+			IF = {
+				limit = {
+					has_global_flag = ROMHUN_HUN_refused_peace
+					ROOT = { tag = HUN }
+					FROM = { tag = ROM }
+					FROM.FROM = { state = 1015 }
+				}
+				ROOT = {
+					clr_global_flag = ROMHUN_HUN_refused_peace
+					ROM = {
+						white_peace = HUN
+					}
+					country_event = {
+						id = twrromania_war.15
+						hours = 2
+					}
+				}
+			}
+			IF = {
+				limit = {
+					has_global_flag = ROMHUN_HUN_refused_peace
+					ROOT = { tag = ROM }
+					FROM = { tag = HUN }
+					FROM.FROM = { state = 43 }
+				}
+				ROOT = {
+					clr_global_flag = ROMHUN_HUN_refused_peace
+					country_event = {
+						id = twrromania_war.16
+						hours = 2
+					}
+				}
+			}
+			IF = {
+				limit = {
+					ROM = { 
+						has_war_with = BUL
+						is_in_faction_with = SER #bucharest pact
+						is_subject = no
+					}
+					OR = {
+						BUL = { surrender_progress > 0.80 }
+						AND = {
+							48 = { 
+								controller = {
+									OR = {
+										tag = ROM
+										is_in_faction_with = ROM
+									}
+								}
+							}
+							211 = { 
+								controller = {
+									OR = {
+										tag = ROM
+										is_in_faction_with = ROM
+									}
+								}
+							}
+						}
+					}
+				}
+				ROM = {
+					country_event = {
+						id = twrromania_war.19
+					}
+				}
+			}
+			IF = {
+			    limit = {
+			        SOV = { controls_state = 219 }
+			    }
+			    SOV = {
+			        country_event = { id = twrsoviet.21 days = 10 }
+			    }
+			}
+			IF = {
+			    limit = {
+			        RUS = { controls_state = 398 }
+			    }
+			    RUS = {
+			        country_event = { id = russiaflavour.8 days = 200 random = 300 }
+			    }
+			    IF = {
+			    	limit = {
+			    		NOT = {
+			    			RUS = {
+			    				has_government = paternal_autocrat
+			    			}
+			    		}
+			    	}
+			    	RUS = {
+			    		country_event = { id = russiaflavour.15 days = 300 random = 300 }
+			    	}
+			    }
+			}
+			IF = {
+				limit = {
+					KRA = { controls_state = 219 }
+				}
+				KRA = {
+					country_event = { hours = 2 id = twrkrasnoyarskflavour.1 }
+				}
+		    }
+
+			# IF = {
+			# 	limit = {
+			# 		IRQ = { controls_state = 266 }
+			# 	}
+			# 	IRQ = {
+			# 		country_event = { days = 1 id = twriraq.28 } # Iraqi victory against Iran
+			# 	}
+			# }
+			IF = {
+				limit = {
+					has_global_flag = TWR_malayan_emergency
+				}
+				IF = {
+					limit = {
+						ROOT = { tag = CMA }
+						FROM = { tag = MAL }
+					}
+					FROM.FROM = {
+						set_variable = { MAL_communist_state_support = 5 }
+						IF = {
+							limit = {
+								THIS = { state = 336 }
+							}
+							set_variable = { MAL_communist_support_array^0 = 1 }
+						}
+						else_IF = {
+							limit = {
+								THIS = { state = 857 }
+							}
+							set_variable = { MAL_communist_support_array^1 = 1 }
+						}
+						else_IF = {
+							limit = {
+								THIS = { state = 858 }
+							}
+							set_variable = { MAL_communist_support_array^2 = 1 }
+						}
+						else_IF = {
+							limit = {
+								THIS = { state = 937 }
+							}
+							set_variable = { MAL_communist_support_array^3 = 1 }
+						}
+					}
+				}
+			}
+			IF = {
+				limit = {
+					SOV = { owns_state = 219 }
+					SOV = {
+						has_country_leader = {
+							name = "Ivan Turkenich"
+							ruling_only = yes
+						}
+					}
+				}
+				SOV = {
+					country_event = { days = 30 id = twrTURKENICH.21 }
+				}
+		    }
+			IF = {
+				limit = {
+					ROOT = {
+						OR = {
+							tag = HSS
+							tag = HGR
+							tag = PGR
+						}
+					}
+					18 = { is_demilitarized_zone = yes }
+					29 = { is_demilitarized_zone = yes }
+				}
+				FRA = {
+					country_event = { days = 0 id = twroccupation.22 } #demilitarise
+				}
+			}
+			#IF = {
+			#    limit = {
+			#		ROOT = {
+			#			tag = KRA
+			#            owns_state = 398
+			#            owns_state = 408
+			#        }
+			#        NOT = {
+			#           country_exists = TRV
+			#           country_exists = SOV
+			#			country_exists = RUS
+			#           country_exists = NRI
+			#           country_exists = NOV
+			#           country_exists = BRY
+			#           country_exists = KAZ
+			#			country_exists = RFP
+			#			country_exists = SBR
+			#        }
+			#    }
+			#    KRA = {
+			#        country_event = { days = 0 id = twrkrasnoyarsk_hidden.2 } # krasnoyarsk reunificaiton
+			#    }
+			#}
+			IF = {
+			    limit = {
+					SER = {
+						has_war_with = ROM
+						772 = { is_fully_controlled_by = SER }
+						is_subject = no
+					}
+			    }
+			    SER = {
+			        country_event = { id = twrserbia.89 } #White Peace with Romania?
+			    }
+			}
+			IF = {
+			    limit = {
+					SER = {
+						has_war_with = ROM
+						772 = { is_fully_controlled_by = SER }
+						82 = { is_fully_controlled_by = SER }
+						is_subject = no
+					}
+			    }
+				ROM = { save_event_target_as = white_peace_receiver }
+			    SER = {
+					white_peace_with_TARGET = yes
+					transfer_state = 772
+					transfer_state = 82
+			    }
+			}
+			IF = {
+			    limit = {
+					SER = {
+						is_subject = no
+						has_war_with = BUL
+						979 = { is_fully_controlled_by = SER }
+						106 = { is_fully_controlled_by = SER }
+						is_subject = no
+					}
+			    }
+			    SER = {
+			        country_event = { id = twrserbia.90 } #White Peace with Bulgaria?
+			    }
+			}
+			IF = {
+			    limit = {
+					CRO = {
+						is_subject = no
+						has_war_with = BUL
+						is_communist = yes
+						979 = { is_fully_controlled_by = CRO }
+						106 = { is_fully_controlled_by = CRO }
+						is_subject = no
+					}
+			    }
+			    CRO = {
+			        country_event = { id = twrcroatia.250 } #White Peace with Bulgaria?
+			    }
+			}
+			IF = {
+				limit = {
+					OR = {
+						SER = {
+							has_war_with = GRM
+							is_subject = no
+						}
+					}
+					102 = { is_fully_controlled_by = SER }
+				}
+				GRM = {
+					country_event = { id = twrserbiawp.1 } #white peace over Slovenia
+				}
+			}
+			IF = {
+				limit = {
+					SER = {
+						has_war_with = GRM
+						has_war_with = SBA
+						is_subject = no
+					}
+					772 = { is_fully_controlled_by = SER }
+				}
+				GRM = {
+					country_event = { id = twrserbiawp.2 } #white peace over Banat
+				}
+			}
+			IF = {
+				limit = {
+					SER = {
+						has_war_with = ITA
+						is_subject = no
+					}
+					811 = { is_fully_controlled_by = SER }
+					736 = { is_fully_controlled_by = SER }
+					769 = { is_fully_controlled_by = SER }
+					160 = { is_fully_controlled_by = SER }
+				}
+				ITA = {
+					country_event = { id = twrserbiawp.3 } #white peace over trieste
+				}
+			}
+			IF = {
+				limit = {
+					CRO = {
+						has_war_with = ITA
+						is_subject = no
+					}
+					811 = { is_fully_controlled_by = CRO }
+					736 = { is_fully_controlled_by = CRO }
+					769 = { is_fully_controlled_by = CRO }
+					160 = { is_fully_controlled_by = CRO }
+				}
+				ITA = {
+					country_event = { id = twrcroatia.77 }
+				}
+			}
+			IF = {
+			    limit = {
+					CRO = {
+						1231 = { 
+							is_fully_controlled_by = CRO 
+							is_owned_by = HUN
+						}
+					}
+			    }
+			    HUN = {
+			        country_event = { id = twr_cro_flavour.21 }
+			    }
+			    CRO = {
+			        country_event = { id = twr_cro_flavour.20 }
+			    }
+			}
+        }
+    }
+	on_annex = {
+        effect = {
+			IF = {
+			limit = {
+			any_other_country = {
+			has_country_flag = factory_rented_to_@FROM
+				}
+			}
+			FROM = {
+			clear_everything_arms_deal = yes
+				}
+			ending_payment_FROM_is_client = yes
+			}
+
+			IF = {
+			limit = {
+			any_other_country = {
+			has_country_flag = ongoing_arms_deal_with_@FROM
+				}
+			}
+			ending_payment_FROM_is_contractor = yes
+			FROM = {
+			clear_everything_arms_deal = yes
+				}
+			}
+
+			IF = {
+			limit = {
+			FROM = {
+			AND = {
+			tag = ZUL
+			has_idea = COM_commonwealth_of_nations
+						}
+					}	
+				}
+			ENG = { country_event = { id = southafricaflavour.303 days = 3 } }
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { tag = KRA }
+						FROM = { tag = NOV }
+					}
+                }
+                KRA = { 
+					country_event = { id = twrkrasnoyarsk.9 days = 8 random = 20 }
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { tag = TAN }
+						FROM = { 
+							OR = {
+								tag = KRA
+								tag = KCS
+								tag = IRK
+							}
+						}
+						AND = {
+							KRA = { exists = no }
+							KCS = { exists = no }
+							IRK = { exists = no }
+						}
+					}
+                }
+                KRA = { 
+					transfer_state = 566
+					transfer_state = 978
+					transfer_state = 567
+					transfer_state = 568
+					set_politics = {
+						ruling_party = socialist
+						elections_allowed = no
+					}
+					create_country_leader = {
+						name = "Collapsed Authority"
+						desc = "KRA_Collapsed_Authority_desc"
+						picture = "Peasants_Committee.dds"
+						expire = "1965.1.1"
+						ideology = anarchism
+						traits = {
+							#
+						}
+					}
+					load_focus_tree = generic_empty
+					set_party_name = { 
+						ideology = national_socialist
+						name = SER_national_socialist_party_anarchy 
+					}
+					set_party_name = { 
+						ideology = fascist
+						name = SER_fascist_party_anarchy 
+					}
+					set_party_name = { 
+						ideology = paternal_autocrat
+						name = SER_paternal_autocrat_party_anarchy 
+					}
+					set_party_name = { 
+						ideology = conservative
+						name = SER_conservative_party_anarchy 
+					}
+					set_party_name = { 
+						ideology = liberal
+						name = SER_liberal_party_anarchy 
+					}
+					set_party_name = { 
+						ideology = social_democrat
+						name = SER_social_democrat_party_anarchy 
+					}
+					set_party_name = { 
+						ideology = socialist
+						name = SER_socialist_party_anarchy 
+					}
+					set_party_name = { 
+						ideology = bolshevik_leninist  
+						name = SER_bolshevik_leninist_party_anarchy 
+					}
+					set_party_name = { 
+						ideology = marxist_leninist 
+						name = SER_marxist_leninist_party_anarchy 
+					}
+				}
+				news_event = { days = 1 id = twrkrasnoyarskcollapse.5 }
+				TAN = {
+					remove_ideas = KRA_Krasnoyarskian_Civil_War
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { tag = KRA }
+						FROM = { 
+							OR = {
+								tag = KCS
+								tag = IRK
+								tag = TAN
+							}
+						}
+						AND = {
+							KCS = { exists = no }
+							IRK = { exists = no }
+							TAN = { exists = no }
+						}
+					}
+                }
+				news_event = { days = 1 id = twrkrasnoyarskcollapse.2 }
+				KRA = {
+					remove_ideas = KRA_Krasnoyarskian_Civil_War
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { tag = IRK }
+						FROM = { 
+							OR = {
+								tag = KCS
+								tag = KRA
+								tag = TAN
+							}
+						}
+						AND = {
+							KCS = { exists = no }
+							KRA = { exists = no }
+							TAN = { exists = no }
+						}
+					}
+                }
+				news_event = { days = 1 id = twrkrasnoyarskcollapse.3 }
+				IRK = {
+					every_owned_state = {
+						add_core_of = PREV
+					}
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { tag = KCS }
+						FROM = { 
+							OR = {
+								tag = IRK
+								tag = KRA
+								tag = TAN
+							}
+						}
+						AND = {
+							IRK = { exists = no }
+							KRA = { exists = no }
+							TAN = { exists = no }
+						}
+					}
+                }
+				news_event = { days = 1 id = twrkrasnoyarskcollapse.4 }
+				KCS = {
+					remove_ideas = KRA_Krasnoyarskian_Civil_War
+					every_owned_state = {
+						add_core_of = PREV
+					}
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { tag = NOV }
+						FROM = { tag = KRA }
+					}
+                }
+				IF = {
+					limit = {
+						KRA = {
+							has_country_leader = {
+								name = "Georgy Zhukov"
+								ruling_only = yes
+							}
+						}
+					}
+					set_global_flag = KRAS_ZHUKOV
+					else_IF = {
+						limit = {
+							KRA = {
+								has_country_leader = {
+									name = "Rodion Malinovsky"
+									ruling_only = yes
+								}
+							}
+						}
+						set_global_flag = KRAS_MALINOVSKY
+					}
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { tag = KRA }
+						FROM = { tag = NOV }
+					}
+                }
+				IF = {
+					limit = {
+						NOV = {
+							has_country_leader = {
+								name = "Nikita Khrushchev"
+								ruling_only = yes
+							}
+						}
+					}
+					set_global_flag = NOVO_CORNMAN
+					else_IF = {
+						limit = {
+							NOV = {
+								has_country_leader = {
+									name = "Nikolai Voznesensky"
+									ruling_only = yes
+								}
+							}
+						}
+						set_global_flag = NOVO_NIKOLAI
+					}
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { tag = NOV }
+						FROM = { tag = KCS }
+					}
+                }
+				IF = {
+					limit = {
+						KCS = {
+							has_country_leader = {
+								name = "Vladimir Dolgikh"
+								ruling_only = yes
+							}
+						}
+					}
+					set_global_flag = CITY_STATE_DOLGIKH
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { tag = NOV }
+						FROM = { tag = IRK }
+					}
+                }
+				IF = {
+					limit = {
+						IRK = {
+							has_country_leader = {
+								name = "Mikhail Leontovich"
+								ruling_only = yes
+							}
+						}
+					}
+					set_global_flag = IRK_MIKHAIL
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { tag = NOV }
+						FROM = { tag = TAN }
+					}
+                }
+				IF = {
+					limit = {
+						TAN = {
+							has_country_leader = {
+								name = "Salchak Toka"
+								ruling_only = yes
+							}
+						}
+					}
+					set_global_flag = TANNU_TOKA
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { tag = KRA }
+						FROM = { tag = KCS }
+					}
+                }
+				KRA = {
+					load_oob = "KCS_revolt_KRA"
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { tag = KRA }
+						FROM = { tag = IRK }
+					}
+                }
+				KRA = {
+					load_oob = "IRK_Revolt_KRA"
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { tag = KCS }
+						FROM = { tag = KRA }
+					}
+                }
+				KCS = {
+					load_oob = "KRA_Collapse_KCS"
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { tag = KCS }
+						FROM = { tag = IRK }
+					}
+                }
+				KCS = {
+					load_oob = "IRK_Revolt_KCS"
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { tag = IRK }
+						FROM = { tag = KCS }
+					}
+                }
+				IRK = {
+					load_oob = "KCS_revolt_IRK"
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { tag = IRK }
+						FROM = { tag = KRA }
+					}
+                }
+				IRK = {
+					load_oob = "KRA_Collapse_IRK"
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { original_tag = CRO }
+						FROM = { tag = BOS }
+					}
+					CRO = {
+						CRO_has_won_against_the_uprising = yes
+					}
+                }
+				CRO = {
+					CRO_cw_cleanup = yes
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { tag = BOS }
+						FROM = { tag = SER }
+					}
+					BOS = {
+						has_country_leader = { name = "Dragoljub Mihailović" ruling_only = yes }
+					}
+                }
+                BOS = {
+					country_event = twr_bosnia_chetnik.9
+				}
+			}
+			IF = {
+                limit = {
+                    FROM = { tag = SBA }
+                }
+                every_state = {
+					limit = {
+						is_core_of = SBA
+					}
+					remove_core_of = SBA
+				}
+                every_state = {
+					limit = {
+						is_claimed_by = SBA
+					}
+					remove_claim_by = SBA
+				}
+			}
+			IF = {
+                limit = {
+                    AND = {
+						ROOT = { 
+							OR = {
+								original_tag = CRO
+								original_tag = SER
+							}
+						}
+						FROM = { tag = ITA }
+					}
+					ITA = {
+						is_faction_leader = yes
+						OR = {
+							is_in_faction_with = POR
+							is_in_faction_with = SPA
+							is_in_faction_with = SPR
+						}
+					}
+                }
+				IF = {
+					limit = {
+						POR = {
+							has_war_with = ROOT
+						}
+					}
+					POR = {
+						leave_faction = yes
+						white_peace_with_ROOT = yes
+					}
+				}
+				IF = {
+					limit = {
+						SPA = {
+							has_war_with = ROOT
+						}
+					}
+					SPA = {
+						leave_faction = yes
+						white_peace_with_ROOT = yes
+					}
+				}
+				IF = {
+					limit = {
+						SPR = {
+							has_war_with = ROOT
+						}
+					}
+					SPR = {
+						leave_faction = yes
+						white_peace_with_ROOT = yes
+					}
+				}
+			}
+		}
+	}
+
+	on_monthly_USA = {
+		effect = {
+            IF = {
+                limit = {
+                    has_global_flag = high_german_resistance
+					PGR = { exists = yes }
+                }
+				IF = {
+					limit = {
+						has_variable = USA_high_PGR_check
+					}
+					clear_variable = USA_high_PGR_check
+					country_event = { id = twrusa.53 days = 0 }
+				}
+				else = {
+					set_variable = { USA_high_PGR_check = 1 }
+				}
+			}
+			else_IF = {
+                limit = {
+                    has_global_flag = medium_german_resistance
+					PGR = { exists = yes }
+                }
+				IF = {
+					limit = {
+						has_variable = USA_medium_PGR_check
+					}
+					clear_variable = USA_medium_PGR_check
+					country_event = { id = twrusa.57 days = 0 }
+				}
+				else = {
+					set_variable = { USA_medium_PGR_check = 1 }
+				}
+			}
+		}
+	}
+	on_monthly_SER = {
+		effect = {
+			IF = {
+				limit = {
+					tag = SER
+					has_completed_focus = SER_The_Black_Sunrays_Encompasses_All
+					NOT = {
+						has_country_flag = SER_Strahinja_Dead
+					}
+					SER = {
+						owns_state = 105
+					}
+					105 = {
+						NOT = {
+							is_core_of = SER
+						}
+					}
+				}
+				country_event = { id = twrserbiajanjicspecial.1 }
+			}
+			IF = {
+				limit = {
+					tag = SER
+					has_completed_focus = SER_The_Black_Sunrays_Encompasses_All
+					NOT = {
+						has_country_flag = SER_Strahinja_Dead
+					}
+					SER = {
+						owns_state = 106
+					}
+					106 = {
+						NOT = {
+							is_core_of = SER
+						}
+					}
+				}
+				country_event = { id = twrserbiajanjicspecial.2 }
+			}
+			IF = {
+				limit = {
+					tag = SER
+					has_completed_focus = SER_The_Black_Sunrays_Encompasses_All
+					NOT = {
+						has_country_flag = SER_Strahinja_Dead
+					}
+					SER = {
+						OR = {
+							owns_state = 818
+							owns_state = 980
+						}
+					}
+					OR = {
+						818 = {
+							NOT = {
+								is_core_of = SER
+							}
+						}
+						980 = {
+							NOT = {
+								is_core_of = SER
+							}
+						}
+					}
+				}
+				country_event = { id = twrserbiajanjicspecial.3 }
+			}
+			IF = {
+				limit = {
+					tag = SER
+					has_completed_focus = SER_The_Black_Sunrays_Encompasses_All
+					NOT = {
+						has_country_flag = SER_Strahinja_Dead
+					}
+					SER = {
+						OR = {
+							owns_state = 772
+							owns_state = 45
+						}
+					}
+					NOT = {
+						has_country_flag = SER_vojvodina_goal_achieved
+					}
+				}
+				country_event = { id = twrserbiajanjicspecial.4 }
+			}
+			IF = {
+				limit = {
+					tag = SER
+					has_completed_focus = SER_The_Black_Sunrays_Encompasses_All
+					NOT = {
+						has_country_flag = SER_Strahinja_Dead
+					}
+					SER = {
+						owns_state = 104
+					}
+					104 = {
+						NOT = {
+							is_core_of = SER
+						}
+					}
+				}
+				country_event = { id = twrserbiajanjicspecial.5 }
+			}
+			IF = {
+				limit = {
+					tag = SER
+					has_completed_focus = SER_The_Black_Sunrays_Encompasses_All
+					NOT = {
+						has_country_flag = SER_Strahinja_Dead
+					}
+					SER = {
+						owns_state = 109
+					}
+					109 = {
+						NOT = {
+							is_core_of = SER
+						}
+					}
+				}
+				country_event = { id = twrserbiajanjicspecial.6 }
+			}
+			IF = {
+				limit = {
+					tag = SER
+					has_completed_focus = SER_The_Black_Sunrays_Encompasses_All
+					NOT = {
+						has_country_flag = SER_Strahinja_Dead
+					}
+					SER = {
+						OR = {
+							owns_state = 103
+							owns_state = 163
+							owns_state = 1016
+						}
+					}
+					OR = {
+						103 = {
+							NOT = {
+								is_core_of = SER
+							}
+						}
+						163 = {
+							NOT = {
+								is_core_of = SER
+							}
+						}
+						1016 = {
+							NOT = {
+								is_core_of = SER
+							}
+						}
+					}
+				}
+				country_event = { id = twrserbiajanjicspecial.7 }
+			}
+			IF = {
+				limit = {
+					tag = SER
+					has_completed_focus = SER_The_Black_Sunrays_Encompasses_All
+					has_war = no
+					NOT = { 
+						has_country_flag = SER_doing_moves
+					}
+					NOT = {
+						has_country_flag = SER_Strahinja_Dead
+						has_country_flag = SER_Strahinja_Expedition
+					}
+				}
+				country_event = { id = twrserbiajanjicspecial.10 }
+			}
+		}
+	}
+	on_weekly_SER = {
+		effect = {
+			IF = {
+				limit = { 
+					original_tag = SER
+					AND = {
+						OR = {
+							has_war_with = GER
+							has_war_with = USA
+							has_war_with = ENG
+							has_war_with = RUZ
+							has_war_with = ITA
+						}
+						has_offensive_war = yes
+					}		
+					OR = {
+						has_idea = SER_fanatical_resistance
+						has_idea = SER_fanatical_resistance_2
+						has_idea = SER_fanatical_resistance_3
+						has_idea = SER_fanatical_resistance_4
+						has_idea = SER_fanatical_resistance_5
+						has_idea = SER_fanatical_resistance_6
+						has_idea = SER_fanatical_resistance_7
+						has_idea = SER_fanatical_resistance_chetnik
+						has_idea = SER_fanatical_resistance_chetnik_2
+						has_idea = SER_fanatical_resistance_chetnik_3
+						has_idea = SER_fanatical_resistance_chetnik_4
+						has_idea = SER_fanatical_resistance_chetnik_5
+						has_idea = SER_fanatical_resistance_chetnik_6
+						has_idea = SER_fanatical_resistance_chetnik_7	
+						has_idea = SER_fanatical_resistance_fascist
+						has_idea = SER_fanatical_resistance_fascist_2
+						has_idea = SER_fanatical_resistance_fascist_3
+						has_idea = SER_fanatical_resistance_fascist_4
+						has_idea = SER_fanatical_resistance_fascist_5	
+						has_idea = SER_fanatical_resistance_nazi_2
+						has_idea = SER_fanatical_resistance_nazi_3
+						has_idea = SER_fanatical_resistance_nazi_4
+						has_idea = SER_fanatical_resistance_nazi_5				
+					}			
+				}
+				IF = {
+					limit = {
+						is_communist = yes
+					}
+					remove_ideas = {
+						SER_fanatical_resistance
+						SER_fanatical_resistance_2
+						SER_fanatical_resistance_3
+						SER_fanatical_resistance_4
+						SER_fanatical_resistance_5
+						SER_fanatical_resistance_6
+						SER_fanatical_resistance_7
+
+						#just in case
+						SER_fanatical_resistance_chetnik
+						SER_fanatical_resistance_chetnik_2
+						SER_fanatical_resistance_chetnik_3
+						SER_fanatical_resistance_chetnik_4
+						SER_fanatical_resistance_chetnik_5
+						SER_fanatical_resistance_chetnik_6
+						SER_fanatical_resistance_chetnik_7
+						SER_fanatical_resistance_fascist
+						SER_fanatical_resistance_fascist_2
+						SER_fanatical_resistance_fascist_3
+						SER_fanatical_resistance_fascist_4
+						SER_fanatical_resistance_fascist_5
+						SER_fanatical_resistance_nazi_2
+						SER_fanatical_resistance_nazi_3
+						SER_fanatical_resistance_nazi_4
+						SER_fanatical_resistance_nazi_5
+					}
+					add_ideas = SER_fanatical_resistance_major_war
+				}
+				else_IF = {
+					limit = {
+						OR = {
+							has_government = paternal_autocrat
+							is_democratic = yes
+						}
+					}
+					remove_ideas = {
+						SER_fanatical_resistance_chetnik
+						SER_fanatical_resistance_chetnik_2
+						SER_fanatical_resistance_chetnik_3
+						SER_fanatical_resistance_chetnik_4
+						SER_fanatical_resistance_chetnik_5
+						SER_fanatical_resistance_chetnik_6
+						SER_fanatical_resistance_chetnik_7
+
+						#just in case
+						SER_fanatical_resistance
+						SER_fanatical_resistance_2
+						SER_fanatical_resistance_3
+						SER_fanatical_resistance_4
+						SER_fanatical_resistance_5
+						SER_fanatical_resistance_6
+						SER_fanatical_resistance_7
+						SER_fanatical_resistance_fascist
+						SER_fanatical_resistance_fascist_2
+						SER_fanatical_resistance_fascist_3
+						SER_fanatical_resistance_fascist_4
+						SER_fanatical_resistance_fascist_5
+						SER_fanatical_resistance_nazi_2
+						SER_fanatical_resistance_nazi_3
+						SER_fanatical_resistance_nazi_4
+						SER_fanatical_resistance_nazi_5
+					}
+					add_ideas = SER_fanatical_resistance_chetnik_major_war
+				}
+				else_IF = {
+					limit = {
+						has_government = fascist
+					}
+					remove_ideas = {
+						SER_fanatical_resistance_fascist
+						SER_fanatical_resistance_fascist_2
+						SER_fanatical_resistance_fascist_3
+						SER_fanatical_resistance_fascist_4
+						SER_fanatical_resistance_fascist_5
+
+						#just in case
+						SER_fanatical_resistance
+						SER_fanatical_resistance_2
+						SER_fanatical_resistance_3
+						SER_fanatical_resistance_4
+						SER_fanatical_resistance_5
+						SER_fanatical_resistance_6
+						SER_fanatical_resistance_7
+						SER_fanatical_resistance_chetnik
+						SER_fanatical_resistance_chetnik_2
+						SER_fanatical_resistance_chetnik_3
+						SER_fanatical_resistance_chetnik_4
+						SER_fanatical_resistance_chetnik_5
+						SER_fanatical_resistance_chetnik_6
+						SER_fanatical_resistance_chetnik_7
+						SER_fanatical_resistance_nazi_2
+						SER_fanatical_resistance_nazi_3
+						SER_fanatical_resistance_nazi_4
+						SER_fanatical_resistance_nazi_5
+					}
+					add_ideas = SER_fanatical_resistance_fascist_major_war
+				}
+				else_IF = {
+					limit = {
+						has_government = national_socialist
+					}
+					remove_ideas = {
+						SER_fanatical_resistance_fascist
+						SER_fanatical_resistance_nazi_2
+						SER_fanatical_resistance_nazi_3
+						SER_fanatical_resistance_nazi_4
+						SER_fanatical_resistance_nazi_5
+
+						#just in case
+						SER_fanatical_resistance
+						SER_fanatical_resistance_2
+						SER_fanatical_resistance_3
+						SER_fanatical_resistance_4
+						SER_fanatical_resistance_5
+						SER_fanatical_resistance_6
+						SER_fanatical_resistance_7
+						SER_fanatical_resistance_chetnik
+						SER_fanatical_resistance_chetnik_2
+						SER_fanatical_resistance_chetnik_3
+						SER_fanatical_resistance_chetnik_4
+						SER_fanatical_resistance_chetnik_5
+						SER_fanatical_resistance_chetnik_6
+						SER_fanatical_resistance_chetnik_7
+						SER_fanatical_resistance_fascist_2
+						SER_fanatical_resistance_fascist_3
+						SER_fanatical_resistance_fascist_4
+						SER_fanatical_resistance_fascist_5
+					}
+					add_ideas = SER_fanatical_resistance_nazi_major_war
+				}
+			}
+			IF = {
+				limit = { 
+					tag = SER
+					has_country_flag = battle_for_kosovo_begins
+					NOT = { 
+						OR = { 
+							has_country_flag = battle_for_kosovo_over
+							has_country_flag = kosovo_serbian
+						}
+					}
+					AND = {
+						check_variable = { SER_influence > 64 }
+						check_variable = { SER_power > 49 }
+					}
+				}
+				country_event = { id = twrserbia.46 }
+			}
+			IF = {
+				limit = {
+					tag = ALB
+					has_country_flag = battle_for_kosovo_begins
+					NOT = { 
+						OR = {
+							has_country_flag = battle_for_kosovo_over
+							has_country_flag = kosovo_albanian
+						}
+					}
+					AND = {
+						check_variable = { ALB_influence > 64 }
+						check_variable = { ALB_power > 49 }
+					}
+				}
+				country_event = { id = twrserbia.44 }
+			}
+			IF = {
+				limit = {
+					tag = SER
+					SER = {
+						has_civil_war = no
+						OR = {
+							has_completed_focus = SER_Save_Crna_Gora
+							has_completed_focus = SER_Unite_the_Lost_Brothers
+						}
+					}
+					MNT = {
+						exists = yes
+						has_war = no
+						OR = {
+							is_subject = no
+							is_subject_of = SER
+						}
+					}
+				}
+				country_event = { id = twrserbia.56 }
+			}
+			IF = {
+				limit = {
+					tag = SER
+					OR = {
+						has_completed_focus = SER_End_the_Ustase
+						has_completed_focus = SER_End_the_Croatian_Experiment
+					}
+					IF = {
+						limit = {
+							SER = {
+								is_communist = no
+							}
+						}
+						NOT = {
+							has_global_flag = BOSNIAN_VICTORY
+						}
+						BOS = {
+							exists = yes
+							OR = {
+								is_subject = no
+								is_subject_of = SER
+							}
+							has_war = no
+							has_civil_war = no
+							is_communist = no
+						}
+					}
+					IF = {
+						limit = {
+							SER = {
+								is_communist = yes
+							}
+						}
+						BOS = {
+							exists = yes
+							OR = {
+								is_subject = no
+								is_subject_of = SER
+							}
+							has_war = no
+							has_civil_war = no
+							is_communist = yes
+						}
+					}
+				}
+				country_event = { id = twrserbia.61 }
+			}
+			IF = {
+				limit = {
+					tag = SER
+					CPS = {
+						exists = yes
+						has_war = no
+					}
+				}
+				country_event = { id = twrserbia.65 }
+			}
+			IF = {
+				limit = {
+					tag = SER
+					DPS = {
+						exists = yes
+						has_war = no
+					}
+				}
+				country_event = { id = twrserbia.68 }
+			}
+			IF = {
+				limit = {
+					tag = SER
+					ISC = {
+						exists = yes
+						has_war = no
+					}
+				}
+				country_event = { id = twrserbia.70 }
+			}
+			IF = {
+				limit = { 
+					tag = SER
+					has_completed_focus = SER_The_Black_Sunrays_Encompasses_All
+					check_variable = { SER_resistance > 84 }
+					NOT = {
+						has_country_flag = SER_Strahinja_Dead
+						has_country_flag = SER_Strahinja_Expedition
+					}
+				}
+				country_event = { id = twrserbiajanjicspecial.8 }
+			}
+		}
+	}
+	on_weekly_CRO = {
+		effect = {
+			IF = {
+				limit = { 
+					original_tag = CRO
+					NOT = {
+						has_country_flag = CRO_military_influence_disabled
+						has_country_leader = {
+							character = CRO_Ante_Pavelic
+							ruling_only = yes
+						} 
+					}
+					OR = {
+						AND = { 
+							check_variable = { CRO_Military_Influence > 49 }
+							has_stability < 0.01
+						}
+						AND = { 
+							check_variable = { CRO_Military_Influence > 59 }
+							has_stability < 0.3
+						}
+						AND = { 
+							check_variable = { CRO_Military_Influence > 69 }
+							has_stability < 0.5
+						}
+					}
+				}
+				country_event = { id = croatiamilitary.1 }
+			}
+			IF = {
+				limit = { 
+					HUN = {
+						has_country_leader = { name = "Mehmed Alajbegović" ruling_only = yes }
+					}
+					CRO = { NOT = { has_government = national_socialist } }
+				}
+				news_event = { id = croatianews.41 }
+				HUN = {
+					remove_ideas = CRO_Occupation_idea 
+					drop_cosmetic_tag = yes
+					set_politics = {
+						ruling_party = paternal_autocrat
+						last_election = "1935.6.9"
+						election_frequency = 12
+						elections_allowed = no
+					}
+					add_popularity = {
+						ideology = paternal_autocrat
+						popularity = 0.70
+					}
+					retire_ideology_leader = paternal_autocrat
+					create_country_leader = {
+						name = "Géza Lakatos"
+						desc = "Lakatos_DESC"
+						picture = "Geza_Lakatos.dds"
+						expire = "1965.1.1"
+						ideology = military_dictatorshipz
+						traits = { }
+					}
+				}
+			}
+		}
+	}
+	on_weekly_CAN = {
+	effect = {
+		CAN = {
+		    IF = {
+		        limit = {
+		            has_country_flag = CAN_QUE_Massacre
+		            has_idea = CAN_quebec_regionalism
+		            OR = {
+		                has_country_flag = CAN_QUE_Tories
+		                has_country_flag = CAN_1953_Tories
+		                has_country_flag = CAN_1953_Liberal
+		                AND = {
+		                    has_country_flag = CAN_QUE_CCF
+		                }
+		            }
+		        }
+		        country_event = {
+		            id = twrcanada_quebec.16
+		            days = 12
+		            }
+		        }
+		    }
+		}
+	}
+	on_weekly_ITA = {
+		effect = {
+			
+			IF = {
+				limit = {
+					ITA = {
+						has_war_with = CRO
+						is_subject = no
+						CRO = { 
+							surrender_progress > 0.8 
+							has_government = national_socialist
+						}
+					}
+					NOT = {
+						has_global_flag = croatian_republican_revolt_happened
+					}
+				}
+				CRO = {
+					country_event = { id = twrcroatia.55 }
+				}
+			}
+		}
+	}
+	on_peaceconference_ended = {
+		effect = {
+			update_world_sphere = yes
+			IF = {
+				limit = {
+					tag = IRQ
+					FROM = {
+						original_tag = PER
+					}
+				}
+				white_peace = IRQ
+				IRQ = {
+					transfer_state = 413
+				}
+				every_owned_state = {
+					limit = {
+						is_core_of = PER
+						NOT = {
+							state = 413
+						}
+					}
+					transfer_state_to = PER
+				}
+			}
+			IF = {
+			    limit = {
+					ROOT = {
+			            owns_state = 1009
+						owns_state = 184
+						OR = {
+							is_in_faction_with = USA
+							tag = USA
+						}
+						NOT = { tag = GRE }
+			        }
+			        GRE = {
+			            exists = yes
+			            has_war = no
+			            NOT = {
+			                is_in_faction_with = ITA
+			            }
+			        }
+			    }
+			    GRE = {
+			        country_event = { days = 1 id = twroccupation.17 }
+			    }
+			}
+			IF = {
+			    limit = {
+			        ROOT = {
+			            owns_state = 271
+			            tag = ETH
+			        }
+					#FROM = { tag = IEA }
+			        NOT = { country_exists = IEA }
+			    }
+			    ETH = {
+			        country_event = { days = 1 id = twriea.2 }
+			    }
+			}
+			IF = {
+			    limit = {
+			        ROOT = {
+			            owns_state = 654
+						tag = KRA
+			        }
+					#FROM = { tag = TAN }
+					NOT = { country_exists = TAN }
+			    }
+			    KRA = {
+			        country_event = { days = 1 id = krasnoyarsk.7 } # siberian soviet republic
+			    }
+			}
+			
+		}
+	}
+	on_peace = {
+	effect = {
+	update_world_sphere = yes
+	IF = {
+		limit = {
+			THIS = { has_country_flag = BRITISH_MILITARY_COMMITMENT }
+			}
+			THIS = {
+			clr_country_flag = BRITISH_MILITARY_COMMITMENT
+			}
+			ENG = {
+			country_event = { id = twrbritaindecol.34 days = 2 }
+				}
+			}
+
+	if = {
+	limit = {
+		THIS = {
+		OR = {
+			AND = {
+				is_faction_leader = yes
+				has_country_flag = RUS_UNITED_FRONT
+			}
+			AND = {
+				is_in_faction = yes
+				faction_leader = { has_country_flag = RUS_UNITED_FRONT }
+				is_subject =no
+			}
+		}
+		NOT = {
+			has_war_with = GRM
+			}
+		}
+	}
+	THIS = { country_event = twrsovunitedfront.5 }
+			}
+		}
+	}
+	on_peace = {
+		effect = {
+			IF = {
+				limit = {
+					has_country_flag = KATAEB_DEMOCRATIZING
+				}
+				set_temp_variable = {
+					total_pataut_now = party_popularity@fascist
+				}
+				add_to_temp_variable = {
+					total_pataut_now = party_popularity@paternal_autocrat
+				}
+				set_popularities = {
+					national_socialist = party_popularity@national_socialist
+					fascist = 0
+					paternal_autocrat = total_pataut_now
+					conservative = party_popularity@conservative
+					liberal = party_popularity@liberal
+					social_democrat = party_popularity@social_democrat
+					socialist = party_popularity@socialist
+					bolshevik_leninist = party_popularity@bolshevik_leninist
+					marxist_leninist = party_popularity@marxist_leninist
+					
+				}
+			}
+
+			if = {
+			limit = {
+			tag = KAM
+			owns_state = 218
+			owns_state = 217
+			owns_state = 236
+			}
+			KAM = { news_event = twrrkauprisings.20 }
+			}
+		}
+	}
+	on_release_as_puppet = {
+    effect = {
+	update_world_sphere = yes
+	IF = {
+			limit = { has_country_flag = FLAG_GERMAN_LEADER }
+			every_other_country	= {
+				limit = { has_country_flag = FLAG_GERMAN_ALIGNED }
+				clr_country_flag = FLAG_GERMAN_ALIGNED
+			}
+		}
+		else_IF = {
+			limit = { has_country_flag = FLAG_ITALIAN_LEADER }
+			every_other_country	= {
+				limit = { has_country_flag = FLAG_ITALIAN_ALIGNED }
+				clr_country_flag = FLAG_ITALIAN_ALIGNED
+			}
+		}
+		else_IF = {
+			limit = { has_country_flag = FLAG_TA_LEADER }
+			every_other_country	= {
+				limit = { has_country_flag = FLAG_TA_ALIGNED }
+				clr_country_flag = FLAG_TA_ALIGNED
+			}
+		}
+		else_IF = {
+			limit = { has_country_flag = FLAG_CHINA_LEADER }
+			every_other_country	= {
+				limit = { has_country_flag = FLAG_CHINA_ALIGNED }
+				clr_country_flag = FLAG_CHINA_ALIGNED
+			}
+		}
+		else_IF = {
+			limit = { has_country_flag = FLAG_INDIAN_LEADER }
+			every_other_country	= {
+				limit = { has_country_flag = FLAG_INDIAN_ALIGNED }
+				clr_country_flag = FLAG_INDIAN_ALIGNED
+			}
+		}
+		else_IF = {
+			limit = { has_country_flag = FLAG_SOVIET_LEADER }
+			every_other_country	= {
+				limit = { has_country_flag = FLAG_SOVIET_ALIGNED }
+				clr_country_flag = FLAG_SOVIET_ALIGNED
+			}
+		}
+		else_IF = {
+			limit = { has_country_flag = FLAG_RUSSIAN_LEADER }
+			every_other_country	= {
+				limit = { has_country_flag = FLAG_RUSSIAN_ALIGNED }
+				clr_country_flag = FLAG_RUSSIAN_ALIGNED
+			}
+		}
+
+		IF = {
+			limit = {
+				FROM = { has_country_flag = FLAG_GERMAN_LEADER }
+			}
+			change_to_german_alignment = yes
+		}
+		else_IF = {
+			limit = {
+				FROM = { has_country_flag = FLAG_ITALIAN_LEADER }
+			}
+			change_to_italian_alignment = yes
+		}
+		else_IF = {
+			limit = {
+				FROM = { has_country_flag = FLAG_TA_LEADER }
+			}
+			change_to_ta_alignment = yes
+		}
+		else_IF = {
+			limit = {
+				FROM = { has_country_flag = FLAG_CHINA_LEADER }
+			}
+			change_to_china_alignment = yes
+		}
+		else_IF = {
+			limit = {
+				FROM = { has_country_flag = FLAG_INDIAN_LEADER }
+			}
+			change_to_indian_alignment = yes
+		}
+		else_IF = {
+			limit = {
+				FROM = { has_country_flag = FLAG_SOVIET_LEADER }
+			}
+			change_to_soviet_alignment = yes
+		}
+		else_IF = {
+			limit = {
+				FROM = { has_country_flag = FLAG_RUSSIAN_LEADER }
+			}
+			change_to_russian_alignment = yes
+			}
+    	}
+	}
+	on_puppet = {
+    effect = {
+	update_world_sphere = yes
+	end_coalition = yes
+	IF = {
+			limit = { has_country_flag = FLAG_GERMAN_LEADER }
+			every_other_country	= {
+				limit = { has_country_flag = FLAG_GERMAN_ALIGNED }
+				clr_country_flag = FLAG_GERMAN_ALIGNED
+			}
+		}
+		else_IF = {
+			limit = { has_country_flag = FLAG_ITALIAN_LEADER }
+			every_other_country	= {
+				limit = { has_country_flag = FLAG_ITALIAN_ALIGNED }
+				clr_country_flag = FLAG_ITALIAN_ALIGNED
+			}
+		}
+		else_IF = {
+			limit = { has_country_flag = FLAG_TA_LEADER }
+			every_other_country	= {
+				limit = { has_country_flag = FLAG_TA_ALIGNED }
+				clr_country_flag = FLAG_TA_ALIGNED
+			}
+		}
+		else_IF = {
+			limit = { has_country_flag = FLAG_CHINA_LEADER }
+			every_other_country	= {
+				limit = { has_country_flag = FLAG_CHINA_ALIGNED }
+				clr_country_flag = FLAG_CHINA_ALIGNED
+			}
+		}
+		else_IF = {
+			limit = { has_country_flag = FLAG_INDIAN_LEADER }
+			every_other_country	= {
+				limit = { has_country_flag = FLAG_INDIAN_ALIGNED }
+				clr_country_flag = FLAG_INDIAN_ALIGNED
+			}
+		}
+		else_IF = {
+			limit = { has_country_flag = FLAG_SOVIET_LEADER }
+			every_other_country	= {
+				limit = { has_country_flag = FLAG_SOVIET_ALIGNED }
+				clr_country_flag = FLAG_SOVIET_ALIGNED
+			}
+		}
+		else_IF = {
+			limit = { has_country_flag = FLAG_RUSSIAN_LEADER }
+			every_other_country	= {
+				limit = { has_country_flag = FLAG_RUSSIAN_ALIGNED }
+				clr_country_flag = FLAG_RUSSIAN_ALIGNED
+			}
+		}
+
+		IF = {
+			limit = {
+				FROM = { has_country_flag = FLAG_GERMAN_LEADER }
+			}
+			change_to_german_alignment = yes
+		}
+		else_IF = {
+			limit = {
+				FROM = { has_country_flag = FLAG_ITALIAN_LEADER }
+			}
+			change_to_italian_alignment = yes
+		}
+		else_IF = {
+			limit = {
+				FROM = { has_country_flag = FLAG_INDIAN_LEADER }
+			}
+			change_to_indian_alignment = yes
+		}
+		else_IF = {
+			limit = {
+				FROM = { has_country_flag = FLAG_TA_LEADER }
+			}
+			change_to_ta_alignment = yes
+		}
+		else_IF = {
+			limit = {
+				FROM = { has_country_flag = FLAG_CHINA_LEADER }
+			}
+			change_to_china_alignment = yes
+		}
+		else_IF = {
+			limit = {
+				FROM = { has_country_flag = FLAG_SOVIET_LEADER }
+			}
+			change_to_soviet_alignment = yes
+		}
+		else_IF = {
+			limit = {
+				FROM = { has_country_flag = FLAG_RUSSIAN_LEADER }
+			}
+			change_to_russian_alignment = yes
+			}
+    	}
+	}
+	on_join_faction = {
+		effect = {
+		update_world_sphere = yes
+			IF = {
+				limit = { ROOT = { has_country_flag = IS_IN_PHANTOM_FACTION } }
+				ROOT = { clear_phantom_faction = yes }
+			}
+			IF = {
+				limit = { has_country_flag = FLAG_GERMAN_LEADER }
+				every_other_country	= {
+					limit = { has_country_flag = FLAG_GERMAN_ALIGNED }
+					clr_country_flag = FLAG_GERMAN_ALIGNED
+				}
+			}
+			else_IF = {
+				limit = { has_country_flag = FLAG_ITALIAN_LEADER }
+				every_other_country	= {
+					limit = { has_country_flag = FLAG_ITALIAN_ALIGNED }
+					clr_country_flag = FLAG_ITALIAN_ALIGNED
+				}
+			}
+			else_IF = {
+				limit = { has_country_flag = FLAG_INDIAN_LEADER }
+				every_other_country	= {
+					limit = { has_country_flag = FLAG_INDIAN_ALIGNED }
+					clr_country_flag = FLAG_INDIAN_ALIGNED
+				}
+			}
+			else_IF = {
+				limit = { has_country_flag = FLAG_TA_LEADER }
+				every_other_country	= {
+					limit = { has_country_flag = FLAG_TA_ALIGNED }
+					clr_country_flag = FLAG_TA_ALIGNED
+				}
+			}
+			else_IF = {
+				limit = { has_country_flag = FLAG_CHINA_LEADER }
+				every_other_country	= {
+					limit = { has_country_flag = FLAG_CHINA_ALIGNED }
+					clr_country_flag = FLAG_CHINA_ALIGNED
+				}
+			}
+			else_IF = {
+				limit = { has_country_flag = FLAG_SOVIET_LEADER }
+				every_other_country	= {
+					limit = { has_country_flag = FLAG_SOVIET_ALIGNED }
+					clr_country_flag = FLAG_SOVIET_ALIGNED
+				}
+			}
+			else_IF = {
+				limit = { has_country_flag = FLAG_RUSSIAN_LEADER }
+				every_other_country	= {
+					limit = { has_country_flag = FLAG_RUSSIAN_ALIGNED }
+					clr_country_flag = FLAG_RUSSIAN_ALIGNED
+				}
+			}
+
+			IF = {
+				limit = {
+					FROM = { has_country_flag = FLAG_GERMAN_LEADER }
+				}
+				change_to_german_alignment = yes
+			}
+			else_IF = {
+				limit = {
+					FROM = { has_country_flag = FLAG_ITALIAN_LEADER }
+				}
+				change_to_italian_alignment = yes
+			}
+			else_IF = {
+				limit = {
+					FROM = { has_country_flag = FLAG_TA_LEADER }
+				}
+				change_to_ta_alignment = yes
+			}
+			else_IF = {
+				limit = {
+					FROM = { has_country_flag = FLAG_INDIAN_LEADER }
+				}
+				change_to_indian_alignment = yes
+			}
+			else_IF = {
+				limit = {
+					FROM = { has_country_flag = FLAG_CHINA_LEADER }
+				}
+				change_to_china_alignment = yes
+			}
+			else_IF = {
+				limit = {
+					FROM = { has_country_flag = FLAG_SOVIET_LEADER }
+				}
+				change_to_soviet_alignment = yes
+			}
+			else_IF = {
+				limit = {
+					FROM = { has_country_flag = FLAG_RUSSIAN_LEADER }
+				}
+				change_to_russian_alignment = yes
+			}
+		}
+	}
+
+	on_annex = {
+		effect = {
+		IF = {
+		limit = {
+		FROM = { tag = ROS }
+		ROOT = {
+		OR = {
+		tag = BLR
+		tag = BLG
+		tag = LAT
+		tag = LIT
+		tag = EST
+				}
+			}
+		}
+		1017 = { owner = { news_event = twrostlandcw.410 } }
+		}
+		update_world_sphere = yes
+			FROM = {
+				IF = {
+					limit = { has_country_flag = FLAG_GERMAN_LEADER }
+					every_other_country	= {
+						limit = { has_country_flag = FLAG_GERMAN_ALIGNED }
+						clr_country_flag = FLAG_GERMAN_ALIGNED
+					}
+				}
+				else_IF = {
+					limit = { has_country_flag = FLAG_ITALIAN_LEADER }
+					every_other_country	= {
+						limit = { has_country_flag = FLAG_ITALIAN_ALIGNED }
+						clr_country_flag = FLAG_ITALIAN_ALIGNED
+					}
+				}
+				else_IF = {
+					limit = { has_country_flag = FLAG_TA_LEADER }
+					every_other_country	= {
+						limit = { has_country_flag = FLAG_TA_ALIGNED }
+						clr_country_flag = FLAG_TA_ALIGNED
+					}
+				}
+				else_IF = {
+					limit = { has_country_flag = FLAG_CHINA_LEADER }
+					every_other_country	= {
+						limit = { has_country_flag = FLAG_CHINA_ALIGNED }
+						clr_country_flag = FLAG_CHINA_ALIGNED
+					}
+				}
+				else_IF = {
+					limit = { has_country_flag = FLAG_INDIAN_LEADER }
+					every_other_country	= {
+						limit = { has_country_flag = FLAG_INDIAN_ALIGNED }
+						clr_country_flag = FLAG_INDIAN_ALIGNED
+					}
+				}
+				else_IF = {
+					limit = { has_country_flag = FLAG_SOVIET_LEADER }
+					every_other_country	= {
+						limit = { has_country_flag = FLAG_SOVIET_ALIGNED }
+						clr_country_flag = FLAG_SOVIET_ALIGNED
+					}
+				}
+				else_IF = {
+					limit = { has_country_flag = FLAG_RUSSIAN_LEADER }
+					every_other_country	= {
+						limit = { has_country_flag = FLAG_RUSSIAN_ALIGNED }
+						clr_country_flag = FLAG_RUSSIAN_ALIGNED
+					}
+				}
+				clr_country_flag = FLAG_GERMAN_ALIGNED
+				clr_country_flag = FLAG_ITALIAN_ALIGNED
+				clr_country_flag = FLAG_TA_ALIGNED
+				clr_country_flag = FLAG_CHINA_ALIGNED
+				clr_country_flag = FLAG_INDIAN_ALIGNED
+				clr_country_flag = FLAG_SOVIET_ALIGNED
+				clr_country_flag = FLAG_RUSSIAN_ALIGNED
+			}
+		}
+	}
+    on_war = {
+    	effect = {
+       		IF = {
+				limit = {
+					tag = CRO
+					has_war_with = ITA
+				}
+       			country_event = { id = twr_cro_flavour.5 hours = 4 }
+			}
+		}
+	}
+
+	on_war_relation_added = {
+		effect = {
+			IF = {
+				limit = {
+					FROM = {
+						tag = GRM
+						is_fascist = yes
+					}
+					ROOT = { tag = RUZ }
+				}
+				RUZ = {
+					country_event = { id = twrgeroccupation.7778 hours = 8 } #and other effects united front
+				}
+				#RUS = {
+				#	country_event = { id = russia.128 days = 2 } #United Front
+				#}
+				ROOT = {
+					add_named_threat = {
+						threat = 20
+						name = twrgeroccupation.7778.t
+					}
+				}
+			}
+			IF = {
+				limit = {
+					OR = {
+						AND = {
+							ROOT = {
+								tag = RAJ
+							}
+							FROM = {
+								tag = CHI
+							}
+						}
+						
+						AND = {
+							ROOT = {
+								tag = CHI
+							}
+							FROM = {
+								tag = RAJ
+							}
+						}
+					}
+				}
+				IF = {
+					limit = {
+						NOT = {
+							has_global_flag = sino_indian_fired
+						}
+					}
+					RAJ = {
+						news_event = {
+							id = twrnews.147
+							days = 1
+							random_hours = 24
+						}
+					}
+					set_global_flag = sino_indian_fired
+				}
+				IF = {
+					limit = {
+						CHI = {
+							NOT = {
+								has_war_with = TIB
+							}
+						}
+					}
+					set_global_flag = RAJ_CHI_WAR_SECOND_STAGE
+				}
+				
+			}
+		}
+	}
+
+	on_daily_SAF = {
+		effect = {
+        IF = {
+		limit = {
+			has_country_flag = SALP_COALITION_MADE
+			check_variable = {
+				var = coalition_stability
+				value = 0
+				compare = less_than_or_equals
+			}
+		}
+		SAF = {
+        country_event = southafrica.7
+				}
+			}
+		IF = {
+		limit = {
+			has_government = paternal_autocrat
+			NOT = { has_country_flag = OB_COUP_BLOCKED }
+			has_stability < 0.05
+		}
+		SAF = {
+        country_event = southafrica_fascist.302
+				}
+			}
+		IF = {
+		limit = {
+			has_government = paternal_autocrat
+			has_idea = SAF_Defiance_Campaign_3
+			socialist > 0.6
+		}
+		SAF = {
+		add_popularity = {
+    	ideology = socialist
+    	popularity = -1.0
+		}
+        country_event = southafrica_fascist.10
+				}
+			}
+		}
+	}
+	on_subject_autonomy_level_change = {
+		effect = {
+			FROM = {
+				add_THIS_to_your_subsphere = yes
+			}
+		}
+	}
+	on_faction_formed = {
+	effect = {
+		add_faction_goal_slot = { category = short_term  value = -10 }
+		add_faction_goal_slot = { category = medium_term value = -10 }
+		add_faction_goal_slot = { category = long_term   value = -10 }
+		}
+	}
+	
+	on_naval_invasion = {
+	 	effect = {
+		 	IF = {
+				limit = {
+					NOT = { has_state_flag = recent_naval_invasion_flag }
+				}
+				set_state_flag = {
+					flag = recent_naval_invasion_flag
+					days = 180
+				} 
+			}
+	 	}
+	}
+}

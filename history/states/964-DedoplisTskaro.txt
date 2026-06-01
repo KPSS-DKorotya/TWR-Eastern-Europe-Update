@@ -1,0 +1,24 @@
+state={
+	id=964
+	name="STATE_964"
+
+	history={
+		owner = RKA
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = SOV
+		add_core_of = GEO
+		add_core_of = RKA
+		add_dynamic_modifier = { modifier = RKA_georgia }
+	}
+
+	provinces={
+		12309 4605 
+		
+	}
+	manpower=58988
+	buildings_max_level_factor=1.000
+	local_supplies=2.000
+	state_category=rural
+}

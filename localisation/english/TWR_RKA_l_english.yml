@@ -1,0 +1,323 @@
+﻿l_english:
+
+ #Search
+ Focus_RKA_Civil_War: "Civil War"
+ Focus_RKA_Victory: "Victory in the Civil War"
+
+ #Leader Desc
+ Arno_Schickedanz_DESC: "Arno Schickendaz was born on December 27, 1892, in Riga. During his schooling in Russia, he graduated from the Polytechnic, and during his schooling, he met Alfred Rosenberg, who was one of his main links during the rise of the NSDAP within the Weimar Republic. During his rise within the NSDAP, he was a staunch follower of Hitler's policies and was characterized as a member of the old guard, which also advanced his political career, and in 1927 he published a book in which he referred to Jews as parasites and pests. In 1930, he joined the APA with the help of his friend Alfred Rosenberg to continue his career inside. It was not until 1936 that he gained a more serious position in politics, and in 1939 he was one of the few people who criticized Hitler's decision to sign a pact with the Soviet Union.\n\nWhile he spent much of his time as a bureaucrat, his friendship with Alfred Rosenberg resulted in his eventual recommendation to the post of Reichs-Generalresident of the Kaukasus. Since then, Schickendaz ruled with an iron fist, brutally suppressing whomever Berlin deems to be undesirable, while maintaining close ties with certain local leaders."
+ #Ministers
+ RKA_CoS_Ewald_von_Kleist: "Ewald von Kleist "
+ RKA_CoArmy_Richard_Ruoff: "Richard Ruoff"
+ RKA_CoNavy_Karl_Fleige: "Karl Fleige"
+ RKA_CoAir_Karl_Heinrich_Schulz: "Karl-Heinrich Schulz"
+
+ ##Focus
+ RAK_Kaukasus_Civil_War: "Kaukasus Civil War"
+ RAK_Kaukasus_Civil_War_desc: "Since the beginning of our rule, the Kaukasus has been plagued with insurrection and disorder. This colony was never stable at the best of times and these are not the best of times. We've ignored these underlying problems for years but we cannot do so any longer. The wolves are at the door."
+ RAK_Chemical_Bombing: "Chemical Bombing"
+ RAK_Chemical_Bombing_desc: "Because we're on our own out here, we need to resort to drastic measures to protect our rule. We have surplus chlorine gas left over from the war. We may as well put it to good use. The mountainsides are full of native partisans. We will have to smoke them out."
+ RAK_Purchase_Gotische_Nukes: "Purchase Gotische Nukes"
+ RAK_Purchase_Gotische_Nukes_desc: "The chemical weapons aren't enough. We need to go further. Our comrades in Gotenland will stand with us in our hour of need. With what few resources are still available to us, we may be able to arrange a trade deal: our oil for a few of their nuclear armaments."
+ RAK_Burn_the_Oil_Wells: "Burn the Oil Wells"
+ RAK_Burn_the_Oil_Wells_desc: "The rebels are quickly encroaching on what little territory we still control. Our chances of pulling through are growing increasingly slim. We can't stop the enemy but we can black their eyes. The order will go out for our troops to dismantle and torch our remaining derricks. If we can't have it then the natives won't either."
+ RAK_The_Nuclear_Solution: "The Nuclear Solution"
+ RAK_The_Nuclear_Solution_desc: "They're coming for us. All bets are off now. They're relentless. There won't be any mercy for us, so we will have to be worse than them. This will only end once they've killed all of us or we've reduced all of them to ash. If it comes to it, we've got the codes at the ready."
+ RAK_Burn_the_Kaukasus: "Burn the Kaukasus"
+ RAK_Burn_the_Kaukasus_desc: "It's too late now. The time for a lenient approach is long past. We have to burn this entire God-forsaken backwater to the ground. If they want this country so badly then by God we'll give it to them. We'll see how much they like it when the reward for their efforts is a smoking, cratered wasteland."
+ RAK_Exhaust_the_Local_Resources: "Exhaust the Local Resources"
+ RAK_Exhaust_the_Local_Resources_desc: "There's nothing left for us here. We'll grab what we can and catch a flight back to metropolitan Germany. Our soldiers will get the last barrels of oil ready for transportation over to Gotenland. We may as well get as much out of this arrangement as we can before we leave."
+ 
+ RAK_Return_of_the_Kaukasus: "Return of the Kaukasus"
+ RAK_Return_of_the_Kaukasus_desc: "One way or another, the spirit of the Aryana volk prevailed. We will do everything in our power to ensure that our control will never waver."
+ RAK_Restart_Oil_Production: "Restart Oil Production"
+ RAK_Restart_Oil_Production_desc: "There's no time to dawdle. It'd be nice to wait for the wartime wounds to heal but the oil must flow. We have quotas to meet."
+ RAK_Repair_the_Oil_Wells: "Repair the Oil Wells"
+ RAK_Repair_the_Oil_Wells_desc: "Now that the Kaukasus is back in our control, we should repair the derricks we destroyed during the evacuation. It's going to be expensive but it's for the best that we tore them down. At least the rebels weren't able to make use of them."
+ RAK_Grant_Local_Authority: "Grant Local Authority"
+ RAK_Grant_Local_Authority_desc: "We're going to decentralize our administration's authority. Settler communities will have more autonomy to manage their own affairs from now on. Local and regional governors will also be given free reign to do what they need to do to keep the natives in line."
+ RAK_Production_First_Policy: "Production First Policy"
+ RAK_Production_First_Policy_desc: "From now on, the Reichsmark will always come first. Oil and mining production is set to increase tenfold. As a punishment for their insurrection, the natives will be worked harder than they were before."
+ RAK_Restart_Oil_Shipments: "Restart Oil Shipments"
+ RAK_Restart_Oil_Shipments_desc: "Oil is the life blood of the Reich. We can't just let the circulatory system grind to a halt. The oil shipments back to metropolitan Germany will restart at once."
+ RAK_Enrich_the_Rich: "Enrich the Rich"
+ RAK_Enrich_the_Rich_desc: "We sunk a lot of money into this colony. The civil war was a huge money sinkhole for us. We need to make back our losses. As such, let's lower taxes on the richer settlers."
+ RAK_Restart_Normal_Functions: "Restart Normal Functions"
+ RAK_Restart_Normal_Functions_desc: "Now that the interruptions are out of the way, let's get back to business as usual. Nothing will fundamentally change in the Kaukasus, although from now on we'll be on guard against potential uprisings."
+ 
+ #Ideas
+ RKA_Slavic_Hell: "Slavic Hell"
+ RKA_Chemical_Warfare: "Chemical Warfare"
+ RKA_No_More_Oil: "No More Oil"
+ RKA_Victory_in_the_Kaukasus: "Victory in the Kaukasus"
+ RKA_Local_Autonomy: "Local Authority"
+ RKA_Priority_in_Production: "Priority in Production"
+ RKA_Strong_Oligarchs: "Strong Oligarchs"
+ 
+ RKA_the_loose_system: "Rosenberg Feudalism"
+ RKA_the_loose_system_desc: "Theorized by the Nazi ideologue, Alfred Rosenberg, the administration of the Kaukasus is unlike any other seen in the Reich. During the formation of this Reichskommissariat, the German leadership placed heavy emphasis on appeasing the locals. In the directives laid out by Alfred Rosenberg, the Reichskommissariat Kaukasus government was not allowed to conscript locals (except for Russians and Ukrainians) to serve as forced labour, and ethnic communities are granted autonomy within their respective territories. As long as the locals remained complacent, the Germans would allow the feudal style of relative 'freedom' to continue."
+ RKA_oil_extraction: "The Oil Quotas"
+ RKA_oil_extraction_desc: "The Kaukasus is only tasked with one major goal - providing oil to the Reich. Berlin does not care how this oil is extracted, as long as they get as much of it as they can. However, combining this daunting task with the great autonomy of local communities, the Reichs-Generalresident office came up with an ingenious plan. In exchange for security and German support, local leaders are tasked with resource quotas that they must fill. In addition, areas that could not be administrated properly are granted to German conglomerates, allowing them to extract resources for a cut of the resources."
+ RKA_VSOU: "VSOU"
+ RKA_VSOU_desc: "Headquarted in Astrachan, the Armed Forces for the Liberation of the Urals (VSOU) was established in 1945 as an umbrella organization for all Non-Russian collaborationist formations in the south. On paper, this group's goal is to "liberate the lands up the the Urals to achieve self determination for all peoples". However, the reality is, VSOU functions like a glorified Eastern European mercenary company with fascism sprinkled throughout, with their main function being that of anti-partisan duties and and providing security services to private facilities operating in the region. For example, sites operated by Rheinmetall and IG Farben are also guarded by VSOU personnel, alongside the Reichskommissariat's own Security Forces."
+ 
+ ZHU_Red_Army_Strongest: "Anti-Fascist Red Army Regime"
+ ZHU_Red_Army_Strongest_desc: "In Ossetia, remnants of the Red Army have organized themselves into an elite fighting force, modelling their own administration and military after Soviet Russia. While the adminstration is steadfast in their goals of fighting fascism, certain sectors of this tiny republic have been ignored due to a heavy focus on defence."
+ 
+ NOG_Jihadi: "Chechen Jihadi"
+ NOG_Jihadi_desc: "By utilizing religious fundamentalists, the Chechen-Ingush Republic is able to recruit fanatical fighters that would sacrifice everything to defend their homeland."
+
+ KMY_Law_of_Return: "Law of Return"
+ KMY_Law_of_Return_desc: "Circassians, due to unfortunate historic events, had her people scattered across the entirety of the Middle East. But, now with the rebirth of a Circassian nation-state, any ethnic Circassian, no matter their place of birth, should be allowed to return to their true homeland and start a new life."
+ KMY_democratic_assembly: "The Circassian Democratic Assembly"
+ KMY_democratic_assembly_desc: "With the signing of the first constitution, the Circassian Republic's democratic seeds have been laid in the form of the democratic assembly. With three major political parties, these parties have sworn to uphold democratic values within the republic, ensuring stability and unity in times of crisis."
+
+ LZG_Dagestan_Confederation: "Dagestan Confederation"
+ LZG_Dagestan_Confederation_desc: "Despite its small size, Dagestan is packed with different ethnic groups. Considering this, the foundation of the Dagestan state is based on respecting the rights of all ethnic groups residing within its boundaries. While this philosophy has made Dagestan extremely hard to rule, these protected rights have ensured a certain level of cooperation between the different groups."
+ #Tooltips
+ RKANukes: "§RIn times like this, we must have the weapons to exterminate the slavic pests but all means necessary...§&"
+ RKAOil: "§RWe can't let our enemies exploit the oil fields we established! We have to destroy them all!§&"
+ RKASolution: "§RIf we are to follow through with the final solution, we must improve our weapons to make them as effective as possible!§&"
+ RKABurn: "§RIf we can't take back the Kaukasus, we will burn it to ashes!§&"
+ RKAExhaust: "§RWe must take everything we can away from the hands of the Slavs!§&"
+ 
+ MTR_SOUTHERN_ALLIANCE: "Southern Independence Alliance"
+ ###########RKA##############
+twrrkauprisings.777.t: "Terror on the Coast!"
+twrrkauprisings.777.d: "The news about the Fuhrer's death have spreaded throughout the region. While small-scale attacks were always common in the Reichskommissariat, recent ones have grown bolder and more 'inspired'.\n\nOn the Black Sea, the port of Tsemes (formerly known as Novorossiysk) has served as North Caucasus' gate to the rest of Europe. While things largely remained orderly at Tsemes, a large explosion completely shattered the illusion of peace among the local residents. Port facilities were destroyed in a massive explosion, and dozens of cargo ships docked at the port were also affected by the blast.\n\nIn the immediate aftermath of this terrorist attack, the Security Forces traced this attack to the North Caucasian terrorist group - the 'Southern Star Partisans', formed by a group of Bolshevik soldiers that were stranded behind our lines.\n\nIn response to this terrorist attack, Reichskommissar [RKA.GetLeader] has declared martial law throughout the entire Reichskommissariat"
+twrrkauprisings.777.a: "Damn Bolsheviks!"
+twrrkauprisings.778.t: "Convoy Attacks"
+twrrkauprisings.778.d: "Along the Don, our Security Forces have reported an increase of convoy attacks committed by local Cossack bands. Back in stabler times, the Cossacks were trusted as collaborators. In exchange for their loyalty, we turned a blind eye towards the occassional 'unlawful activities' - as long as they did not affect our operations.\n\nNow, the Cossacks have violated this mutual agreement. Cossack bands have began attacking Security Forces escorted convoys. Reichskommissar [RKA.GetLeader] has instructed local garrison commanders to issue 'generous' ultimatums to the Cossack leaders, urging them to cease their aggressive attacks on our personnel or face Germany's wrath."
+twrrkauprisings.778.a: "They must comply!"
+
+twrrkauprisings.1.t: "Northern Revolts"
+twrrkauprisings.1.d: "Outside of Rostov, the once loyal Cossacks have defied all our negotiation attempts. Cossack leaders have declared war on our authority, taking up arms against German officials while pledging to exterminate our influence in the region.\n\nFurther north, Bolshevik remnants belonging to the destroyed 'Stalingrad Front', not wanting to be outflanked by the Cossacks, declared a general uprising with support from the Soviet rump across the Volga. With these two major rebellions breaking out, our control is collapsing, and it is only a matter of time that order completely breaks down."
+twrrkauprisings.1.a: "Crush them!"
+twrrkauprisings.1.b: "For Freedom!"
+twrrkauprisings.1.c: "For Liberation!"
+
+twrrkauprisings.2.t: "North Caucasus Revolt"
+twrrkauprisings.2.d: "Exploiting the worsening situation, our former 'allies' at the North Caucasus National Committee have declared an open rebellion against the Reichskommissariat government. While this area had always been seen as 'loyal' during our occupation, the locals are now showing their true colours as ungrateful traitors, squandering our goodwill in exchange for short-term, selfish gains.\n\nAround the same time, Soviet remnants that fled and established themselves in North Ossetia have also taken up arms against both the nationalists and the Reichskommissariat, hoping to secure the region under the red banner, as loyal subjects of the future Soviet reunification."
+twrrkauprisings.2.a: "These natives were always up to no good!"
+twrrkauprisings.2.b: "Independence!"
+twrrkauprisings.2.c: "Glory to the Soviet Union!"
+
+twrrkauprisings.500.t: "Berlin Directive"
+twrrkauprisings.500.d: "After days, Kaukasus has finally received messages from Berlin. The message reads - "As an emergency measure, the areas which Berlin had directly controlled shall be placed under the Reichskommissariat's authority until such crisis has been averted."\n\nWhile we have been granted additional authority and 'freedom of action' to handle the ongoing crisis, we are effectively on our own."
+twrrkauprisings.500.a: "A dire situation."
+
+twrrkauprisings.1111.t: "Kaukasus In Chaos"
+twrrkauprisings.1111.d: "With Kaukasus in total chaos, German assets in the exclaves are being evacuated. Prior to our evacuation, local Civil Administrations were established and empowered to rule the local area, as our desperate attempts to encourage a last stand against the revolting natives."
+twrrkauprisings.1111.a: "Wish them luck."
+
+twrrkauprisings.3.t: "Azerbaijan Secedes"
+twrrkauprisings.3.d: "With the ongoing collapse of the Reichskommissariat, the Azerbaijani collaborationist government has declared independence, proclaiming the refounding of the Azerbaijan Democratic Republic. As they are not openly hostile to us and appears to have the backing of the Turks, we should avoid confrontation with this separatist regime for the time being - not until the situation stabilises in the North."
+twrrkauprisings.3.a: "We shall deal with them later."
+twrrkauprisings.3.b: "For Azerbaijan!"
+
+twrrkauprisings.501.t: "Nagorno-Karabakh War"
+twrrkauprisings.501.d: "The reactionary nationalist regime of Azerbaijan is threatening the existence of the Armenian population in Nagorno-Karabakh! To secure our survival, we must launch a pre-emptive attack!"
+twrrkauprisings.501.a: "Defend the revolution!"
+twrrkauprisings.501.b: "It's too risky."
+
+twrrkauprisings.502.t: "Armenian Invasion"
+twrrkauprisings.502.d: "As expected of the Armenians, they have invaded our homeland, disputing our rightful ownrship of Nagorno-Karabakh."
+twrrkauprisings.502.a: "Defend the Fatherland!"
+
+twrrkauprisings.504.t: "End of the Condominium"
+twrrkauprisings.504.d: "With the ongoing collapse of the Reichskommissariat, our condominium in Azerbaijan has declared independence, forming the Azerbaijan Democratic Republic. With a potential Armenian threat looming over them, we should send our forces to support them."
+twrrkauprisings.504.a: "We will support our brothers!"
+
+twrrkauprisings.505.t: "The Kaukasus Question"
+twrrkauprisings.505.d: "With our reclamation of the northern Kaukasus complete, a new question has arisen. The collaborator republics of Georgia and Azerbaijan, having been established as meager de jure states with German support, have now found themselves independent following the region's collapse. While these governments are our allies on paper, their independence now complicates our control of the region, as they refuse to once again be occupied by our forces.\n\nWhile Georgia itself possesses little geopolitical significance to us, it's emigres have a large amount of sway over our Kaukasus administration. As for Azerbaijan. the oil deposits it contains are crucial to the Reich, and the previous condominium agreement between us and Turkey has been complicated. Following the collapse of the Reichskommissariat, the previously aligned Musavat collaborationist government is now acting as a puppet of Turkey, with our influence limited. As such, if we are to forcefully reclaim Azerbaijan, it will likely enflame tensions with Turkey, pushing them out of their neutrality and into the Toronto Accord's sphere of influence.\n\nWith some arguing that a Turkish alignment with the west is more dangerous to us than the loss of direct control over Azerbaijani oil, we might be better off simply restoring the condominium agreement and working with Turkey to ensure the oil keeps flowing."
+twrrkauprisings.505.a: "A diplomatic agreement is preferable - Turkey should not be provoked."
+twrrkauprisings.505.b: "We must retake the Kaukasus by force - the oil is too important to lose."
+
+twrrkauprisings.506.t: "Germany Demands Return to Sphere"
+twrrkauprisings.506.d: "With the return of German rule in the Kaukasus, the Reich has sent an ultimatum to us demanding the return of Georgia to the German protectorate status. Do we really have a choice?"
+twrrkauprisings.506.a: "We have no choice but to comply."
+twrrkauprisings.506.b: "No, we must stand our ground!"
+
+twrrkauprisings.507.t: "Georgia Returns to German Protection"
+twrrkauprisings.507.d: "Georgia has accepted our ultimatum and returned to the German protectorate status. While they are still much more independent than before, we have regained some control over the region."
+twrrkauprisings.507.a: "Good enough."
+
+twrrkauprisings.508.t: "The Baku Oil Fields"
+twrrkauprisings.508.d: "Although we have decided to take a diplomatic approach with Azerbaijan, we cannot ignore the fact that the oil fields of Baku are critical to the Reich's survival. As such, we must decide how we will proceed with the negotiations with Turkey and Azerbaijan.\n\nThe first option is to renegotiate the condominium agreement with Turkey, allowing us to jointly control the oil fields with the Azerbaijani government and secure special economic privleges for German companies operating in the region. This option is the most diplomatic and will likely avoid any conflict with Turkey, but it may not provide us with the level of control we desire over the oil fields.\n\nThe second option is to demand German occupation over the oil fields, as per the original condominium agreement. This option is more aggressive and may provoke Turkey, but it will ensure that we have direct control over the oil fields and can secure the resources we need for the Reich. While the Turkish government may be angered by this move, they are unlikely to go as far as to align with the Toronto Accord over this issue alone unless they feel threatened by us in other ways as well."
+twrrkauprisings.508.a: "Renegotiate the condominium agreement with Turkey."
+twrrkauprisings.508.b: "Demand German occupation over the oil fields."
+
+twrrkauprisings.509.t: "Renegotiation of Azerbaijan Condominium?"
+twrrkauprisings.509.d: "With the return of German rule in the Kaukasus, the Reich has sent us a request to renegotiate the Azerbaijani condominium agreement between us and them. Seemingly wanting to avoid conflict with us, they have proposed to us rather lenient terms, requesting joint control over the oil fields and special economic privileges for German companies operating in the region."
+twrrkauprisings.509.a: "Surprisingly reasonable of them."
+twrrkauprisings.509.b: "This is not acceptable."
+
+twrrkauprisings.510.t: "Turkey Accepts Renegotiation"
+twrrkauprisings.510.d: "Pleasantly surprised by our lenient terms, the Turkish government has accepted our renegotiation of the condominium agreement. While we do not have direct control over the oil fields, we have secured joint control with Azerbaijan and special economic privileges for German companies operating in the region, as well as keeping Turkey from slipping into the Toronto Accord's sphere of influence."
+twrrkauprisings.510.a: "Good, good."
+
+twrrkauprisings.511.t: "Germany Demands Azerbaijan Oil Fields"
+twrrkauprisings.511.d: "With the return of German rule in the Kaukasus, the Reich has sent us an ultimatum demanding direct occupation over the oil fields of Baku, as per the original condominium agreement, offering to provide political support for the CHP government as compensation. This will likely be the make or break point for our neutral stance between Germany and the Toronto Accord - while accepting this agreement might ensure short-term neutrality, we are effectively agreeing to a German occupation of Azerbaijani territory and an encroachment on our sovereignty. Perhaps, it is time to abandon our neutrality and look to the Toronto Accord for protection?"
+twrrkauprisings.511.a: "We have no choice but to comply."
+twrrkauprisings.511.b: "No, we must stand our ground!"
+
+twrrkauprisings.512.t: "Turkey Accepts Ultimatum"
+twrrkauprisings.512.d: "Surprisingly, the Turkish government has accepted our ultimatum and agreed to German occupation over the oil fields of Baku, as per the original condominium agreement. We have secured political support for the CHP government as compensation, cementing their neutrality and securing the oil fields for the Reich."
+twrrkauprisings.512.a: "Good, good."
+
+twrrkauprisings.513.t: "Turkey Refuses Ultimatum"
+twrrkauprisings.513.d: "As we feared, the Turkish government has refused our ultimatum and is threatening to align with the Toronto Accord if we proceed with our demands. This is a major blow to our plans - without Turkish neutrality, we are likely to face a two-front war in the event of a Toronto Accord invasion. Perhaps we could drop our demands and simply renegotiate the condominium agreement instead?"
+twrrkauprisings.513.a: "No, we must seize the oil fields!"
+twrrkauprisings.513.b: "We must renegotiate the condominium agreement."
+
+twrrkauprisings.514.t: "German Invasion of Azerbaijan!"
+twrrkauprisings.514.d: "With Germany's government deciding that the oil fields of Baku are too important to lose, they have launched an invasion of Azerbaijan, violating our condomonium agreement and effectively dismantling our allied government in Azerbaijan. While we are furious at this blatant act of aggression, there is little we can do - our forces are stretched thin and we cannot afford to go to war with Germany over this issue.\n\nThis has proven to be the last straw for our neutrality - the gradual German encroachment on our borders cannot be ignored. We must now look to the Toronto Accord for protection against German aggression."
+twrrkauprisings.514.a: "Contact Washington."
+
+twrrkauprisings.4.t: "Kalmyk Civil War"
+twrrkauprisings.4.d: "The political situation in Kalmykia has deteriorated drastically. Soviet cavalrymen, calling themselves the 'Red Kalmyks', have crossed the Volga, hoping to bring free Kalmykia under the Soviet banner once more. Meanwhile, in spite of our efforts to co-exist with those fascist fiends at the VSOU, they have interpreted our restraint as weakness. Using the Red Army incursion as a pretext, the VSOU seized control of Astrakhan in the name of their absurdist beliefs."
+twrrkauprisings.4.a: "Defend our nation!"
+twrrkauprisings.4.b: "For the peoples of Free Russia!"
+twrrkauprisings.4.c: "For socialism!"
+
+twrrkauprisings.5.t: "Kalmyk Revolt"
+twrrkauprisings.5.d: ""
+twrrkauprisings.5.a: "Crush these damned Mongols!"
+twrrkauprisings.5.b: "Freedom!"
+
+twrrkauprisings.10.t: "Georgia Secedes"
+twrrkauprisings.10.d: "In a continuation of the recent collapse, the Georgian collaborators have 'reclaimed' their sovereignty and no longer feel 'bounded' by their former defacto protectorate status. As the Georgians are not openly hostile to our regime, our forces shall handle these separatists later."
+twrrkauprisings.10.a: "Least of our concerns right now."
+twrrkauprisings.10.b: "Georgia is free!"
+
+twrrkauprisings.11.t: "South Caucasus Secession"
+twrrkauprisings.11.d: "With the ongoing collapse of the Reichskommissariat, the Azerbaijani collaborationist government, backed by the Turks - declared independence, proclaiming the refounding of the 'Azerbaijan Democratic Republic'.\n\nIn response to the Azerbaijani secession, Armenian partisans have seized Yerevan and its surrounding villages, declaring their loyalty to the reformation of the 'Armenian SSR'.\n\nWith our forces detached from the region, there is nothing we can do to stop these sepparatists for the time being."
+twrrkauprisings.11.a: "We will come back for them!"
+twrrkauprisings.11.b: "For Armenia!"
+twrrkauprisings.11.c: "For Azerbaijan!"
+
+twrrkauprisings.503.t: "The Kaukasus Retreat"
+twrrkauprisings.503.d: "Under direct orders from the current higher ups, our forces in Kaukasus have pulled out and a only a small task force of expeditionary troops remain. Perhaps this move is to make our leaders focus on internal issues before spending crucial resources on a far-flung frontier of the Reich."
+twrrkauprisings.503.a: "Oh well, we will come back later."
+twrrkauprisings.1001.t: "Georgian Incursion"
+twrrkauprisings.1001.d: "The Georgian government, after the declaration of independence of Azerbaijan, have decided to annex a German exclave."
+twrrkauprisings.1001.a: "We have other things to worry about!"
+twrrkauprisings.1002.t: "Red Army Remnants"
+twrrkauprisings.1002.d: "The Volga-Manych Red Army were mere remnants of Soviet troops, fighting as guerillas to restore the might of the Soviet Union on our land, but unlike their Caucasian bretheren, they do not support the idea of Cossack lifestyle and cavalry warfare at all. The aforementioned remnants have decided to start a full-blown revolt on the territory of their activity, however, they are a force which is less dangerous and more moderate than the 'Death Cossacks' of Kuban."
+twrrkauprisings.1002.a: "Degenerates!"
+twrrkauprisings.1002.b: "Glory to the Red Army!"
+twrrkauprisings.1003.t: "The Kumyk Revolt"
+twrrkauprisings.1003.d: "The eastern regions of our country never have seen themselves as truly part of the Mountain Republic. The Kumyk divisions of our Army have betrayed us, and now, the council of the biggest city in Dagestan, Makhachkala, was captured, and Kumykia has declared their independence."
+twrrkauprisings.1003.a: "The mountains are still the strongest!"
+twrrkauprisings.1003.b: "We fight for Kumykia!"
+twrrkauprisings.1004.t: "End of German Protection"
+twrrkauprisings.1004.d: "With the Reichskommissariat Kaukasus in shambles, Georgia's confusing status as an independent protectorate has ended. In addition, our soldiers have successfully liberate a piece of rightful Georgian territory."
+twrrkauprisings.1004.a: "Our own destiny!"
+twrrkauprisings.1005.t: "Lezgistan Revolt"
+twrrkauprisings.1005.d: "Seeing that both the Nogai and Kumyk people have betrayed the republic, the Lezgin people have also revolted against the Mountain Republic, however, their movement has gathered the most support, and their border spans across both our lands onto Azerbaijan. Hopefully, these four fronts won't become major obstacles..."
+twrrkauprisings.1005.a: "What's even wrong with Dagestan?"
+twrrkauprisings.1005.b: "Nothing is forever, not even the mountains."
+twrrkauprisings.1006.t: "Lezgistan Revolt"
+twrrkauprisings.1006.d: "Seeing that both the Nogai and Kumyk people rose up successfully in the young Mountain Republic, the Lezgin people revolted. Except, their lands span across both our lands and the Mountain Republic, meaning that their rebellion also will be active in Azerbaijan."
+twrrkauprisings.1006.a: "Traitorous fascists!"
+twrrkauprisings.1006.b: "Freedom, finally!"
+
+twrrkauprisings.12.t: "Southern Uprisings"
+twrrkauprisings.12.d: "Not long after the collapse of Reichskommissariat authority in the north, the North Caucasian Reds rapidly swelled in size. Intelligence reports show that these previously isolated terrorist cells have established communications with the Soviet rump and the 'Stalingrad Front', receiving a great deal of logistical support from the north. And with our lines overextending, our forces were unable to stop them from opening a second front for this 'grand rebellion'.\n\nMeanwhile, smaller uprisings led by the Kuban Cossacks have also been reported, as former collaborators pledged their loyalty to the Don rebels' cause."
+twrrkauprisings.12.a: "Destroy these terrorists!"
+twrrkauprisings.12.b: "Glory to the Soviet Union!"
+
+twrrkauprisings.13.t: "Abkhazian Uprising"
+twrrkauprisings.13.d: "The paranoid 'Abkhazians', having been misled by a group of delusional Bolsheviks, have organised a rebellion. According to their propaganda, our government aims to 'destroy Abkhazia' and begin 'an ethnic cleansing magnitudes worse than what the Germans could achieve'.\n\nIn order to preserve our territorial integrity and to dispel these idiotic lies, our armed forces will be moving in to regain control of the region."
+twrrkauprisings.13.a: "Wipe them out!"
+twrrkauprisings.13.b: "Protect Abkhazia!"
+
+twrrkauprisings.14.t: "Partisans Secure North Caucasus"
+twrrkauprisings.14.d: "[This.GetNewspaperHeader]After the defeat of German forces and the anti-Soviet elements in the North Caucasus region, the victorious Reds gathered in Rostov to plan the reorganisation of the region into separate 'liberated zones'.\n\nNews from the region have suggested that these measures are temporary, and the separate political entities would eventually be amalgamated into a centralised structure after negotiations.\n\nIn the meantime, fighting in the region has largely ceased. While small bands of German and Reactionary 'bandits' continue to roam the mountains, Soviet-styled civilian administrations have began resuming their operations after almost a decade of absence."
+twrrkauprisings.14.a: "A great victory!"
+twrrkauprisings.14.b: "Noted."
+
+twrrkauprisings.15.t: "Ciscaucasian SFSR"
+twrrkauprisings.15.d: "[This.GetNewspaperHeader]After a campaign of centralisation, the North Caucasian forces are now unified under a single command. The separate civilian and military institutions have been placed under the 'Provisional Supreme Soviet', an organ modelled after the Supreme Soviet of the Russian SFSR. While this new government is committed to the restoration of the pre-German borders, they have decided that this temporary polity should be known as the 'Ciscaucasian SFSR', a replica of the Russian SFSR with [218.owner.GetLeader] elected as its leader.\n\nWhile republics are not meant to be formed outside the purview of the USSR's Supreme Soviet, officials see this as an 'emergency measure', and as stated in its newly adopted 'constitution', Ciscaucasia will 'dissolve and rejoin Russia' after the political situation stabilises."
+twrrkauprisings.15.a: "Ura!"
+twrrkauprisings.15.b: "Interesting?"
+
+twrrkauprisings.16.t: "Formation of South Russia"
+twrrkauprisings.16.d: "[This.GetNewspaperHeader]After the defeat of the German and Bolshevik forces, the leaders of the Don Cossacks have gathered to pledge their allegiance to Russian reunification.\n\nIn order to facilitie reunification and broaden its base beyond the Cossacks, [DON.GetLeader] has declared the formation of a Provisional Government of South Russia, a regional government with the mission of guarding the region for a future national government and standing against regional separatists that seek to succeed from Russia. This stance has alienated the South Russian Government from its former nationalist allies, though open hostility is being avoided so far."
+twrrkauprisings.16.a: "Russia, one and indivisible!"
+twrrkauprisings.16.b: "What year is it, 1918?"
+
+twrrkauprisings.17.t: "Ciscaucasian SFSR Leadership Selection"
+twrrkauprisings.17.d: "The First Session of the Provisional Supreme Soviet has convened. While many fundamental issues have been passed by collective decisions, our government needs a figurehead, a unifying leader that commands respect from all aspects of life.\n\nThree figures have emerged as serious contenders for the leadership position: Valentin Ovechkin, Tsezar Kunikov, and Ivan Lyudnikov.\n\nValentin Ovechkin, an esteemed writer and a traveling correspondent born in Rostov, Ovechkin was stranded in Southern Russia and became a prominent leader of the underground party. Secondly, Tsezar Kunikov - the commander of a holdout at Novorossiysk that would eventually evolve into the fearsome 'Southern Star' Partisan movement. And finally, Ivan Lyudnikov - the longtime professional commander of the Stalingrad Front, holding the Red Army remnants together even after the Union's retreat.\n\nOut of these three, the Supreme Soviet must decide on a single candidate. After much deliberation, the Supreme Soviet decided on..."
+twrrkauprisings.17.a: "Ovechkin, the underground party's workhorse!"
+twrrkauprisings.17.b: "Kunikov, the face of the partisan movement!"
+twrrkauprisings.17.c: "Lyudnikov, the commander of the Stalingrad Front!"
+
+twrrkauprisings.18.t: "[FROM.GetName] Demands Subjugation"
+twrrkauprisings.18.d: "With the proclamation of [FROM.GetNameDef], our government has recieved a message from one of their representatives. Citing their of goal reclaiming all of Russia from the Bolshevik tyrants, [FROM.GetNameDef] has demanded our subjugation to their government, in exchange for our lands being given autonomy. Otherwise, they claim, war will be inevitable.\n\nOur government is conflicted on the matter, while allying with [FROM.GetNameDef] would secure our state for now, it would appear as an immense show of weakness and cowardice. Some outright call for a war to preserve our newly-regained independence, even though the chance of it going in our favour is unlikely."
+twrrkauprisings.18.a: "If it will keep our people safe..."
+twrrkauprisings.18.b: "We will not bend to the opressor!"
+
+twrrkauprisings.19.t: "Astrakhan Agreement"
+twrrkauprisings.19.d: "[This.GetNewspaperHeader]In a shocking turn of evens, the separatists of South Russia have successfully conquered the entire region. Primarily, the Kalmyks and the North Caucasians became joint masters of vast territories beyond their envisioned borders.\n\nHoping to properly administer these new lands, representatives from both governments met in Astrakhan to discuss the future of the region. After friendly discussions, the Astrakhan Agreement was signed, and new boundaries were drawn. Included in the terms, a 'Cossackia' buffer state was formed along the Don Region. While direct control of Rostov and the Don Region might be lucrative, both governments are worried about the potential unrest, opting to cut their losses by empowering Cossack separatism instead."
+twrrkauprisings.19.a: "To friendly co-existence!"
+twrrkauprisings.19.b: "Unexpected."
+
+twrrkauprisings.20.t: "VSOU Secures Northern Caucasus"
+twrrkauprisings.20.d: "[This.GetNewspaperHeader]Against all odds, the former collaborationist organization 'Armed Forces for the Liberation of the Urals' (abbreviated VSOU) has successfully secured the Northern Caucasus region for themselves.\n\nOriginally formed by the Germans as an umbrella of 'less relevant' collaborationist armed formations from multiple ethnicities, VSOU gradually reformed itself into a quasi-mercenary army, providing security to industrial facilities and supply routes in the region. Since its victory, [KAM.GetLeader] has announced a series of 'progressive reforms', while also showing aspirations of going beyond the Urals to achieve full liberation of the 'Russian homelands'."
+twrrkauprisings.20.a: "One step closer to true liberation!"
+twrrkauprisings.20.b: "Lunatics taking over the asylum."
+
+NAME_Tsezar_Kunikov: "Tsezar Kunikov"
+KRU_Oka_Gorodovikov: "Oka Gorodovikov"
+KRU_Basan_Gorodovikov: "Basan Gorodovikov"
+
+twrslavnews.5.t: "Mountain Republic Dissolves"
+twrslavnews.5.d: "[This.GetNewspaperHeader]Falling under the pressure of multiple ethnic groups, the southern sectors of the Mountain Republic have peacefully separated from the central government, giving birth to many new states in the area.\n\nAs of now, the Mountain Republic still exists in the northern states, even when the government is now under immense internal pressure, criticized for their ineffective response towards matters of national pride."
+twrslavnews.5.a: "The birth of many states."
+
+twrslavnews.6.t: "Grand Revolt in the Mountains"
+twrslavnews.6.d: "[This.GetNewspaperHeader]As tension finally boils over between the Mountain Republic and its southern unruly subjects, a large scale revolt has been sparked due to the central government's unwillingness to obey separatists' demands.\n\nAs troops organized, yet another war has started in the region, further destabilizing the restless mountains, most importantly not allowing the people to recover."
+twrslavnews.6.a: "Another bloody clash."
+
+NAME_Abdurrahman_Fatalibeyli: "Abdurrahman Fatalibeyli"
+NAME_Meri_Avidzba: "Meri Avidzba"
+NAME_Otto_Doll: "Otto Doll"
+
+ABK_GEO_war: "Abkhazian Revolt"
+ABK_GEO_war_desc: "The Abkhazians are rebelling against our authority, we must crush them to secure the territorial integrity of Georgia!"
+
+ARM_AZR_war: "Nagorno-Karabakh War"
+
+RKA_REVOLT_our_great_struggle: "Our Great Struggle"
+RKA_REVOLT_our_great_struggle_desc: "Down with the German colonisers!"
+
+RKA_COM_reorg: "Partisan Reorganisation"
+RKA_COM_reorg_desc: "With the successful liberation of the region, we must reorganise the territories to ensure effective control."
+
+CDA_COM_form: "Form the Ciscaucasian SFSR"
+CDA_COM_form_desc: "The Ciscaucasian SFSR shall act as the interim Soviet government!"
+
+CDA_COM_ABK_annex: "Reunify with Abkhazia"
+
+DON_reorg: "Form South Russia"
+DON_reorg_desc: "We were never separatists. Our goal have always been the liberation of a free and indivisible Russia, a nation that is free from the yoke of Bolshevism."
+
+DON_demand_kalmyk_and_mountain_republic_subjugation: "Demand Subjugation of Separatists"
+
+MTR_ARR_split: "Astrakhan Conference"
+MTR_ARR_split_desc: "It is time to divide the region between separatist factions."
+
+NAME_Akhmed_Khuchbarov: "Akhmed Khuchbarov"
+
+Wilhelm_Harun_el_Raschid_Hintersatz: "Wilhelm Harun-el-Raschid-Hintersatz"
+Grigoriy_Zverev: "Grigoriy Zverev"
+Pavel_Bogdanov: "Pavel Bogdanov"
+Fyodor_Paimuk: "Fyodor Paimuk"
+Tscherim_Soobzokov: "Tscherim Soobzokov"
+Simcha_Shapira: "Simcha Shapira"
+Jakub_Lejkin: "Jakub Lejkin"
+
+Arved_Touerman: "Arved Touerman"
+Vartan_Sargsyan: "Vartan Sargsyan"
+Razmik_Nazaryan: "Razmik Nazaryan"

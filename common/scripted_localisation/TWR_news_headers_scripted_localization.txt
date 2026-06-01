@@ -1,0 +1,935 @@
+defined_text = {
+	name = GetNewspaperHeader
+	text = {
+		trigger = {
+			original_tag = USA
+			has_government = conservative
+		}
+		localization_key = "news_header_USA_wsj"
+	}
+	text = {
+		trigger = {
+			original_tag = USA
+			has_government = social_democrat
+		}
+		localization_key = "news_header_USA_wapo"
+	}
+	text = {
+		trigger = {
+			original_tag = USA
+		}
+		localization_key = "news_header_USA"
+	}
+	text = {
+		trigger = {
+			OR = {
+				original_tag = GER
+				original_tag = RMO
+				original_tag = ROS
+				original_tag = RUK
+				original_tag = RKA
+			}
+			has_government = national_socialist
+			NOT = {
+				has_country_leader_ideology = strasserism
+			}
+		}
+		localization_key = "news_header_GER_nazi"
+	}
+	text = {
+		trigger = {
+			original_tag = HSS
+			is_fascist = yes
+		}
+		localization_key = "news_header_GER_ss"
+	}
+	text = {
+		trigger = {
+			OR = {
+				AND = {
+					original_tag = HGR
+					OR = {
+						is_fascist = yes
+						has_government = paternal_autocrat
+					}
+				}
+				AND = {
+					original_tag = GER
+					OR = {
+						has_government = fascist
+						has_government = paternal_autocrat
+					}
+				}
+			}
+		}
+		localization_key = "news_header_GER_wehrmacht"
+	}
+	text = {
+		trigger = {
+			OR = {
+				AND = {
+					original_tag = DDR
+					OR = {
+						is_democratic = yes
+						has_government = socialist
+					}
+				}
+				AND = {
+					tag = GRM
+					OR = {
+						is_democratic = yes
+						has_government = socialist
+					}
+				}
+			}
+		}
+		localization_key = "news_header_GER_dem"
+	}
+	text = {
+		trigger = {
+			OR = {
+				AND = {
+					original_tag = DDR
+					OR = {
+						has_government = marxist_leninist
+						has_government = bolshevik_leninist
+					}
+				}
+				AND = {
+					tag = GRM
+					OR = {
+						has_government = marxist_leninist
+						has_government = bolshevik_leninist
+					}
+				}
+			}
+		}
+		localization_key = "news_header_GER_communist"
+	}
+	text = {
+		trigger = {
+			original_tag = FRA
+			is_communist = no
+		}
+		localization_key = "news_header_FRA"
+	}
+	text = {
+		trigger = {
+			original_tag = FFR
+			is_communist = no
+		}
+		localization_key = "news_header_FFR"
+	}
+	text = { 
+		trigger = {
+			original_tag = FFR
+			is_communist = yes
+		}
+		
+		localization_key = "news_header_FFR_left"
+	}
+	text = {
+		trigger = {
+			original_tag = ENG
+			has_government = social_democrat
+		}
+		localization_key = "news_header_ENG_social_democrat"
+	}
+	text = { 
+		trigger = {
+			original_tag = ENG
+			OR = {
+				has_government = conservative
+				has_government = liberal
+			}
+		}
+		
+		localization_key = "news_header_ENG"
+	}
+	text = { 
+		trigger = {
+			original_tag = ITA
+			OR = {
+				is_fascist = yes
+				has_government = paternal_autocrat
+			}
+		}
+		
+		localization_key = "news_header_ITA"
+	}
+	text = {
+		trigger = {
+			original_tag = ITA
+			OR = {
+				has_government = social_democrat
+				is_communist = yes
+			}
+		}
+		localization_key = "news_header_ITA_left"
+	}
+	text = { 
+		trigger = {
+			original_tag = ITA
+			OR = {
+				has_government = conservative
+				has_government = liberal
+			}
+		}
+		
+		localization_key = "news_header_ITA_dem"
+	}
+	text = { 
+		trigger = {
+			original_tag = SPA
+			OR = {
+				is_fascist = yes
+				has_government = paternal_autocrat
+				has_government = conservative
+			}
+		}
+		
+		localization_key = "news_header_SPA"
+	}
+	text = {
+		trigger = {
+			original_tag = SPA
+			OR = {
+				has_government = liberal
+				has_government = social_democrat
+				is_communist = yes
+			}
+		}
+		localization_key = "news_header_SPA_left"
+	}
+	
+	text = {
+		trigger = {
+			original_tag = POR
+		}
+		localization_key = "news_header_POR"
+	}
+	text = {
+		trigger = {
+			original_tag = GRE
+		}
+		localization_key = "news_header_GRE"
+	}
+	text = { 
+		trigger = {
+			original_tag = NOR
+			is_fascist = yes
+		}
+		
+		localization_key = "news_header_NOR_fascist"
+	}
+	text = {
+		trigger = {
+			original_tag = NOR
+			is_fascist = no
+		}
+		localization_key = "news_header_NOR"
+	}
+	
+	text = { 
+		trigger = {
+			OR = {
+				original_tag = BUL
+				original_tag = BLC
+			}
+			is_fascist = yes
+		}
+		
+		localization_key = "news_header_BUL_fascist"
+	}
+	text = {
+		trigger = {
+			OR = {
+				original_tag = BUL
+				original_tag = BLC
+			}
+			OR = {
+				is_democratic = yes
+				has_government = paternal_autocrat
+			}
+		}
+		localization_key = "news_header_BUL_dem"
+	}
+	text = {
+		trigger = {
+			OR = {
+				original_tag = BUL
+				original_tag = BLC
+			}
+			is_communist = yes
+		}
+		localization_key = "news_header_BUL_communist"
+	}
+	
+	text = { 
+		trigger = {
+			original_tag = HUN
+			is_fascist = yes
+		}
+		
+		localization_key = "news_header_HUN_fascist"
+	}
+	text = {
+		trigger = {
+			original_tag = HUN
+			OR = {
+				has_government = conservative
+				has_government = paternal_autocrat
+			}
+		}
+		localization_key = "news_header_HUN"
+	}
+	text = { 
+		trigger = {
+			original_tag = HUN
+			OR = {
+				has_government = social_democrat
+				has_government = liberal
+				is_communist = yes
+			}
+		}
+		
+		localization_key = "news_header_HUN_left"
+	}
+	text = { 
+		trigger = {
+			original_tag = ROM
+			is_fascist = yes
+		}
+		
+		localization_key = "news_header_ROM_fascist"
+	}
+	text = {
+		trigger = {
+			original_tag = ROM
+			is_fascist = no
+			NOT = {
+			has_government = bolshevik_leninist
+			has_government = marxist_leninist
+			has_government = liberal
+			has_government = social_democrat
+			has_government = socialist
+			}
+		}
+		localization_key = "news_header_ROM"
+	}
+	text = {
+		trigger = {
+			original_tag = ROM
+			OR = {
+			has_government = bolshevik_leninist
+			has_government = marxist_leninist
+			}
+		}
+		localization_key = "news_ROM_communist"
+	}
+	text = {
+		trigger = {
+			original_tag = ROM
+			OR = {
+			has_government = liberal
+			has_government = social_democrat
+			has_government = socialist
+			}
+		}
+		localization_key = "news_ROM_democrat"
+	}
+	text = {
+		trigger = {
+			original_tag = SAF
+			OR = {
+				has_government = paternal_autocrat
+				is_fascist = yes
+			}
+			NOT = {
+				tag = ANC
+			}
+		}
+		localization_key = "news_header_SAF_nat"
+	}
+	text = {
+		trigger = {
+			OR = {
+				AND = {
+					original_tag = SAF
+					has_completed_focus = SAF_Majority_Rule
+				}
+				tag = ANC
+			}
+			NOT = {
+				has_completed_focus = SAF_The_Provisional_Government_Prevails
+				has_government = marxist_leninist
+			}
+		}
+		localization_key = "news_header_ANC"
+	}
+	text = {
+		trigger = {
+			OR = {
+				original_tag = SAF
+				tag = SAF
+			}
+			OR = {
+				has_completed_focus = SAF_The_Provisional_Government_Prevails
+				has_government = marxist_leninist
+			}
+		}
+		localization_key = "news_header_SAF_com"
+	}
+	text = {
+		trigger = {
+			original_tag = SAF
+		}
+		localization_key = "news_header_SAF_norm"
+	}
+
+	text = {
+		trigger = {
+			original_tag = CHI
+			OR = {
+			is_fascist = yes
+			has_idea = dictatorship
+			has_idea = fanatical_dictatorship
+			}
+		}
+		localization_key = "news_header_CHI_dictatorship"		
+	}
+	text = {
+		trigger = {
+			original_tag = CHI
+			OR = {
+			has_country_flag = MOC_CHI_FORMED
+			has_government = paternal_autocrat
+			}
+		}
+		localization_key = "news_header_CHI_1"
+	}
+	text = {
+		trigger = {
+			original_tag = CHI
+		}
+		localization_key = "news_header_CHI_2"
+	}
+	
+	text = {
+		trigger = {
+			original_tag = ISR
+			OR = {
+				has_government = bolshevik_leninist
+				has_government = marxist_leninist
+			}
+		}
+		localization_key = "news_header_ISR_communist"
+	}
+	text = {
+		trigger = {
+			original_tag = ISR
+			OR = {
+				has_government = socialist
+				has_government = social_democrat
+			}
+		}
+		localization_key = "news_header_ISR_socialist"
+	}
+	text = {
+		trigger = {
+			original_tag = ISR
+			OR = {
+				has_government = liberal
+				has_government = conservative
+			}
+		}
+		localization_key = "news_header_ISR_conservative"
+	}
+	text = { 
+		trigger = {
+			original_tag = ISR
+			OR = {
+				is_fascist = yes
+				has_government = paternal_autocrat
+			}
+		}
+		
+		localization_key = "news_header_ISR_paternal_autocrat"
+	}
+
+	
+	text = { 
+		trigger = {
+			original_tag = PAL
+			OR = {
+				has_government = fascist
+				has_completed_focus = PAL_palestine_is_muslim
+			}
+		}
+		
+		localization_key = "news_header_PAL_fascist"
+	}
+	
+	text = { 
+		trigger = {
+			original_tag = PAL
+			NOT = {
+				has_government = fascist
+				has_completed_focus = PAL_palestine_is_muslim
+			}
+		}
+		
+		localization_key = "news_header_PAL"
+	}
+
+	
+	text = { 
+		trigger = {
+			original_tag = IRQ
+			NOT = {
+				has_global_flag = IRQ_MONARCHY_DEPOSED
+				has_government = national_socialist
+				has_government = fascist
+				has_government = socialist
+				has_government = bolshevik_leninist
+				has_government = marxist_leninist
+			}
+		}
+		
+		localization_key = "news_header_IRQ_monarchist"
+	}
+	
+	text = { 
+		trigger = {
+			original_tag = IRQ
+			OR = {
+				has_global_flag = IRQ_MONARCHY_DEPOSED
+				has_government = national_socialist
+				has_government = fascist
+				has_government = socialist
+				has_government = bolshevik_leninist
+				has_government = marxist_leninist
+			}
+		}
+		
+		localization_key = "news_header_IRQ_REP"
+	}
+
+	text = { 
+		trigger = {
+			original_tag = SYR
+			has_government = national_socialist
+		}
+		
+		localization_key = "news_header_SYR_national_socialist"
+	}
+	text = { 
+		trigger = {
+			original_tag = SYR
+			OR = {
+				has_government = social_democrat
+				has_government = socialist
+			}
+		}
+		
+		localization_key = "news_header_SYR_socialist"
+	}
+	text = { 
+		trigger = {
+			original_tag = SYR
+			NOT = {
+				has_government = social_democrat
+				has_government = socialist
+				has_government = national_socialist
+			}
+		}
+		
+		localization_key = "news_header_SYR"
+	}
+	text = { 
+		trigger = {
+			tag = LEB
+		}
+		
+		localization_key = "news_header_LEB"
+	}
+	text = { 
+		trigger = {
+			tag = LOP
+		}
+		
+		localization_key = "news_header_LOP"
+	}
+	text = { 
+		trigger = {
+			original_tag = EGY
+		}
+		
+		localization_key = "news_header_EGY"
+	}
+	text = { 
+		trigger = {
+			original_tag = YEM
+		}
+		
+		localization_key = "news_header_YEM"
+	}
+	
+	text = { 
+		trigger = {
+			original_tag = SER
+			is_fascist = yes
+		}
+		
+		localization_key = "news_header_SER_fascist"
+	}
+	text = {
+		trigger = {
+			original_tag = SER
+			OR = {
+				is_democratic = yes
+				has_government = paternal_autocrat
+			}
+		}
+		localization_key = "news_header_SER"
+	}
+
+	text = {
+		trigger = {
+			original_tag = CRO
+			OR = {
+				has_government = national_socialist
+				has_government = fascist
+				has_government = paternal_autocrat
+			}
+		}
+		localization_key = "news_CRO_domobran"
+	}
+
+	text = {
+		trigger = {
+			OR = {
+				original_tag = CRO
+				original_tag = SER
+			}
+			is_communist = yes
+		}
+		localization_key = "news_CRO_borba"
+	}
+
+	text = {
+		trigger = {
+			original_tag = CRO
+			is_democratic = yes
+		}
+		localization_key = "news_CRO_vjesnik"
+	}
+
+	text = {
+		trigger = {
+			OR = {
+			original_tag = SOV
+			original_tag = NOV
+			original_tag = KAZ
+			}
+		}
+		localization_key = "news_header_SOV"
+	}
+	text = {
+		trigger = {
+			OR = {
+			original_tag = KRA
+			original_tag = TRV
+			}
+		}
+		localization_key = "news_header_KRA"
+	}
+	text = {
+		trigger = {
+			OR = {
+			AND = {
+			original_tag = NRI
+			is_democratic = yes
+			}
+			original_tag = IRK
+			}
+		}
+		localization_key = "news_header_IRK"
+	}
+	text = {
+		trigger = {
+			OR = {
+			AND = {
+			original_tag = NRI
+			is_democratic = no
+			}
+			original_tag = KCS
+			}
+		}
+		localization_key = "news_header_SOV_alt"
+	}
+
+	text = {
+		trigger = {
+			original_tag = RUS
+			has_government = liberal
+		}
+		localization_key = "news_header_RUS_lib"
+	}
+	text = {
+		trigger = {
+			OR = {
+			AND = {
+			original_tag = RUS
+			OR = {
+			has_government = social_democrat
+			has_government = socialist
+				}
+			}
+			original_tag = SBR
+			}
+		}
+		localization_key = "news_header_RUS_soc"
+	}
+	
+	text = {
+		trigger = {
+			OR = {
+			original_tag = RUS
+			original_tag = BRY
+			}
+		}
+		localization_key = "news_header_RUS_con"
+	}
+
+	text = {
+		trigger = {
+			original_tag = RFP
+		}
+		localization_key = "news_header_RFP"
+	}
+
+	text = {
+		trigger = {
+			original_tag = RAJ
+			has_completed_focus = RAJ_Main_United_by_Script
+		}
+		localization_key = "news_header_RAJ_ALT"
+	}
+	text = {
+		trigger = {
+			original_tag = RAJ
+		}
+		localization_key = "news_header_RAJ"
+	}
+
+	text = {
+		trigger = {
+			original_tag = JAP
+			has_government = liberal
+		}
+		localization_key = "news_header_JAP_lib"
+	}
+	text = {
+		trigger = {
+			original_tag = JAP
+			OR = {
+			has_government = social_democrat
+			has_government = socialist
+			}
+		}
+		localization_key = "news_header_JAP_socdem"
+	}
+	text = {
+		trigger = {
+			original_tag = JAP
+			OR = {
+			has_government = bolshevik_leninist
+			has_government = marxist_leninist
+			}
+		}
+		localization_key = "news_header_JAP_com"
+	}
+	text = {
+		trigger = {
+			original_tag = JAP
+			OR = {
+			has_country_leader_ideology = fiscal_conservatism
+			has_country_leader_ideology = classical_Liberalism
+			has_country_leader_ideology = national_liberalism
+			has_country_leader_ideology = market_liberalism
+			has_country_leader_ideology = conservative_liberalism
+			}
+		}
+		localization_key = "news_header_JAP_fiscal"
+	}
+
+	text = {
+		trigger = {
+			original_tag = JAP
+		}
+		localization_key = "news_header_JAP_con"
+	}
+
+	text = {
+		trigger = {
+		OR = {
+		original_tag = BUR
+		original_tag = BRM
+		original_tag = ARK
+		original_tag = BCP
+		original_tag = CNN
+		original_tag = CPB
+		original_tag = KCH
+		original_tag = KNI
+		original_tag = KOK
+		original_tag = KRN
+		original_tag = MNN
+		original_tag = PAO
+		original_tag = ROY
+		original_tag = WAS
+			}
+		OR = {
+		has_government = bolshevik_leninist
+		has_government = marxist_leninist
+			}
+		}
+
+		localization_key = "news_header_BUR_com"
+	}
+	text = {
+		trigger = {
+		OR = {
+		original_tag = BRM
+		original_tag = ARK
+		original_tag = BCP
+		original_tag = CNN
+		original_tag = CPB
+		original_tag = KCH
+		original_tag = KNI
+		original_tag = KOK
+		original_tag = KRN
+		original_tag = MNN
+		original_tag = PAO
+		original_tag = ROY
+		original_tag = WAS
+			}
+		}
+
+		localization_key = "news_header_BUR_non"
+	}
+	text = {
+		trigger = {
+		original_tag = BUR
+		}
+
+		localization_key = "news_header_BUR"
+	}
+
+	text = {
+		trigger = {
+		original_tag = KOR
+		OR = {
+		has_government = bolshevik_leninist
+		has_government = marxist_leninist
+			}
+		}
+
+		localization_key = "news_header_KOR_com"
+	}
+	text = {
+		trigger = {
+		original_tag = KOR
+		OR = {
+		has_government = social_democrat
+		has_government = socialist
+		has_government = liberal
+			}
+		}
+
+		localization_key = "news_header_KOR_left"
+	}
+	text = {
+		trigger = {
+		original_tag = KOR
+		has_government = conservative
+		}
+
+		localization_key = "news_header_KOR_con"
+	}
+	text = {
+		trigger = {
+		original_tag = KOR
+		}
+
+		localization_key = "news_header_KOR"
+	}
+
+	text = {
+		trigger = {
+		original_tag = PRC
+		}
+
+		localization_key = "news_header_PRC"
+	}
+
+	text = {
+		trigger = {
+		original_tag = RMD
+		}
+
+		localization_key = "news_header_RMD"
+	}
+
+	text = {
+		trigger = {
+			original_tag = PAK
+			has_government = liberal
+		}
+
+		localization_key = "news_header_PAK_lib"
+	}
+	text = {
+		trigger = {
+			original_tag = PAK
+			OR = {
+				has_government = socialist
+				has_government = marxist_leninist
+				has_government = bolshevik_leninist
+			}
+		}
+
+		localization_key = "news_header_PAK_soc"
+	}
+	text = {
+		trigger = {
+			original_tag = PAK
+		}
+
+		localization_key = "news_header_PAK_con"
+	}
+
+	text = {
+		trigger = {
+		original_tag = PHI
+		}
+
+		localization_key = "news_header_PHI"
+	}
+
+	text = {
+		localization_key = "news_header_generic"
+	}
+
+	text = {
+		trigger = {
+			original_tag = SLO
+			OR = {
+				has_government = fascist
+				has_government = national_socialist
+			}
+		}
+
+		localization_key = "news_header_SLO_fascist"
+	}
+}

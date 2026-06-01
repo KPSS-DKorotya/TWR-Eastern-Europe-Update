@@ -1,0 +1,2968 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_Josef_Lapp"
+		texturefile = "gfx//leaders//SBA//Josef_Lapp.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Tsar_Vladimir"
+		texturefile = "gfx//leaders//RMD//Grand_Duke_Vladimir.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Charles_Arden_Clarke"
+		texturefile = "gfx//leaders//GHA//Charles_Arden_Clarke.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_14th_Dalai_Lama"
+		texturefile = "gfx//leaders//TIB//14th_Dalai_Lama.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Rash_Beshari_Bose"
+		texturefile = "gfx//leaders//RAJ//Rash_Beshari_Bose.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_V_K_Krishna_Menon"
+		texturefile = "gfx//leaders//RAJ//V_K_Krishna_Menon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_J_B_Kripalani"
+		texturefile = "gfx//leaders//RAJ//J_B_Kripalani.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Lakshmi_Sahgal"
+		texturefile = "gfx//leaders//RAJ//Lakshmi_Sahgal_civilian.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Dragoljub_Mihailovic_Cooler"
+		textureFile = "gfx//leaders//SER//SER_Dragoljub_Mihailovic_Cooler.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Dimitrije_Ljotic_1960"
+		textureFile = "gfx//leaders//SER//SER_Dimitrije_Ljotic_1960.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Josip_Broz_Tito_1960"
+		textureFile = "gfx//leaders//SER//SER_Josip_Broz_Tito_1960.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Milovan_Djilas_1960"
+		textureFile = "gfx//leaders//SER//SER_Milovan_Djilas_1960.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Aleksandar_Rankovic_marshal"
+		textureFile = "gfx//leaders//SER//SER_Aleksandar_Rankovic_marshal.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Sergei_Bunyachenko"
+		textureFile = "gfx//leaders//RMO//ROA//Sergei_Bunyachenko.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Zahir_Shah"
+		textureFile = "gfx//leaders//AFG//P_A_Muhammed_Zahir.dds"
+		legacy_lazy_load = no
+	}		
+	spriteType = {
+		name = "GFX_portrait_Sergey_Ivanov"
+		textureFile = "gfx//leaders//RMO//RNNA//Sergey_Ivanov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Aleksandr_Saburov"
+		textureFile = "gfx//leaders//SMO//Aleksandr_Saburov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Nehru"
+		textureFile = "gfx//leaders//RAJ//Jawaharlal_Nehru.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Alexander_Milchakov"
+		textureFile = "gfx//leaders//SOV//Alexander_Milchakov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Vasily_Andrianov"
+		textureFile = "gfx//leaders//TRV//Vasily_Andrianov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Ivan_Konev_Civilian"
+		textureFile = "gfx//leaders//TRV//Ivan_Konev_Civilian.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Vasily_Stalin_CIV"
+		textureFile = "gfx//leaders//TRV//Vasily_Stalin_CIV.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Vasily_Stalin_DICTATOR"
+		textureFile = "gfx//leaders//TRV//Vasily_Stalin_DICTATOR.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Mikhail_Pervukhin"
+		textureFile = "gfx//leaders//SOV//Mikhail_Pervukhin.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Georgy_Zhukov_puppet"
+		textureFile = "gfx//leaders//KRA//Georgy_Zhukov_puppet.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Ivan_Muzychenko"
+		textureFile = "gfx//leaders//KRA//Ivan_Muzychenko.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Georgy_Zhukov_committee"
+		textureFile = "gfx//leaders//KRA//Georgy_Zhukov_committee.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Georgy_Zhukov_Trad_Soc"
+		textureFile = "gfx//leaders//KRA//Georgy_Zhukov_Trad_Soc.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Victor_Tretyakevich"
+		textureFile = "gfx//leaders//SOV//Victor_Tretyakevich.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Zhumabay_Shayakhmetov"
+		textureFile = "gfx//leaders//KAZ//Zhumabay_Shayakhmetov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Viktor_Abakumov"
+		textureFile = "gfx//leaders//SOV//Viktor_Abakumov.dds"
+		legacy_lazy_load = no
+	}		
+	spriteType = {
+		name = "GFX_portrait_Iskhak_Razzakov"
+		textureFile = "gfx//leaders//KYR//Iskhak_Razzakov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Torobai_Kulatov"
+		textureFile = "gfx//leaders//KYR//Torobai_Kulatov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Sobir_Kamolov"
+		textureFile = "gfx//leaders//UZB//Sobir_Kamolov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Sobir_Rakhimov"
+		textureFile = "gfx//leaders//UZB//Sobir_Rakhimov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Balysh_Ovezov"
+		textureFile = "gfx//leaders//TRA//balysh_ovezov_leader.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_portrait_Shadzha_Batyrov"
+		textureFile = "gfx//leaders//TRA//Shadzha_Batyrov.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_portrait_Bobojon_Ghafurov"
+		textureFile = "gfx//leaders//TAJ//Bobojon_Ghafurov.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_portrait_Faqir_Ipi"
+		textureFile = "gfx//leaders//TRK//Faqir_Ipi.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_portrait_Norodom_Sihanouk"
+		textureFile = "gfx//leaders//CAM//Norodom_Sihanouk.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_portrait_Li_Zongren_Spec"
+		textureFile = "gfx//leaders//CHI//Li_Zongren.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Sao_Shwe_Thaik"
+		textureFile = "gfx//leaders//BUR//Sao_Shwe_Thaik.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_portrait_OLDER_Chiang_Kai_shek"
+		textureFile = "gfx//leaders//CHI//OLDER_Chiang_Kai_shek.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Chiang_Kai_shek_1960"
+		textureFile = "gfx//leaders//CHI//Chiang_Kai_shek_1960.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_SADDER_Chiang_Kai_shek"
+		textureFile = "gfx//leaders//CHI//SADDER_Chiang_Kai_shek.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_portrait_Ku_Chengkang"
+		textureFile = "gfx//leaders//CHI//Ku_Chengkang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Li_Zonghuang"
+		textureFile = "gfx//leaders//CHI//Li_Zonghuang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Chen_Bulei"
+		textureFile = "gfx//leaders//CHI//Chen_Bulei.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Wei_Taoming"
+		textureFile = "gfx//leaders//CHI//Wei_Taoming.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_He_Yingqin"
+		textureFile = "gfx//leaders//CHI//He_Yingqin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Zhou_Zhirou"
+		textureFile = "gfx//leaders//CHI//Zhou_Zhirou.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Liang_Hancao"
+		textureFile = "gfx//leaders//CHI//Liang_Hancao.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Norodom_Suramarit"
+		textureFile = "gfx//leaders//CAM//CAM_king_II.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Grigol_Robakidze"
+		textureFile = "gfx//leaders//GEO//Grigol_Robakidze.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_portrait_Giorgi_Magalashvili"
+		textureFile = "gfx//leaders//GEO//Giorgi_Magalashvili.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Mahammad_Amin_Rasulzade"
+		textureFile = "gfx//leaders//AZR//Mahammad_Amin_Rasulzade.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_portrait_Mirze_Bala_Mammadzade"
+		textureFile = "gfx//leaders//AZR//Mirze_Bala_Mammadzade.dds"
+		legacy_lazy_load = no
+	}		
+	spriteType = {
+		name = "GFX_portrait_Abdullah_Al_Salim_Al_Sabah"
+		textureFile = "gfx//leaders//KUW//Abdullah_Al-Salim_Al-Sabah.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_portrait_William_Denis_Battershill"
+		textureFile = "gfx//leaders//PAL//William_Denis_Battershill.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_georgios_grivas"
+		textureFile = "gfx//leaders//CYP//Portrait_Georgios_Digenis.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Joseph_Ravoahangy_Andrianavalona"
+		textureFile = "gfx//leaders//MAD//Joseph_Ravoahangy-Andrianavalona.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_portrait_Du_Yuming"
+		textureFile = "gfx//leaders//CHI//Du_Yuming.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Liu_Wei"
+		textureFile = "gfx//leaders//CHI//Liu_Wei.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Wang_Shijie"
+		textureFile = "gfx//leaders//CHI//Wang_Shijie.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Chen_Shaokuan"
+		textureFile = "gfx//leaders//CHI//Chen_Shaokuan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Chen_Qingkun"
+		textureFile = "gfx//leaders//CHI//Chen_Qingkun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Liang_Tianji"
+		textureFile = "gfx//leaders//CHI//Liang_Tianji.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Li_Shizhen"
+		textureFile = "gfx//leaders//CHI//Li_Shizhen.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Deng_Zhaoxiang"
+		textureFile = "gfx//leaders//CHI//Deng_Zhaoxiang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Kang_Ze"
+		textureFile = "gfx//leaders//CHI//Kang_Ze.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Jiang_MengLin"
+		textureFile = "gfx//leaders//CHI//Jiang_MengLin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Xue_Yue"
+		textureFile = "gfx//leaders//CHI//Xue_Yue.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Wang_Yaowu"
+		textureFile = "gfx//leaders//CHI//Wang_Yaowu.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Sun_Li-Jen"
+		textureFile = "gfx//leaders//CHI//Sun_Li-Jen.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Li_Zongren"
+		textureFile = "gfx//leaders//CHI//Li_Zongren.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Bai_Chongxi"
+		textureFile = "gfx//leaders//CHI//Bai_Chongxi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Zhao_Zhihua"
+		textureFile = "gfx//leaders//CHI//Zhao_Zhihua.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Zhao_Yu"
+		textureFile = "gfx//leaders//CHI//Zhao_Yu.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Peng_Mengji"
+		textureFile = "gfx//leaders//CHI//Peng_Mengji.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Hu_Lien"
+		textureFile = "gfx//leaders//CHI//Hu_Lien.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Fu_Rulin"
+		textureFile = "gfx//leaders//CHI//Fu_Rulin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Zhang_Fakui"
+		textureFile = "gfx//leaders//CHI//Zhang_Fakui.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Sun_Fo"
+		textureFile = "gfx//leaders//CHI//Sun_Fo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Sun_Fo_1960"
+		textureFile = "gfx//leaders//CHI//Sun_Fo_1960.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Yi_Si_yeong"
+		textureFile = "gfx//leaders//KOR//Yi_Si-yeong.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Cho_Man_sik"
+		textureFile = "gfx//leaders//KOR//Cho_Man-sik.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ham_Tae_young"
+		textureFile = "gfx//leaders//KOR//Ham_Tae-young.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Heo_Heon"
+		textureFile = "gfx//leaders//KOR//Heo_Heon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Li_Pinxian"
+		textureFile = "gfx//leaders//CHI//Li_Pinxian.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Zhou_Zuhuang"
+		textureFile = "gfx//leaders//CHI//Zhou_Zuhuang.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Liu_Fei"
+		textureFile = "gfx//leaders//CHI//Liu_Fei.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Hu_Zongnan"
+		textureFile = "gfx//leaders//CHI//Hu_Zongnan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Gu_Zhutong"
+		textureFile = "gfx//leaders//CHI//Gu_Zhutong.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Wei_Lihuang"
+		textureFile = "gfx//leaders//CHI//Wei_Lihuang.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Xue_Yue"
+		textureFile = "gfx//leaders//CHI//Xue_Yue.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Fu_Zuoyi"
+		textureFile = "gfx//leaders//CHI//Fu_Zuoyi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Vilmos_Apor"
+		textureFile = "gfx//leaders//HUN//Vilmos_Apor.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Liu_Zhi"
+		textureFile = "gfx//leaders//CHI//Liu_Zhi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Li_Mi"
+		textureFile = "gfx//leaders//CHI//Li_Mi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Bufang"
+		textureFile = "gfx//leaders//CHI//Ma_Bufang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Bufang_Spec"
+		textureFile = "gfx//leaders//CHI//Ma_Bufang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Song_Xilian"
+		textureFile = "gfx//leaders//CHI//Song_Xilian.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Qiu_Qingquan"
+		textureFile = "gfx//leaders//CHI//Qiu_Qingquan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Liu_Anqi"
+		textureFile = "gfx//leaders//CHI//Liu_Anqi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Chen_Ta_ching"
+		textureFile = "gfx//leaders//CHI//Chen_Ta_ching.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Tang_Enbo"
+		textureFile = "gfx//leaders//CHI//Tang_Enbo.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Yuanxiang"
+		textureFile = "gfx//leaders//CHI//Ma_Yuanxiang.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Jiyuan"
+		textureFile = "gfx//leaders//CHI//Ma_Jiyuan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Buqing"
+		textureFile = "gfx//leaders//CHI//Ma_Buqing.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Chengxiang"
+		textureFile = "gfx//leaders//CHI//Ma_Chengxiang.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Dong_Qiwu"
+		textureFile = "gfx//leaders//CHI//Dong_Qiwu.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Wang_Jingguo"
+		textureFile = "gfx//leaders//CHI//Wang_Jingguo.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Guo_Jingyun"
+		textureFile = "gfx//leaders//CHI//Guo_Jingyun.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Chen_Cheng"
+		textureFile = "gfx//leaders//CHI//Chen_Cheng.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Chen_Cheng_1960"
+		textureFile = "gfx//leaders//CHI//Chen_Cheng_1960.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Yan_Xishan"
+		textureFile = "gfx//leaders//CHI//Yan_Xishan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Yan_Xishan_Spec"
+		textureFile = "gfx//leaders//CHI//Yan_Xishan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Han_Liancheng"
+		textureFile = "gfx//leaders//CHI//Han_Liancheng.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_Zhang_Kexia"
+		textureFile = "gfx//leaders//CHI//Zhang_Kexia.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Zhang_Lingfu"
+		textureFile = "gfx//leaders//CHI//Zhang_Lingfu.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Chiang_Wei-kuo"
+		textureFile = "gfx//leaders//CHI//Chiang_Wei-kuo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_CKS"
+		textureFile = "gfx//leaders//CHI//China_A_Chiang_Kai_Shek.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Zhang_Qun"
+		textureFile = "gfx//leaders//CHI//Zhang_Qun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Lei_Cheng"
+		textureFile = "gfx//leaders//CHI//Lei_Cheng.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Xiong_Shihui"
+		textureFile = "gfx//leaders//CHI//Xiong_Shihui.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Wang_Shijie"
+		textureFile = "gfx//leaders//CHI//Wang_Shijie.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Zhu_Jiahua"
+		textureFile = "gfx//leaders//CHI//Zhu_Jiahua.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Chiang_Ching_kuo"
+		textureFile = "gfx//leaders//CHI//Chiang_Ching_kuo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Soong_Meiling"
+		textureFile = "gfx//leaders//CHI//Soong_Mei-ling.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Luo_Longji"
+		textureFile = "gfx//leaders//CHI//Luo_Longji.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Carsun_Chang"
+		textureFile = "gfx//leaders//CHI//Carsun_Chang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Liu_Shaoqi"
+		textureFile = "gfx//leaders//PRC//Liu_Shaoqi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Hushan"
+		textureFile = "gfx//leaders//CHI//Ma_Hushan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Hushan_Spec"
+		textureFile = "gfx//leaders//CHI//Ma_Hushan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Hongkui"
+		textureFile = "gfx//leaders//CHI//Ma_Hongkui.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Hongkui_Spec"
+		textureFile = "gfx//leaders//CHI//Ma_Hongkui.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Hongbin"
+		textureFile = "gfx//leaders//CHI//Ma_Hongbin.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Hongbin_Spec"
+		textureFile = "gfx//leaders//CHI//Ma_Hongbin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Sheng_Shicai"
+		textureFile = "gfx//leaders//CHI//Sheng_Shicai.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Huang_Xuchu"
+		textureFile = "gfx//leaders//CHI//Huang_Xuchu.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Liang_Huazhi"
+		textureFile = "gfx//leaders//CHI//Liang_Huazhi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Guo_Rugui"
+		textureFile = "gfx//leaders//CHI//Guo_Rugui.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_He_Shili"
+		textureFile = "gfx//leaders//CHI//He_Shili.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Huang_Wei"
+		textureFile = "gfx//leaders//CHI//Huang_Wei.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Luo_Zhuoying"
+		textureFile = "gfx//leaders//CHI//Luo_Zhuoying.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Guo_Chan"
+		textureFile = "gfx//leaders//CHI//Guo_Chan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Wang_Jiaben"
+		textureFile = "gfx//leaders//CHI//Wang_Jiaben.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Chen_Cheng_MILITARY"
+		textureFile = "gfx//leaders//CHI//Chen_Cheng_MILITARY.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Chen_Cheng_MILITARY_Spec"
+		textureFile = "gfx//leaders//CHI//Chen_Cheng_MILITARY.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Chen_Cheng"
+		textureFile = "gfx//leaders//CHI//Chen_Cheng.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Tingxian"
+		textureFile = "gfx//leaders//CHI//Ma_Tingxian.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Quanqin"
+		textureFile = "gfx//leaders//CHI//Ma_Quanqin.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Han_Rongfu"
+		textureFile = "gfx//leaders//CHI//Han_Rongfu.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Bukang"
+		textureFile = "gfx//leaders//CHI//Ma_Bukang.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Jing"
+		textureFile = "gfx//leaders//CHI//Ma_Jing.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Dunxin"
+		textureFile = "gfx//leaders//CHI//Ma_Dunxin.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Wu_Heling"
+		textureFile = "gfx//leaders//CHI//Wu_Heling.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Li_Shouxin"
+		textureFile = "gfx//leaders//CHI//Li_Shouxin.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Wang_Ying"
+		textureFile = "gfx//leaders//CHI//Wang_Ying.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Darijaya"
+		textureFile = "gfx//leaders//CHI//Darijaya.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Dunjing"
+		textureFile = "gfx//leaders//CHI//Ma_Dunjing.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Lu_Zhongliang"
+		textureFile = "gfx//leaders//CHI//Lu_Zhongliang.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Lu_Han"
+		textureFile = "gfx//leaders//CHI//Lu_Han.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Ying"
+		textureFile = "gfx//leaders//CHI//Ma_Ying.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Huang_Jie"
+		textureFile = "gfx//leaders//CHI//Huang_Jie.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Long_Zehui"
+		textureFile = "gfx//leaders//CHI//Long_Zehui.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Liao_Yaoxiang"
+		textureFile = "gfx//leaders//CHI//Liao_Yaoxiang.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Zhu_Shiming"
+		textureFile = "gfx//leaders//CHI//Zhu_Shiming.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Li_Huang"
+		textureFile = "gfx//leaders//CHI//Li_Huang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_He_Zhonghan"
+		textureFile = "gfx//leaders//CHI//He_Zhonghan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Chen_Lifu"
+		textureFile = "gfx//leaders//CHI//Chen_Lifu.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Chen_Lifu_1960"
+		textureFile = "gfx//leaders//CHI//Chen_Lifu_1960.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_CHI_National_Assembly"
+		textureFile = "gfx//leaders//CHI//CHI_National_Assembly.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Yu_Youren"
+		textureFile = "gfx//leaders//CHI//Yu_Youren.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Wang_Yunwu"
+		textureFile = "gfx//leaders//CHI//Wang_Yunwu.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Yang_Mingxuan"
+		textureFile = "gfx//leaders//CHI//Yang_Mingxuan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ji_Yiqiao"
+		textureFile = "gfx//leaders//CHI//Ji_Yiqiao.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Soong_Ching_ling"
+		textureFile = "gfx//leaders//CHI//Soong_Ching_ling.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_He_Zhonghan"
+		textureFile = "gfx//leaders//CHI//He_Zhonghan.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Chang_Tao-fan"
+		textureFile = "gfx//leaders//CHI//Chang_Tao-fan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Zheng_Yanfen"
+		textureFile = "gfx//leaders//CHI//Zheng_Yanfen.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Huang_Kuo-shu"
+		textureFile = "gfx//leaders//CHI//Huang_Kuo-shu.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Liu_Jianqun"
+		textureFile = "gfx//leaders//CHI//Liu_Jianqun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Kang_Ze_POLITICAL"
+		textureFile = "gfx//leaders//CHI//Kang_Ze_POLITICAL.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Teng_Chie"
+		textureFile = "gfx//leaders//CHI//Teng_Chie.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Wang_Shixian"
+		textureFile = "gfx//leaders//CHI//Wang_Shixian.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Guo_Moruo"
+		textureFile = "gfx//leaders//CHI//Guo_Moruo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Chen_Qitian"
+		textureFile = "gfx//leaders//CHI//Chen_Qitian.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Chiang_Wei-kuo_POLITICAL"
+		textureFile = "gfx//leaders//CHI//Chiang_Wei-kuo_POLITICAL.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_CHINA_VACANT_CURTAINS"
+		textureFile = "gfx//leaders//CHI//CHINA_VACANT_CURTAINS.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Lei_Cheng"
+		textureFile = "gfx//leaders//CHI//Lei_Cheng.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Unknown_None"
+		textureFile = "gfx//leaders//CHI//Unknown.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Lu_Han_Spec"
+		textureFile = "gfx//leaders//CHI//Lu_Han_OLD.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_george_vi"
+		texturefile = "gfx//leaders//ENG//TWR_George_VI.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_umberto_ii"
+		texturefile = "gfx//leaders//ITA//Umberto_II.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_george_bagration"
+		texturefile = "gfx//leaders//GEO//GEO_george_bagrationi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_irakli"
+		texturefile = "gfx//leaders//GEO//GEO_irakli_bagrationi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_faisal_ii"
+		texturefile = "gfx//leaders//IRQ//Faisal_II.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_abd_al_ilah"
+		texturefile = "gfx//leaders//IRQ//Abd_Al_Ilah.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_hashemites"
+		texturefile = "gfx//leaders//IRQ//hashemites.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Nayef_and_Faisal"
+		texturefile = "gfx//leaders//IRQ//Nayef_and_Faisal.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Hussein_and_Faisal"
+		texturefile = "gfx//leaders//IRQ//Hussein_and_Faisal.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_abdul_salam_arif"
+		texturefile = "gfx//leaders//IRQ//Abdul_Salam_Arif.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_qasim"
+		texturefile = "gfx//leaders//IRQ//Abd_al-Karim_Qasim.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_abdullah_bin_hussein"
+		texturefile = "gfx//leaders//JOR//Abdullah.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_hussein_bin_talal"
+		texturefile = "gfx//leaders//JOR//Hussein_bin_Talal.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_nayef_bin_abdullah"
+		texturefile = "gfx//leaders//JOR//Nayef_bin_Abdullah.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_nazim_al_qudsi"
+		texturefile = "gfx//leaders//SYR//Nazim_al_Qudsi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_fawzi_selu"
+		texturefile = "gfx//leaders//SYR//Fawzi_Selu.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_tomislav_ii"
+		texturefile = "gfx//leaders//CRO//Tomislav_II.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_simeon_young"
+		texturefile = "gfx//leaders//BUL//Simeon_Young.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_eliz_ii"
+		texturefile = "gfx//leaders//ENG//Britain_PA_Elizabeth.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_prince_kiril"
+		texturefile = "gfx//leaders//BUL//Kiril_Preslavski.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_juliana"
+		texturefile = "gfx//leaders//HOL//Konigin_Juliana.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_charlotte"
+		texturefile = "gfx//leaders//LUX//Charlotte.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Clement_Attlee"
+		texturefile = "gfx//leaders//ENG//Britain_SD_Clement_Attlee.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Rab_Butler"
+		texturefile = "gfx//leaders//ENG//Britain_SC_Rab_Butler.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Archibald_Sinclair"
+		texturefile = "gfx//leaders//ENG//Britain_SL_Archibald_Sinclair.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Hugh_Gaitskell"
+		texturefile = "gfx//leaders//ENG//Britain_SD_Hugh_Gaitskell.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Aneurin_Bevan"
+		texturefile = "gfx//leaders//ENG//Aneurin_Bevan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Peter_Thorneycroft"
+		texturefile = "gfx//leaders//ENG//Britain_SC_Peter_Thorneycroft.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Clement_Davies"
+		texturefile = "gfx//leaders//ENG//Britain_SL_Clement_Davies.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Sveinn_Bjornsson"
+		texturefile = "gfx/leaders/ICE/Sveinn_Bjornsson.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Josef_Terboven"
+		texturefile = "gfx/leaders/NOR/Josef_Terboven.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Asgeir_Asgeirsson"
+		texturefile = "gfx/leaders/ICE/Asgeir_Asgeirsson.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Bjarni_Jonsson"
+		texturefile = "gfx/leaders/ICE/Bjarni_Jonsson.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Interim_Government"
+		texturefile = "gfx//leaders//ICE//Interim_Government.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Francisco_Craveiro_Lopes"
+		texturefile = "gfx//leaders//POR//Francisco_Craveiro_Lopes.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Chaim_Weizmann"
+		texturefile = "gfx//leaders//ISR//Chaim_Weizmann.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Yitzhak_Ben_Zvi"
+		texturefile = "gfx//leaders//ISR//Yitzhak_Ben_Zvi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Yitzhak_Gruenbaum"
+		texturefile = "gfx//leaders//ISR//Yitzhak_Gruenbaum.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Mordechai_Nurok"
+		texturefile = "gfx//leaders//ISR//Mordechai_Nurok.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Uri_Zvi_Greenberg"
+		texturefile = "gfx//leaders//ISR//Uri_Zvi_Greenberg.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Yosef_Sprinzak"
+		texturefile = "gfx//leaders//ISR//Yosef_Sprinzak.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Jamal_Husayni"
+		texturefile = "gfx//leaders//PAL//Jamal_al_Husayni.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_de_clam"
+		texturefile = "gfx//leaders//SYR//Charles_du_Paty_de_Clam.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Rajendra_Prasad"
+		texturefile = "gfx//leaders//RAJ//Rajendra_Prasad.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Gustav_VI"
+		texturefile = "gfx//leaders//SWE//Gustav_VI.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Rama_IX"
+		texturefile = "gfx//leaders//SIA//Rama_IX.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Haakon_VII"
+		texturefile = "gfx//leaders//NOR//Haakon_VII.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Olav_V"
+		texturefile = "gfx//leaders//NOR//Olav_V.dds"
+		legacy_lazy_load = no
+	}	
+	spriteType = {
+		name = "GFX_portrait_Sean_T_OKelly"
+		texturefile = "gfx//leaders//IRE//Sean_T_OKelly.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Celal_Bayar"
+		texturefile = "gfx//leaders//TUR//Celal_Bayar.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Rajendra_Prasad"
+		texturefile = "gfx//leaders//RAJ//Rajendra_Prasad.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Khawaja_Nazimuddin"
+		texturefile = "gfx//leaders//PAK//Khawaja_Nazimuddin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Michael_I"
+		texturefile = "gfx//leaders//ROM//Michael_I.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_William_McKell"
+		texturefile = "gfx//leaders//AST//William_McKell.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_William_Slim"
+		texturefile = "gfx//leaders//AST//William_Slim.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_prince_aimone"
+		texturefile = "gfx//leaders//CRO//prince_aimone.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Harry_Crerar"
+		texturefile = "gfx//leaders//CAN//Harry_Crerar.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Harold_Alexander"
+		texturefile = "gfx//leaders//CAN//Harold_Alexander.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Vincent_Massey"
+		texturefile = "gfx//leaders//CAN//Vincent_Massey.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Willoughby_Norrie"
+		texturefile = "gfx//leaders//NZL//Willoughby_Norrie.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Bernard_Freyberg"
+		texturefile = "gfx//leaders//NZL//Bernard_Freyberg.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ernest_George_Jansen"
+		texturefile = "gfx//leaders//SAF//Ernest_George_Jansen.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Frederick_Sturrock"
+		texturefile = "gfx//leaders//SAF//Frederick_Sturrock.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Carlo_Geloso"
+		texturefile = "gfx//leaders//GRE//Carlo_Geloso.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Frederick_IX"
+		texturefile = "gfx//leaders//DEN//Frederick_IX.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_speer"
+		texturefile = "gfx//leaders//GER//Albert_Speer.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Maria_I"
+		texturefile = "gfx//leaders//BUL//Maria_I.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_goering"
+		texturefile = "gfx//leaders//GER//Hermann_Goering.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_NSDAP_Logo"
+		texturefile = "gfx//leaders//GER//NSDAP_Logo.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_bormann"
+		texturefile = "gfx//leaders//GER//Martin_Bormann.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_goebbels"
+		texturefile = "gfx//leaders//GER//Joseph_Goebbels.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_himmler"
+		texturefile = "gfx//leaders//GER//Henrich_Himmler.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Takahito"
+		texturefile = "gfx//leaders//JAP//Takahito.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Wilhelm_Schepmann"
+		texturefile = "gfx//leaders//FRA//Wilhelm_Schepmann.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Nihal_Atsiz"
+		texturefile = "gfx//leaders//TUR//Nihal_Atsiz.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_parliament_nazi"
+		texturefile = "gfx/interface/parliament_nazi.dds"
+	}
+	spriteType = {
+		name = "GFX_glowly_portrait_effect"
+		texturefile = "gfx/interface/glowly_portrait_effect.dds"
+	}
+	spriteType = {
+		name = "GFX_nazi_coat_of_arms"
+		texturefile = "gfx/interface/nazi_coat_of_arms.dds"
+	}
+	spriteType = {
+		name = "GFX_factionname"
+		texturefile = "gfx//interface//factionname.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Paul_von_Lettow_Vorbeck"
+		texturefile = "gfx//leaders//HGR//Paul_von_Lettow_Vorbeck.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Eberhard_von_Mackensen"
+		texturefile = "gfx//leaders//HGR//Eberhard_von_Mackensen.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Wilhelm_Canaris"
+		texturefile = "gfx//leaders//HGR//Wilhelm_Canaris.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Presidential_Seal"
+		texturefile = "gfx//leaders//HGR//Presidential_Seal.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Walther_von_Reichenau"
+		texturefile = "gfx//leaders//HGR//Walther_von_Reichenau.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Walter_Montagu_Douglas_Scott"
+		texturefile = "gfx//leaders//EGL//Walter_Montagu_Douglas_Scott.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Friedrich_Josias"
+		texturefile = "gfx//leaders//EGL//Friedrich_Josias.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Henri_Sautot"
+		texturefile = "gfx//leaders//FFR//Henri_Sautot.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Charles_De_Gaulle_2"
+		texturefile = "gfx//leaders//FFR//Charles_De_Gaulle_2.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Andre_Capagorry"
+		texturefile = "gfx//leaders//FFR//Andre_Capagorry.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Adolf_Strauss"
+		texturefile = "gfx//leaders//GGP//Adolf_Strauss.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Leon_Kozlowski"
+		texturefile = "gfx//leaders//GGP//Leon_Kozlowski.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Akihito"
+		texturefile = "gfx//leaders//JAP//Akihito.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Emperor_Hirohito"
+		texturefile = "gfx//leaders//JAP//Emperor_Hirohito.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Novikov"
+		texturefile = "gfx//leaders//SOV//Alexander_Novikov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Hungarian_Crown"
+		texturefile = "gfx//leaders//HUN//Hungarian_Crown.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Peter_II"
+		texturefile = "gfx//leaders//SER//SER_Peter_II.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_John_Alan_Francis_Harding"
+		texturefile = "gfx//leaders//CYP//Portrait_John_Alan_Francis_Harding.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Otto_von_Habsburg"
+		texturefile = "gfx//leaders//HUN//Otto_von_Habsburg.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Prince_Filiberto"
+		texturefile = "gfx//leaders//HUN//Prince_Filiberto.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Phaedon_Gizikis"
+		texturefile = "gfx//leaders//GRE//Phaedon_Gizikis.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_GRE_Paul_I"
+		texturefile = "gfx//leaders//GRE//Portrait_GRE_Paul_I.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_GRE_Paul_I_oofed"
+		texturefile = "gfx//leaders//GRE//Portrait_GRE_Paul_I_oofed.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_SER_Vacant_Throne"
+		texturefile = "gfx//leaders//SER//Portrait_SER_Vacant_Throne.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Miko_Tripalo_2"
+		texturefile = "gfx//leaders//CRO//Miko_Tripalo_2.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Ante_Vokic"
+		texturefile = "gfx//leaders//CRO//Ante_Vokic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Ante_Vokic_1960"
+		texturefile = "gfx//leaders//CRO//Ante_Vokic_1960.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Mladen_Lorkovic_1960"
+		texturefile = "gfx//leaders//CRO//Mladen_Lorkovic_1960.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Vladko_Macek"
+		texturefile = "gfx//leaders//CRO//Vladko_Macek.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Nicholas_I"
+		texturefile = "gfx//leaders//ROM//Nicholas_I.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Kosygin"
+		texturefile = "gfx//leaders//KRA//Alexei_Kosygin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Sabit_Orudzhev"
+		texturefile = "gfx//leaders//KRA//Sabit_Orudzhev.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Alexander_Vasilyevich"
+		texturefile = "gfx//leaders//KRA//Alexander_Vasilyevich.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Vasily_Zaytsev"
+		texturefile = "gfx//leaders//KRA//Vasily_Zaytsev.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_Pyotr_Pokryshev"
+		texturefile = "gfx//leaders//IRK//Pyotr_Pokryshev.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Ivan_Turkenich"
+		texturefile = "gfx//leaders//SOV//Ivan_Turkenich.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Mikhail_Suslov"
+		texturefile = "gfx//leaders//SOV//Mikhail_Suslov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Vyacheslav_Molotov"
+		texturefile = "gfx//leaders//SOV//Vyacheslav_Molotov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Nikolai_Bulganin"
+		texturefile = "gfx//leaders//SOV//Nikolai_Bulganin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Lavrentiy_Beria"
+		texturefile = "gfx//leaders//SOV//Lavrentiy_Beria.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Sergei_Kruglov"
+		texturefile = "gfx//leaders//SOV//Sergei_Kruglov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Semyon_Ignatyev"
+		texturefile = "gfx//leaders//SOV//Semyon_Ignatyev.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Soviet_Empty_Chamber"
+		texturefile = "gfx//leaders//SOV//Soviet_Empty_Chamber.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Vsevolod_Merkulov"
+		texturefile = "gfx//leaders//SOV//Vsevolod_Merkulov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Maksim_Saburov"
+		texturefile = "gfx//leaders//SOV//Maksim_Saburov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Georgy_Karpov"
+		texturefile = "gfx//leaders//SOV//Georgy_Karpov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Andrey_Vlasov"
+		texturefile = "gfx/leaders/KAZ/Andrey_Vlasov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Vasily_Rakov"
+		texturefile = "gfx/leaders/KAZ/Vasily_Rakov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Vasily_Zaytsev"
+		texturefile = "gfx/leaders/KRA/Vasily_Zaytsev.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Alexei_Kosygin"
+		texturefile = "gfx/leaders/KRA/Alexei_Kosygin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Sergey_Grishin"
+		texturefile = "gfx/leaders/TRV/Sergey_Grishin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Victor_Grishin"
+		texturefile = "gfx/leaders/TRV/Victor_Grishin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Konstantin_Chernenko"
+		texturefile = "gfx/leaders/TRV/Konstantin_Chernenko.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Collective_Leadership"
+		texturefile = "gfx/leaders/TRV/Collective_Leadership.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Anti_Soviet_Peasant_Army"
+		texturefile = "gfx/leaders/SOV/Anti_Soviet_Peasant_Army.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Nikolay_Proskokov"
+		texturefile = "gfx/leaders/SOV/Nikolay_Proskokov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Kim_Hong_Bin"
+		texturefile = "gfx/leaders/SOV/Kim_Hong_Bin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Leonty_Akchurin"
+		texturefile = "gfx/leaders/SOV/Leonty_Akchurin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Andrei_Grechko"
+		texturefile = "gfx/leaders/SOV/Andrei_Grechko.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Vasily_Moskovsky"
+		texturefile = "gfx/leaders/SOV/Vasily_Moskovsky.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Alexander_Luchinsky"
+		texturefile = "gfx/leaders/TRV/Alexander_Luchinsky.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Ivan_Bagramyan"
+		texturefile = "gfx/leaders/TRV/Ivan_Bagramyan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Ivan_Turkenich_3"
+		texturefile = "gfx/leaders/SOV/Ivan_Turkenich_3.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Ivan_Turkenich_2"
+		texturefile = "gfx/leaders/SOV/Ivan_Turkenich_2.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Vladimir_Kirillin"
+		texturefile = "gfx/leaders/SOV/Vladimir_Kirillin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Mikhail_Smirtyukov"
+		texturefile = "gfx/leaders/SOV/Mikhail_Smirtyukov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Nikolai_Bulganin_2"
+		texturefile = "gfx/leaders/SOV/Nikolai_Bulganin_2.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Andrey_Vyshinsky"
+		texturefile = "gfx/leaders/KRA/Andrey_Vyshinsky.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Vladimir_Kibardin"
+		texturefile = "gfx/leaders/RFP/Vladimir_Kibardin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Xiong_Akikusa"
+		texturefile = "gfx/leaders/RFP/Xiong_Akikusa.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Nikolai_Kossov"
+		texturefile = "gfx/leaders/RFP/Nikolai_Kossov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Anatoly_Markov"
+		texturefile = "gfx/leaders/RFP/Anatoly_Markov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Alexander_Gukayev"
+		texturefile = "gfx/leaders/RFP/Alexander_Gukayev.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Konstantin_Ageyev"
+		texturefile = "gfx/leaders/RFP/Konstantin_Ageyev.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Arkady_Stolypin"
+		texturefile = "gfx/leaders/BRY/Arkady_Stolypin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Dorji_Pavlov"
+		texturefile = "gfx/leaders/KAM/Dorji_Pavlov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Lev_Vlasyevsky"
+		texturefile = "gfx/leaders/RUS/Lev_Vlasyevsky.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Validkhan_Tanachev"
+		texturefile = "gfx/leaders/KAZ/Validkhan_Tanachev.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Yuan_Pu"
+		texturefile = "gfx/leaders/CHI/Yuan_Pu.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Sun_Lanfeng"
+		texturefile = "gfx/leaders/CHI/Sun_Lanfeng.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Guan_Linzheng"
+		texturefile = "gfx/leaders/CHI/Guan_Linzheng.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Liu_Yuzhang"
+		texturefile = "gfx/leaders/CHI/Liu_Yuzhang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Zeng_Zesheng"
+		texturefile = "gfx/leaders/CHI/Zeng_Zesheng.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Gao_Jiren"
+		texturefile = "gfx/leaders/CHI/Gao_Jiren.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Yu_Hanmou"
+		texturefile = "gfx/leaders/CHI/Yu_Hanmou.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Dai_Anlan"
+		texturefile = "gfx/leaders/CHI/Dai_Anlan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Ji_Xingwen"
+		texturefile = "gfx/leaders/CHI/Ji_Xingwen.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Fang_Xianjue"
+		texturefile = "gfx/leaders/CHI/Fang_Xianjue.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Sun_Lianzhong_SUIT"
+		texturefile = "gfx/leaders/CHI/Sun_Lianzhong_SUIT.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Sun_Lianzhong"
+		texturefile = "gfx/leaders/CHI/Sun_Lianzhong.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Zheng_Dongguo"
+		texturefile = "gfx/leaders/CHI/Zheng_Dongguo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Li_Shulan"
+		texturefile = "gfx/leaders/CHI/Li_Shulan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Chen_Zhang"
+		texturefile = "gfx/leaders/CHI/Chen_Zhang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Li_Yuncheng"
+		texturefile = "gfx/leaders/CHI/Li_Yuncheng.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Ma_Shigong"
+		texturefile = "gfx/leaders/CHI/Ma_Shigong.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Wu_Dehou"
+		texturefile = "gfx/leaders/CHI/Wu_Dehou.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Li_Hanping"
+		texturefile = "gfx/leaders/CHI/Li_Hanping.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Fang_Tian"
+		texturefile = "gfx/leaders/CHI/Fang_Tian.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Zhang_Yaoming"
+		texturefile = "gfx/leaders/CHI/Zhang_Yaoming.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Wang_Lingyun"
+		texturefile = "gfx/leaders/CHI/Wang_Lingyun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Liang_Shuming"
+		texturefile = "gfx/leaders/CHI/Liang_Shuming.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Xu_Deheng"
+		texturefile = "gfx/leaders/CHI/Xu_Deheng.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Shen_Junru"
+		texturefile = "gfx/leaders/CHI/Shen_Junru.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Li_Linsi"
+		texturefile = "gfx/leaders/CHI/Li_Linsi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Huang_Qixiang"
+		texturefile = "gfx/leaders/CHI/Huang_Qixiang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Zhou_Hongjing"
+		texturefile = "gfx/leaders/CHI/Zhou_Hongjing.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Chen_Qiyou"
+		texturefile = "gfx/leaders/CHI/Chen_Qiyou.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Situ_Meitang"
+		texturefile = "gfx/leaders/CHI/Situ_Meitang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_UACL_Portrait"
+		texturefile = "gfx/leaders/CHI/UACL_Portrait.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_UML_portrait"
+		texturefile = "gfx/leaders/CHI/UML_portrait.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Pan_Gongzhan"
+		texturefile = "gfx/leaders/CHI/Pan_Gongzhan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Du_Yusheng"
+		texturefile = "gfx/leaders/CHI/Du_Yusheng.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_KC_Wu"
+		texturefile = "gfx/leaders/CHI/KC_Wu.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Kung_Lingkan"
+		texturefile = "gfx/leaders/CHI/Kung_Ling-kan.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_CHI_party_leader_1_1"
+		texturefile = "gfx/leaders/CHI/China_A_Chiang_Kai_Shek.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_1_2"
+		texturefile = "gfx/leaders/CHI/KMT_Committee.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_1_3"
+		texturefile = "gfx/leaders/CHI/Teng_Chie.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_1_4"
+		texturefile = "gfx/leaders/CHI/Sun_Fo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_1_5"
+		texturefile = "gfx/leaders/CHI/Chen_Cheng.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_1_6"
+		texturefile = "gfx/leaders/CHI/Chen_Lifu.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_1_7"
+		texturefile = "gfx/leaders/CHI/Zhang_Qun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_1_8"
+		texturefile = "gfx/leaders/CHI/Weng_Wenhao.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_1_9"
+		texturefile = "gfx/leaders/CHI/He_Yingqin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_1_10"
+		texturefile = "gfx/leaders/CHI/Zhu_Jiahua.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_2_1"
+		texturefile = "gfx/leaders/CHI/Zhang_Zhizhong.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_2_2"
+		texturefile = "gfx/leaders/CHI/Li_Zongren.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_3_1"
+		texturefile = "gfx/leaders/CHI/Lei_Cheng.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_4_1"
+		texturefile = "gfx/leaders/CHI/Lien_Chen-tung.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_5_1"
+		texturefile = "gfx/leaders/CHI/Li_Huang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_6_1"
+		texturefile = "gfx/leaders/CHI/Liang_Shuming.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_6_2"
+		texturefile = "gfx/leaders/CHI/Zhang_Dongsun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_6_3"
+		texturefile = "gfx/leaders/CHI/Pan_Guangdan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_6_4"
+		texturefile = "gfx/leaders/CHI/Ma_Xulun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_6_5"
+		texturefile = "gfx/leaders/CHI/Zhang_Bojun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_6_6"
+		texturefile = "gfx/leaders/CHI/Ji_Yiqiao.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_6_7"
+		texturefile = "gfx/leaders/CHI/Carsun_Chang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_7_1"
+		texturefile = "gfx/leaders/CHI/Carsun_Chang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_8_1"
+		texturefile = "gfx/leaders/CHI/Xu_Deheng.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_9_1"
+		texturefile = "gfx/leaders/CHI/Shen_Junru.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_10_1"
+		texturefile = "gfx/leaders/CHI/An_Jianping.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_11_1"
+		texturefile = "gfx/leaders/CHI/UML_portrait.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_12_1"
+		texturefile = "gfx/leaders/CHI/UACL_Portrait.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_12_2"
+		texturefile = "gfx/leaders/CHI/Zhu_Xuefan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_13_1"
+		texturefile = "gfx/leaders/CHI/Zhou_Hongjing.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_13_2"
+		texturefile = "gfx/leaders/CHI/Hou_Yejun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_14_1"
+		texturefile = "gfx/leaders/PRC/Liu_Shaoqi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_14_2"
+		texturefile = "gfx/leaders/PRC/CPC_Dissolved.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_14_3"
+		texturefile = "gfx/leaders/PRC/Zhou_Enlai.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_15_1"
+		texturefile = "gfx/leaders/CHI/Zhang_Bojun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_17_1"
+		texturefile = "gfx/leaders/CHI/Kang_Ze_POLITICAL.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_18_1"
+		texturefile = "gfx/leaders/CHI/CDP_Collective_Leadership.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_19_1"
+		texturefile = "gfx/leaders/CHI/Wang_Ming.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_19_2"
+		texturefile = "gfx/leaders/CHI/Meng_Qingshu.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_20_1"
+		texturefile = "gfx/leaders/CHI/Peng_Shuzhi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_21_1"
+		texturefile = "gfx/leaders/CHI/Chen_Qiyou.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_22_1"
+		texturefile = "gfx/leaders/CHI/Situ_Meitang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CHI_party_leader_22_2"
+		texturefile = "gfx/leaders/CHI/Zhao_Yu.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Portrait_Dai_Li"
+		texturefile = "gfx/leaders/CHI/Dai_Li.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Portrait_Sun_Lanfeng_CPC"
+		texturefile = "gfx/leaders/PRC/Sun_Lanfeng_CPC.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Dong_Qiwu_CPC"
+		texturefile = "gfx/leaders/PRC/Dong_Qiwu_CPC.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Han_Liancheng_CPC"
+		texturefile = "gfx/leaders/PRC/Han_Liancheng_CPC.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Zeng_Zesheng_CPC"
+		texturefile = "gfx/leaders/PRC/Zeng_Zesheng_CPC.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Guo_Rugui_PLA"
+		texturefile = "gfx/leaders/PRC/Guo_Rugui_PLA.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Zhang_Kexia_PLA"
+		texturefile = "gfx/leaders/PRC/Zhang_Kexia_PLA.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Ulanha"
+		texturefile = "gfx/leaders/PRC/Ulanha.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Luo_Ruiqing"
+		texturefile = "gfx/leaders/PRC/Luo_Ruiqing.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Mao_Anying"
+		texturefile = "gfx/leaders/PRC/Mao_Anying.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Prince_Bidyalabh_Bridhyakon"
+		texturefile = "gfx/leaders/SIA/Dhani_Nivat.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Phetsarath_Ratanavongsa"
+		texturefile = "gfx/leaders/LAO/Phetsarath_Ratanavongsa.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Henry_Wallace_2"
+		texturefile = "gfx/leaders/USA/Henry_Wallace_2.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Herve_Budes_de_Guebriant"
+		texturefile = "gfx/leaders/RFA/Herve_Budes_de_Guebriant.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Yann_Fouere"
+		texturefile = "gfx/leaders/RFA/Yann_Fouere.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Aarne_Sihvo"
+		texturefile = "gfx/leaders/FIN/Aarne_Sihvo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Xi_Zhongxun"
+		texturefile = "gfx/leaders/PRC/Xi_Zhongxun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Xiao_Jinguang"
+		texturefile = "gfx/leaders/PRC/Xiao_Jinguang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Fred_M_Vinson"
+		texturefile = "gfx/leaders/USA/Fred_M_Vinson.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Robert_H_Jackson"
+		texturefile = "gfx/leaders/USA/Robert_H_Jackson.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Earl_Warren_CJ"
+		texturefile = "gfx/leaders/USA/Earl_Warren_CJ.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_John_Marshall_Harlan_II"
+		texturefile = "gfx/leaders/USA/John_Marshall_Harlan_II.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_William_J_Brennan_Jr"
+		texturefile = "gfx/leaders/USA/William_J_Brennan_Jr.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Philip_Perlman"
+		texturefile = "gfx/leaders/USA/Philip_Perlman.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Charles_Alvin_Jones"
+		texturefile = "gfx/leaders/USA/Charles_Alvin_Jones.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Thomas_Dewey"
+		texturefile = "gfx/leaders/USA/Thomas_Dewey.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Hugo_Black"
+		texturefile = "gfx/leaders/USA/Hugo_Black.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_William_O_Douglas"
+		texturefile = "gfx/leaders/USA/William_O_Douglas.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Zhou_Enlai"
+		texturefile = "gfx/leaders/PRC/Zhou_Enlai.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Xie_Fuzhi"
+		texturefile = "gfx/leaders/PRC/Xie_Fuzhi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Chen_Boda"
+		texturefile = "gfx/leaders/PRC/Chen_Boda.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Deng_Xiaoping"
+		texturefile = "gfx/leaders/PRC/Deng_Xiaoping.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Chen_Yun"
+		texturefile = "gfx/leaders/PRC/Chen_Yun.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Lin_Biao"
+		texturefile = "gfx/leaders/PRC/Lin_Biao.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Gao_Gang"
+		texturefile = "gfx/leaders/PRC/Gao_Gang.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ahmad_Yar_Khan"
+		texturefile = "gfx/leaders/BAL/Ahmad_Yar_Khan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Akbar_Khan"
+		texturefile = "gfx/leaders/PAK/Akbar_Khan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Albertus_van_Rhyn"
+		texturefile = "gfx/leaders/SAF/Albertus_van_Rhyn.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Charles_Robberts_Swart"
+		texturefile = "gfx/leaders/SAF/Charles_Robberts_Swart.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Jan_de_Klerk"
+		texturefile = "gfx/leaders/SAF/Jan_de_Klerk.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Frans_Erasmus"
+		texturefile = "gfx/leaders/SAF/Frans_Erasmus.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Henry_Allan_Fagan"
+		texturefile = "gfx/leaders/SAF/Henry_Allan_Fagan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Andrija_Hebrang_1960"
+		texturefile = "gfx//leaders//CRO//Andrija_Hebrang_1960.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Karlo_Mrazovic"
+		texturefile = "gfx//leaders//CRO//Karlo_Mrazovic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Karlo_Mrazovic_1960"
+		texturefile = "gfx//leaders//CRO//Karlo_Mrazovic_1960.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Vladimir_Bakaric"
+		texturefile = "gfx//leaders//CRO//Vladimir_Bakaric.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Edvard_Kardelj"
+		texturefile = "gfx//leaders//SLV//Portrait_SLV_Edvard_Kardelj.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Duro_Pucar"
+		texturefile = "gfx//leaders//BOS//Duro_Pucar.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Zivko_Topalovic"
+		texturefile = "gfx//leaders//SER//SER_Zivko_Topalovic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Metodija_Andonov_Cento"
+		texturefile = "gfx//leaders//MCD//Metodija_Andonov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Enver_Hoxha"
+		texturefile = "gfx//leaders//ALB//Portrait_ALB_Enver_Hoxha.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Stanko_Todorov"
+		texturefile = "gfx//leaders//BUL//Stanko_Todorov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Milovan_Dilas"
+		texturefile = "gfx//leaders//SER//SER_Milovan_Djilas.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Zef_Mala"
+		texturefile = "gfx//leaders//ALB//Zef_Mala.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Djurica_Jojkic"
+		texturefile = "gfx//leaders//CRO//Djurica_Jojkic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Boris_Kidric"
+		texturefile = "gfx//leaders//SLV//Portrait_SLV_Boris_Kidric.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Ante_Pavelic"
+		texturefile = "gfx//leaders//CRO//Ante_Pavelic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Andrija_Artukovic"
+		texturefile = "gfx//leaders//CRO//Andrija_Artukovic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_no_leader"
+		textureFile = "gfx/interface/russian_duma_gui/no_leader.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Mladen_Lorkovic"
+		texturefile = "gfx//leaders//CRO//Mladen_Lorkovic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Jure_Francetic"
+		texturefile = "gfx//leaders//CRO//Jure_Francetic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Mladen_Lorkovic_DEAD"
+		texturefile = "gfx//leaders//CRO//Mladen_Lorkovic_DEAD.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Andrija_Artukovic_DEAD"
+		texturefile = "gfx//leaders//CRO//Andrija_Artukovic_DEAD.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Jure_Francetic_DEAD"
+		texturefile = "gfx//leaders//CRO//Jure_Francetic_DEAD.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Ustasha_Council"
+		texturefile = "gfx//leaders//CRO//Ustasha_Council.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Croatian_Partisan_Council"
+		texturefile = "gfx//leaders//CRO//Croatian_Partisan_Council.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Bosko_Todorovic"
+		texturefile = "gfx//leaders//BOS//Bosko_Todorovic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Branimir_Jelic"
+		texturefile = "gfx//leaders//CRO//Branimir_Jelic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Jure_Francetic_1960"
+		texturefile = "gfx//leaders//CRO//Jure_Francetic_1960.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Eugen_Kvaternik"
+		texturefile = "gfx//leaders//CRO//Eugen_Kvaternik.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Juraj_Rukavina"
+		texturefile = "gfx//leaders//CRO//Juraj_Rukavina.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Ante_Pavelic_2"
+		texturefile = "gfx//leaders//CRO//Ante_Pavelic_2.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Nevio_Skull"
+		texturefile = "gfx//leaders//CRO//Nevio_Skull.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Kvintilijan_Tartaglia"
+		texturefile = "gfx//leaders//CRO//Kvintilijan_Tartaglia.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Hubert_Pierlot"
+		texturefile = "gfx//leaders//BEL//Hubert_Pierlot.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Sylvestre_Mudingayi"
+		texturefile = "gfx//leaders//BEL//Sylvestre_Mudingayi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Pierre_Ryckmans"
+		texturefile = "gfx//leaders//BEL//Pierre_Ryckmans.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Feng_Baiju"
+		texturefile = "gfx//leaders//NXN//Feng_Baiju.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Ma_Baishan"
+		texturefile = "gfx//leaders//NXN//Ma_Baishan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Wu_Kezhi"
+		texturefile = "gfx//leaders//NXN//Wu_Kezhi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Tomislav_II_2"
+		texturefile = "gfx//leaders//CRO//Tomislav_II_2.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Vjekoslav_Luburic_3"
+		texturefile = "gfx//leaders//CRO//Vjekoslav_Luburic_3.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_Portrait_Kyaw_Nyein"
+		texturefile = "gfx//leaders//BUR//Kyaw_Nyein.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_D_P_de_Villiers_Graaff"
+		textureFile = "gfx//leaders//SAF//SAF_D_P_de_Villiers_Graaff.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Harry_Lawrence"
+		textureFile = "gfx//leaders//SAF//SAF_Harry_Lawrence.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Helen_Suzman"
+		textureFile = "gfx//leaders//SAF//Helen_Suzman.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Nicolaas_Havenga"
+		textureFile = "gfx//leaders//SAF//SAF_Nicolaas_Havenga.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ben_Schoeman"
+		textureFile = "gfx//leaders//SAF//SAF_Ben_Schoeman.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Paul_Sauer"
+		textureFile = "gfx//leaders//SAF//SAF_Paul_Sauer.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Hans_Strydom"
+		textureFile = "gfx//leaders//SAF//SAF_Hans_Strydom.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Hendrik_Verwoerd"
+		textureFile = "gfx//leaders//SAF//SAF_Hendrik_Verwoerd.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Alfred_Bitini_Xuma"
+		textureFile = "gfx//leaders//SAF//Alfred_Bitini_Xuma.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_United_Nations"
+		textureFile = "gfx//leaders//UN//United_Nations.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_John_J_Parker"
+		textureFile = "gfx//leaders//USA//John_J_Parker.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Adlai_Stevenson_1956"
+		textureFile = "gfx//leaders//USA//Adlai_Stevenson_1956.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Adlai_Stevenson_1960"
+		textureFile = "gfx//leaders//USA//Adlai_Stevenson_1960.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Claude_Pepper_1960"
+		textureFile = "gfx//leaders//USA//Claude_Pepper_1960.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Lyndon_B_Johnson_1960"
+		textureFile = "gfx//leaders//USA//Lyndon_B_Johnson_1960.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_William_Knowland_1960"
+		textureFile = "gfx//leaders//USA//William_Knowland_1960.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Harold_Stassen_1960"
+		textureFile = "gfx//leaders//USA//Harold_Stassen_1960.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Estes_Kefauver_1956"
+		textureFile = "gfx//leaders//USA//Estes_Kefauver_1956.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Douglas_MacArthur_1956"
+		textureFile = "gfx//leaders//USA//Douglas_MacArthur_2.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Earl_Warren_1956"
+		textureFile = "gfx//leaders//USA//Earl_Warren_1956.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_William_Knowland_1956"
+		textureFile = "gfx//leaders//USA//William_Knowland_1956.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Joseph_Chappell_Hutcheson_Jr"
+		textureFile = "gfx//leaders//USA//Joseph_Chappell_Hutcheson_Jr.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Subhas_Chandra_Bose_hos"
+		texturefile = "gfx//leaders//RAJ//Subhas_Chandra_Bose_hos.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Volodymyr_Kubiiovych"
+		texturefile = "gfx//texticons//Volodymyr_Kubiiovych.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Mayangnokcha"
+		texturefile = "gfx//texticons//Mayangnokcha.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Pachhunga"
+		texturefile = "gfx//texticons//Pachhunga.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Neelam_Sanjiva_Reddy"
+		texturefile = "gfx//leaders//RAJ//Neelam_Sanjiva_Reddy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Vijaya_Lakshmi_Pandit"
+		texturefile = "gfx//leaders//RAJ//Vijaya_Lakshmi_Pandit.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Lal_Bahadur_Shastri"
+		texturefile = "gfx//leaders//RAJ//Lal_Bahadur_Shastri.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Muzaffar_Ahmad"
+		texturefile = "gfx//leaders//RAJ//Muzaffar_Ahmad.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Sohan_Singh_Bhakna"
+		texturefile = "gfx//leaders//RAJ//Sohan_Singh_Bhakna.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_A_M_Sahay"
+		texturefile = "gfx//leaders//RAJ//A_M_Sahay.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Giani_Pritam_Singh_Dhillon"
+		texturefile = "gfx//leaders//RAJ//Giani_Pritam_Singh_Dhillon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Indira_Gandhi"
+		texturefile = "gfx//leaders//RAJ//Indira_Gandhi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Gulzarilal_Nanda"
+		texturefile = "gfx//leaders//RAJ//Gulzarilal_Nanda.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Aruna_Asaf_Ali"
+		texturefile = "gfx//leaders//RAJ//Aruna_Asaf_Ali.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Sharad_Anantrao_Joshi"
+		texturefile = "gfx//leaders//RAJ//Sharad_Anantrao_Joshi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Nana_Patil"
+		texturefile = "gfx//leaders//RAJ//Nana_Patil.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Hare_Krishna_Konar"
+		texturefile = "gfx//leaders//RAJ//Hare_Krishna_Konar.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Pasumpon_Muthuramalinga_Thevar"
+		texturefile = "gfx//leaders//RAJ//Pasumpon_Muthuramalinga_Thevar.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_P_K_Mookiah_Thevar"
+		texturefile = "gfx//leaders//RAJ//P_K_Mookiah_Thevar.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Habib-ur-Rahman"
+		texturefile = "gfx//leaders//RAJ//Habib-ur-Rahman.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Periyar"
+		texturefile = "gfx//texticons//Periyar.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Mohammad_Reza_Pahlavi"
+		texturefile = "gfx//leaders//PER//Mohammad_Reza_Pahlavi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Mostafa_Fateh"
+		texturefile = "gfx//leaders//PER//Mostafa_Fateh.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ali_Dashti"
+		texturefile = "gfx//leaders//PER//Ali_Dashti.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Mohan_Singh"
+		texturefile = "gfx//leaders//RAJ//Mohan_Singh.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Gyanendra"
+		texturefile = "gfx//leaders//NEP//Gyanendra.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Tribhuvan"
+		texturefile = "gfx//leaders//NEP//Tribhuvan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Mahendra"
+		texturefile = "gfx//leaders//NEP//Mahendra.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Tulsi_Lal_Amatya"
+		texturefile = "gfx//leaders//NEP//Tulsi_Lal_Amatya.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Pushpa_Lal_Shrestha"
+		texturefile = "gfx//leaders//NEP//Pushpa_Lal_Shrestha.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Tashi_Tshering"
+		texturefile = "gfx//leaders//SKM//Tashi_Tshering.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Fatima_Jinnah"
+		texturefile = "gfx//leaders//PAK//Fatima_Jinnah.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_BHU_Revolutionary_Committee"
+		texturefile = "gfx//leaders//BHU//Revolutionary_Committee.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ma_Man_fai"
+		texturefile = "gfx//leaders//HKG//Ma_Man_fai.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Henry_Hsu"
+		texturefile = "gfx//leaders//HKG//Henry_Hsu.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Jigme_Dorji_Wangchuck"
+		texturefile = "gfx//leaders//BHU//Bhutan_PA_Jigme_Dorji_Wangchuck.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Tashi_Namgyal"
+		texturefile = "gfx//leaders//SKM//Tashi_Namgyal.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Robert_Clarkson_Tredgold"
+		texturefile = "gfx//leaders//RHD//Robert_Clarkson_Tredgold.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Arthur_Harris"
+		texturefile = "gfx//leaders//RHD//Arthur_Harris.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Dedan_Kimathi"
+		texturefile = "gfx//leaders//KEN//Dedan_Kimathi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Waruhiu_Itote"
+		texturefile = "gfx//leaders//KEN//Waruhiu_Itote.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Musa_Mwariama"
+		texturefile = "gfx//leaders//KEN//Musa_Mwariama.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Muhammad_Reza"
+		texturefile = "gfx//leaders//PER//Mohammad_Reza_Pahlavi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Farouk_I"
+		texturefile = "gfx//leaders//EGY//P_A_Farouk_I.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Mohammad_Abdel_Moneim"
+		texturefile = "gfx//leaders//EGY//Muhammad_Abdel_Moneim.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Muhammad_Munir"
+		texturefile = "gfx//leaders//PAK//Muhammad_Munir.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_king_Leopold_III"
+		texturefile = "gfx//leaders//RKB//King_Leopold_III.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Yaroslav_Stetsko"
+		texturefile = "gfx//leaders//UKR//Yaroslav_Stetsko.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Stepan_Bandera"
+		texturefile = "gfx//leaders//UKR//Stepan_Bandera.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Konstantin_Rodzaevsky_1960"
+		texturefile = "gfx//leaders//RFP//Konstantin_Rodzaevsky_1960.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Mikhail_Matkovsky_1960"
+		texturefile = "gfx//leaders//RFP//Mikhail_Matkovsky_1960.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Mutara_III"
+		texturefile = "gfx//leaders//RWA//Mutara_III.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Kigeli_V"
+		texturefile = "gfx//leaders//RWA//Kigeli_V.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Mwambutsa_IV"
+		texturefile = "gfx//leaders//BRD//Mwambutsa_IV.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Frank_Nabarro"
+		texturefile = "gfx//leaders//SAF//Frank_Nabarro.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Trevor_Wadley"
+		texturefile = "gfx//leaders//SAF//Trevor_Wadley.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Basil_Schonland"
+		texturefile = "gfx//leaders//SAF//Basil_Schonland.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Salote_Tupou_III"
+		texturefile = "gfx//leaders//TON//Salote_Tupou_III.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Malietoa_Tanumafili_II"
+		texturefile = "gfx//leaders//SAM//Malietoa_Tanumafili_II.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Shakhbut_bin_Sultan_Al_Nahyan"
+		texturefile = "gfx//leaders//UAE//Shakhbut_bin_Sultan_Al_Nahyan.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Rashid_bin_Saeed_Al_Maktoum"
+		texturefile = "gfx//leaders//UAE//Rashid_bin_Saeed_Al_Maktoum.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ali_bin_Abdullah_Al_Thani"
+		texturefile = "gfx//leaders//QAT//Ali_bin_Abdullah_Al_Thani.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Salman_bin_Hamad_Al_Khalifa"
+		texturefile = "gfx//leaders//BHR//Salman_bin_Hamad_Al_Khalifa.png"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Mykolas_Birziska"
+		texturefile = "gfx//leaders//LIT//Mykolas_Birziska.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Mykolas_Krupavicius"
+		texturefile = "gfx//leaders//LIT//Mykolas_Krupavicius.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Steponas_Kairys"
+		texturefile = "gfx//leaders//LIT//Steponas_Kairys.png"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Karlis_Reinholds_Zarins"
+		texturefile = "gfx//leaders//LAT//Karlis_Reinholds_Zarins.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_portrait_Ludvigs_Seja"
+		texturefile = "gfx//leaders//LAT//Ludvigs_Seja.png"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_portrait_August_Rei"
+		texturefile = "gfx//leaders//EST//August_Rei.dds"
+		legacy_lazy_load = no
+	}
+}

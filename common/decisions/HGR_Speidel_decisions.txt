@@ -1,0 +1,844 @@
+HGR_Speidel_Diplo = {
+	
+	offer_to_france = {
+
+		icon = generic_democracy
+
+		allowed = {
+			tag = HGR
+		}
+
+		cost = 30
+		visible = {
+			controls_state = 763
+			controls_state  = 762
+			controls_state  = 17
+
+		}
+
+		available = {
+			tag = HGR
+			OR = {
+				country_exists = FRA
+				country_exists = FFR
+			}
+			NOT = { 
+				FRA = { is_in_faction_with = USA }
+			}
+		}
+		fire_only_once = yes
+		complete_effect = {
+			if = {
+				limit = { country_exists = FRA }
+				FRA = {  country_event = { id = twrheer.13 days = 7 } }
+			}
+			else = {
+				FFR = {  country_event = { id = twrheer.13 days = 7 } }
+			}
+		}
+
+		ai_will_do = {
+			factor = 702
+		}
+	}
+
+
+	return_pas_de_calais = {
+
+		icon = generic_democracy
+
+		allowed = {
+			tag = HGR
+		}
+
+		cost = 30
+		visible = {
+			RKB = {
+				controls_state = 762
+			}
+			RKB = {
+				is_puppet_of = ROOT
+			}
+			OR = {
+				has_government = fascist
+				is_democratic = yes
+			}
+			
+		}
+
+		available = {
+			tag = HGR
+			OR = {
+				country_exists = FRA
+				country_exists = FFR
+			}
+			NOT = { 
+				FRA = { is_in_faction_with = USA }
+			}
+		}
+		fire_only_once = yes
+		complete_effect = {
+			if = {
+				limit = { country_exists = FRA }
+				FRA = {  country_event = { id = twrheer.31 days = 7 } }
+			}
+			else = {
+				FFR = {  country_event = { id = twrheer.31 days = 7 } }
+			}
+		}
+
+		ai_will_do = {
+			factor = 702
+		}
+	}
+
+	form_etc_germany = {
+
+		icon = generic_democracy
+
+		allowed = {
+			tag = HGR
+		}
+
+		cost = 150
+		visible = {
+			has_global_flag = GER_BACK
+			is_democratic = yes
+			FFR = {
+				NOT = {
+					controls_state = 16
+				}
+			}
+			NOT = {
+				has_global_flag = ETC_ALREADY_FORMED
+			}
+
+		}
+
+		available = {
+			tag = HGR
+			is_democratic = yes
+			has_global_flag = GER_BACK
+
+		}
+		fire_only_once = yes
+		complete_effect = {
+			set_global_flag = ETC_ALREADY_FORMED
+			news_event = twrddr.61
+			country_event = twrETC.2
+			clr_global_flag = ONGOING_ETC_APPLICATION_GLOBAL
+		}
+
+		ai_will_do = {
+			factor = 702
+		}
+	}
+
+	reproachment_with_usa = {
+
+		icon = generic_democracy
+
+		allowed = {
+			tag = HGR
+		}
+
+		cost = 100
+
+		available = {
+			tag = HGR
+			country_exists = USA
+			is_democratic = yes
+			NOT = { 
+				controls_state = 763
+				controls_state = 151
+				controls_state = 7
+				controls_state = 9
+			}
+		}
+		visible = {
+			tag = HGR
+			country_exists = USA
+			is_democratic = yes
+		}
+		fire_only_once = yes
+		complete_effect = {
+			set_country_flag = trying_to_negotiate_with_usa
+			USA = { 
+				country_event = { 
+					id = twrheer.15
+					days = 4
+				} 
+			}
+		}
+
+		ai_will_do = {
+			factor = 502
+		}
+	}
+	
+	benelux_state = {
+
+		icon = generic_democracy
+
+		allowed = {
+			tag = HGR
+		}
+
+		cost = 10
+
+		available = {
+			tag = HGR
+		}
+		visible = {
+			OR = {
+				AND = {
+					controls_state = 7
+					controls_state = 6
+				}
+				AND = {
+					7 = {
+						owner = {
+							OR = {
+							has_government = fascist
+							has_government = national_socialist
+							}
+						}
+					}
+					6 = {
+						owner = {
+							OR = {
+							has_government = fascist
+							has_government = national_socialist
+							}
+						}
+					}
+
+				}
+
+
+			}
+
+		}
+		fire_only_once = yes
+		complete_effect = {
+			if = {
+				limit = {
+					country_exists = RKN
+					country_exists = RKB
+				}
+				RKN = {
+					set_politics = {
+						ruling_party = conservative
+						elections_allowed = yes
+						election_frequency = 48
+					}
+				}
+				RKB = {
+					set_politics = {
+						ruling_party = conservative
+						elections_allowed = yes
+						election_frequency = 48
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_government = national_socialist }
+					}
+					set_faction_name = Mitteleuropa
+					set_country_flag = Mitteleuropa_formed
+				}
+
+			}
+			else = {
+				RKN = {
+					transfer_state = 34
+					transfer_state = 6
+					transfer_state = 35
+					transfer_state = 7
+					transfer_state = 36
+					remove_ideas = GER_RK_repression
+					set_cosmetic_tag = RMD_BEL
+					set_capital = {state = 6}
+				}
+				HGR = { 
+					add_to_faction = RKN
+					puppet = {
+						target = RKN
+						end_wars = no
+					}
+				}
+	
+	
+				hidden_effect = {
+					if = {
+						limit = {
+							NOT = { has_government = national_socialist }
+						}
+						set_faction_name = Mitteleuropa
+						set_country_flag = Mitteleuropa_formed
+					}
+	
+	
+					RKN = {
+						set_country_flag = RULED_BY_DUTCH
+						add_state_core = 36
+						add_state_core = 7
+						add_state_core = 35
+						add_state_core = 6
+						add_state_core = 34		
+						change_to_german_alignment = yes
+						add_popularity = {
+							ideology = fascist
+							popularity = 0.7
+						}
+	
+					}
+	
+				}
+			}
+
+
+		}
+
+		
+		
+
+		ai_will_do = {
+			factor = 500
+		}
+	}
+	
+	restablish_swiss = {
+
+		icon = generic_democracy
+
+		allowed = {
+			tag = HGR
+		}
+
+		cost = 10
+
+		available = {
+			tag = HGR
+			controls_state = 151
+		}
+		visible = {
+			tag = HGR
+			NOT = { has_government = national_socialist } 
+		}
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 500
+		}
+		complete_effect = {
+			SWI = {
+				transfer_state = 3
+				transfer_state = 151
+				drop_cosmetic_tag = yes
+				set_cosmetic_tag = SWI_HANS
+				change_to_german_alignment = yes
+			}
+			HGR = { 
+				add_to_faction = SWI
+				puppet = {
+					target = SWI
+					end_wars = no
+				}
+			}
+		}
+	}
+
+
+		
+
+
+	recalling_the_reichkommisars = {
+		icon = generic_prepare_civil_war
+		fire_only_once = yes
+		allowed = { 
+			tag = HGR 
+		}
+		ai_will_do = {
+			factor = 500
+		}
+		cost = 30
+		visible = {
+			tag = HGR
+			is_democratic = yes
+			NOT = { 
+				controls_state = 763
+				controls_state = 151
+				controls_state = 7
+			}
+			OR = {
+				country_exists = RGO
+				country_exists = RKA
+				country_exists = ROS
+				country_exists = RUK
+				country_exists = RMO
+			}
+		}
+		targets_dynamic = yes
+		target_trigger = {
+			FROM = {
+				has_war = no
+				OR = {
+					original_tag = RGO
+					original_tag = RKA
+					original_tag = RUK
+					original_tag = RMO
+					original_tag = ROS
+				}
+			}
+		}
+		complete_effect = {
+			FROM = { country_event = { id = twrheer.26 days = 3 } } 
+		}
+	}
+
+	destroy_the_reichkommisars = {
+		icon = generic_prepare_civil_war
+		fire_only_once = yes
+		allowed = { 
+			tag = HGR 
+		}
+		ai_will_do = {
+			factor = 500
+		}
+		days_remove = 50
+		cost = 30
+		visible = {
+			tag = HGR
+			is_democratic = yes
+			NOT = { 
+				controls_state = 763
+				controls_state = 151
+				controls_state = 7
+			}
+			OR = {
+				country_exists = RGO
+				country_exists = RKA
+				country_exists = ROS
+				country_exists = RUK
+				country_exists = RMO
+			}
+		}
+		available = {
+			OR = {
+				is_neighbor_of = FROM
+				any_allied_country = {
+					is_neighbor_of = FROM
+				}
+			}
+		}
+		war_with_target_on_timeout = yes
+		war_with_target_on_remove = yes
+		targets_dynamic = yes
+		target_trigger = {
+			FROM = {
+				has_country_flag = RK_say_fuckyou_to_oster
+				OR = {
+					original_tag = RGO
+					original_tag = RKA
+					original_tag = RUK
+					original_tag = RMO
+					original_tag = ROS
+				}
+			}
+		}
+		remove_effect = {
+			declare_war_on = {
+				target = FROM
+				type = annex_everything
+			}
+		}
+	}
+
+	HGR_join_un = {
+
+		icon = generic_UN
+
+		allowed = {
+			tag = HGR
+		}
+
+		cost = 30
+
+		available = {
+			has_country_flag = HGR_can_join_UN
+		}
+		visible = {
+			is_democratic = yes
+		}
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 520
+		}
+		complete_effect = {
+			set_country_flag = ALLOWED_TO_JOIN_UN
+			unlock_decision_tooltip = GENERIC_apply_to_join_un
+		}
+	}
+
+
+	restablish_czechia = {
+
+		icon = generic_democracy
+
+		allowed = {
+			tag = HGR
+		}
+
+		cost = 10
+		visible = {
+			has_country_leader = { name = "Hans Oster"  ruling_only = yes }
+		}
+
+		available = {
+			tag = HGR
+			controls_state = 9
+			has_country_leader = { name = "Hans Oster"  ruling_only = yes }
+		}
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 500
+		}
+		complete_effect = {
+			CZE = {
+				transfer_state = 9
+				transfer_state = 75
+				drop_cosmetic_tag = yes
+				change_to_german_alignment = yes
+			}
+			HGR = { 
+				add_to_faction = CZE
+				puppet = {
+					target = CZE
+					end_wars = no
+				}
+			}
+		}
+	}
+
+	restablish_belarus = {
+
+		icon = generic_democracy
+
+		allowed = {
+			tag = HGR
+		}
+
+		cost = 10
+
+		available = {
+			tag = HGR
+			ROS = { is_puppet_of = HGR }
+			RUK = { is_puppet_of = HGR }
+		}
+		visible = { has_country_leader = { name = "Hans Speidel"  ruling_only = yes } }
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 500
+		}
+		complete_effect = {
+			BLR = {
+					set_cosmetic_tag = BLR_HANS
+					set_politics = {
+					 ruling_party = fascist
+					 elections_allowed = no
+					}
+					create_country_leader = {
+						name = "Jury Sabaleuski"
+						desc = ""
+						picture = "Jury_Sabaleuski.dds"
+						expire = "1965.1.1"
+						ideology = fascism
+						traits = {}
+					}
+					remove_ideas = {
+					RK_red_army_revolt
+					}
+					every_unit_leader = {
+					   retire = yes
+					}
+					transfer_state = 207
+					transfer_state = 206
+					transfer_state = 928
+					transfer_state = 204
+					transfer_state = 96
+					transfer_state = 95
+					transfer_state = 94
+					transfer_state = 194
+					transfer_state = 241
+					transfer_state = 242
+					change_to_german_alignment = yes
+			}
+			#################### Add Troops ###############################
+			division_template = {
+				name = "Osttruppen"
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					light_infantry = { x = 2 y = 0 }
+					light_infantry = { x = 2 y = 1 }
+					light_infantry = { x = 2 y = 2 }
+				}
+					support = {
+					recon = { x = 0 y = 0 }
+					engineer = { x = 0 y = 1 }
+					}
+			}
+			
+			206 = {
+				create_unit = {
+				division = "name = \"1. Osttruppen regiment\" division_template = \"Osttruppen\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+				owner = BLR
+				prioritize_location = 11370
+					}
+				create_unit = {
+				division = "name = \"2. Osttruppen regiment\" division_template = \"Osttruppen\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+				owner = BLR
+				prioritize_location = 11370
+					}
+				create_unit = {
+				division = "name = \"12. Osttruppen regiment\" division_template = \"Osttruppen\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+				owner = BLR
+				prioritize_location = 11370
+					}
+				
+				create_unit = {
+					division = "name = \"12. Osttruppen regiment\" division_template = \"Osttruppen\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+					owner = BLR
+					prioritize_location = 11370
+					}
+				
+				create_unit = {
+					division = "name = \"12. Osttruppen regiment\" division_template = \"Osttruppen\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+					owner = BLR
+					prioritize_location = 11370
+					}
+				
+			}
+			#################### Add Troops ###############################
+
+					
+			if = {
+				limit = { RMO = { is_in_faction_with = HGR }}
+				RMO = {
+					transfer_state = 1006
+					transfer_state = 263
+				}
+			}
+
+			HGR = { 
+				add_to_faction = BLR
+				puppet = {
+					target = BLR
+					end_wars = no
+				}
+			}
+		}
+	}
+
+	
+	reform_rk_ukraine = {
+
+		icon = generic_democracy
+
+		allowed = {
+			tag = HGR
+		}
+
+		cost = 10
+
+		available = {
+			tag = HGR
+			RUK = { is_puppet_of = HGR }
+		}
+		visible = {
+			OR = {
+				has_country_leader = { name = "Friedrich Olbricht"  ruling_only = yes }
+				has_country_leader = { name = "Franz Halder"  ruling_only = yes }
+			}
+		}
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 500
+		}
+		complete_effect = {
+			RUK = { set_cosmetic_tag = RUK_FRIEDRICH }	
+		}
+	}
+
+	reform_rk_moskow = {
+
+			icon = generic_democracy
+	
+			allowed = {
+				tag = HGR
+			}
+	
+			cost = 10
+	
+			available = {
+				tag = HGR
+				RMO = { is_puppet_of = HGR }
+			}
+			visible = {
+				OR = {
+					has_country_leader = { name = "Friedrich Olbricht"  ruling_only = yes }
+					has_country_leader = { name = "Franz Halder"  ruling_only = yes }
+				}
+
+			}
+			fire_only_once = yes
+	
+			ai_will_do = {
+				factor = 500
+			}
+			complete_effect = {
+				RMO = { set_cosmetic_tag = RMO_FRIEDRICH }
+				
+			}
+	}
+
+	reform_rk_ostland = {
+
+			icon = generic_democracy
+	
+			allowed = {
+				tag = HGR
+			}
+	
+			cost = 10
+	
+			available = {
+				tag = HGR
+				ROS = { is_puppet_of = HGR }
+			}
+			visible = {
+				OR = {
+					has_country_leader = { name = "Friedrich Olbricht"  ruling_only = yes }
+					has_country_leader = { name = "Franz Halder"  ruling_only = yes }
+				}
+			}
+			fire_only_once = yes
+	
+			ai_will_do = {
+				factor = 500
+			}
+			complete_effect = {
+				ROS = { set_cosmetic_tag = ROS_FRIEDRICH }
+				
+			}
+	}
+
+	reform_rk_kaukaus = {
+
+			icon = generic_democracy
+	
+			allowed = {
+				tag = HGR
+			}
+	
+			cost = 10
+	
+			available = {
+				tag = HGR
+				RKA = { is_puppet_of = HGR }
+			}
+			visible = {
+				OR = {
+					has_country_leader = { name = "Friedrich Olbricht"  ruling_only = yes }
+					has_country_leader = { name = "Franz Halder"  ruling_only = yes }
+				}
+			}
+			fire_only_once = yes
+	
+			ai_will_do = {
+				factor = 500
+			}
+			complete_effect = {
+				RKA = { set_cosmetic_tag = RKA_FRIEDRICH }
+				
+			}
+	}
+
+	reform_rk_oral = {
+
+			icon = generic_democracy
+	
+			allowed = {
+				tag = HGR
+			}
+	
+			cost = 10
+	
+			available = {
+				tag = HGR
+				IDE = { is_puppet_of = HGR }
+			}
+			visible = {
+				OR = {
+					has_country_leader = { name = "Friedrich Olbricht"  ruling_only = yes }
+					has_country_leader = { name = "Franz Halder"  ruling_only = yes }
+				}
+			}
+			fire_only_once = yes
+	
+			ai_will_do = {
+				factor = 500
+			}
+			complete_effect = {
+				IDE = { set_cosmetic_tag = TRV_FRIEDRICH }
+				
+			}
+	}
+	
+	
+	fix_rk_ukraine_border = {
+
+			icon = generic_democracy
+	
+			allowed = {
+				tag = HGR
+			}
+	
+			cost = 5
+	
+			available = {
+				tag = HGR
+				RUK = { is_puppet_of = HGR }
+				controls_state = 198
+				controls_state = 192
+			}
+			visible = {
+				tag = HGR
+				RUK = { is_puppet_of = HGR }
+				controls_state = 198
+				controls_state = 192
+			}
+			fire_only_once = yes
+	
+			ai_will_do = {
+				factor = 500
+			}
+			complete_effect = {
+				RUK = { 
+					transfer_state = 198
+					add_state_core = 198
+					transfer_state = 192
+					add_state_core = 192
+				}	
+			}
+	}			
+}

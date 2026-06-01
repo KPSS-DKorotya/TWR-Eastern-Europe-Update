@@ -1,0 +1,768 @@
+unique_id = twr_achievements
+
+
+###########
+### USA ###
+###########
+party_of_lincoln_achievement = {
+	possible = {
+		tag = USA
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = has_gone_woke_tooltip
+				AND = {
+					has_country_flag = WOKEST_BILL_ALIVE
+					has_country_leader_with_trait = Republican
+				}
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+happy_days_are_here_to_stay_achievement = {
+	possible = {
+		tag = USA
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = second_bill_of_rights_tooltip
+				AND = {
+					has_idea = USA_Second_Bill_Of_Rights
+					date > 1960.01.02
+					check_variable = {
+					USA_WOKENESS_METER = 3
+					}
+				}
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+march_of_the_common_man_achievement = {
+	possible = {
+		tag = USA
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				AND = {
+					num_faction_members > 19
+					has_country_leader = {
+					    name = "Henry A. Wallace"
+					    ruling_only = yes
+					}
+				}
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+atlas_flexed_achievement = {
+	possible = {
+		tag = USA
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = GOLDWATER_PREZ
+				has_country_flag = BARRY_GOLDWATER_ELECTED_1960
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+cower_crooked_media_achievement = {
+	possible = {
+		tag = USA
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = WAPO_DEFEATED
+				has_country_flag = WOKENESS_DEFEATED
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+a_chicago_tribute_achievement = {
+	possible = {
+		tag = USA
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = HENRY_WALLACE_ELECTED_tooltip
+				AND = {
+					has_country_flag = HENRY_WALLACE_ELECTED
+					check_variable = {
+					WALLACE_DIFFICULTY = 4
+					}
+				}
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+no_deal_achievement = {
+	possible = {
+		tag = USA
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				AND = {
+					has_country_flag = TVA_PRIVATISED
+					has_country_flag = USA_PAT_LABOR_ACT
+					has_country_leader = {
+					    name = "Douglas MacArthur"
+					    ruling_only = yes
+					}
+				}
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+######################
+### United Kingdom ###
+######################
+
+green_glow_achievement = {
+	possible = {
+		tag = ENG
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				AND = {
+					has_country_flag = nuclear_expansion_banned
+					has_country_leader = {
+					    name = "Harold Macmillan"
+					    ruling_only = yes
+					}
+				}
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+airstrip_one_achievement = {
+	possible = {
+		tag = ENG
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				AND = {
+					check_variable = {
+					ENG_defence_readiness_level = 100
+					}
+					has_war = no
+				}
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+railway_mania_achievement = {
+	possible = {
+		tag = ENG
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				has_idea = ENG_An_Island_On_Time
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+top_gear_achievement = {
+	possible = {
+		tag = ENG
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				has_idea = ENG_motorways_level_12
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+no_wildeblood_scandal_achievement = {
+	possible = {
+		tag = ENG
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				has_country_flag = ENG_HOMOSEXUALS_OKAY
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+###############
+### Croatia ###
+###############
+
+a_very_personal_union_achievement = {
+	possible = {
+		tag = CRO
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = very_personal_union_tooltip
+				AND = {
+					has_country_leader = {
+					    name = "Ante Vokić"
+					    ruling_only = yes
+					}
+					has_completed_focus = CRO_Supreme_Leader_Of_Croatia
+					155 = {
+						is_owned_by = CRO
+						resistance < 1
+					}
+					43 = {
+						is_owned_by = CRO
+						resistance < 1
+					}
+					155 = {
+						is_owned_by = CRO
+						resistance < 1
+					}
+				}
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+
+the_more_things_change_achievement = {
+	possible = {
+		tag = CRO
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = the_more_things_change_tooltip
+				AND = {
+					date > 1959.12.31
+					has_country_leader = {
+					    name = "Stjepan Hefer"
+					    ruling_only = yes
+					}
+					has_completed_focus = CRO_Toeing_The_Written_Line
+					owns_state = 109
+					owns_state = 1016
+					owns_state = 103
+					owns_state = 1060
+					owns_state = 819
+					owns_state = 981
+					owns_state = 104
+					owns_state = 983
+					owns_state = 982
+					NOT = {
+						owns_state = 163
+						owns_state = 45
+						owns_state = 1229
+						owns_state = 1230
+						owns_state = 1231
+						owns_state = 815
+						owns_state = 813
+					}
+				}
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+
+i_changed_my_mind_achievement = {
+	possible = {
+		tag = CRO
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = i_changed_my_mind_tooltip
+				AND = {
+					has_country_flag = croatia_duumvirate_was_established_achievement_flag
+					has_country_flag = croatia_vokic_returned_democracy_achievement_flag
+				}
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+##############
+### Serbia ###
+##############
+
+junta_of_saint_sava_achievement = {
+	possible = {
+		tag = SER
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = junta_of_saint_sava_achievement_tooltip
+				has_completed_focus = SER_Consolidate_Greater_Serbia
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+
+what_did_you_expect_achievement = {
+	possible = {
+		tag = SER
+	}
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = what_did_you_expect_achievement_tooltip
+				has_country_flag = SER_ANARCHY
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+
+hey_slavs_achievement = {
+	possible = {
+		OR = {
+			tag = CRO
+			tag = SER
+		}
+	}
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = hey_slavs_achievement_tooltip
+				has_country_flag = hey_slavs_achievement_flag
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+
+###############
+### Hungary ###
+###############
+
+
+lesz_lesz_lesz_achievement = {
+	possible = {
+		tag = HUN
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = lesz_lesz_lesz_tooltip
+				has_country_flag = avenged_trianon_flag
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+
+###############
+### Bulgaria ##
+###############
+
+#three_hundred_rifles_shot_achievement = {
+#	possible = {
+#		tag = BUL
+#	}
+#
+#	happened = {
+#		if = {
+#			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+#			custom_trigger_tooltip = {
+#				tooltip = three_hundred_rifles_shot_tooltip
+#				every_state = {
+#					OR = {
+#						state = 48
+#						state = 212
+#						state = 211
+#						state = 77
+#						state = 834
+#						state = 184
+#						state = 1009
+#						state = 731
+#						state = 106
+#						state = 979
+#						state = 108
+#						state = 980
+#					}
+#					is_owned_by = BUL
+#				}
+#			}
+#		}
+#		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+#	}
+#}
+
+
+
+##############
+### Russia ###
+##############
+
+
+rule_of_two_achievement = {
+	possible = {
+		OR = {
+			tag = RFP
+			tag = BRY
+		}
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = rule_of_two_tooltip
+				has_country_flag = HAS_REUNIFIED
+				855 = {
+					owner = {
+						is_subject_of = RFP
+					}
+				}
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+
+bells_of_17_achievement = {
+	possible = {
+		tag = RUS
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = bells_of_17_tooltip
+				has_completed_focus = RUS_Esery_Sorokins_Government
+				has_country_flag = RUS_REUNIFIED
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+
+14_minutes_achievement = {
+	possible = {
+		tag = NOV
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = 14_minutes_tooltip
+				has_completed_focus = NOV_The_Sun_Shines_Over_A_United_Russia
+				has_completed_focus = NOV_The_Launching_Of_Nadeyetsya_One
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+
+marshal_of_victory_achievement = {
+	possible = {
+		tag = KRA
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = marshal_of_victory_tooltip
+				has_completed_focus = KRA_Their_Land_Their_People_Their_Blood
+				controls_state = 855
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+
+the_battle_is_going_again_achievement = {
+	possible = {
+		tag = SOV
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = the_battle_is_going_again_tooltip
+				has_completed_focus = SOV_rebirth_of_ussr
+				has_completed_focus = SOV_Never_Another_Kalinin
+				has_country_leader = {
+					name = "Ivan Turkenich"
+					ruling_only = yes
+				}
+				has_completed_focus = SOV_Internationale_will_be_achieved
+				855 = {
+					owner = {
+						is_subject_of = SOV
+					}
+				}
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+
+the_empire_strikes_back_achievement = {
+	possible = {
+		OR = {
+			tag = RMO
+			tag = RMD
+		}
+	}
+
+	happened = {
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = the_empire_strikes_back_tooltip
+				has_completed_focus = RMD_An_Antirevolutionary_Revolution
+				has_country_flag = RMD_REUNIFIED
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+
+##############
+### Middle East ###
+##############
+
+if_i_forget_thee_o_jerusalem_achievement = {
+	possible = {
+		tag = ISR
+	}
+
+	happened = {
+		tag = ISR
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = if_i_forget_thee_o_jerusalem_tooltip
+				has_completed_focus = ISR_it_is_no_dream
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+if_you_will_it_achievement = {
+	possible = {
+		tag = ISR
+	}
+
+	happened = {
+		tag = ISR
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = if_you_will_it_tooltip
+				
+				is_in_the_un = yes
+				has_global_flag = ISR_second_arab_israeli_over
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+be_safe_o_egypt_achievement = {
+	possible = {
+		tag = EGY
+	}
+
+	happened = {
+		tag = EGY
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = if_you_will_it_tooltip
+				has_completed_focus = EGY_the_counter_coup
+				has_country_flag = EGY_won
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+i_swear_by_her_name_achievement = {
+	possible = {
+		tag = EGY
+	}
+
+	happened = {
+		tag = EGY
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = i_swear_by_her_name_tooltip
+				has_completed_focus = EGY_free_officers_coup
+				has_country_flag = EGY_won
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+peace_to_the_king_achievement = {
+	possible = {
+		tag = IRQ
+	}
+
+	happened = {
+		tag = IRQ
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = i_swear_by_her_name_tooltip
+				has_completed_focus = IRQ_to_make_faisal_proud
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+mawtini_achievement = {
+	possible = {
+		tag = IRQ
+	}
+
+	happened = {
+		tag = IRQ
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = mawtini_tooltip
+				has_completed_focus = IRQ_the_new_arab_revolution
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+the_rise_of_nations_achievement = {
+	possible = {
+		tag = LEB
+	}
+
+	happened = {
+		original_tag = SYR
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = the_rise_of_nations_tooltip
+				has_completed_focus = SYR_the_rise_of_nations
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+water_to_water_achievement = {
+	possible = {
+		tag = PAL
+	}
+
+	happened = {
+		original_tag = PAL
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = water_to_water_tooltip
+				has_completed_focus = PAL_victory
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}
+
+yes_hard_feelings_achievement = {
+	possible = {
+		tag = PAL
+	}
+
+	happened = {
+		original_tag = PAL
+		if = {
+			limit = { NOT = { has_global_flag = disallow_achievements_flag } is_debug = no }
+			custom_trigger_tooltip = {
+				tooltip = yes_hard_feelings_tooltip
+				has_cosmetic_tag = PAL_BETRAY
+			}
+		}
+		else = { custom_trigger_tooltip = { tooltip = achievements_disabled	always = no } }
+	}
+}

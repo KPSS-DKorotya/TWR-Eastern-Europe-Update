@@ -1,0 +1,207 @@
+﻿capital = 231 #Tbilisi
+set_country_flag = FLAG_GERMAN_ALIGNED
+set_country_flag = NEWS_EVENTS_EUROPE_FLAG
+set_country_flag = NEWS_EVENTS_FORMER_SOVIET_UNION_FLAG
+set_country_flag = NEWS_EVENTS_PERMANENT_EUROPE_FLAG
+add_ideas = { TWR_RUSSIAN_SECRET_BUFF }
+oob = "GEO_1936"
+
+set_research_slots = 3
+
+# Starting tech
+set_technology = {
+	infantry_weapons_1 = 1
+
+	basic_infantry_equipment = 1
+	infantry_at = 1
+
+	tech_engineers = 1
+	tech_support = 1
+	tech_recon = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
+	motorised_infantry = 1
+	tech_military_police = 1
+
+	early_fighter = 1
+	tac_bomber1 = 1
+	transport_air1 = 1
+	strategic_bomber1 = 1
+
+
+	base_armor = 1
+	medium_tank_basic = 1
+	light_tank_basic = 1
+	gw_artillery = 1
+}
+
+set_politics = {
+	ruling_party = national_socialist
+	last_election = "1932.11.8"
+	election_frequency = 48
+	elections_allowed = no	
+}
+
+set_stability = 0.25
+
+set_popularities = {
+    national_socialist = 26
+    fascist = 9
+    paternal_autocrat = 14
+    conservative = 2
+    liberal = 17
+    social_democrat = 12
+    socialist = 0
+    bolshevik_leninist = 0
+    marxist_leninist = 20
+}
+add_ideas = {
+	dictatorship
+	semi_industrialised_nation
+
+	GEO_restorationist_sentiments
+	GEO_political_quagmire
+	GEO_german_protectorate
+}
+create_country_leader = {
+	name = "Giorgi Magalashvili"
+	desc = ""
+	picture = "Giorgi_Magalashvili.dds"
+	expire = "1953.3.1"
+	ideology = national_socialism
+	traits = {
+		
+	}
+}
+create_country_leader = {
+	name = "Alexander Nikuradse"
+	desc = ""
+	picture = "Alexander_Nikuradse.dds"
+	expire = "1953.3.1"
+	ideology = fascism
+	traits = {
+		
+	}
+}
+
+create_country_leader = {
+	name = "Grigol Robakidze"
+	desc = ""
+	picture = "Grigol_Robakidze.dds"
+	expire = "1953.3.1"
+	ideology = reactionary_nationalism
+	traits = {
+		
+	}
+}
+
+create_country_leader = {
+	name = "Giorgi Dzigvashvili"
+	desc = ""
+	picture = "Giorgi_Dzigvashvili.dds"
+	expire = "1953.3.1"
+	ideology = national_conservatism
+	traits = {
+		
+	}
+}
+create_country_leader = {
+	name = "Alexander Asatiani"
+	desc = ""
+	picture = "Alexander_Asatiani.dds"
+	expire = "1953.3.1"
+	ideology = national_conservatism
+	traits = {
+		
+	}
+}
+
+create_country_leader = {
+	name = "Markoz Tughushi"
+	desc = ""
+	picture = "Markoz_Tughushi.dds"
+	expire = "1959.3.1"
+	ideology = liberal_socialism
+	traits = {
+		
+	}
+}
+
+create_country_leader = {
+	name = "Elise Pataridze"
+	desc = ""
+	picture = "Elise_Pataridze.dds"
+	expire = "1953.3.1"
+	ideology = national_liberalism
+	traits = {
+		
+	}
+}
+
+create_country_leader = {
+	name = "Akaki Mgeladze"
+	desc = ""
+	picture = "Akaki_Mgeladze.dds"
+	expire = "1998.3.1"
+	ideology = marxism_leninism
+	traits = {
+		
+	}
+}
+
+
+
+create_field_marshal = {
+	name = "Shalva Loladze"
+	picture = "Shalva_Loladze.dds"
+	traits = { inflexible_strategist }
+	skill = 3
+	attack_skill = 2
+	defense_skill = 3
+	planning_skill = 3
+	logistics_skill = 1
+}
+
+create_corps_commander = {
+	name = "Shalva Maglakelidze"
+	picture = "Shalva_Maglakelidze.dds"
+	traits = { }
+	skill = 2
+	attack_skill = 1
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 2
+}
+
+create_corps_commander = {
+	name = "Givi Gabliani"
+	picture = "Givi_Gabliani.dds"
+	traits = { }
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+create_corps_commander = {
+	name = "Evgeni Artemidze"
+	picture = "Evgeni_Artemidze.dds"
+	traits = { }
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+create_corps_commander = {
+	name = "Solomon Zaldatashnivili"
+	picture = "Solomon_Zaldatashnivili.dds"
+	traits = { }
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+#Make liberal revolt once RKA collapses or US support
+autocomplete_starting_projects = yes

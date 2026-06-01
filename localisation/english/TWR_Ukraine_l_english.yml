@@ -1,0 +1,118 @@
+﻿l_english:
+ ### Party Names ###
+ UKR_UNRP_party: "UNRP"
+ UKR_UNRP_party_long: "Ukrayinska Narodno-Revoliutsiina Partiia (Ukrainian People's Revolutionary Party)"
+ 
+ ### Tooltips ###
+ UKR_add_UNRA_var_tt: "UNRA power: §Y+1.00§!"
+ UKR_add_UPA_var_tt: "UPA power: §Y+1.00§!"
+ UKR_add_KPU_var_tt: "Soviet partisan power: §Y+1.00§!"
+
+ UKR_future_pogroms_tt: "§RThis choice will enflame ethnic tensions between Ukrainians, Poles, and Jews.§!"
+
+ UKR_UNC_success_tt: "A new government shall be formed based on choices made in previous events."
+ UKR_UNC_failure_tt: "If a new government cannot be formed, §Rcivil war could erupt!§!"
+
+ UKR_Bandera_dies_tt: "§YStepan Bandera§! dies."
+ UKR_all_tags_notif_bandera_dies_tt: "([UKR.GetFlag] [UKR.GetName], [UIA.GetFlag] [UIA.GetNameDef], [SUK.GetFlag], [SUK.GetNameDef]) Gets event '§YThe Execution of Stepan Bandera§!'."
+ UKR_Bandera_lives_tt: "§YStepan Bandera§! lives to fight another day."
+ UKR_all_tags_notif_bandera_lives_tt: "([UKR.GetFlag] [UKR.GetName], [UIA.GetFlag] [UIA.GetNameDef], [SUK.GetFlag], [SUK.GetNameDef]) Gets event '§YThe Return of the King§!'."
+ UKR_Bandera_become_HoS_tt: "§YStepan Bandera§! becomes head of state."
+
+ ### Ideas ###
+ UKR_Partisan_Army_idea: "Partisan Army"
+ UKR_Total_Equal_Conscription_idea: "Total, Equal Conscription"
+ UKR_Total_Conscription_idea: "Total Conscription"
+ UKR_Partial_Conscription_idea: "Partial Conscription"
+
+ ### Ministers ###
+ UKR_CoS_Roman_Shukhevych: "Roman Shukhevych"
+ UKR_CoS_Taras_Bulba-Borovets: "Taras Bulba-Borovets"
+ UKR_CoS_Semen_Rudniev: "Semen Rudniev"
+
+ ### Events ###
+ ukraine_congress.1.t: "Beginning of the Ukrainian National Congress"
+ ukraine_congress.1.d:0 "Ukraine is free. The last German colonisers have been sent across the Carpathians or across the Black Sea. We hope that they shall never return. Now that Ukraine has thrown off the shackles of slavery, the next step stands before us: to construct a government.\n\nUkrainian rebel commanders have gathered at an undisclosed location with several other active members of the Ukrainian nationally-conscious intelligentsia. Known to be present are rebel leaders Shukhevych, Rudniev, and Borovets, along with OUN(R) leader Yaroslav Stetsko. All bring their own policies to the congress, in what many hope will swiftly result in the establishment of a new government."
+ ukraine_congress.1.a: "To the glory of Ukraine!"
+
+ ukraine_congress.2.t: "Ukrainian National Congress - The Future of the Economy"
+ ukraine_congress.2.d:0 "The first matter on the agenda is that of the economy. The Germans sought to extract everything they could from our motherland: food, industry, workers, and further. Now that we are free, we can decide our path for ourselves. But a problem has emerged: nobody can agree on what to do!\n\nThe UNRA has emerged as the most significant backers of a liberal capitalist system, calling for strengthening of individual businesses and a minimal state role in the economy. The UPA, on the other hand, advocates for corporatism and class cooperation, seeking broad consensus on economic management. The communists, of course, favour a return to the planned economy, though they reject what they refer to as the excesses of the Stalin era.\n\nThe options placed before delegates of the congress each have their own merits and drawbacks. What shall they decide?"
+ ukraine_congress.2.a: "We must favour a free market."
+ ukraine_congress.2.b: "Corporatism is the way!"
+ ukraine_congress.2.c: "A planned economy is for the best."
+
+ ukraine_congress.3.t: "Ukrainian National Congress - Freedom of the Press"
+ ukraine_congress.3.d:0 "The next issue on the agenda at the National Congress is the matter of press. With the German occupation, old Soviet press organs were shuttered, their journalists executed, and their offices filled by German replacements. Now that the same has been done to the Germans in return, the time has come to make a decision: What of the press?\n\nThe communists, of course, want the restoration of the Soviet order, while many members of the OUN have called for the cooperation of press with the state on sensitive matters. The UNRA, meanwhile, takes the position that press freedom is a necessity for Ukrainian culture and intellectual discourse to truly thrive. What shall the congress decide?"
+ ukraine_congress.3.a: "There shall be a single, Ukrainian Pravda!"
+ ukraine_congress.3.b: "Allow the press - as long as it doesn't get out of hand."
+ ukraine_congress.3.c: "The news must be free."
+
+ ukraine_congress.4.t: "Ukrainian National Congress - Unification of the Armies"
+ ukraine_congress.4.d:0 "With the war against the German invaders at an end, Ukraine now has three independent armies within its borders. These armies all possess their own arms, tactics, and leadership, and have at times violently clashed. As per usual, none of the three groups can agree on the ideal policy to follow.\n\nThe communists, reduced to being the smallest formation after the collapse of the Soviet Union and NKVD backing, have called to maintain the partisan structure, no doubt fearful of a loss of influence within a united army. The UPA, on the other hand, as the largest group, seeks the establishment of a unified Ukrainian army along the lines of Toronto Accord standards. In the middle, the UNRA proposes to maintain partisan forces as a distinct group from a standing army, arguing that this flexibility allows for greater defence against foreign invaders."
+ ukraine_congress.4.a: "Maintain the partisan structure."
+ ukraine_congress.4.b: "Allow partisans and a regular army to co-exist."
+ ukraine_congress.4.c: "Transform the partisans into a standing army."
+
+ ukraine_congress.5.t: "Ukrainian National Congress - The Chief of Staff"
+ ukraine_congress.5.d:0 "With the establishment of the Ukrainian government, a new commander of our military forces must be established. The communists, no longer loyal even on paper to Perm, and the nationalists had no commanders in common, but now, independent Ukraine must have a single person to oversee the coordination of all military activities against aggressors.\n\nNaturally, the three candidates are the leaders of the three groups: the communist Rudniev, Borovets of the UNRA, and Shukevych of the UPA. Each being placed in charge would hand a significant victory to their faction, but only one can be chosen. Who shall it be?"
+ ukraine_congress.5.a: "Taras Bulba-Borovets, commander of the UNRA!"
+ ukraine_congress.5.b: "Semen Rudniev, the Soviet partisan leader!"
+ ukraine_congress.5.c: "Roman Shukhevych, leader of the UPA!"
+
+ ukraine_congress.6.t: "Ukrainian National Congress - Fate of the Minorities"
+ ukraine_congress.6.d:0 "To say that Ukraine has a contentious history with its minorities would be an understatement. Unlike the Belarusians to our north, our relations with the Jews has been violent, and with the Poles and Russians even more so, particularly since the beginning of the century. Now that the liberation war has come to an end and the Germans disposed of, a new question emerges: just what do we do with the rest of them?\n\nThe communists, befitting the history of non-Ukrainians in their movement, have come out in support of direct backing for minorities, while the UPA, stained by the blood of their previous deeds, have argued that the matter does not bear discussing and that Ukraine's government should cater only to the Ukrainian people. In the middle, the UNRA, itself another participant in pogroms and anti-Polish violence, has argued against discrimination, proposing that everyone be recognised as simply Ukrainians regardless of their ethnicity, in line with the Turkish and French model. What shall the congress decide?"
+ ukraine_congress.6.a: "The government must remain close to minorities."
+ ukraine_congress.6.b: "We all live under one flag!"
+ ukraine_congress.6.c: "There is no place for seditious individuals."
+
+ ukraine_congress.7.t: "Ukrainian National Congress - Putting the "U" in "U.N."?"
+ ukraine_congress.7.d:0 "The United Nations was established by the United States, Republic of China, and United Kingdom shortly before their victory against the Empire of Japan in Asia, and today serves as the bulwark of the democratic world against the forces of German fascist imperialism. However, on the other hand, the U.N. remains controversial among communists for its recognition of the Russian Republic as the government of Russia and previous backing provided to the United Kingdom against left-wing Indian rebels.\n\nDespite these controversies, the United Nations remains broadly popular in Ukraine, and most non-communists support joining it. Both the UPA and the UNRA back membership, but the communists have expressed opposition, citing anti-leftist activities by the multinational union. What shall the congress decide?"
+ ukraine_congress.7.a: "Ukraine's future is with the world."
+ ukraine_congress.7.b: "The U.N. represents the interests of capitalism, and would harm Ukrainians."
+
+ ukraine_congress.8.t: "Ukrainian National Congress - Something to Believe In"
+ ukraine_congress.8.d:0 "Ukraine is a very religious country. From the elaborate golden-domed cathedrals of northern Ukraine to the monasteries of the east and from the churches of Lviv to the mosques of Crimea, our country has a special spiritual place in Europe. Nobody can break this spirit; neither the Tsars nor the Poles nor the communists nor the Germans could get us to surrender our faith, and to prostrate ourselves before their evil ways. Now that Ukraine is free, we can finally worship in peace.\n\nWhile most high-ranking members of the UPA are Greek Catholics, the group has emerged just as equally to defend Orthodoxy, calling for the two faiths to be fostered in special "faith zones", with the border being slightly northwest of the Dnipro. On the other hand, Borovets has called to respect all religions equally, including the minorities. The communists, who were locally more moderate than the terror backed by Lenin and Stalin, have further reduced their position to simple freedom from religion, as in France and Turkey, and they no longer seek the total destruction of religion. Which policy shall the congress enact?"
+ ukraine_congress.8.a: "Establish an internal border between Greek Catholic and Orthodox areas."
+ ukraine_congress.8.b: "All faiths shall be treated equally."
+ ukraine_congress.8.c: "Religion is a private affair."
+
+ ukraine_congress.9.t: "Ukrainian National Congress - A Tale of Two Cities"
+ ukraine_congress.9.d:0 "Ukraine is not Russia. If the constant struggle of the past century and a half to escape from under the Muscovite yoke was not indicative enough, then our language, faith, and values certainly are. But while Russia lives in disunity today, who is to say that it will remain this way forever? Eventually, the bear will seek to make himself at home in our nest, and the eagle will once again find itself under attack.\n\nThe UPA, of course, rejects any and all cooperation with the Russians, seeing death as a preferable alternative. The UNRA takes a more moderate position, supporting recognition of the Russian Republic as the legitimate government in return for acceptance of Ukraine's independence. The communists, on the other hand, are not unsupportive of the restoration of the Soviet Union - however, as national communists first and foremost, they stress that any union must be a completely equal one. Shall Moscow and Kyiv look warmly to one another ever again? Or did Lenin and Stalin destroy every last bit of good will between the two countries?"
+ ukraine_congress.9.a: "The Moskali are no better than the Germans!"
+ ukraine_congress.9.b: "Keep them at an arm's length."
+ ukraine_congress.9.c: "We can work together - as truly equal partners."
+
+ ukraine_congress.10.t: "Ukrainian National Congress - The Capital"
+ ukraine_congress.10.d:0 "Despite its history as the centre of the Kyivan Rus, Ukraine has had a great many capitals throughout its history. Under the Soviets, it was once Kharkiv. For a time under the Ukrainian People's Republic, it was Proskuriv, where Khmelnytskyi encamped. The Hetmans resided at Chyhyryn, on the banks of the Dnipro. Now that Ukraine is again free, the time has come to choose a new capital.\n\nThere are also, as with every move in the congress, political considerations to the choice, reflecting the geographies of our motherland. Proskuriv, in the west, is a Banderite safe haven, while the eastern Kharkiv is more sympathetic to Russia and communism. Kyiv, located near the Polesian marshes, provides the most benefit to the UNRA out of all groups. Where shall be the capital of the new Ukrainian state?"
+ ukraine_congress.10.a: "It shall be Proskuriv, home of Khmelnytskyi's campaign."
+ ukraine_congress.10.b: "What about Kyiv, the mother of Ruthenia?"
+ ukraine_congress.10.c: "Who could forget Kharkiv - far from the Reich and close to Ukrainian values?"
+
+ ukraine_congress.11.t: "Ukrainian National Congress - If There is War Tomorrow"
+ ukraine_congress.11.d:0 "Despite the successful defeat of the German fascist colonisers, the fate of our motherland remains in the balance. To the west is the Prussian, who needs no introduction after the horrors of the past decade. To the east is the Muscovite, who brought forth famine upon our country, flooded our villages, and all the same sought to destroy our people.\n\nIn these conditions, Ukraine must be always ready for war, and all delegates at the congress agree on the need for a system of conscription. However, in what has by this point become a rule rather than an exception, there are strong points of disagreement by all sides. The UNRA takes the most moderate approach, believing that able-bodied men should be the only ones being asked to serve. The UPA, meanwhile, argues that all men must be called on to serve their homeland, while women remain home to tend to the country. Most radically, the communists have called to conscript both men and women in what would be a global first.\n\nBy this point, delegates have started to tire of the congress's bitter infighting, and many expect that it will soon come to an end. What shall the state's policy be on conscription?"
+ ukraine_congress.11.a: "Able-bodied men not meeting certain conditions must serve."
+ ukraine_congress.11.b: "All men shall serve Ukraine!"
+ ukraine_congress.11.c: "All men and women shall serve Ukraine!"
+
+ ukraine_congress.12.t: "Ukrainian National Congress - The End of the Congress"
+ ukraine_congress.12.d:0 "After many days of fierce debates and discussions, the Ukrainian National Congress has come to an end. Delegates return to their cities, towns, and villages, as the formation of a new government is eagerly awaited. Ukrainians have celebrated the congress's conclusion almost as much as they cheered on the liberation from German tyranny.\n\nVarious rumours, certainly spread by German agents, are abound that the congress was a failure. One says that the UPA dominated proceedings, while another claims that nationalists walked out of a communist speech in opposition to their wide-reaching support. The truth will likely remain silent to history, with each man having his own story."
+ ukraine_congress.12.a: "To the new government!"
+ ukraine_congress.12.b: "Let's hope we can get a new government..."
+
+ ukraine_congress.13.t: "The Ukrainian Civil War"
+ ukraine_congress.13.d:0 "The people should have known something was wrong when a new government was not immediately announced after the congress. "It was conclusive" was all that was said. Now, the reason for the silence is clear: there was no answer. Two of the three groups of the congress apparently walked out in protest of the third - exactly who each group is remains unclear and subject to a great deal of dispute. Now, partisan forces are being mobilised - against one another.\n\nUkrainians are being dragged into a war against one another for the first time since the rebellion against Hetman Skoropadskyi. Each side has professed the assuredness in the victory of its cause, and accused the others of selling out Ukraine to the enemy. The motherland is being torn apart - and it can only be reunited by force."
+ ukraine_congress.13.a: "To arms, for our Ukraine!"
+
+ ukraine.2.t: "The Execution of Stepan Bandera"
+ ukraine.2.d:0 "We have received horrific news from the Teutons: Stepan Bandera has been executed! Although his deputy Yaroslav Stetsko has been the de facto leader since his 1947 relocation from Sachsenhausen to Lviv, and although he was hardly a figure without his controversies, Bandera was nonetheless a pivotal individual in the development of an independent Ukraine, and will be missed. Bandera's execution has made starkly clear the battle we are fighting: one for our country, our continued existence against the German hordes. We can never surrender, or the fate of all of us shall be that of Bandera!"
+ ukraine.2.a: "Bandera lived, Bandera lives, Bandera will live forever!"
+ ukraine.2.b: "Say what you may, but none can deny that he loved Ukraine."
+
+ ukraine.3.t: "The Return of the King"
+ ukraine.3.d:0 ""I have returned."\n\nWith these words, a million cheers are heard throughout Ukraine. Stepan Bandera, leader of the Radical Organisation of Ukrainian Nationalists, has escaped Germany and returned to his homeland. Promising to lead Ukrainians to victory against the German colonisers, he has already met with Shukhevych and Stetsko and returned to his role as leader of the OUN(R). The battle with the imperialists has reached its zenith - soon the Teutonic reign of terror shall end, and Ukraine will breathe free!"
+ ukraine.3.a: "Our father is Bandera, and our mother is Ukraine!"
+ ukraine.3.b: "Whoever is a fighter - he wins the world entire."
+
+NAME_Vasyl_Sydor: "Vasyl Sydor"
+NAME_Osyp_Dyakiv: "Osyp Dyakiv"
+NAME_Taras_Bulba-Borovets: "Taras Bulba-Borovets"

@@ -1,0 +1,31 @@
+
+state={
+	id=1236
+	#Former 233
+	name="STATE_1236"
+	resources={
+	}
+
+	history={
+		owner = RKA
+		buildings = {
+			infrastructure = 1
+
+		}
+		victory_points = {
+			9628 1 
+		}
+		add_core_of = SOV
+		add_core_of = RKA
+		add_core_of = NOG
+
+	}
+
+	provinces={
+		9628 9647
+	}
+	manpower=123000
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+	state_category=pastoral
+}
