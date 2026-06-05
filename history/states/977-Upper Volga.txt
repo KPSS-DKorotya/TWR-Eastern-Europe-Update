@@ -8,13 +8,16 @@ state={
 
 		}
 		add_core_of = SOV
+		add_core_of = RKA
+		add_core_of = ARR
 
 	}
 	provinces={
-		498 3461 3475 3487 6486 6516 9440 9455 11429 11447 11579 
+		618 3435 3503 6486 6516 6620 9455 9592 11429 11736 
 	}
 	manpower=143410
 	buildings_max_level_factor=1.000
 	local_supplies=1.000
 	state_category=rural
 }
+

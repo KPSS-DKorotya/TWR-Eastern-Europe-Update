@@ -1,0 +1,239 @@
+﻿capital = 202 # Kyiv
+
+set_cosmetic_tag = UKR_WAR
+
+oob = "UKR_1952"
+
+set_country_flag = NEWS_EVENTS_EUROPE_FLAG
+set_country_flag = NEWS_EVENTS_PERMANENT_EUROPE_FLAG
+set_country_flag = neutral_euro #European country will either be pro_euro, anti_euro or neutral_euro
+set_country_flag = has_symbolic_figurehead
+#######################
+# Language
+#######################
+set_country_flag = is_normal_language
+set_research_slots = 1
+
+# Starting tech
+set_technology = {
+	infantry_weapons_1 = 1
+	tech_mountaineers = 1
+
+	basic_infantry_equipment = 1
+	motorised_infantry = 1
+	infantry_at = 1
+
+	artillery4 = 1
+
+	electronic_mechanical_engineering = 1
+	basic_train = 1
+	radio = 1
+
+	tech_engineers = 1
+	tech_support = 1
+	tech_recon = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
+	tech_military_police = 1
+	tech_signal_company = 1
+
+	early_fighter = 1
+	tac_bomber1 = 1
+	transport_air1 = 1
+	strategic_bomber1 = 1
+
+	fighter_1945 = 1
+	tac_air_1945 = 1
+	transport_air_1945 = 1
+	heavy_air_1945 = 1
+
+
+	CAS_1945 = 1
+	interceptor_1945 = 1
+
+	base_armor = 1
+	medium_tank_basic = 1
+	light_tank_basic = 1
+	gw_artillery = 1
+	advanced_medium_tank = 1
+	mechanised_infantry3 = 1
+	advanced_light_tank = 1
+}
+
+set_politics = {	
+	ruling_party = paternal_autocrat
+	last_election = "1932.11.8"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	national_socialist = 0
+	fascist = 0
+	paternal_autocrat = 100
+	conservative = 0
+	liberal = 0
+	social_democrat = 0
+	socialist = 0
+	bolshevik_leninist = 0
+	marxist_leninist = 0
+}
+
+add_ideas = {
+	authoritarian_system
+	RK_eastern_spring
+	extensive_conscription
+	export_focus
+	war_economy
+	RUK_disorganised_militia
+	UKR_OUN_Divide
+	UKR_Nationalism_Cult
+	semi_industrialised_nation
+
+	#HoS
+	providnyk_Yaroslav_Stetsko
+}
+
+create_country_leader = {
+	name = "Yaroslav Stetsko"
+	desc = "Yaroslav_Stetsko_DESC"
+	picture = "Yaroslav_Stetsko.dds"
+	expire = "1968.1.1"
+	ideology = fascism
+	traits = {
+	}
+}
+
+create_country_leader = {
+	name = "Stepan Bandera"
+	desc = "Stepan_Bandera_DESC"
+	picture = "Stepan_Bandera.dds"
+	expire = "1968.1.1"
+	ideology = fascism
+	traits = {
+	}
+}
+
+create_country_leader = {
+	name = "Roman Shukhevych"
+	desc = "Roman_Shukhevych_DESC"
+	picture = "Roman_Shukhevych.dds"
+	expire = "1968.1.1"
+	ideology = reactionary_nationalism
+	traits = { } 
+}
+
+create_country_leader = {
+	name = "Danylo Skoropadskyi"
+	desc = "Danylo_Skoropadskyi_DESC"
+	picture = "Danylo_Skoropadskyi.dds"
+	expire = "1968.1.1"
+	ideology = traditionalist_conservatism
+	traits = {
+	}
+}
+
+create_country_leader = {
+	name = "Mykola Livytskyi"
+	desc = "Mykola_Livytskyi_DESC"
+	picture = "Mykola_Livytskyi.dds"
+	expire = "1968.1.1"
+	ideology = national_liberalism
+	traits = {
+	}
+}
+
+create_country_leader = {
+	name = "Ivan Bahrianyi"
+	desc = "Ivan_Bahrianyi_DESC"
+	picture = "Ivan_Bahrianyi.dds"
+	expire = "1968.1.1"
+	ideology = left-wing_populism
+	traits = {
+	}
+}
+
+create_country_leader = {
+	name = "Aleksandr Vadis"
+	picture = "Alexander_Vadis.dds"
+	desc = ""
+	expire = "1968.1.1"
+	ideology = nkvd_socialism
+}
+
+create_country_leader = {
+	name = "Semen Rudniev"
+	desc = "Semen_Rudniev_DESC"
+	picture = "Semen_Rudniev.dds"
+	expire = "1968.1.1"
+	ideology = national_communism
+	traits = {
+	}
+}
+
+create_field_marshal = {
+	name = "Roman Shukhevych"
+	picture = "Roman_Shukhevych.dds"
+	traits = { offensive_doctrine infantry_officer harsh_leader politically_connected }
+	skill = 3
+	attack_skill = 3
+	defense_skill = 3
+	planning_skill = 3
+	logistics_skill = 3
+}
+
+create_corps_commander = {
+	name = "Vasyl Kuk"
+	picture = "Vasyl_Kuk.dds"
+	traits = { trickster }
+	skill = 2
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 3
+	logistics_skill = 2
+}
+
+create_corps_commander = {
+	name = "Petro Oliynyk"
+	picture = "Petro_Oliynyk.dds"
+	traits = { }
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 2
+}
+
+create_corps_commander = {
+	name = "Alexander Lutskyi"
+	picture = "Alexander_Lutsky.dds"
+	traits = { harsh_leader }
+	skill = 2
+	attack_skill = 1
+	defense_skill = 2
+	planning_skill = 1
+	logistics_skill = 3
+}
+
+create_corps_commander = {
+	name = "Mykola Svistun"
+	picture = "Mykola_Svistun.dds"
+	traits = { trait_reckless }
+	skill = 1
+	attack_skill = 2
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+
+create_corps_commander = {
+	name = "Omelian Polevoy"
+	picture = "Omelyan_Polevoy.dds"
+	traits = { }
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+autocomplete_starting_projects = yes

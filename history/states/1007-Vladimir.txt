@@ -15,10 +15,11 @@ state={
 
 	}
 	provinces={
-		214 280 378 3202 3339 3370 6316 6362 9278 9311 9356 11295 11362 
+		214 280 378 3202 3339 3370 6231 6316 6362 9278 9311 9356 11295 11362 
 	}
 	manpower=720000
 	local_supplies=5.000
 	state_category = town
 	buildings_max_level_factor=1.000
 }
+

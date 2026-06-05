@@ -1,0 +1,206 @@
+﻿capital = 232
+oob = "MTR_1952"
+set_research_slots = 1
+set_country_flag = NEWS_EVENTS_EUROPE_FLAG
+set_country_flag = NEWS_EVENTS_FORMER_SOVIET_UNION_FLAG
+set_country_flag = NEWS_EVENTS_PERMANENT_EUROPE_FLAG
+add_ideas = { TWR_RUSSIAN_SECRET_BUFF }
+#######################
+# Language
+#######################
+set_country_flag = russian_language
+set_technology = {
+	infantry_weapons_1 = 1
+	tech_mountaineers = 1
+	basic_infantry_equipment = 1
+	infantry_at = 1
+	tech_engineers = 1
+	tech_support = 1
+	tech_recon = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
+	tech_military_police = 1
+	tech_signal_company = 1
+	gw_artillery = 1
+}
+
+add_political_power = 0
+
+set_politics = {	
+	ruling_party = social_democrat
+	last_election = "1935.6.9"
+	election_frequency = 0
+	elections_allowed = no
+}
+
+set_popularities = {
+    national_socialist = 0
+    fascist = 0
+    paternal_autocrat = 0
+    conservative = 32
+    liberal = 25
+    social_democrat = 43
+    socialist = 0
+    bolshevik_leninist = 0
+    marxist_leninist = 0
+}
+
+	add_ideas = {
+		extensive_conscription
+		war_economy
+		authoritarian_system
+		agrarian_nation
+
+		RKA_REVOLT_our_great_struggle
+	}
+create_country_leader = {
+	name = "Osman Gube" 
+	desc = "" 
+	picture = "Osman_Gube.dds" 
+	expire = "1961.2.19" 
+	ideology = ultranationalism
+	traits = { } 
+}
+create_country_leader = {
+	name = "Alikhan Kantemirov" 
+	desc = "" 
+	picture = "Alikhan_Kantemirov.dds" 
+	expire = "1963.4.16"  
+	ideology = social_patriotism
+	traits = { } 
+}
+create_country_leader = {
+	name = "Haidar Bammat" 
+	desc = "" 
+	picture = "Haidar_Bammat.dds" 
+	expire = "1965.3.31" 
+	ideology = national_liberalism
+	traits = { } 
+}
+create_country_leader = {
+	name = "Said-Bek Shamil" 
+	desc = "" 
+	picture = "Said-Bek_Shamil.dds" 
+	expire = "1961.2.19" 
+	ideology = traditionalist_conservatism
+	traits = { } 
+}
+create_country_leader = {
+	name = "Magomet-Girey Sunsh" 
+	desc = "" 
+	picture = "Magomet-Girey_Sunsh.dds" 
+	expire = "1961.2.19"
+	ideology = civilian_dictatorship
+	traits = { } 
+}
+
+create_field_marshal = {
+	name = "Bahauddin Churshilov"
+	picture = "Bahauddin_Churshilov.dds"
+	traits = { cavalry_officer }
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 2
+}
+create_corps_commander = {
+	name = "Said-Emin Tukayev"
+	picture = "Said-Emin_Tukayev.dds"
+	traits = { generic_partisan_general }
+	skill = 2
+	attack_skill = 1
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 1
+}
+create_corps_commander = {
+	name = "Kady Bayramukov"
+	picture = "Kady_Bayramukov.dds"
+	traits = { generic_partisan_general }
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+
+##NOG
+
+create_field_marshal = {
+	name = "Mairbek Sheripov"
+	portrait_path = "gfx/leaders/NOG/Mairbek_Sheripov.dds"
+	traits = { generic_partisan_general chechen_general }
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 2
+}
+create_corps_commander = {
+	name = "Akhmed Khuchbarov"
+	portrait_path = "gfx/leaders/NOG/Akhmed_Khuchbarov.dds"
+	traits = { old_guard generic_partisan_general ingush_general }
+	#Ingush
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 2
+}
+create_corps_commander = {
+	name = "Khizir Khadziev"
+	portrait_path = "gfx/leaders/NOG/Khizir_Khadziev.dds"
+	traits = { generic_partisan_general ingush_general }
+	#Ingush
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+create_corps_commander = {
+	name = "Hasukha Magomadov"
+	portrait_path = "gfx/leaders/NOG/Hasukha_Magomadov.dds"
+	traits = { generic_partisan_general chechen_general }
+	#Chechen
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+
+##KMY
+
+create_field_marshal = {
+	name = "Sultan Klych-Girey"
+	portrait_path = "gfx/leaders/KMY/Sultan_Klych-Girey.dds"
+	traits = { infantry_officer old_guard circassian_general }
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 1
+	logistics_skill = 1
+}
+create_corps_commander = {
+	name = "Kushuk Ulagay"
+	portrait_path = "gfx/leaders/KMY/Kushuk_Ulagay.dds"
+	traits = { organizer circassian_general }
+	skill = 2
+	attack_skill = 3
+	defense_skill = 1
+	planning_skill = 2
+	logistics_skill = 2
+}
+create_corps_commander = {
+	name = "Mavlud Dysekov"
+	portrait_path = "gfx/leaders/KMY/Mavlud_Dysekov.dds"
+	traits = { politically_connected circassian_general }
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 2
+}
+autocomplete_starting_projects = yes

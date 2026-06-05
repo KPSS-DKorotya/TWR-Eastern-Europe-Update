@@ -1,0 +1,96 @@
+﻿capital = 1087 #Khiva
+
+oob = "KHV_1952"
+
+set_country_flag = NEWS_EVENTS_FORMER_SOVIET_UNION_FLAG
+set_country_flag = NEWS_EVENTS_PERMANENT_FORMER_SOVIET_UNION_FLAG
+
+set_technology = {
+	infantry_weapons_1 = 1
+
+	basic_infantry_equipment = 1
+	infantry_at = 1
+
+	artillery4 = 1
+	motorised_infantry = 1
+
+	tech_engineers = 1
+	tech_support = 1
+	tech_military_police = 1
+
+	early_fighter = 1
+	tac_bomber1 = 1
+	transport_air1 = 1
+	strategic_bomber1 = 1
+
+	base_armor = 1
+	medium_tank_basic = 1
+	light_tank_basic = 1
+	gw_artillery = 1
+}
+
+set_convoys = 5
+
+set_politics = {	
+	ruling_party = paternal_autocrat
+	last_election = "1933.3.5"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+    national_socialist = 0
+    fascist = 0
+    paternal_autocrat = 100
+    conservative = 0
+    liberal = 0
+    social_democrat = 0
+    socialist = 0
+    bolshevik_leninist = 0
+    marxist_leninist = 0
+}
+add_ideas = {
+	authoritarian_system
+	agrarian_nation
+}
+
+create_country_leader = {
+	name = "Regency Council"
+	desc = "Regency_Council_DESC"
+	picture = "Khivan_Regency_Council.dds"
+	expire = "1965.1.1"
+	ideology = monarchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "Annaklych Atayev"
+	desc = "Annaklych_Atayev_DESC"
+	picture = "Annaklych_Atayev.dds"
+	expire = "1965.1.1"
+	ideology = marxism_leninism
+	traits = { }
+}
+
+create_corps_commander = {
+	name = "Annaklych Atayev"
+	picture = "Annaklych_Atayev.dds"
+	traits = { cavalry_officer }
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 2
+}
+
+create_corps_commander = {
+	name = "Saparmet Hodzayew"
+	picture = "Saparmet_Hodzayew.dds"
+	traits = { }
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+autocomplete_starting_projects = yes

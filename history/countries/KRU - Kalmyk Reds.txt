@@ -1,0 +1,163 @@
+﻿#########################################################################
+# Soviet Union
+#########################################################################
+capital = 236
+set_stability = 0.6
+set_war_support = 0.6
+oob = ""
+set_research_slots = 1
+set_country_flag = NEWS_EVENTS_FORMER_SOVIET_UNION_FLAG
+set_country_flag = NEWS_EVENTS_PERMANENT_FORMER_SOVIET_UNION_FLAG
+
+add_ideas = { TWR_RUSSIAN_SECRET_BUFF }
+#######################
+# Language
+#######################
+set_country_flag = russian_language
+#######################
+# Research
+#######################
+set_technology = {
+	infantry_weapons_1 = 1
+	tech_mountaineers = 1
+	marines = 1
+	paratroopers = 1
+
+	basic_infantry_equipment = 1
+	support_weapons = 1
+	infantry_at = 1
+	electronic_mechanical_engineering = 1
+	basic_train = 1
+	radio = 1
+	motorised_infantry = 1
+
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_logistics_company = 1
+	tech_military_police = 1
+	tech_signal_company = 1
+	tech_maintenance_company = 1
+
+	artillery4 = 1
+
+	base_armor = 1
+	medium_tank_basic = 1
+	light_tank_basic = 1
+
+	early_fighter = 1
+	tac_bomber1 = 1
+	transport_air1 = 1
+	strategic_bomber1 = 1
+
+	fighter_1945 = 1
+	tac_air_1945 = 1
+	transport_air_1945 = 1
+	heavy_air_1945 = 1
+
+
+	CAS_1945 = 1
+	interceptor_1945 = 1
+
+	gw_artillery = 1
+
+	antiair5 = 1
+	antiair_1950 = 1
+
+	advanced_medium_tank = 1
+	mechanised_infantry3 = 1
+	advanced_light_tank = 1
+	APC_1950 = 1
+	#IFV_1950 = 1
+}
+
+#######################
+# Politics
+#######################
+set_politics = {	
+	ruling_party = bolshevik_leninist
+	last_election = "1933.7.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+    national_socialist = 0
+    fascist = 0
+    paternal_autocrat = 0
+    conservative = 0
+    liberal = 0
+    social_democrat = 0
+    socialist = 0
+    bolshevik_leninist = 100
+    marxist_leninist = 0
+}
+add_ideas = {
+	authoritarian_system
+	war_economy
+	extensive_conscription
+	agrarian_nation
+
+	RKA_REVOLT_our_great_struggle
+}
+# Leaders
+#######################
+# Marxism-Leninism
+create_country_leader = {
+	name = "Basan Gorodovikov"
+	desc = ""
+	picture = "Basan_Gorodovikov.dds"
+	expire = "1975.1.1"
+	ideology = red_junta_ideology
+	traits = {}
+}
+create_country_leader = {
+	name = "Oka Gorodovikov"
+	desc = ""
+	picture = "Oka_Gorodovikov.dds"
+	expire = "1975.1.1"
+	ideology = red_junta_ideology
+	traits = {}
+}
+
+create_field_marshal = {
+	name = KRU_Oka_Gorodovikov
+	picture = "Oka_Gorodovikov.dds"
+	traits = { cavalry_officer old_guard politically_connected }
+	skill = 2
+	attack_skill = 3
+    defense_skill = 2
+    planning_skill = 1
+    logistics_skill = 2
+}
+create_corps_commander = {
+    name = KRU_Basan_Gorodovikov
+    picture = "Basan_Gorodovikov.dds"
+    traits = { cavalry_officer }
+    skill = 2
+    attack_skill = 2
+    defense_skill = 2
+    planning_skill = 2
+    logistics_skill = 2
+}
+create_corps_commander = {
+    name = "Matsak Bimbayev"
+    picture = "Matsak_Bimbayev.dds"
+    traits = { cavalry_officer }
+    skill = 2
+    attack_skill = 2
+    defense_skill = 2
+    planning_skill = 2
+    logistics_skill = 2
+}
+create_corps_commander = {
+    name = "Mikhail Onguldoev"
+    picture = "Mikhail_Onguldoev.dds"
+    traits = { cavalry_officer media_personality }
+    skill = 2
+    attack_skill = 2
+    defense_skill = 2
+    planning_skill = 2
+    logistics_skill = 2
+}
+autocomplete_starting_projects = yes

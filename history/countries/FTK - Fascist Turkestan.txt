@@ -1,0 +1,190 @@
+capital = 997 #Turkmen Coast
+
+oob = "FTK_1952"
+
+set_research_slots = 2
+set_war_support = 0.3
+
+set_country_flag = NEWS_EVENTS_FORMER_SOVIET_UNION_FLAG
+set_country_flag = NEWS_EVENTS_PERMANENT_FORMER_SOVIET_UNION_FLAG
+
+# Starting tech
+set_technology = {
+	infantry_weapons_1 = 1
+
+	basic_infantry_equipment = 1
+	infantry_at = 1
+
+	artillery4 = 1
+	motorised_infantry = 1
+
+	tech_engineers = 1
+	tech_support = 1
+	tech_military_police = 1
+
+	early_fighter = 1
+	tac_bomber1 = 1
+	transport_air1 = 1
+	strategic_bomber1 = 1
+
+
+	base_armor = 1
+	medium_tank_basic = 1
+	light_tank_basic = 1
+	gw_artillery = 1
+}
+
+set_politics = {
+	ruling_party = national_socialist
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+    national_socialist = 30
+    fascist = 20
+    paternal_autocrat = 0
+    conservative = 0
+    liberal = 0
+    social_democrat = 0
+    socialist = 0
+    bolshevik_leninist = 50
+    marxist_leninist = 0
+}
+
+add_ideas = {
+	dictatorship
+	agrarian_nation
+	extensive_conscription
+
+	FTK_Caspian_Support
+	FTK_Pan_Turkicism
+	FTK_A_Messy_Legion
+}
+
+add_opinion_modifier = {
+    target = TRK
+    modifier = pact_against_us
+}
+add_opinion_modifier = {
+    target = UZB
+    modifier = pact_against_us
+}
+add_opinion_modifier = {
+    target = TCC
+    modifier = pact_against_us
+}
+add_opinion_modifier = {
+    target = TRA
+    modifier = pact_against_us
+}
+
+create_country_leader = {
+	name = "Veli Kayyum-Khan"
+	desc = "KHAN_desc"
+	picture = "Veil_Kayyum_Han.dds"
+	expire = "1953.3.1"
+	ideology =  ultranationalism
+	traits = {	
+	}
+}
+
+create_country_leader = {
+	name = "Baymirza Hayit"
+	desc = "Baymirza_Hayit_DESC"
+	picture = "Baymirza_Hayit.dds"
+	expire = "1953.3.1"
+	ideology =  fascism
+	traits = {	
+	}
+}
+
+create_country_leader = {
+	name = "Oraz Annayew"
+	desc = "Oraz_Annayew_DESC"
+	picture = "Oraz_Annayew.dds"
+	expire = "1953.3.1"
+	ideology = popular_frontism
+	traits = {	
+	}
+}
+##Commanders
+
+create_field_marshal = {
+	name = NAME_Veli_Kayyum-Khan
+	picture = "Veil_Kayyum_Han.dds"
+	traits = { old_guard }
+	skill = 1
+	attack_skill = 1
+    defense_skill = 1
+    planning_skill = 1
+    logistics_skill = 1
+}
+
+create_corps_commander = {
+	name = "Mahmud-Bek"
+	picture = "Mahmud_Bek.dds"
+	traits = { }
+	skill = 2
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 3
+	logistics_skill = 2
+}
+
+create_corps_commander = {
+	name = "Ruzi Nazar"
+	picture = "Ruzi_Nazar.dds"
+	traits = { }
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 3
+	logistics_skill = 2
+}
+
+create_corps_commander = {
+	name = NAME_Baymirza_Hayit
+	picture = "Baymirza_Hayit.dds"
+	traits = { }
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+
+create_corps_commander = {
+	name = "Nuri Killigil"
+	picture = "Nuri_Killigil.dds"
+	traits = { old_guard infantry_officer }
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 2
+}
+
+create_corps_commander = {
+	name = "Ayktes Tolganbayev"
+	picture = "Ayktes_Tolganbayev.dds"
+	traits = { }
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+
+create_corps_commander = {
+	name = "Karis Kanatbay"
+	picture = "Karis_Kanatbay.dds"
+	traits = { }
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+autocomplete_starting_projects = yes

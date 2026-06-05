@@ -1,0 +1,113 @@
+﻿#########################################################################
+# Ossetia
+#########################################################################
+capital = 970
+set_stability = 0.4
+set_war_support = 0.6
+oob = ""
+set_research_slots = 3
+add_ideas = { TWR_RUSSIAN_SECRET_BUFF }
+set_convoys = 50
+set_country_flag = NEWS_EVENTS_FORMER_SOVIET_UNION_FLAG
+set_country_flag = NEWS_EVENTS_PERMANENT_FORMER_SOVIET_UNION_FLAG
+#######################
+# Language
+#######################
+set_country_flag = russian_language
+#######################
+# Research
+#######################
+set_technology = {
+	infantry_weapons_1 = 1
+	tech_mountaineers = 1
+
+	basic_infantry_equipment = 1
+	infantry_at = 1
+
+	artillery4 = 1
+
+	base_armor = 1
+	medium_tank_basic = 1
+	light_tank_basic = 1
+	gw_artillery = 1
+}
+#######################
+# Politics
+#######################
+set_politics = {	
+	ruling_party = bolshevik_leninist
+	last_election = "1933.7.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+    national_socialist = 0
+    fascist = 0
+    paternal_autocrat = 0
+    conservative = 0
+    liberal = 0
+    social_democrat = 0
+    socialist = 0
+    bolshevik_leninist = 100
+    marxist_leninist = 0
+}
+add_ideas = {
+	authoritarian_system
+	agrarian_nation
+	ZHU_Red_Army_Strongest
+	extensive_conscription
+	war_economy
+	
+	RKA_REVOLT_our_great_struggle
+}
+# Leaders
+#######################
+create_country_leader = {
+	name = "Georgy Khetagurov"
+	desc = ""
+	picture = "Georgy_Khetagurov.dds"
+	expire = "1965.1.1"
+	ideology = red_junta_ideology
+	traits = {}
+}
+create_country_leader = {
+	name = "National Committee"
+	desc = ""
+	picture = "Ossetian_Council.dds"
+	expire = "1965.1.1"
+	ideology = reactionary_nationalism
+	traits = {}
+}
+		
+create_field_marshal = {
+	name = NAME_Georgy_Khetagurov
+	picture = "Georgy_Khetagurov.dds"
+	traits = { }
+	skill = 3
+	attack_skill = 3
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 2
+}
+create_corps_commander = {
+	name = "Ivan Valukhov"
+	picture = "Ivan_Valukhov.dds"
+	traits = {  }
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 2
+}
+create_corps_commander = {
+	name = "Konstantin Khodov"
+	picture = "Konstantin_Khodov.dds"
+	traits = { cavalry_officer }
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 2
+}
+autocomplete_starting_projects = yes

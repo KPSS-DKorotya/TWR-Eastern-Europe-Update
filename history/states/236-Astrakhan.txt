@@ -1,0 +1,30 @@
+
+state={
+	id=236
+	name="STATE_236"
+
+	history={
+		owner = GER
+		add_claim_by = GER
+		victory_points = {
+			9753 3 
+		}
+		buildings = {
+			infrastructure = 4
+			air_base = 1
+
+		}
+		add_core_of = SOV
+		add_core_of = ARR
+
+	}
+
+	provinces={
+		757 9735 9753 11706 
+	}
+	manpower=647208
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+	state_category=rural
+}
+

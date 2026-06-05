@@ -40,6 +40,10 @@ Scope:
 
 The import preserves original TWR relative paths for country history, state history, events, decisions, ideas, focus trees, localisation, scripted helpers, Moskowien GUI files, flags, portraits, and related interface assets.
 
+Additional state history was imported for all source states whose starting `owner` or `controller` is one of the eastern RK or Russia-region tags:
+
+`BRY`, `FTK`, `KAZ`, `KRA`, `NOV`, `RGO`, `RKA`, `RMO`, `ROS`, `RUK`, `RUS`, `SOV`, `TCC`, `TRA`, `TRK`, `TRV`, `UZB`.
+
 ## Skeleton Overrides
 
 Dedicated RK focus, decision, event, and Moskowien GUI files are intentionally reduced to skeleton override stubs. This keeps the original TWR file paths present so the parent mod content is suppressed, while leaving shared/global TWR systems intact for safer development.

@@ -1,0 +1,226 @@
+﻿capital = 405 #Tashkent
+
+oob = "TRK_1952"
+
+set_research_slots = 2
+
+set_war_support = 0.5
+
+set_country_flag = NEWS_EVENTS_FORMER_SOVIET_UNION_FLAG
+set_country_flag = NEWS_EVENTS_PERMANENT_FORMER_SOVIET_UNION_FLAG
+
+# Starting tech
+set_technology = {
+	infantry_weapons_1 = 1
+
+	basic_infantry_equipment = 1
+	infantry_at = 1
+
+	artillery4 = 1
+	motorised_infantry = 1
+
+	tech_engineers = 1
+	tech_support = 1
+	tech_military_police = 1
+
+	early_fighter = 1
+	tac_bomber1 = 1
+	transport_air1 = 1
+	strategic_bomber1 = 1
+
+
+	base_armor = 1
+	medium_tank_basic = 1
+	light_tank_basic = 1
+	gw_artillery = 1
+}
+
+set_politics = {
+	ruling_party = paternal_autocrat
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+    national_socialist = 0
+    fascist = 0
+    paternal_autocrat = 78
+    conservative = 0
+    liberal = 10
+    social_democrat = 0
+    socialist = 0
+    bolshevik_leninist = 12
+    marxist_leninist = 0
+}
+
+add_ideas = {
+	authoritarian_system
+	agrarian_nation
+	extensive_conscription
+
+	TRK_Jadidism
+	TRK_Last_Stand_of_Modern_Turkestan
+	TRK_Diplomatic_Isolation
+	TRK_Question_of_Political_Reforms
+}
+
+add_opinion_modifier = {
+    target = TCC
+    modifier = pact_against_us
+}
+add_opinion_modifier = {
+    target = FTK
+    modifier = pact_against_us
+}
+
+create_country_leader = {
+	name = "Ziyauddinkhan ibn Ishan Babakhan"
+	desc = "Ziyauddinkhan_ibn_Ishan_Babakhan_DESC"
+	picture = "Ziyauddinkhan_ibn_Ishan_Babakhan.dds"
+	expire = "1953.1.1"
+	ideology =  authoritarian_democracy
+	traits = {
+		
+	}
+}
+#Dies in 1957
+create_country_leader = {
+	name = "Eshon Boboxon ibn Abdulmajidxon"
+	desc = "Eshon_Boboxon_ibn_Abdulmajidxon_DESC"
+	picture = "Eshon_Boboxon_ibn_Abdulmajidxon.dds"
+	expire = "1953.1.1"
+	ideology =  authoritarian_democracy
+	traits = {
+		
+	}
+}
+
+create_country_leader = {
+	name = "Alkey Margulan"
+	desc = "Alkey_Margulan_DESC"
+	picture = "Alkey_Margulan.dds"
+	expire = "1953.1.1"
+	ideology =  agrarianism
+	traits = {
+		
+	}
+}
+create_country_leader = {
+	name = "Alimkhan Yermekov"
+	desc = "Alimkhan_Yermekov_DESC"
+	picture = "Alimkhan_Yermekov.dds"
+	expire = "1953.1.1"
+	ideology =  progressivism
+	traits = {
+		
+	}
+}
+create_country_leader = {
+	name = "Mukhtar Auezov"
+	desc = "Mukhtar_Auezov_DESC"
+	picture = "Mukhtar_Auezov.dds"
+	expire = "1953.1.1"
+	ideology =  liberal_socialism
+	traits = {
+		
+	}
+}
+
+create_country_leader = {
+	name = "Rymbek Ilyashev"
+	desc = "Rymbek_Ilyashev_DESC"
+	picture = "Rymbek_Ilyashev.dds"
+	expire = "1953.1.1"
+	ideology =  marxism_leninism_kalininism
+	traits = {
+		
+	}
+}
+
+##Commanders
+
+#create_field_marshal = {
+#	name = "Bauyrzhan Momyshuly"
+#	picture = "bauyrzhan_momyshuly_leader.dds"
+#	traits = { }
+#	skill = 3
+#	attack_skill = 2
+#    defense_skill = 2
+#    planning_skill = 2
+#    logistics_skill = 2
+#    id = 151113
+#}
+
+#Tajik
+create_field_marshal = {
+	name = "Dair Asanov"
+	picture = "Dair_Asanov.dds"
+	traits = { armor_officer war_hero }
+	skill = 3
+	attack_skill = 3
+	defense_skill = 2
+	planning_skill = 1
+	logistics_skill = 1
+}
+
+#Tajik
+create_corps_commander = {
+	name = "Mastibek Tashmukhamedov"
+	picture = "Mastibek_Tashmukhamedov.dds"
+	traits = { infantry_officer }
+	skill = 3
+	attack_skill = 3
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 2
+}
+
+#Uzbek
+create_corps_commander = {
+	name = "Ne'matjon Hakimov"
+	picture = "Nematjon_Hakimov.dds"
+	traits = { cavalry_officer }
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 2
+}
+
+#Tajik
+create_corps_commander = {
+	name = "To'ychi Nazarov"
+	picture = "Toychi_Nazarov.dds"
+	traits = { armor_officer }
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 1
+	logistics_skill = 1
+}
+
+#Uzbek
+create_corps_commander = {
+	name = "Tojiali Boboyev"
+	picture = "Tojiali_Boboyev.dds"
+	traits = { }
+	skill = 1
+	attack_skill = 2
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+
+#Uzbek
+create_corps_commander = {
+	name = "Tosmamat Jumaboyev"
+	picture = "Tosmamat_Jumaboyev.dds"
+	traits = { trait_engineer }
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 1
+}
+autocomplete_starting_projects = yes
